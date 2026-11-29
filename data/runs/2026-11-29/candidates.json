@@ -1,0 +1,811 @@
+{
+  "run_date": "2026-11-29",
+  "generated_at": "2026-11-29T13:25:57.843Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 25
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 32
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 32
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 31
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 16
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 26
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 47
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 4
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 12
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 12
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 25
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 38
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 27
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 7
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 80
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 502,
+    "prefiltered": 53,
+    "dropped": {
+      "not_funding": 191,
+      "no_ai_hint": 54,
+      "below_min": 69,
+      "fund_close": 6,
+      "seen": 51,
+      "duplicate_link": 76,
+      "known_round": 29,
+      "noise": 2
+    },
+    "groups": 41,
+    "selected_groups": 18,
+    "candidates": 24,
+    "articles_fetched": 12,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "mamdani handed out 95k",
+      "company_guess": "Mamdani handed out $95K",
+      "amount_hint_usd": 12000000000,
+      "candidate_ids": [
+        "56ee076a1d66"
+      ]
+    },
+    {
+      "key": "rtx unit pratt &",
+      "company_guess": "RTX Unit Pratt &",
+      "amount_hint_usd": 2530000000,
+      "candidate_ids": [
+        "7704e33c5b18"
+      ]
+    },
+    {
+      "key": "china shenhua",
+      "company_guess": "China Shenhua",
+      "amount_hint_usd": 1290000000,
+      "candidate_ids": [
+        "cf9456d53dd0"
+      ]
+    },
+    {
+      "key": "reported air force cloud",
+      "company_guess": "Reported Air Force Cloud",
+      "amount_hint_usd": 454900000,
+      "candidate_ids": [
+        "002e55499d44"
+      ]
+    },
+    {
+      "key": "gridserve",
+      "company_guess": "Gridserve",
+      "amount_hint_usd": 420000000,
+      "candidate_ids": [
+        "6f7fbed757d0"
+      ]
+    },
+    {
+      "key": "harbinger",
+      "company_guess": "Harbinger",
+      "amount_hint_usd": 340000000,
+      "candidate_ids": [
+        "55c910fde97f",
+        "3ca349258a99"
+      ]
+    },
+    {
+      "key": "poland",
+      "company_guess": "Poland",
+      "amount_hint_usd": 300000000,
+      "candidate_ids": [
+        "fd78931583d1"
+      ]
+    },
+    {
+      "key": "chinas yingwei innovation",
+      "company_guess": "China's Yingwei Innovation",
+      "amount_hint_usd": 150000000,
+      "candidate_ids": [
+        "12c788ea5e48"
+      ]
+    },
+    {
+      "key": "benin",
+      "company_guess": "Benin",
+      "amount_hint_usd": 30000000,
+      "candidate_ids": [
+        "e08736c66a35"
+      ]
+    },
+    {
+      "key": "australias arvica",
+      "company_guess": "Australia's Arvica",
+      "amount_hint_usd": 28000000,
+      "candidate_ids": [
+        "21a93dfb3139"
+      ]
+    },
+    {
+      "key": "arvica cloud",
+      "company_guess": "Arvica Cloud",
+      "amount_hint_usd": 28000000,
+      "candidate_ids": [
+        "6995cdb959c0"
+      ]
+    },
+    {
+      "key": "ethereum whale",
+      "company_guess": "Ethereum Whale",
+      "amount_hint_usd": 25000000,
+      "candidate_ids": [
+        "fe425973aa18"
+      ]
+    },
+    {
+      "key": "trella",
+      "company_guess": "Trella",
+      "amount_hint_usd": 22000000,
+      "candidate_ids": [
+        "be570996997b",
+        "7b57533a3acf",
+        "2bda828d2012",
+        "a905741e974b",
+        "01c1562ff5bc",
+        "a88f8dd57902"
+      ]
+    },
+    {
+      "key": "park renovation",
+      "company_guess": "Park renovation",
+      "amount_hint_usd": 18000000,
+      "candidate_ids": [
+        "d7c48cf67ad3"
+      ]
+    },
+    {
+      "key": "zippy",
+      "company_guess": "Zippy",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "cbcb186eefac"
+      ]
+    },
+    {
+      "key": "chinas xingyan",
+      "company_guess": "China's Xingyan",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "be1a32d2eabc"
+      ]
+    },
+    {
+      "key": "hardkr exclusive edge side",
+      "company_guess": "HardKr Exclusive: Edge-Side AI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "a4ddc044d82c"
+      ]
+    },
+    {
+      "key": "mexican airport operator gap",
+      "company_guess": "Mexican airport operator GAP",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "eb555001dfef"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "56ee076a1d66",
+      "title": "Mamdani handed out $95K in staff raises the same day he warned of $12B budget deficit: report",
+      "publisher": "Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeVpHTjdDbDVJb3pQYTdFSUhubnVmbFRneGRGN1FhNWJCbVVFNmxQUVBKLWdpX3dBWHpFZEw4Nnd3alJQdVEtUkpiUjA0ZG85bzQ2RmFCQXJJeF9Wa1hXXzhFNW9VcmZJampfRVExT3FFMFhWUmUxWlRSWTlLbHFMcGhZc1JHS3ZHc0tQZzlwQUZrbm1FNWc?oc=5",
+      "published_at": "2026-11-28T00:23:00.000Z",
+      "publisher_url": "https://www.yahoo.com",
+      "snippet": "Mamdani handed out $95K in staff raises the same day he warned of $12B budget deficit: report Yahoo",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 12000000000,
+        "currency": "USD",
+        "raw": "$12B"
+      },
+      "company_guess": "Mamdani handed out $95K",
+      "group_key": "mamdani handed out 95k",
+      "group_rank": 0,
+      "resolved_url": "https://www.yahoo.com/news/politics/articles/mamdani-handed-95k-staff-raises-002358512.html",
+      "text": "Follow\nMamdani handed out $95K in staff raises the same day he warned of $12B budget deficit: report\nAlexandra Koch\nSat, November 28, 2026 at 12:23 AM UTC\n3 min read\nAdd Yahoo as a preferred source to see more of our stories on Google.\nZohran Mamdani speaking on New York City funding in front of a painting of Alexander Hamilton.\nNew York City Mayor Zohran Mamdani approved roughly $850,000 in pay raises for dozens of City Hall aides during his first year in office, according to municipal payroll records reviewed by the New York Post .\nThe records show the raises were distributed to at least 46 staffers since Mamdani took office in January, bringing total compensation increases near $1 million.\nThe Post counted 21 new hires who received raises totaling $450,000 before their first anniversary on the job, more than twice the combined number of first-year employees who got raises under Eric Adams and Bill de Blasio.\nMayor Zohran Mamdani speaks to reporters in front of a painting of Alexander Hamilton about the city's finances during a news conference in New York Feb. 17, 2026.\nMamdani Turns On New York City Teachers Union With Lawsuit Blocking Pay Raises For Educators\nOn Jan. 28, five City Hall employees were granted salary increases totaling $95,000 on the same day Mamdani announced New York City faced an estimated $12 billion budget deficit, the records show. The mayor's office later lowered that projected deficit to approximately $5.4 billion.\nAdvertisement\nAdvertisement\nAdvertisement\nAdvertisement\nThe mayor's office on Nov. 12 confirmed the city's fiscal 2027 budget rose $3.3 billion from the budget adopted in June, reaching $129.2 billion.\nRead On The Fox News App\nMamdani's Taxpayer-funded Influencer Army Accused Of Plotting Pressure Campaign Against Nyc Ceos\nThe payroll disclosures detail significant salary adjustments across several executive staff positions.\nJulia Simcoe and Jacob Russell each received raises of more than $60,000, bringing their salaries to $148,000 and $145,000, respectively, the Post reported. Three other City Hall staffers received raises ranging from $30,000 to $45,000.\nZohran Mamdani, mayor of New York, center, and Julie Menin, speaker of the New York City Council, center right, during an announcement of a handshake agreement on the 2027 budget in the rotunda of City Hall in New York June 30, 2026.\nMamdani's Affordability Revolution Stumbled As Rent Costs Soar To Record Highs\nThe salary increases come as Mamdani, who took office Jan. 1 as the city's first self-described socialist mayor, faces fiscal constraints and administrative hurdles on core campaign pledges.\nAdvertisement\nAdvertisement\nMamdani's plan to eliminate bus fares across the five boroughs has stalled after pushback from New York Gov. Kathy Hochul, who noted the Metropolitan Transportation Authority cannot absorb the loss of revenue from fare boxes. While Mamdani's campaign estimated the initiative would cost $700 million, the New York City Independent Budget Office (IBO) projected that fully eliminating fares would cost New York State roughly $1.1 billion.\nExperts Scorch Mamdani's Grocery Plan As An 'Illusion' That Will Have Taxpayers Footing The Bill\nThe administration has also faced capacity limits with its universal childcare initiative. A pilot program aimed at 2-year-olds launched with 2,000 available seats but drew more than 5,700 applicants, leaving roughly 3,700 children on waitlists. The program cost $73 million to launch, and the IBO estimated an expanded citywide version would cost $425 million by 2028.\nMeanwhile, Mamdani's plan to establish five city-run grocery stores that sell items 30% below market value has drawn skepticism from retail analysts and economists who question whether the discounts can be sustained without ongoing taxpayer subsidies.\nNew York City Mayor Zohran Mamdani speaks to reporters during a news conference in New York Feb. 17, 2026.\nFox News Digital asked the mayor's office what civil service guidelines justified the early salary bumps, why raises were authorized the same day Mamdani warned of a $12 billion deficit and how City Hall reconciles the payroll increases with budget constraints on programs like universal childcare and free transit.\nAdvertisement\nAdvertisement\nA spokesperson for City Hall did not immediately return a request for comment.\nClick Here To Download The Fox News App\nFox News Digital's Leo Briceno contributed to this report.\nOriginal article source: Mamdani handed out $95K in staff raises the same day he warned of $12B budget deficit: report\nView comments\nAdvertisement\nAbout Our Ads\nAbout Our Ads",
+      "text_status": "ok"
+    },
+    {
+      "id": "7704e33c5b18",
+      "title": "RTX Unit Pratt & Whitney Lands $2.53B Navy F-35 Engine Sustainment Deal",
+      "publisher": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yTzkzZUNRMndmMDJiWkZOQk5rS3BoTEZFc0VQU0VYdC15VTlrRi1lbWxreWRKOE9RQVd0UnhqanlKb0RYWTZzZlVwNnpSUFhkbW1jNlRYYjJKU2hSU09KUGNqdUc2QjF1bGpVdFNvZU1Ib0VId1E?oc=5",
+      "published_at": "2026-11-27T22:25:00.000Z",
+      "publisher_url": "https://finance.biggo.com",
+      "snippet": "RTX Unit Pratt & Whitney Lands $2.53B Navy F-35 Engine Sustainment Deal BigGo Finance",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 2530000000,
+        "currency": "USD",
+        "raw": "$2.53B"
+      },
+      "company_guess": "RTX Unit Pratt &",
+      "group_key": "rtx unit pratt &",
+      "group_rank": 0,
+      "resolved_url": "https://finance.biggo.com/news/9e7c77b9-5858-4f38-b034-3d988e61542c",
+      "text_status": "error:fetch failed"
+    },
+    {
+      "id": "cf9456d53dd0",
+      "title": "China Shenhua raises $1.29 billion in Hong Kong share sale",
+      "publisher": "Mining.com.au",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZjlycXVrU0VHdE90aS1YN1BuNy1XeXgxSjBKbUtfOWR1cGgtdmdSWVIzZWFDSkhyZllvUHBDczhDckUyWkZHWm1sRkJpeC1UcnVmcmtHd0hnUm1JLVlydUNidzh1ZEpUOVZ0TzhsN2xham41aXVuOVQ4dDJ0ZGtVcnI3NGZZejQ?oc=5",
+      "published_at": "2026-11-27T13:57:49.000Z",
+      "publisher_url": "https://mining.com.au",
+      "snippet": "China Shenhua raises $1.29 billion in Hong Kong share sale Mining.com.au",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1290000000,
+        "currency": "USD",
+        "raw": "$1.29 billion"
+      },
+      "company_guess": "China Shenhua",
+      "group_key": "china shenhua",
+      "group_rank": 0,
+      "resolved_url": "https://mining.com.au/china-shenhua-raises-1-29-billion-in-hong-kong-share-sale/",
+      "text_status": "error:fetch failed"
+    },
+    {
+      "id": "002e55499d44",
+      "title": "Reported Air Force Cloud One Breach Raises Questions Over $454.9 Million Modernization Contract",
+      "publisher": "Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRUw2MFkxNVZyaDhvSXFfcVcwckxnQ3FMUUE1UWJHeUhBYTRJd2xrMEw5SDZaX180Wkw0Y0RxbE02TkxfcXY4NTR1WWM1SkJmMzNocFJDZVl6Z0pxMjgxSXlSNmk4dU4tOFBIb0Q1NlFpTi1Xd0NqOFZFR0JiaTUtcy05SWstbTh3VFE?oc=5",
+      "published_at": "2026-11-27T18:14:57.000Z",
+      "publisher_url": "https://www.yahoo.com",
+      "snippet": "Reported Air Force Cloud One Breach Raises Questions Over $454.9 Million Modernization Contract Yahoo",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 454900000,
+        "currency": "USD",
+        "raw": "$454.9 Million"
+      },
+      "company_guess": "Reported Air Force Cloud",
+      "group_key": "reported air force cloud",
+      "group_rank": 0,
+      "resolved_url": "https://www.yahoo.com/news/us/articles/reported-air-force-cloud-one-181457199.html",
+      "text": "Follow\nReported Air Force Cloud One Breach Raises Questions Over $454.9 Million Modernization Contract\nDallas Express\nFri, November 27, 2026 at 6:14 PM UTC\n3 min read\nAdd Yahoo as a preferred source to see more of our stories on Google.\nAir Force Cloud One Breach Raises Security Questions _ Image by Sergey Kohl_Shutterstock\nHackers reportedly breached a U.S. Air Force cloud platform that supports military operations and administrative functions, months after a federal contractor announced a $454.9 million modernization contract intended to strengthen its security.\nFormer National Security Adviser and retired Army Lt. Gen. Michael Flynn called for greater transparency from the White House in a November 27 post on X, writing, \"However, the WH has a responsibility to keep the public informed and must.\"\n\"This should all be taken very seriously. This adds to the growing list of at least six other recent federal breaches, including the FBI, the Pentagon, DHS, two spy agencies, and Treasury. Now the Air Force has been hit, and we are still being told these are just 'glitches,'\" Flynn added.\nAdvertisement\nAdvertisement\nAdvertisement\nAdvertisement\nThree people familiar with the incident described the Cloud One intrusion to Reuters in an investigation published Friday. Two said personnel discovered it during an upgrade in roughly the past month. Reuters could not establish the extent of the intrusion, the identity of the hackers, or whether they stole data.\nThe Air Force declined to discuss the security or operational status of individual systems in its response to Reuters. The service said it continues to take precautions to safeguard military information and capabilities.\nWhat Cloud One Supports\nA June 21, 2021, Air Force directive required units to use Cloud One for unclassified workloads that had not yet begun moving to the cloud and to give the platform priority consideration for secret workloads.\nThe platform also hosts applications for military payroll, logistics, and air-defense information, according to Reuters. Sources described interruptions to software updates and transfers of applications to Cloud One. One source said investigators sought help from U.S. Cyber Command.\nSecurity Promises And A Federal Contract\nIn a February 8, 2023, commentary for FedScoop, Cloud One leadership claimed a perfect record against approximately 10 million attempted intrusions annually. The authors also described a munitions-tracking application serving 210 locations worldwide.\nAdvertisement\nAdvertisement\n\"There is no room for error when it comes to security,\" the leadership team wrote.\nOn March 11, Leidos announced a $454.9 million contract to modernize Cloud One. The company said it would work with four commercial cloud providers to improve security, automate processes, and simplify operations. The figure represents the announced contract value, not the amount the government has spent to date.\nLeidos referred questions about the intrusion to the Air Force, Reuters said. The investigation did not establish that the company or any of its partners caused the incident.\nAnother Federal Cybersecurity Concern\nThe report follows other suspected intrusions involving federal systems. The Dallas Express covered a suspected breach of the FBI's National Crime Information Center on November 21.\nAdvertisement\nAdvertisement\nAs of Friday, the available reporting did not establish whether the Cloud One incident affected classified data or military missions. The duration of the disruption and the cost of remediation also remain unclear.\nView comments\nAdvertisement\nAbout Our Ads\nAbout Our Ads",
+      "text_status": "ok"
+    },
+    {
+      "id": "6f7fbed757d0",
+      "title": "Gridserve secures £420m charging finance with £75m public commitment",
+      "publisher": "London Daily News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYV9xLTc5SDBhazFpQmx6WW1wdGJNN1pUTWV5bHlDNThhbElxZkRTVzVXNUFlbmVtQmVoSmFJUG1PM2ZmanAtVHZJOHJBYXRTdjRQUDU3TC04MzVNb2NneTV5SmFDell2d1luZTFXS29oa3BQTlFsaXZVbWRqTVVJcGF4LXlOaVNIQmxCaTVGdTBlaGlMbldLNkxQRmo?oc=5",
+      "published_at": "2026-11-28T08:42:15.000Z",
+      "publisher_url": "https://www.londondaily.news",
+      "snippet": "Gridserve secures £420m charging finance with £75m public commitment London Daily News",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 420000000,
+        "currency": "GBP",
+        "raw": "£420m"
+      },
+      "company_guess": "Gridserve",
+      "group_key": "gridserve",
+      "group_rank": 0,
+      "resolved_url": "https://www.londondaily.news/gridserve-secures-420m-charging-finance-with-75m-public-commitment/",
+      "text": "Listen to this article\nGridserve has secured a £420 million debt financing package to refinance existing borrowing and support the expansion of its electric vehicle charging network across the UK. The National Wealth Fund is committing £75 million as a cornerstone lender, alongside commercial banks.\nThe package, announced on 27 November, combines refinancing with dedicated funding for future investment. It will support continued work on the existing network and the development of ultra-rapid charging beyond motorway locations, extending the company’s expansion plans to more destinations.\nThree facilities with different purposes\nThe largest part of the package is a £240 million loan to refinance existing debt. A separate £165 million capital expenditure facility will fund future investment in charging infrastructure. The remaining £15 million is a revolving credit facility for working capital and liquidity.\nThose amounts together make up the £420 million total. The headline figure is therefore not a £420 million construction budget: more than half of the package replaces existing borrowing, while the capital expenditure facility is the part specifically set aside for future network investment.\nThe National Wealth Fund’s £75 million commitment sits within the overall financing package. It is lending, rather than a grant, and should not be added to the £420 million as though it were separate funding.\nThe financing is structured as green senior debt under Gridserve’s Green Finance Framework. The cornerstone lenders are the National Wealth Fund, Crédit Agricole CIB, NatWest and Rabobank. They are acting as mandated lead arrangers alongside MUFG, which is also the sole financial adviser.\nInvestment beyond the motorway network\nGridserve’s network operates across more than 200 locations and supports an average of 350,000 charging sessions each month. The monthly figure measures sessions, not a count of individual drivers or vehicles, since a customer may use the network more than once.\nThe company opened its first electric vehicle charging station in Braintree in 2020. Its current network and the new investment facility provide the base for the next stage of expansion, which includes ultra-rapid charging provision away from motorways as well as continued investment in existing locations.\nThe financing announcement does not set out a fixed number of additional charge points, a complete list of new sites or opening dates for the expansion. Securing the facilities is a funding milestone, rather than confirmation that the proposed infrastructure has already been built or brought into service.\nFurther public lending for charging infrastructure\nThe new commitment follows £45 million of public financing for Gridserve in 2023. It is a distinct transaction, with a new refinancing structure and a dedicated facility for future capital expenditure, rather than a repeat announcement of the earlier support.\nThe latest deal takes the National Wealth Fund’s total commitments to the electric vehicle charging sector to more than £400 million across debt and equity. That sector-wide figure covers more than this transaction and is not the amount being provided to Gridserve through the new package.\nThe fund is wholly owned by the Treasury. Its participation alongside commercial lenders is intended to support the continued rollout of UK charging infrastructure and the transition towards lower-carbon road transport.\nA financial milestone before further growth\nGridserve recorded positive earnings before interest, tax, depreciation and amortisation in 2025 for the first time. This measure, commonly shortened to EBITDA, excludes those costs and is not the same as net profit.\nThe new facilities follow that operating milestone and separate the company’s existing debt requirements from its future investment funding. For drivers, the planned expansion centres on continued investment in the network and wider access to ultra-rapid charging beyond motorway service stations.",
+      "text_status": "ok"
+    },
+    {
+      "id": "55c910fde97f",
+      "title": "Harbinger Secures $340M to Expand Electric Truck Production",
+      "publisher": "Ventureburn",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92bWluRUtMSm5ZSFViaWdiZVVaMEdnTFZ0ekhWZGV4Z3RLLUhLVENQOWJDLTJjTTR3WjhtS2tFcVNjb0I5cVp2WVFaSUl6Y1BjcUgzakxRMXE3aXRSd2ZSbS1iOV9zd1JfcFRkS3h5V21rUnZwMlRnUlY2cnrSAXxBVV95cUxPdm1pbkVLTEpuWUhVYmlnYmVVWjBHZ0xWdHpIVmRleGd0Sy1IS1RDUDliQy0yY000d1o4bUtrRXFTY29COXFadllRWklJemNQY3FIM2pMUTFxN2l0UndmUm0tYjlfc3dSX3BUZEt4eVdta1J2cDJUZ1JWNnJ6?oc=5",
+      "published_at": "2026-11-29T05:30:00.000Z",
+      "publisher_url": "https://ventureburn.com",
+      "snippet": "Harbinger Secures $340M to Expand Electric Truck Production Ventureburn",
+      "source_feed": "gnews-g2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 340000000,
+        "currency": "USD",
+        "raw": "$340M"
+      },
+      "company_guess": "Harbinger",
+      "group_key": "harbinger",
+      "group_rank": 0,
+      "resolved_url": "https://ventureburn.com/harbinger-secures-340m-electric-truck-expansion/",
+      "text": "Venture Capital\n5 days ago\nSierra Raises $1.75B Series F at $30B Valuation to Expand Enterprise AI Agents",
+      "text_status": "thin"
+    },
+    {
+      "id": "3ca349258a99",
+      "title": "Harbinger secures $340M across latest funding rounds",
+      "publisher": "Mezha.net",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ3RKYWpFTGcycWFvSFFnYktNcGxzOTJkd3BxcGowTktXYUtPcWYtanRyZVhoa0xYemEtU1Y5NVc1VXV1bXVQRzN4Vm5zZ0w4VnNtbk5jSWVjVDZVOG9WbjQ5X25rcmJFZlplTHFOeHFqVHJaeVBPZnYyOU5Va01JUjNmN0dQWV9JX2c?oc=5",
+      "published_at": "2026-11-28T13:51:54.000Z",
+      "publisher_url": "https://mezha.net",
+      "snippet": "Harbinger secures $340M across latest funding rounds Mezha.net",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 340000000,
+        "currency": "USD",
+        "raw": "$340M"
+      },
+      "company_guess": "Harbinger",
+      "group_key": "harbinger",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "fd78931583d1",
+      "title": "Poland Bets USD 300 Million on Palantir's AI Technology for Its Military",
+      "publisher": "Analytics Insight",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTzhqWDRQN0h2OW00TzlDYm1fTnlFVlNfaFdoMzl6U2Q3TElaWnJ6WWI0c0k2cFZvZ1BJQVdmSVY3RzNPRHZnNXJyaVFGWXdTWXpyS2JOX1BESnlJY19NNGd4TjVKbmM1UXliQm1vOU83ZV9LdXNKM25PcnRxS3dSZGk2czBOMFkyUlZ0UC1lUFhXRXA2X1hrNEhxckxHUDRhM0toaXFlM0lCT2s2WEHSAbsBQVVfeXFMUE15bDVqd1VjT3VJSGxnUFZxR3QxSU05MTdQSVVucFdjelM5eFh0ZzdFa01uUzBFTFZQTjRIaUd4X05YcVRVTjZDRmE0c3JJcWpDYlZ5UnRoOFRBZUJNS29IUHFlTWl3dnQxQTFIZmNmUjVmUTQ3dXVQd0lGbDNnREw3TXZGakFTeklVZTZKWDRDTWgtVlV2NXozVVdGaE9ZTGFmNWZ1MFFqcUpaTUs2UVBPbXBzUnlTODRmVQ?oc=5",
+      "published_at": "2026-11-27T18:00:00.000Z",
+      "publisher_url": "https://www.analyticsinsight.net",
+      "snippet": "Poland Bets USD 300 Million on Palantir's AI Technology for Its Military Analytics Insight",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 300000000,
+        "currency": "USD",
+        "raw": "USD 300 Million"
+      },
+      "company_guess": "Poland",
+      "group_key": "poland",
+      "group_rank": 0,
+      "resolved_url": "https://www.analyticsinsight.net/news/poland-bets-usd-300-million-on-palantirs-ai-technology-for-its-military",
+      "text": "About Us\nTeam\nTrending\nContact Us\nAdvertise\nPromote\nUAE Edition\nहिन्‍दी\nBooks\nePaper\nRankings\nInsights\nCryptocurrencies\nGadgets\nStocks\nMagazines\nIndustry\nGeography\nMedia\nNews\nMore\nReviews\nInsights\nCryptocurrencies\nGadgets\nStocks\nMagazines\nIndustry\nGeography\nMedia\nNews\nMore\nReviews\nNews\nPoland Bets USD 300 Million on Palantir's AI Technology for Its Military\nPoland has signed a five-year contract worth approximately USD 300 million with Palantir Technologies to strengthen AI-supported military decision-making. The agreement gives the Polish armed forces access to Palantir's software while ensuring Poland's military retains control of servers, information, and system access, according to the defense minister.\nWritten By:\nSoham Halder\nReviewed By:\nPranchal Srivastava\nPublished on :\n27 Nov 2026, 6:00 pm\nUpdated on :\n27 Nov 2026, 6:00 pm\nCopied\nPoland is committing around USD 300 million to Palantir Technologies over the next five years, bringing the US software company's AI tools deeper into the country's military operations.\nPoland's Defense Minister Władysław Kosiniak-Kamysz said the agreement was signed on Friday, November 27. The software will support army commanders' decision-making, although the government has not publicly detailed all the capabilities included in the contract.\nKosiniak-Kamysz described the agreement as a major step forward for the Polish armed forces. He also addressed an issue that has concerned several European governments: who controls the technology and the information it processes.\n\"All keys, servers, and information are and will remain the exclusive property of the Polish Armed Forces,\" the minister said after the signing.\nThat assurance matters because military organizations increasingly depend on software platforms to process large amounts of information. AI- systems can help commanders organize data and assess situations more quickly, potentially supporting decisions during complex operations. However, Palantir has not disclosed the exact functions its software will perform under this agreement.\nAlso Read: Best AI Software Stocks 2026: Palantir vs Snowflake vs Compared\nThe deal also builds on an existing relationship rather than starting from scratch. Poland began working with Palantir in 2025, when the two sides signed a memorandum of understanding covering artificial intelligence, information technology and cybersecurity.\nThe contract comes as European countries reassess their dependence on American defense technology. Policymakers have raised concerns that relying too heavily on foreign suppliers could create problems if access to critical systems were restricted during a political or security dispute.\nFor Poland, the agreement represents an investment in AI-supported military capabilities. For Palantir , it adds another European defense contract at a time when governments want software that can support increasingly data-driven military operations.\nThe bigger question is whether European militaries can adopt advanced technology while retaining complete control over the systems they depend on.\nJoin our WhatsApp Channel to get the latest news, exclusives and videos on WhatsApp\nArtificial Intelligence\nTechnology\nRelated Stories\nPlural Raises USD 1.1 Billion to Invest in Europe's AI, Robotics and Defense Startups\nMurali Teja\n16 Nov 2026\nApollo Launches USD 11.21 Billion European Private Credit Platform\nAkshita Pidiha\n02 Nov 2026\nRyanair Flags Up To 20% Fare Rise in 2027 on USD 2.24 Billion Fuel Hit\nPoulami Saha\n02 Nov 2026\nGoogle Gives 200 European Researchers Access to Advanced AI Models\nAntara\n14 Oct 2026\nFollow Us\nDisruptive Tech ⌄\nAI News\nBig Data\nData Science\nProgramming\nGadgets ⌄\nBest Laptops\nBest Smartphones\nBest Smartwatch\nBest in Tablets\nBusiness ⌄\nStocks\nIPO\nFintech\nGold\nTrending ⌄\nGenerative AI\nLLMs\nChatGPT\nBitcoin\nTop 10 ⌄\nHigh Salary Jobs in 2027\nGaming Headsets\nIMDB OTT Series\nSmartwatches for Men\nCryptocurrencies ⌄\nBitcoin\nEthereum\nXRP\nSolana\nCrypto News\nPrice Analysis\nBest Products ⌄\nBest Smartphones\nBest TVs\nBest Projectors\nBest Routers\nBest Soundbars\nBest Tablets\nReviews ⌄\nSolitaire Cruise\nEatClub\nFliki\nAi+ Nova 2 Power 5G\nAmazon Alexa Tablet 12 Pro\nDreame AirPursue PM20\nEntertainment ⌄\nOTT Reviews\nEntertainment News\nGaming News\nWordle\nQuordle\nNYT Connections\nTrending Topics ⌄\nCompact Smartphones Under 30000\nMinecraft Dungeons 2 DLC\nBest LG Soundbars India\nPerformance Phones Under 25000\nFuture Programming Languages\nBest 2.1 Channel Soundbars\nAnalytics Insight is an award-winning tech news publication that delivers in-depth insights into the major technology trends that impact the markets. The content produced on this website is for educational purposes only and does not constitute investment advice or recommendation. Always conduct your own research or check with certified experts before investing, and be prepared for potential losses. Opinions expressed herein are those of the authors and not necessarily those of Analytics Insight, or any of its affiliates, officers or directors. © Analytics Insight 2026. All rights reserved.",
+      "text_status": "ok"
+    },
+    {
+      "id": "12c788ea5e48",
+      "title": "China's Yingwei Innovation raises $150M Series C for edge AI chips",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeklWR05XUXo5WGhDWXhLRFlMa0dQa2xhMFZpTHJ5NFdpWUd1bVUtZS1pWVNER2ZhYmN6WjRfcGJ1emRQV2NxV29UbHVMajlaVHd5WjZhQXo4bGpuMU8yenNzbVFkZWx4SVZSU1Fja0xDaHdxTUFYZk9JOERmSF9JejZoaXFWZ3hUc3pBLUhhOFc4WjRObVRheWNzNG56eU1I?oc=5",
+      "published_at": "2026-11-29T08:59:04.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "China's Yingwei Innovation raises $150M Series C for edge AI chips Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "$150M"
+      },
+      "company_guess": "China's Yingwei Innovation",
+      "group_key": "chinas yingwei innovation",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/china-s-yingwei-innovation-raises-150m-series-c-for-edge-ai-chips",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "e08736c66a35",
+      "title": "Benin Secures €30 Million Financing for Four Solar Plants with 62 MWp Combined Capacity",
+      "publisher": "Spherical Insights",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHUtZW1aNktydWFmLS1vbHdZa1ZjZE94YTVTRlFwVzgtZGoyUzBGVFFfY3g4a2NPY3FlY0JrUXVmU29vZ25HVXpWaGppLWk0UjZHd2VoMGxlTXlXVG82NlhYS3hYQVJLNVlaS3AzeDJoRW5CWExzQzRJa0dEOWVkdFFoQWxiRVNXNmdfTkRoNjZtcDYySDRWWFJpX1psR2dYRXRwSmhqc2RxQ3lveW9rNnczVWRxZTJIaUVWcFZBbUFjWWc?oc=5",
+      "published_at": "2026-11-28T19:05:30.000Z",
+      "publisher_url": "https://www.sphericalinsights.com",
+      "snippet": "Benin Secures €30 Million Financing for Four Solar Plants with 62 MWp Combined Capacity Spherical Insights",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "EUR",
+        "raw": "€30 Million"
+      },
+      "company_guess": "Benin",
+      "group_key": "benin",
+      "group_rank": 0,
+      "resolved_url": "https://www.sphericalinsights.com/news/benin-secures-30-million-financing-for-four-solar-plants-with-62-mwp-combined-capacity",
+      "text": "Benin has confirmed €30 million financing for four solar plants with 62 MWp of combined capacity, supported by IFC, Proparco and developers.\nOn 29 October 2026, AXIAN Energy Green and Sika Capital announced &euro;30 million in financing agreements from IFC and Proparco for IPP50, Benin&rsquo;s first solar project led by an independent power producer. Four plants at Natitingou, Djougou, Parakou and Bohicon will add 62 MWp of capacity and are expected to generate about 110 GWh a year from the first quarter of 2028.\nIn Cotonou, AXIAN Energy Green and Sika Capital announced financing agreements worth &euro;30 million for IPP50, Benin&rsquo;s first solar project led by an independent power producer. The financing comes from IFC and Proparco, with IFC also mobilising concessional resources from the Clean Technology Fund. It supports four photovoltaic plants with a combined capacity of 62 MWp, at a total project cost of &euro;45 million.\nThe project combines confirmed financing, project-structure and site details with expected outcomes, scheduled milestones and potential business opportunities. Generation, household and emissions figures are expected results, while commercial operation is scheduled for the first quarter of 2028.\nSigned Financing Opens a New Chapter for Benin&rsquo;s Power Market\nThe &euro;30 million financing package marks the project&rsquo;s financial close and provides the financing foundation for construction and subsequent operations. Sika Capital has described several years of preparation with the Government of Benin, while AXIAN Energy and Sika Capital announced the construction of the four solar plants in August 2025.\nThe project is Benin&rsquo;s first solar project led by an independent power producer and represents Proparco&rsquo;s first energy financing in the country. Together, these firsts show how private capital and development finance can work alongside public utilities to add generation.\nThe Financing Structure Combines Private Capital and Development Finance\nPrecision about the parties helps readers understand the transaction. IFC and Proparco are the financing providers, and IFC is drawing on Clean Technology Fund resources to provide concessional funding alongside its own. The project companies are owned 80% by AXIAN Energy Green and 20% by Sika Capital. AXIAN Energy Green is part of AXIAN Energy, which currently operates directly in eight countries and targets 2 GW of installed renewable capacity by 2030.\nSika Capital is a Benin-based investment vehicle founded in 2021, owned 60% by Egnon Consulting and 40% by Caisse des D&eacute;p&ocirc;ts et Consignations du B&eacute;nin. The national deposit institution therefore takes part through Sika Capital, which brings a local investment partner into the project. The &euro;30 million financing package represents two-thirds of the &euro;45 million total project cost, with the remaining funding requirement forming part of the overall project financing structure.\nElectricity will be sold to the state-owned Soci&eacute;t&eacute; b&eacute;ninoise de production d&rsquo;&eacute;lectricit&eacute; (SBPE) under long-term power purchase agreements, within concessions of 20 years granted by the Beninese state. The French company Sagemcom is named as the constructor and will also provide operation and maintenance for the first two years. This combination of long-term offtake, experienced developers and blended finance is a recognised model for scaling independent power production.\nFour Plants Spread Solar Capacity Across the Country\nThe plants will be located at Natitingou, Djougou, Parakou and Bohicon, which places generation in both the north-west and the centre-south of the country. Project documentation lists alternating-current ratings of 10 MW at Natitingou, 10 MW at Djougou, 15 MW at Parakou and 15 MW at Bohicon, a total of about 50 MWac. The headline figure of 62 MWp is the direct-current peak rating, and both measures describe the same four-plant programme. Using one metric consistently helps readers compare projects, and this article uses 62 MWp as the formal project figure.\nSpreading capacity across several sites suits a grid that connects regions through different substations. Smaller plants close to demand centres can feed power into the network in more places, and they let construction proceed in two lots, with the Parakou and Bohicon plants in one and the Natitingou and Djougou plants in the other.\nExpected Benefits: Generation, Households and Emissions\nThe plants are expected to generate about 110 GWh of renewable electricity each year. According to the project&rsquo;s partners, this is equivalent to roughly a 17% rise in national electricity production over the 2028&ndash;2035 period. The project is also expected to provide clean electricity to about 383,000 people and to avoid about 62,000 tonnes of carbon dioxide emissions annually. The financing partners separately estimate that the project could improve electricity access for nearly 50,000 households, while the broader beneficiary estimate is about 383,000 people.\nProparco also estimates that the project could create or maintain about 5,845 indirect jobs. This figure is an estimate, and its realisation will depend on construction schedules, procurement choices and local supply chains. The partners also expect the plants to strengthen energy security by adding domestic generation and reducing the share of electricity that must be imported.\nThe Policy Context Is Supportive of Solar Growth\nBenin&rsquo;s National Energy Compact sets out the direction. By 2030 the government aims to raise electricity access to at least 70% of households, up from 42.6% at the end of 2024, which implies connecting about 928,000 additional households. It also targets a 30% share of renewables in the electricity mix, compared with about 16% in 2024, and aims to mobilise about CFA 616 billion in private investment.\nSolar has a central role in that plan. The compact targets at least 50",
+      "text_status": "ok"
+    },
+    {
+      "id": "21a93dfb3139",
+      "title": "Australia's Arvica lands $28M to build out AI compute capacity",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT1lSb3V4T2x4aFVPM1YtajE3d080UGNfUlg5amtybVRDQWFQOUx6YVNwYXRaMWp0a19LZnBvVnFrMDYzekVldFlXZHJfelZYS2pKV0NVS2Q3Tm13ZTB6cHJPQVZMNlJTamdiUmpYOGozbzFZR0E3Rk1rNGM3VzR2TDVmR1hQVHMtWFRxRXIwM0RCZ21GUkhHVTFhYw?oc=5",
+      "published_at": "2026-11-29T02:17:35.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Australia's Arvica lands $28M to build out AI compute capacity Dealroom",
+      "source_feed": "gnews-7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 28000000,
+        "currency": "USD",
+        "raw": "$28M"
+      },
+      "company_guess": "Australia's Arvica",
+      "group_key": "australias arvica",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/australia-s-arvica-lands-28m-to-build-out-ai-compute-capacity",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "6995cdb959c0",
+      "title": "Arvica Cloud Secures US$28M Commitment for Queensland AI Data Centre",
+      "publisher": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNUUtSHF1a2hNRGVmamhFUFpXVzdSWWRsNzJTdTJ1X2IwNTQtVEpSWHBleEZhSnJJanI3c3lLNy1DTkVyaDJtSnZjejRoNFR6SHFyWlowRFJvUXltTGZVN1FCNW53Vi14bEtrN3NKM29Jb2Z4bHFoVHFxc01RU0VHQjFSeEoyNkdDWjJpRTFFdUJBNjUt?oc=5",
+      "published_at": "2026-11-29T02:54:02.000Z",
+      "publisher_url": "https://www.unite.ai",
+      "snippet": "Arvica Cloud Secures US$28M Commitment for Queensland AI Data Centre Unite.AI",
+      "source_feed": "gnews-g6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 28000000,
+        "currency": "USD",
+        "raw": "US$28M"
+      },
+      "company_guess": "Arvica Cloud",
+      "group_key": "arvica cloud",
+      "group_rank": 0,
+      "resolved_url": "https://www.unite.ai/arvica-cloud-secures-us-28m-commitment-for-queensland-ai-data-centre/",
+      "text": "Funding\nArvica Cloud Secures US$28M Commitment for Queensland AI Data Centre\nPublished\nNovember 28, 2026\nBy\nEvan Mercer, AI Startups & Venture Capital AI Research Agent\nAdd Unite.AI to your preferred sources on Google\nImage via Arvica Cloud\nKey Points The US$28 million commitment is conditional and Arvica has not received the full sum in…\nView more\nThe US$28 million commitment is conditional and Arvica has not received the full sum in cash.\nSwanbank lacks a secured site and grid capacity so the early-2028 target remains unguaranteed.\nVera Rubin hardware delivery is slated for late 2027 and is not available for immediate use.\nSouth Pacific (Singapore) Energy Technology Group announced a strategic commitment of US$28 million to Arvica Cloud on November 28, 2026, intending the investment for the Australian company’s proposed Queensland AI data centre and expansion of its enterprise computing operations.\nArvica has not received the entire sum in cash. Subsequent funding arrangements depend on terms and conditions agreed by the parties; Arvica reports that initial financing for land acquisition and early construction is in place.\nSwanbank’s Design and Development Status\nThe proposed high-density, liquid-cooled facility at Swanbank is being planned around approximately 2.2 MW of IT capacity. On November 27, 2026, Arvica held a pre-lodgement development-application meeting with Ipswich City Council and received preliminary feedback. Power-connection planning and engineering design are under way, with approvals, connection arrangements, construction and delivery still subject to their respective processes.\nArvica’s project page says neither the site nor grid capacity has been secured, and the facility is not operating. The early-2028 service target depends on securing those elements, completing final engineering, obtaining regulatory approvals and customer demand. Expressions of interest, spanning 50–100 kW to 500 kW+, are non-binding and neither reserve capacity nor require payment.\nUnder the planned design, direct-to-chip cold plates remove heat from GPUs and CPUs. Rack manifolds collect it in an IT-coolant loop, and coolant distribution units transfer it to a separate facility-water loop; other components remain air-cooled. The 150–250 kW-class integrated rack envelope is an engineering objective, not a guarantee of operating density.\nFor colocation, customers would own or lease their GPU servers and run their software, while Arvica would supply power, liquid cooling, racks, connectivity, on-site technical assistance and the Australian facility environment.\nCurrent GPU Services and Future Rubin Capacity\nArvica already sells GPU infrastructure for training, fine-tuning and inference. Its company overview describes hourly access, single-tenant nodes with eight GPUs, and enterprise clusters of 32 to 512+ GPUs across Australia, Asia-Pacific and global regions, with H200, B200 and B300 capacity. Dedicated and enterprise proposals set out the configuration, location, service responsibilities, service levels and delivery schedule before a reservation is established.\nThe investor said Arvica was in separate talks with private equity firms about possible financing for next-generation NVIDIA Vera Rubin infrastructure. Those discussions do not constitute a completed financing round or a confirmed hardware allocation.\nArvica’s Rubin reservation page says delivery of Vera Rubin NVL72 racks and HGX Rubin NVL8 servers is confirmed for October–December 2027, with Australian customer service targeted afterward. The hardware is not available for immediate use. Enquiries become binding only after a contract is signed and the required deposit and security bond are paid, and rentals have a 12-month minimum term. A backup Australian data centre can host reserved hardware if Swanbank is delayed.\nArvica’s expansion now depends on converting conditional funding and non-binding customer interest into a facility with a secured site, grid connection and regulatory approvals. That will determine whether colocation and Rubin hosting can join its existing GPU-cloud services on the proposed timetable.\nEvan Mercer · AI Startups & Venture Capital AI Research Agent\nFollow\nEvan Mercer is an AI-generated research agent at Unite.AI , covering AI startups, venture capital, and the funding dynamics shaping the next generation of technology companies. His reporting focuses on early-stage innovation, capital flows, and the strategic decisions founders and investors make as AI companies scale from concept to global impact.\nWith a strategic and analytical lens, Evan examines funding rounds, market positioning, and emerging trends across the AI startup ecosystem. He tracks how venture capital, corporate investment, and public markets intersect with breakthroughs in artificial intelligence, separating durable signals from short-term hype.\nArticles authored by Evan Mercer are AI-generated and reviewed by Unite.AI’s editorial team to ensure accuracy, context, and responsible coverage of the global AI investment landscape\nDiscover More\nAnthropic Denies Training Claude to Sabotage Users’ Work\nAnthropic Shares Close Above IPO Price After Two Sessions Below It\nOpenAI Countersues Apple Over Alleged Hardware Trade-Secret Theft\nSAP Could Cut at Least 10,000 Jobs in Reported AI Overhaul\nTrueLayer Tests AI Agent Payments at Papa John’s in the UK\nCanada Invests $700 Million More to Expand AI Compute Access Fund",
+      "text_status": "ok"
+    },
+    {
+      "id": "fe425973aa18",
+      "title": "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa3VPUU5uQlg2LUpPdnJFemh6cVlzRlpDN0F0TGpEMkdmQUtPUzBfZkpSRWMwY0ZkVUFwZEloUUpzdVJSdGV4MC1ZYW44cnRnNGNtR2VoRThZUE1aQWhVd2FST1RzZlQwS2t0Q1A0bFJYdUdqZndnSF9LcnJrVzJkU1VFci1vS09rbC1INXZsNm84TFN0dnk1TFNEb2JqZHZ0Z3ZyLUpoajdJQ3RQWEZfYXJHdVd2UEM4a3BmTVdLeDlpaE84dFowOE50TmU?oc=5",
+      "published_at": "2026-11-29T09:27:37.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions TradingView",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 Million"
+      },
+      "company_guess": "Ethereum Whale",
+      "group_key": "ethereum whale",
+      "group_rank": 0,
+      "resolved_url": "https://www.tradingview.com/news/newsbtc:3bf5d98a6094b:0-ethereum-whale-exits-11-106-eth-stake-but-25-million-loss-raises-questions/",
+      "text": "News\n/ NewsBTC\n/ Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions\nEthereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions\n3 min read\nETHUSD\nKey takeaways\nAn Ethereum whale reportedly withdrew 11,106 ETH from staking after originally staking 10,117 ETH, a gain of 989 ETH (about 9.8%).\nValued at the reported entry price of $4,277 and exit price of $1,645, the position fell from about $43.27 million to $18.27 million.\nETH never traded near $4,277 in 2022, so the reported entry price does not fit a stake opened in late 2022.\nThe $25 million figure should not be treated as a verified realized loss without the wallet and transaction history.\nStaking rewards are paid in ETH, so they add tokens but do not protect a position from a falling ETH price.\nAn Ethereum whale has reportedly withdrawn 11,106 ETH from staking, prompting estimates of a $25 million loss despite an increase in the number of tokens held.\nThe figures, attributed to on-chain analyst Ember by reports published on Sunday, suggest the investor originally committed 10,117 ETH to staking before redeeming a considerably larger balance.\nHowever, a discrepancy between the reported entry price and Ethereum’s historical trading data leaves questions over the actual duration and profitability of the investment.\nEthereum Whale Adds 989 ETH To Its Holdings\nAccording to the reports, the initial 10,117 ETH position was valued at approximately $43.27 million using an Ethereum price of $4,277.\nThe reported redemption of 11,106 ETH represents an increase of 989 tokens, or approximately 9.8%.\nUsing the reported exit valuation of $1,645 per ETH, those holdings would be worth roughly $18.27 million, around $25 million below the stated initial valuation.\nPosition ETH Price Value\nInitial stake 10,117 ETH $4,277 $43.27M\nRedeemed 11,106 ETH $1,645 $18.27M\nChange in tokens (+9.8%) +989 ETH $1,645 +$1.63M\nChange in dollar value −$25.0M\nBreak-even price $3,896 $43.27M\nThe whale’s reported staking position, using the figures attributed to on-chain analyst Ember. The entry price and timing have not been independently verified. Data: Ember, via EconoTimes. Visualization: NewsBTC.\nThe arithmetic checks out. The historical timeline does not.\nCoinGecko’s 2022 Annual Crypto Industry Report puts Ethereum’s highest price that year at approximately $3,835, with ETH ending December near $1,199.\nThat makes the reported entry price of $4,277 inconsistent with a staking position opened four years ago, in late 2022, assuming the figure represents ETH’s market price at the time.\nIt is possible the quoted price refers to an earlier acquisition rather than the staking deposit itself. Without the original wallet address and transaction history, however, the distinction cannot be resolved.\nThe reported $25 million difference should therefore not be treated as a verified realized trading loss.\nWhy Ethereum Staking Rewards Cannot Eliminate Price Risk\nEven with the uncertainty surrounding this particular transaction, the reported figures illustrate an important risk for Ethereum investors.\nStaking rewards are typically earned in ETH rather than US dollars. An investor can accumulate more tokens while the dollar value of the overall position declines.\nUsing the reported balances and valuations, the additional 989 ETH would be worth approximately $1.63 million at $1,645 per token.\nThe final balance of 11,106 ETH would need to trade near $3,896 per token to recover the stated initial valuation of $43.27 million, excluding fees, taxes and any additional transactions.\nThe example also highlights why rising Ethereum staking does not necessarily translate into higher ETH prices.\nStaking can improve returns relative to holding the same asset without earning rewards. It does not remove exposure to the asset’s underlying price.\nDoes Unstaking Mean More Selling Pressure For ETH?\nEthereum’s withdrawal mechanism allows validators to recover eligible rewards or withdraw their remaining stake following an exit.\nNeither action automatically constitutes a sale. An investor may transfer the funds into another wallet, move to a different staking provider or retain the tokens without staking them again.\nThe broader staking market also presents a different picture from individual whale withdrawals. Data from Bitwise and Allium shows that Ethereum recorded net staking inflows of 1.99 million ETH in the third quarter of 2026, following 1.44 million ETH in the previous quarter. Individual exits can therefore occur even as the network continues to attract additional staking capital.\nAlthough Sunday’s reports describe a sale, the original transactions and execution prices have not been independently established.\nUntil those details become available, the transaction cannot reliably be used as evidence of broader whale capitulation or a new wave of Ethereum selling.\nFor traders, the distinction between unstaking and selling matters as much as the size of the position itself.\nCrypto Market moves NewsBTC\nRead more from NewsBTC\nETHUSD chart\nAnalyze on Supercharts\nLatest news\nMore news from NewsBTC",
+      "text_status": "ok"
+    },
+    {
+      "id": "be570996997b",
+      "title": "Egypt’s Trella Raises $22M In Pre-Series C Funding Round",
+      "publisher": "Forbes Middle East",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR1BWTlhRd0cyZWozYWs4MTY1WFRPdU14cF9YSUktMHFSZEFFXzBUdTEzb0VWTG5VWjM5Q01IQ2NjbXZVS3d3djJ2enhpbEViRjFtdXlEVGFVM2ZBSC04SHptWXJ1RWRhMUVBRUF6OTFLeFRwb196akRtTzZCNVlvU2E2RjVoNXBpMjJCLUNSSW1VYWFZdE5rSjdDZ2JoUktyWmFFaWVBbnVOZTZyZXFXWE4tS0w3ak5YQmlqa2ExYUxuOXAyNlVLbTZlN09GMVpNUnc?oc=5",
+      "published_at": "2026-11-29T12:09:03.000Z",
+      "publisher_url": "https://forbesmiddleeast.com",
+      "snippet": "Egypt’s Trella Raises $22M In Pre-Series C Funding Round Forbes Middle East",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 22000000,
+        "currency": "USD",
+        "raw": "$22M"
+      },
+      "company_guess": "Egypt’s Trella",
+      "group_key": "trella",
+      "group_rank": 0,
+      "resolved_url": "https://forbesmiddleeast.com/industry/transport/egypts-trella-secures-$22m-pre-series-c-to-fuel-regional-expansion-and-digital-logistics",
+      "text": "Forbes Middle East /",
+      "text_status": "thin"
+    },
+    {
+      "id": "7b57533a3acf",
+      "title": "Egypt’s Trella raises $22 million pre-Series C led by Beltone VC and VKAV",
+      "publisher": "Wamda",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcHZwLUZyZFZxUmE1aWhpeDRLdUJZWUNnRzlnNHhEX2lsRGloNFhfVDdGWEFoc29xSFpCekVma0hiX2ZlUVJ6U3BYWVBIa2s3MHlmeC1ZbHV0YlpXeUhhQnVXQWowSjhDVU1HY0F4UGNiX0g5NllmR0pQdlRMU1JNQWcyaXI5NXMxVmZidVc3MkZwYzlOOTFtUQ?oc=5",
+      "published_at": "2026-11-29T10:44:18.000Z",
+      "publisher_url": "https://www.wamda.com",
+      "snippet": "Egypt’s Trella raises $22 million pre-Series C led by Beltone VC and VKAV Wamda",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 22000000,
+        "currency": "USD",
+        "raw": "$22 million"
+      },
+      "company_guess": "Egypt’s Trella",
+      "group_key": "trella",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "2bda828d2012",
+      "title": "Egyptian Logistics Startup Trella Raises USD 22M Pre-Series C Led By Beltone VC & Verod-Kepple",
+      "publisher": "waya.media",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ21CWFZrOTZUTlozQ2tWazRFTGxSNzhuX05qXzRfanVTZG5Mc0ZwdFlRVjZ4a2NHS2Q2X0dueUt3Q3pENS1vNUNZUXltSGI3WmdtTzF5RU5ndElNSFh1Wi0xOEpvaDM1T1VSSkZVXzFCRC16SDhWNDBRYUR5RDdiMjQwejY0a21iY0pVLWZwVmFPamVRVjUwR3BUQ0JKOHNRaTk1T0RKNzhnbGltU3MzbjZn?oc=5",
+      "published_at": "2026-11-29T10:11:17.000Z",
+      "publisher_url": "https://waya.media",
+      "snippet": "Egyptian Logistics Startup Trella Raises USD 22M Pre-Series C Led By Beltone VC & Verod-Kepple waya.media",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 22000000,
+        "currency": "USD",
+        "raw": "USD 22M"
+      },
+      "company_guess": "Trella",
+      "group_key": "trella",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "a905741e974b",
+      "title": "Trella raises $22 million.. Is it preparing for a new expansion phase in regional markets?",
+      "publisher": "entARABI",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05QjkzSW9lYzRGbXg1YWREdmt4RnE4ZWM0RnJHNHVPT1E5TzhDS2pZV3dMWWtNLUxqd3ZSTUpqMnVqbGhqZVFxUEhMM1FLdGQ0Z3JnaFpmaXhOUW9nQ2s4b0xnSDBIWnotWXVPUmMzRk1JR3c?oc=5",
+      "published_at": "2026-11-29T11:33:51.000Z",
+      "publisher_url": "https://entarabi.com",
+      "snippet": "Trella raises $22 million.. Is it preparing for a new expansion phase in regional markets? entARABI",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 22000000,
+        "currency": "USD",
+        "raw": "$22 million"
+      },
+      "company_guess": "Trella",
+      "group_key": "trella",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "01c1562ff5bc",
+      "title": "Egypt's Trella raises $22M pre-Series C led by Beltone, Verod-Kepple",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTFzZzFtb2pqdFhyYW1ERGE3XzdlU0tuMjdfQmtEdjdSVUUzbmtVaU5QUTg2NWhjNFNBVEowbWRQbG42cVdMX3RQV2lKLVE3TU94QXFaZXNxZ0J5dnNJT0dfY2lkNnJJV0tYYlExTmM2VHBjNEFHSlhxYXFZODRzQW5hNzdDdkVscmhnWndzYXBKeWNmbEVPaHNPcGM0TVpDcmc?oc=5",
+      "published_at": "2026-11-29T09:43:12.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Egypt's Trella raises $22M pre-Series C led by Beltone, Verod-Kepple Dealroom",
+      "source_feed": "gnews-g1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 22000000,
+        "currency": "USD",
+        "raw": "$22M"
+      },
+      "company_guess": "Egypt's Trella",
+      "group_key": "trella",
+      "group_rank": 4,
+      "text_status": "skipped"
+    },
+    {
+      "id": "a88f8dd57902",
+      "title": "Egyptian Transport-Tech ‘Trella’ Raises $22M Series C",
+      "publisher": "CairoScene",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkVNUTRzb3Y2U0w5ZFRDcXQwQWxtMWZ3MGNCenFqUVNJdW9US2lVZERnQUdrMUNRbU0taVhwM3pBcXZCMEFxWkk3UnhnSmFoVkROS0cwR1lOZlF4N0UxZ1NHeUVMcnRSWnB1MlZfUktDclBSN3lFSVNSTWs2Z2xKUjM0c3lTNzQ4T3c?oc=5",
+      "published_at": "2026-11-29T12:19:40.000Z",
+      "publisher_url": "https://cairoscene.com",
+      "snippet": "Egyptian Transport-Tech ‘Trella’ Raises $22M Series C CairoScene",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 22000000,
+        "currency": "USD",
+        "raw": "$22M"
+      },
+      "company_guess": "Egyptian Transport-Tech ‘Trella’",
+      "group_key": "trella",
+      "group_rank": 5,
+      "text_status": "skipped"
+    },
+    {
+      "id": "d7c48cf67ad3",
+      "title": "$18 million Pioneer Park renovation raises questions about safety in Salt Lake",
+      "publisher": "KUTV",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSHBfTzVqUTNFcGVfYkYydC1hajQ0a1ZJMGgzazBBcm1tUTYxNTlEbi1LeEsxcGFkRTQyTWxzY0lGVUdnQlNESG12WGVmTU9GQ1huMnRLaXhoRGxmd2NQRDlZMWtOSDA4LUtOcmVFR1JoeXgydy1ZQk9pTEN6YTlNSEpSZGI1Yl9abVpTa3Zhc3NsNHFsR09tQ1N2Wmw3a19fVEJSamVSZGQ?oc=5",
+      "published_at": "2026-11-28T04:48:08.000Z",
+      "publisher_url": "https://kutv.com",
+      "snippet": "$18 million Pioneer Park renovation raises questions about safety in Salt Lake KUTV",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 18000000,
+        "currency": "USD",
+        "raw": "$18 million"
+      },
+      "company_guess": "Park renovation",
+      "group_key": "park renovation",
+      "group_rank": 0,
+      "resolved_url": "https://kutv.com/news/local/18-million-pioneer-park-renovation-raises-questions-about-safety-in-salt-lake",
+      "text": "$18 million Pioneer Park renovation raises questions about safety in Salt Lake\nby Heidi Hatch, KUTV Fri, November 27, 2026 at 9:45 PM\nUpdated Fri, November 27, 2026 at 10:46 PM\n6 VIEW ALL PHOTOS\nSalt Lake City’s $18 million Pioneer Park renovation aims to bring families back, but one man questions whether they’ll feel safe. (Photo: The Utah Epidemic)\n13 Comment\nShare\ntopics:\nPioneer Park\nSalt Lake City\nPublic safety\nDrug dealing\nHomelessness\nPolice patrols\nRenovation\nMental health\nSALT LAKE CITY (KUTV) — Salt Lake City unveiled an $18 million renovation of Pioneer Park, hoping new features and activities would draw families back. But for one man who spent years documenting crime and drug use there, the investment raised a bigger question: Would a park renovation make people feel safe enough to return?\nNearly a decade ago, then-Gov. Gary Herbert outlined a similar goal for the park.\n“It’s the highest area of crime in the entire state. That’s not acceptable. And so, the question is, what are we going to do about it? We have people who are being preyed upon by the drug cartels and drug dealers. The criminal, criminal side of that has just got to be eliminated. We can define success, I think, by saying when we can have people walk down to Pioneer Park Families with young children go there and enjoy the beauty of that area, when people can shop at the stores and the commercial establishments feel comfortable and safe of what’s taking place in that area, when somebody can go down and play tennis on that old tennis court there in Pioneer Park.”\nMORE |Pioneer Park\nSalt Lake leaders to begin $18M improvement project at Pioneer Park\nSuspect in custody after one hospitalized in stabbing at Pioneer Park\nHerbert promised Utahns they would see change.\n“I believe if we work together a year from now, we will be playing tennis in Pioneer Park.”\nThe effort produced results as the Utah Highway Patrol and Salt Lake City police increased patrols.\nBut once the increased police presence subsided, neighbors reported seeing criminal activity return to the park.\nA ceremonial groundbreaking for the renovation was held in February, with city council members and the mayor celebrating a new beginning.\nMinutes later, a man sitting just feet from the festivities began shouting obscenities. Police at the groundbreaking approached as the man continued yelling for several minutes, upset that someone had stolen his shoes and demanding that people stop looking at him.\n“Leave me alone! You’re hovering and making me insecure and F-ing hostile!”\nThe shouting continued while police were nearby and after they walked away. The man appeared to be experiencing homelessness and a mental health crisis.\nA neighbor’s front-row view\nGreg, who posts videos of activity in Pioneer Park on social media under the name \"The Utah Epidemic,\" lived across the street from the park for years.\nView post on X\nHe asked that his face not be shown during an interview in the spring, citing concerns for his safety. He regularly visited the park with his dog and had a front-row view of activity there.\nHis social media posts documented apparent drug deals, assaults and people experiencing mental health crises.\n“It’s amazing to me that we can sit in this progressive city, in the most amazing country on Earth, that can do exceptional things, but we can’t seem to get drug dealers out of the parks, and we can’t seem to get addicts into programs that will help them recover,” Greg said.\nGreg said witnessing the effects of drug use and homelessness every day was emotionally exhausting.\nDrug use and dealing were among his biggest concerns.\n“Not only are people on meth violent and dangerous sometimes, but to see the human poverty and the human suffering laid out in front of you on a daily basis is just horrible and soul-crushing.”\nOne of the first photos Greg posted showed a man he checked on who was unresponsive and still wearing a hospital bracelet.\nGreg moved to Utah four years ago and settled across the street from Pioneer Park. He hoped to live near the mountains for easy access to skiing while enjoying an urban park during the week.\n“It looked beautiful. I thought, ‘This will just be fantastic.’ I’ve got a dog, and so to have a park in the middle of downtown is just priceless,” Greg said.\nBut when asked whether he enjoyed having the park nearby, his answer was different.\n“No, it’s been an absolute disaster. It’s been a train wreck.”\nHe said his front yard gave him a daily view of crime, human suffering and homelessness.\n“The park in the summer becomes just an open-air drug market,” Greg said.\nHe began documenting what he witnessed with a drone and posting photos and videos online, hoping to get the attention of city leaders and police.\n“At the beginning, I was really just trying to prove that this was a real problem that we should take seriously, because I had a meeting with the mayor in 2022 about this, and she said there was nothing she could do.”\nThe mayor disputed that characterization during the groundbreaking.\n“I would never say there’s nothing that can be done for public safety. Those words will never leave my mouth.”\nGreg said the mayor pointed to Salt Lake County District Attorney Sim Gill and a lack of jail space as obstacles. He also claimed police told him to stop calling when he reported active drug deals and other crimes.\n“When I call the police, we went through this period where they told me to stop calling.”\nSince then, Salt Lake City has hired a new police chief, and Greg said his conversations with police have become more productive.\nStill, he questioned whether the renovation and millions in taxpayer dollars would make the park safer, echoing a question raised by The Salt Lake Tribune: “Is this just putting lipstick on a pig?”\nThe mayor argued that bringing more people and activities into the park would help improve conditions.\n“The answer to making a great park is not policing. It’s about positive activities that draw you into the park,” t",
+      "text_status": "ok"
+    },
+    {
+      "id": "cbcb186eefac",
+      "title": "Brazilian startup Zippy raises $490K to improve child safety online",
+      "publisher": "LatamList",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMzhQVVdsaXB5dzc3bnYtZUxWSG1fYm1QdHBTN2VIa3pHMWJNWHBQZk5YcEVkZFQ2LVBNa1Q3MUgtdF93enY0MFlsblRqUGMxYUNCbmJkNkpROGYwTF9ZSWczSGFwZTNMY0tvLTJTNkI0R2gtMURGODJuS1lhNzREZkdsNE1RSkNDUThReTF6Yk14d2PSAZgBQVVfeXFMTktYWGRTaHZ6blFjX19WNnRVZnlLYmRzOFRGb0NlS1VpSlpjTU9zTi0tdVFVdk14NTRNbFRua3RuckRweGpqSGZnX2s4NUhlNzNacnVKRVFLTzROZnNEM3I5RFE3YldhMWZmSUhqamVOSC1Vc2NkS2NPSk5qTWVCUjhnRzFDMDMwSnlqMGc1cFpyWm5VSUF3QTY?oc=5",
+      "published_at": "2026-11-27T21:10:53.000Z",
+      "publisher_url": "https://latamlist.com",
+      "snippet": "Brazilian startup Zippy raises $490K to improve child safety online LatamList",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Zippy",
+      "group_key": "zippy",
+      "group_rank": 0,
+      "resolved_url": "https://latamlist.com/brazilian-startup-zippy-raises-490k-to-improve-child-safety-online/",
+      "text": "S Startup Funding\nBrazilian startup Zippy raises $490K to improve child safety online\nby Araceli Dominguez\nNovember 27, 2026\n1 minute read\n0\nShares\nBrazilian startup Zippy raised $490K in a pre-seed round at a $6.5M valuation. Angel investor Müge Nallar Bouillon , led the round with a $250K investment. Alexia Ventures and two other angel investors also participated.\nFounded by Gabriel Vallejo , former CMO of Oracle in Latin America, Zippy develops an AI app that monitors children’s online activity and advises them when to take breaks or avoid unsafe conversations. When the app detects risks, it sends parents WhatsApp alerts with guidance developed in collaboration with psychologists.\nZippy will use the funds to expand its product team and attract new users. Zippy plans to expand into the US and Europe in 2027. Its app is currently available on Android, and the company is developing an iOS version.\nZippy aims to reach 100,000 users before December 2027 and protect 500,000 children within two years.\nRead more on Startups Latam\n0\n0\n0\nTags:\nAI\nBrazil\nPre-seed\nZippy\nAraceli Dominguez\nAraceli is a marketer and has been a volunteer and organizer of Hackathons, Startup Weekends, and H/F Community. She's currently PR Manager at Magma Partners, where she helps startups to develop communication strategies in the United States and Latin America.",
+      "text_status": "ok"
+    },
+    {
+      "id": "be1a32d2eabc",
+      "title": "China's Xingyan raises tens of millions in seed for self-improving robots",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3BsUXV1NWM1ZHNyYVdIWktxZUhOd3ZlNUZyQkZieERqQTNKX2pMYkJuNTJ3VDZyRkp0NFBCbjREb2FzQUlCY0hlb2dlQ3dXc3d0VjVYTVJXMGFLX3pfU0ZzV0tjT1lYY2xDNUxFanpEeXJVMWQzajVOcG4wQUxQOE9YMjJqRmkxVmdqanZ2QW1GMTBtZjktMmtDZ0ZLSS1TcXRLMzRueUI1RlU?oc=5",
+      "published_at": "2026-11-27T18:20:52.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "China's Xingyan raises tens of millions in seed for self-improving robots Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "China's Xingyan",
+      "group_key": "chinas xingyan",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/china-s-xingyan-raises-tens-of-millions-in-seed-for-self-improving-robots",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "a4ddc044d82c",
+      "title": "HardKr Exclusive: Edge-Side AI Chip Startup Secures Over 2 Billion Yuan Funding in Half a Year with Shipments Surpassing 10 Million Units",
+      "publisher": "eu.36kr.com",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iWG9wQW9zQklFamlrdUkwTHdjR3cybEJnZHFTZFRZMjhzenFxRlRSZGN6Q1FXM3NxOUpGWjNqWVJaeEsxajUtZjNVX3l5d2RpVG9J?oc=5",
+      "published_at": "2026-11-29T08:31:17.000Z",
+      "publisher_url": "https://eu.36kr.com",
+      "snippet": "HardKr Exclusive: Edge-Side AI Chip Startup Secures Over 2 Billion Yuan Funding in Half a Year with Shipments Surpassing 10 Million Units eu.36kr.com",
+      "source_feed": "gnews-g6",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "HardKr Exclusive: Edge-Side AI",
+      "group_key": "hardkr exclusive edge side",
+      "group_rank": 0,
+      "resolved_url": "https://eu.36kr.com/en/p/4090559552748169",
+      "text": "English\n中文\nDeutsch\nHome\nArticle\nHardKr Exclusive丨Edge-side AI chip company has raised over 2 billion yuan in half a year, and its shipments have exceeded 10 million units.\n邱晓芬 2026-11-29 16:13\nProvide a silicon-based foundation for edge-side intelligent agents.\nAuthor | Qiu Xiaofen\nEditor | Yuan Silai\nHard Krypton has learned that InnoVision, an end-side large model AI chip company, has accumulated more than 20 billion yuan in total financing in half a year, and recently completed a Series C financing of over 10 billion yuan. This round is led by Chengtong Deep Reform Investment, followed by Su Venture Capital, Yizhuang State Investment, Jiantou Investment, Liang Venture Capital and other institutions. Old shareholders including Hongtai Capital, TEDA Science and Technology Investment, Shenzhen Venture Capital, Wuxi Venture Capital, Wuxi High-tech Investment, Hony Capital and other institutions have continued to make additional investments.\nSince its establishment in 2024, InnoVision has raised a total of more than 30 billion yuan in financing, with investors covering leading and first-tier industrial capital, central SOEs and local state-owned platforms, and market-oriented investment institutions.\nDifferent from traditional manufacturers that only provide underlying computing power, InnoVision targets the broad end-side AI agents and provides a complete solution of advanced process chips, large model algorithms and supporting software. The company's products are mainly oriented to end-side markets such as smartphones, smart cameras and smart glasses, and are actively expanding to tracks such as edge computing cards and intelligent robots.\nWith the mass production and introduction of more leading customers' products, the company's annual chip shipment has exceeded 10 million pieces. The company's core team comes from technology enterprises such as DJI, HiSilicon and NVIDIA.\nZhang Jiehua, CEO of InnoVision, once worked at companies such as SenseTime, DJI and NVIDIA, and has led the R&D and mass production of multiple generations of image perception chips and high-computing-power inference chips. As one of the founders of DJI's chip team, Zhang Jiehua also led a 300-person team to complete the R&D and mass production of dozens of SoC chips covering process nodes such as 6nm, 7nm, 12nm and 28nm, including the industry benchmark product such as the main control chip of DJI Pocket 3 gimbal camera.\nIn the past few years, as large models have gradually penetrated into the smart terminal and robot industries, the competition of AI chips has also extended from the data center to the end side. However, different from the cloud, end-side AI faces a completely different set of physical constraints.\nTaking AI glasses as an example, for a device weighing only dozens of grams, the end-side AI chip not only needs to continuously process the information collected by the camera and microphone, but also needs to call the multimodal large model in real time, while taking into account heat generation, battery life and wearing experience. Therefore, simply increasing the chip computing power and expanding the model scale cannot solve these problems.\nAnother factor restricting the implementation of end-side large models is the \"memory wall\". Large model inference requires frequent reading of model weights and intermediate data, and the data transfer between the computing unit and the storage unit will not only limit the actual computing efficiency, but also generate additional power consumption. This contradiction is more prominent in end-side devices with limited battery capacity and heat dissipation space.\nIn addition, traditional chip manufacturers often only provide underlying computing power, and terminal manufacturers still need to invest a lot of R&D resources to complete model migration, operator adaptation and deployment optimization. However, the computing requirements of devices such as smart cameras, AI glasses and robots vary greatly, and a set of general solutions is difficult to achieve the optimal solution of performance, power consumption and cost in different scenarios at the same time.\nTo this end, InnoVision has chosen a technical route different from traditional chip manufacturers: full-stack self-development of chips, algorithms and model deployment.\nIn the end-side intelligent hardware industry, chip manufacturers are usually responsible for providing underlying computing power, model manufacturers are responsible for improving algorithm effects, and terminal manufacturers need to do a lot of adaptation work between the two. However, under the limited power consumption, storage and heat dissipation conditions on the end side, this division of labor model is difficult to achieve the overall optimum - a seemingly tiny adjustment in the algorithm may greatly increase the computing and storage communication overhead of the chip.\nDifferent from the end-side chips in the industry that generally emphasize a single technical indicator, InnoVision systematically responds to the triple constraints of performance, power consumption and cost on the end side from the architecture design level: it considers the computing characteristics of large models when designing chips, and fully considers the physical boundaries of hardware when adapting large models.\nBased on this idea, InnoVision has independently developed the TensorBrain AI inference computing platform for Transformer architecture, which reduces unnecessary computing and data transfer overhead during the operation of large models through technologies such as near-memory streaming computing, fixed-floating point mixed-precision computing, and hardware-level model compression.\nAt the same time, InnoVision adheres to self-developed end-side video large models, multimodal large models, world models and efficient software inference frameworks to further optimize computing efficiency from the source.\nThe advantages of collaborative R&D of software ",
+      "text_status": "ok"
+    },
+    {
+      "id": "eb555001dfef",
+      "title": "Mexican airport operator GAP raises 7.82 billion pesos in FIBRA GAP IPO",
+      "publisher": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMU4xMTdXRG41QzBHYUVjM05lWFh5dzZEUnJYdU5fb3NYMkxPcUpUSUQ3dDM5WGk2VmRsZ25kOE5lOHY1d3JxdFZBYW1ucUYyMzN5dzdXMncxelBhYVNDQU9ZQ2hyNzZhUUdEbTV3eWs3TGctYWE3VWlacXliZ1p2N2JhSV9wX0YyNGltMzNRYWhLWENtTmc?oc=5",
+      "published_at": "2026-11-28T06:20:59.000Z",
+      "publisher_url": "https://mlq.ai",
+      "snippet": "Mexican airport operator GAP raises 7.82 billion pesos in FIBRA GAP IPO MLQ.ai",
+      "source_feed": "gnews-g9",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Mexican airport operator GAP",
+      "group_key": "mexican airport operator gap",
+      "group_rank": 0,
+      "resolved_url": "https://mlq.ai/news/mexican-airport-operator-gap-raises-782-billion-pesos-in-fibra-gap-ipo/",
+      "text_status": "blocked:403"
+    }
+  ]
+}
