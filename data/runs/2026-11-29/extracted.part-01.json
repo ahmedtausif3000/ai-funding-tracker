@@ -1,0 +1,108 @@
+{
+ "run_date": "2026-11-29",
+ "extractor": "claude-code routine",
+ "notes": "Non-funding groups (government, M&A, IPO, contracts, crypto) omitted. Almost all rounds non-US.",
+ "rows": [
+  {
+   "website": "harbinger.com",
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": "CA",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Electric commercial truck maker; no AI claim in the available text.",
+   "description": "US electric commercial vehicle platform maker; web search shows a $240M Series D reported Nov 5, 2026.",
+   "confidence": 0.4,
+   "source_urls": [
+    "https://ventureburn.com/harbinger-secures-340m-electric-truck-expansion/",
+    "https://electrek.co/2026/11/05/harbinger-scores-another-240m-in-latest-investment-round/"
+   ],
+   "exclude_reason": "duplicate",
+   "group_key": "harbinger",
+   "candidate_ids": [
+    "55c910fde97f",
+    "3ca349258a99"
+   ],
+   "company": "Harbinger",
+   "amount_usd": 340000000,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-11-28",
+   "hq_country": "US",
+   "evidence": {
+    "amount": "Harbinger secures $340M across latest funding rounds",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Edge AI chips.",
+   "description": "Chinese edge AI chip company.",
+   "confidence": 0.7,
+   "source_urls": [
+    "https://app.dealroom.co/news/note/china-s-yingwei-innovation-raises-150m-series-c-for-edge-ai-chips"
+   ],
+   "exclude_reason": null,
+   "group_key": "chinas yingwei innovation",
+   "candidate_ids": [
+    "12c788ea5e48"
+   ],
+   "company": "Yingwei Innovation",
+   "amount_usd": 150000000,
+   "round_type": "Series C",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-11-29",
+   "hq_country": "CN",
+   "evidence": {
+    "amount": "raises $150M Series C",
+    "round": "Series C",
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": "GBP 420M converted at ~1.26",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "is_ai_ml": false,
+   "ai_ml_rationale": "EV charging; no AI claim.",
+   "description": "UK EV charging network operator; debt refinancing package.",
+   "confidence": 0.6,
+   "source_urls": [
+    "https://www.londondaily.news/gridserve-secures-420m-charging-finance-with-75m-public-commitment/"
+   ],
+   "exclude_reason": "not-funding",
+   "group_key": "gridserve",
+   "candidate_ids": [
+    "6f7fbed757d0"
+   ],
+   "company": "Gridserve",
+   "amount_usd": 530000000,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-27",
+   "hq_country": "GB",
+   "evidence": {
+    "amount": "£420 million debt financing package",
+    "round": "debt financing package",
+    "lead": null,
+    "investors": null
+   }
+  }
+ ]
+}
