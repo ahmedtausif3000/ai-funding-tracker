@@ -1,0 +1,499 @@
+{
+  "run_date": "2026-11-29-2028",
+  "generated_at": "2026-11-29T20:29:18.363Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 42
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 57
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 50
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 28
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 11
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 31
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 3
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 9
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 22
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 29
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 38
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 6
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 63
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 80
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 525,
+    "prefiltered": 42,
+    "dropped": {
+      "not_funding": 237,
+      "no_ai_hint": 45,
+      "below_min": 42,
+      "fund_close": 7,
+      "seen": 78,
+      "duplicate_link": 71,
+      "known_round": 30,
+      "noise": 3
+    },
+    "groups": 33,
+    "selected_groups": 12,
+    "candidates": 12,
+    "articles_fetched": 8,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "alphabets",
+      "company_guess": "Alphabet’s AI",
+      "amount_hint_usd": 5000000000,
+      "candidate_ids": [
+        "6884132b08df"
+      ]
+    },
+    {
+      "key": "gap",
+      "company_guess": "GAP",
+      "amount_hint_usd": 398000000,
+      "candidate_ids": [
+        "be0414cff3fc"
+      ]
+    },
+    {
+      "key": "doroni aerospace hits 60m",
+      "company_guess": "Doroni Aerospace hits $60M",
+      "amount_hint_usd": 60000000,
+      "candidate_ids": [
+        "0adf508673e8"
+      ]
+    },
+    {
+      "key": "ff eai robotics",
+      "company_guess": "FF EAI Robotics",
+      "amount_hint_usd": 41000000,
+      "candidate_ids": [
+        "0442c7fb0352"
+      ]
+    },
+    {
+      "key": "ethereum whale",
+      "company_guess": "Ethereum Whale",
+      "amount_hint_usd": 25000000,
+      "candidate_ids": [
+        "c23bf8ad6fe1"
+      ]
+    },
+    {
+      "key": "k beauty distributor unlockt brands",
+      "company_guess": "K-beauty distributor Unlockt Brands",
+      "amount_hint_usd": 24000000,
+      "candidate_ids": [
+        "2378786075f3"
+      ]
+    },
+    {
+      "key": "metano",
+      "company_guess": "Metano",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "b9492fe48218"
+      ]
+    },
+    {
+      "key": "lampsy",
+      "company_guess": "Lampsy",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "b7d3a32478d2"
+      ]
+    },
+    {
+      "key": "seeds",
+      "company_guess": "Seeds",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "69d905ef825e"
+      ]
+    },
+    {
+      "key": "circode biomed",
+      "company_guess": "CirCode Biomed",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "3ab67fc4a4a6"
+      ]
+    },
+    {
+      "key": "golf classic",
+      "company_guess": "Golf Classic",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "e6e503ddbc32"
+      ]
+    },
+    {
+      "key": "jordan",
+      "company_guess": "Jordan",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "6c8aa008c226"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "6884132b08df",
+      "title": "Alphabet’s AI Drug Startup Raises $5 Billion, But Can AI Really Beat Biology?",
+      "publisher": "Coinpaper",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjkyb185a2JXaEowLTRsVWl5ay12eTFjcGgtcDBTaHQ3cTNkUUl4NWY5cEZIQ183Z0ZIM3poaHVIMHVqemxzbXAwV014WHpUVXlzMk5ab0J0VW5faEZldUtCdnF5MVZuWFJsVUVEdWdZY0dJQ3hiOVRSYVYtV0VhUTQ5VlZ5N2RrYl8wM0Z0RFpKQ2c5a0szcVgyZ19obGNtRkY4eDRZOA?oc=5",
+      "published_at": "2026-11-29T15:41:57.000Z",
+      "publisher_url": "https://coinpaper.com",
+      "snippet": "Alphabet’s AI Drug Startup Raises $5 Billion, But Can AI Really Beat Biology? Coinpaper",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 5000000000,
+        "currency": "USD",
+        "raw": "$5 Billion"
+      },
+      "company_guess": "Alphabet’s AI",
+      "group_key": "alphabets",
+      "group_rank": 0,
+      "resolved_url": "https://coinpaper.com/39600/alphabet-s-ai-drug-startup-raises-5-billion-but-can-ai-really-beat-biology-1",
+      "text": "News / Technology\nAlphabet’s AI Drug Startup Raises $5 Billion, But Can AI Really Beat Biology?\nIsomorphic Labs raises $5 billion to accelerate AI drug discovery, but clinical trials remain the ultimate test of Alphabet’s biotechnology ambitions.\nMaya Bennett 2 min read\n29 November 2026, 03:40 PM Prefer us on Google\nKey takeaways\nIsomorphic Labs raises $5 billion for AI drug development\nPharmaceutical partnerships offer billions in potential milestone payments\nClinical trials remain the ultimate test of AI-designed medicines\nAlphabet-backed Isomorphic Labs is making one of the largest financial bets on artificial intelligence transforming pharmaceutical research. Yet its biggest challenge may have little to do with computing power.\nOn November 17, the company announced a $5 billion Series C funding round co-led by Greenoaks and Sequoia Capital, with participation from Andreessen Horowitz and continued investment from Alphabet.\nThe financing follows a $2.1 billion round in May, bringing the company's announced 2026 fundraising to $7.1 billion. As investors increasingly question whether enormous AI investments can generate sustainable returns, Isomorphic Labs faces a particularly difficult test.\nFrom Predicting Proteins to Designing Medicines\nFounded in 2021, Isomorphic Labs emerged from Google DeepMind's breakthroughs in computational biology. Its founder, Demis Hassabis, shared the 2024 Nobel Prize in Chemistry for work involving protein structure prediction.\nAlphaFold demonstrated that artificial intelligence could predict three-dimensional protein structures, helping researchers understand the molecular machinery involved in diseases.\nIsomorphic Labs subsequently developed its proprietary drug design engine, IsoDDE, which combines predictive and generative AI models to identify and refine potential therapeutic molecules.\nUnlike conventional AI startups developing digital products, however, Isomorphic must demonstrate that its computational discoveries work inside living organisms.\nA molecule that appears promising in a simulation may prove ineffective, toxic or difficult to manufacture.\nWhy Pharmaceutical Giants Are Betting Billions\nIsomorphic Labs has attracted major pharmaceutical partners, including Eli Lilly, Novartis, Johnson & Johnson and Merck.\nIts original agreements with Lilly and Novartis, announced in January 2024, carried a combined potential value approaching $3 billion, excluding royalties from future drug sales.\nHowever, much of that potential value depends on achieving research and development milestones. It represents conditional commercial opportunities rather than guaranteed revenue.\nThe business model differs from infrastructure companies developing AI processors . Isomorphic's long-term commercial success depends partly on whether its discoveries progress into viable pharmaceutical products.\nWhile massive funding rounds give AI developers more resources, pharmaceutical development introduces biological and regulatory uncertainties that additional computing capacity cannot automatically eliminate.\nCan AI Overcome the Clinical Trial Bottleneck?\nAI could accelerate the early stages of drug development by helping researchers evaluate more molecules and discard unsuccessful candidates before expensive experiments begin.\nHowever, according to the FDA's development framework , prospective medicines must still undergo preclinical research, human trials and regulatory evaluation.\nThese stages establish whether a treatment is sufficiently safe and effective. Even highly accurate computational predictions cannot independently establish how patients will respond to a new medicine.\nThe distinction matters amid growing concerns about the financial sustainability of the broader AI infrastructure boom .\nLatest news\nCould Justin Sun Have Saved FTX? Former Executive Reveals Previously Unknown Details 2 hours ago • Crypto\nCrypto Market Loses $100 Billion in Open Interest as Bitcoin Struggles Below $60K 2 hours ago • Crypto\nEmerging Markets Could Overtake Developed Economies by 2034, New Report Says 3 hours ago • Economy\nTop read\nNews / Crypto SWIFT to Use XRP? What Its New Blockchain Payment Network Actually Means for Ripple\nNews / Economy Stock Market Today: S&P 500 Nears Correction as Nasdaq Crashes 3.3% in AI Selloff\nNews / Crypto XRP Price Prediction: XRP Crashes to $0.86 as ETF Outflows and Liquidations Accelerate\nENRICH your inbox with our best stories\nDon’t miss out and join our newsletter to get the latest,\nwell-curated news from the crypto world!\nBy subscribing to our newsletter you agree to our Privacy Policy .\nMaya Bennett\nMaya Bennett is a financial journalist with experience covering cryptocurrency, stocks, and broader market trends. Her work focuses on Bitcoin, major digital assets, equity markets, monetary policy, and the economic developments driving investor sentiment. She specializes in turning fast-moving market stories into clear, concise reporting.\nhttps://coinpaper.com/39600/alphabet-s-ai-drug-startup-raises-5-billion-but-can-ai-really-beat-biology-1\nRead more about\nAI (Artificial Intelligence)\nAffiliate links\nSUBMIT PR\nPublish your Press Release\nJackbit\nClaim 100 Free Spins\nLedger\nUse a Hardware Wallet\nKraken\nTrusted Crypto Exchange",
+      "text_status": "ok"
+    },
+    {
+      "id": "be0414cff3fc",
+      "title": "GAP raises $398M for airport trust, short of its target",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOWljZzAxeTZTMTIxZFdyOHUtbXQ5NWVua3JxOVZRRHEwYVVBUWxQV1VIR2pSd1U3c0hrQjYxLWgyWUtwT3BodnZDZWxlbzl4cmt3aXBVdVNVaDF3dUdiWWdEZVBqVUw3Y1ZzeUptQjlwa0FDbnlCNXJXeWx4SVVTRGZxRHJmTFVCQ2JMemQ1cmY?oc=5",
+      "published_at": "2026-11-27T22:32:00.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "GAP raises $398M for airport trust, short of its target Dealroom",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 398000000,
+        "currency": "USD",
+        "raw": "$398M"
+      },
+      "company_guess": "GAP",
+      "group_key": "gap",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/gap-raises-398m-for-airport-trust-short-of-its-target",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "0adf508673e8",
+      "title": "Doroni Aerospace hits $60M funding milestone",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZERZbnhuOFpfeHZGdGNULTJ5UFN4QU9qNkJhdTJQbmxMZmxTMmE1S09Jd21JOGZSODVjVmpCYUtvSW5fVzlkMXlmMDBkaVVaekZ6TEFGS3prQmZmWjlJZVFPZ0toVDRIQjFXYlFqUHU0VjlaMFVQV1dBWjVpTTlXYXE5bXJJVWxQOHgwdlg3bWM4X1BqekJWODZabWRSa1VialRNVmRTYXA?oc=5",
+      "published_at": "2026-11-29T17:20:00.000Z",
+      "publisher_url": "https://www.bizjournals.com",
+      "snippet": "Doroni Aerospace hits $60M funding milestone The Business Journals",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 60000000,
+        "currency": "USD",
+        "raw": "$60M"
+      },
+      "company_guess": "Doroni Aerospace hits $60M",
+      "group_key": "doroni aerospace hits 60m",
+      "group_rank": 0,
+      "resolved_url": "https://www.bizjournals.com/southflorida/news/2026/11/29/doroni-aerospace-hits-60m-funding-milestone.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "0442c7fb0352",
+      "title": "FF EAI Robotics Ecosystem (FFR) Announces parent company Faraday Future (FFAI) Ownership of Approximately $41 Million in FFR Equity",
+      "publisher": "The Malaysian Reserve",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRmVVOGR0TmhTdVFMWXFSLXUzQ1FPdFhWT2ZZMXY2MkwycVRWSGpSUm8tdUlMaFVjQmdhTXp5a1BVU0RXeDJoRFlrbkxQUXBjdmQ0N0l2MkxyemxaNjFfMGdfQ2lUaDRVT0NqdVc2aE9yTjBubmdtMlA2Z1AzRk9QTzh4cjdqUG5JZklfTUMxV0hQRTY2dFFNMkZrLVFCZkF2azF3NUVkYzF2SmZ3ajFFcTdwSHAxNHZ3LWNuTTdUcVVJOFV1TGNXNC13VVc0Z25ncGNiMzlteWl1TUY1b1ROZ2pIOVFiOVFRVW9RcERBMEQ3QUFSTjNrbUlEN3F6UWh0Y3BOYQ?oc=5",
+      "published_at": "2026-11-27T22:17:13.000Z",
+      "publisher_url": "https://themalaysianreserve.com",
+      "snippet": "FF EAI Robotics Ecosystem (FFR) Announces parent company Faraday Future (FFAI) Ownership of Approximately $41 Million in FFR Equity The Malaysian Reserve",
+      "source_feed": "gnews-g7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 41000000,
+        "currency": "USD",
+        "raw": "$41 Million"
+      },
+      "company_guess": "FF EAI Robotics",
+      "group_key": "ff eai robotics",
+      "group_rank": 0,
+      "resolved_url": "https://themalaysianreserve.com/2026/11/27/ff-eai-robotics-ecosystem-ffr-announces-parent-company-faraday-future-ffai-ownership-of-approximately-41-million-in-ffr-equity/amp/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "c23bf8ad6fe1",
+      "title": "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions",
+      "publisher": "NewsBTC",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pejgxMVFBeVpFSk1iQXFCMlgzVGZhZzNrbWxUVnRiNDNSdDdfb19kdldYRGpFM19nd2pEc0tYZW9TS2JFRFRlRFB2aVFJQUxoSENXN1ZGYWc3X25MZnNwSVF1WUNsLXdXd0g2b2VRRWxNWEJO0gF6QVVfeXFMTjJzS1d1c2pCMUMwVHpncEZtSHRXalFLeUU2RzVXNUdoUzBQNFA2M2hkNDNqQjlVY0ZnMDBqbXQ4dm1RR1dpSmUxSFhQVERXTk5KYjJOZ1dpU0FuaTJkanZxTkZ6bzk5Nm1Dc2FKeVBQUzZQXzFDc0p5Y1E?oc=5",
+      "published_at": "2026-11-29T09:27:00.000Z",
+      "publisher_url": "https://www.newsbtc.com",
+      "snippet": "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions NewsBTC",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 Million"
+      },
+      "company_guess": "Ethereum Whale",
+      "group_key": "ethereum whale",
+      "group_rank": 0,
+      "resolved_url": "https://www.newsbtc.com/ethereum-news/ethereum-whale-staking-loss/",
+      "text": "Ethereum’s Co-Founder Takes On Crypto’s Next Security Threat. Who Is Vitalik Buterin?\nKey takeaways Vitalik Buterin’s November 26 essay argues that crypto security must extend to the physical chips inside devices, summed...\nTomás Rivas\n2 days ago",
+      "text_status": "thin"
+    },
+    {
+      "id": "2378786075f3",
+      "title": "K-beauty distributor Unlockt Brands raises $24M Series B",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1diTm5JX3I3dmRuV2g3MFI4bU90Q3p5U2hPWTIwNmlIWWZ4Tk5ETldWTkJ0ZzVoQnh5RThBY0RDeGZDVlNBajJuTGtVT3NvXzJJdGc4dV9pUnZVemxLWDh0bGZkTVhIa2NDTFE0U3dXTTh1ekZLNG1hQUVKdTAtRjk4VzRmaEVOdjBnRnJxNUY5VW8?oc=5",
+      "published_at": "2026-11-29T18:28:11.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "K-beauty distributor Unlockt Brands raises $24M Series B Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 24000000,
+        "currency": "USD",
+        "raw": "$24M"
+      },
+      "company_guess": "K-beauty distributor Unlockt Brands",
+      "group_key": "k beauty distributor unlockt brands",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/k-beauty-distributor-unlockt-brands-raises-24m-series-b",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "b9492fe48218",
+      "title": "Metano Raises 2M Seed To Secure Dynamic AI Agents Across Enterprise Environments + Video - Undercode Testing",
+      "publisher": "Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9la0RkVk9FeWhqbTFZSklMOGdod0R3YTFVNHJWc0J0WmFqVGhmcTh4WTQ5TGs5cGZSX2Zr?oc=5",
+      "published_at": "2026-11-29T17:10:00.000Z",
+      "publisher_url": "https://t.co",
+      "snippet": "Metano Raises 2M Seed To Secure Dynamic AI Agents Across Enterprise Environments + Video - Undercode Testing Howl.Link",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Metano",
+      "group_key": "metano",
+      "group_rank": 0,
+      "resolved_url": "https://t.co/Eesc4uFqdT",
+      "text": "https://undercodetesting.com/metano-raises-2m-seed-to-secure-dynamic-ai-agents-across-enterprise-environments-video/",
+      "text_status": "thin"
+    },
+    {
+      "id": "b7d3a32478d2",
+      "title": "Lampsy Raises 1.1 Million Euros for AI Seizure Monitor",
+      "publisher": "n24.com.tr",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdGZRTHo2RmJkVmIxWFNEbTNDTDNVT1k2MXg3cFVVRDI0WXB2cThON1dKSGlwVG0tT3U1RFpsOElzN1Z4eERiSVJlU3JNZ1NrUHA3UlZXUE5rQjFQZ0dUdjVBdXdtTEJnSFBIdktMSUN6V21CTHFCWFAyMVROMFY3aVk3VEFVNFc4NEE?oc=5",
+      "published_at": "2026-11-28T03:30:00.000Z",
+      "publisher_url": "https://n24.com.tr",
+      "snippet": "Lampsy Raises 1.1 Million Euros for AI Seizure Monitor n24.com.tr",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Lampsy",
+      "group_key": "lampsy",
+      "group_rank": 0,
+      "resolved_url": "https://n24.com.tr/en/health/lampsy-raises-11-million-euros-for-ai-seizure-monitor",
+      "text": "Health\nLampsy Raises 1.1 Million Euros for AI Seizure Monitor\nLampsy Health secured 1.1 million euros to launch its AI-powered bedside lamp designed to detect nocturnal epilepsy seizures without wearable sensors.\nAino Lehtinen\n·\n28 November 2026 06:30\n·\n2 min read\n·\n6,455 reads\nGoogle'a Ekle\nLampsy Health has secured 1.1 million euros in a funding round to scale its AI-driven seizure-monitoring technology across Europe and the UK. The Portuguese startup, a spin-off from Instituto de Telecomunicações and Instituto Superior Técnico , aims to address the diagnostic gap in nocturnal epilepsy management.\nTechnology for Silent Monitoring\nThe company’s flagship device functions as a bedside lamp, utilizing infrared illumination and a camera to monitor sleep patterns. Unlike traditional wearable monitors, the hardware requires no physical contact with the patient. The onboard AI system identifies specific movements associated with tonic-clonic seizures, boasting a 97% accuracy rate based on 9,200 hours of hospital data.\n\"This project began with a request from a medical team at Hospital de Santa Maria : to know what happens to these patients during the night without making them sleep connected to a device,\" said Vicente Mayer Garção , co-founder and CEO of Lampsy .\nFunding and Market Expansion\nThe investment round was led by the Ageas Foundation and Portugal Ventures . Additional backing came from Angels Way and Phira Ventures , alongside support from the European Innovation Council . The capital deployment will prioritize the company's commercial launch, scheduled for the first quarter of 2027.\nWaiting list currently exceeds 7,500 people across 20 countries.\nSystem automatically alerts pre-selected emergency contacts via a dedicated app.\nTechnology validated in collaboration with Santa Maria and Egas Moniz hospitals.\nThe startup faces competition from firms like BioSerenity and NextSense , which are also developing neurological monitoring tools. However, Lampsy differentiates itself by focusing on a non-intrusive, contact-free user experience. With the current funding, the company is also exploring potential applications for its technology in managing other chronic conditions, including sleep apnoea.\nTiming is critical. Commercial operations begin in 2027.\nShare This News\nBildir\nX\nWhatsApp\nFacebook\nSimilar Content\nEmbo Raises $110 Million to Develop AI Models for Robots\n29 November 2026\nLampsy Health Secures €1.1 Million for AI Epilepsy Monitor\n29 November 2026\nKorben Raises €10.2 Million to Secure European Robotics Sovereignty\n28 November 2026\nNextesy Secures €9.48 Million to Automate Business Admin\n28 November 2026\nSPCTR Raises 2.8 Million Euros for Real-Time Cancer Imaging\n27 November 2026\nStarforge Raises 6.6 Million Euros for Modular Fusion Reactors\n27 November 2026",
+      "text_status": "ok"
+    },
+    {
+      "id": "69d905ef825e",
+      "title": "Seeds | Led by a University of Sydney Professor, This Robotics Company Just Secured Tens of Millions in Financing",
+      "publisher": "Gasgoo",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVm1lZmFXVVJXZGR6Skl6S05WdVJ3cWVWeS1qa2lzTmt4TEtDY1J2enZKeENBUHNuMDNLbllLSHJVa29FMWdOWHNfYVpoWWdWLWRwU0hXdkplclNnT1FacDlqSGMxenNHYUpRa1BpM2hidGE3bWtFeFFWRGs0TVhVTGxLZ19FbGZqS0xOVS1VSTRzVTZIZ2pSUWpOMmhDM0pUZXNYWXBIREFVZjhHUGtGdUo5STN1SzdBQ1hsYm5CdDFzaVBRWUxYNnoxLUhFQ0htbnJxSVZvMnF5S2J0U3lNS2NRY2wwMlVRTC1jY0xoRjNndlotTHZkNmd1X09faHBjVVZNRVhvZHpCNTJRN0dtaA?oc=5",
+      "published_at": "2026-11-28T04:52:39.000Z",
+      "publisher_url": "https://autonews.gasgoo.com",
+      "snippet": "Seeds | Led by a University of Sydney Professor, This Robotics Company Just Secured Tens of Millions in Financing Gasgoo",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Seeds",
+      "group_key": "seeds",
+      "group_rank": 0,
+      "resolved_url": "https://autonews.gasgoo.com/articles/market-industry/seeds-led-by-a-university-of-sydney-professor-this-robotics-company-just-secured-tens-of-millions-in-financing-2126539747673436161",
+      "text": "Home\n/ Market & Industry\n/ Seeds | Led by a University of Sydney Professor, This Robotics Company Just Secured Tens of Millions in Financing\nrobot\nSeeds | Led by a University of Sydney Professor, This Robotics Company Just Secured Tens of Millions in Financing\nEdited by Betty From Gasgoo | November 28 , 2026 12:52 BJT\nf SHARE TWEET in SHARE\nSHARE\nScan for mobile\nINTELLIGENT TECHNOLOGY\nMain products Electronic module\nVision\nMain products Security system\nGasgoo Munich- Gasgoo Embodied Intelligence has learned that StellarEdge AI (Hangzhou Xingyan Intelligent Technology Co., Ltd.) recently closed a seed round worth tens of millions of yuan, led by Nanotrend Capital.\nThe capital raised will primarily fund the continued development of Physical RSI (Recursive Self-Improvement in the physical world) technology and launch quantifiable pilot programs in real-world industrial settings. The company also plans to standardize its validated robotic workstations, software systems, and maintenance services to build embodied intelligence solutions that can scale across customers and regions.\nEstablished in 2025, StellarEdge AI traces its roots to the University of Sydney. Founder Dr. Du Chengbin previously studied and conducted research in artificial intelligence and robotics in Australia. Chief Scientist Professor Xu Chang, currently a computer science professor at the University of Sydney, has long led teams in frontier research on machine learning, computer vision, and embodied intelligence, collaborating on tech development with companies like Huawei and SenseTime.\nStrategically, StellarEdge AI is betting on Physical RSI as its core direction. Leveraging real-world industrial scenarios overseas, it aims to transition robots from mere demonstrations to scalable, replicable deployment. The startup is among the few domestic players with proven capabilities in overseas validation and a clear path to global replication.\nImage Source: StellarEdge AI\nSpecifically, StellarEdge AI has introduced the PRITH technical roadmap: a general reasoning model handles task understanding, planning, and anomaly decision-making, while a low-level action model manages continuous motion and real-time physical interaction. Bridging the two is the Physical Harness, which reliably translates high-level decisions into physical execution while providing measurement, verification, and feedback. This creates an operational mechanism where decisions are grounded, actions are verifiable, and failures are traceable.\nBuilt around this roadmap, the company developed Auriga, a general embodied intelligence system powered by GPT-6 Astra as its high-level reasoning model. According to the company, continuous iteration of the general Harness has demonstrated the potential for a shared physical execution system to transfer across different tasks and robotic environments.\nFor commercialization, StellarEdge AI has zeroed in on retail warehouse order picking as its initial beachhead. It is currently advancing a pilot partnership with a local Australian retailer and e-commerce firm, integrating robots into existing workflows with minimal facility retrofits. Leveraging local supermarket operations, it is also exploring applications in nighttime restocking, in-store goods transfer, and shelf organization, with plans to expand into high-value scenarios like autonomous mining inspections, anomaly detection, and remote operations.\nAbout \"Seeds Discovery\":\nGasgoo's \"Seeds Discovery\" column is designed to serve as a platform connecting startups, ecosystem partners, investors, and local governments to deeply empower the industrial chain. Since its launch, the column has been dedicated to uncovering standout companies, technologies, and business models that inspire and lead the industry during the wave of intelligent transformation, driving the growth of innovative industrial forces.\nCompanies in this article Autodata Company Insights & Industry Data\nINTELLIGENT TECHNOLOGY Supplier\nLocation: Romania/Sibiu\nMain products Electronic module\nVision Supplier\nLocation: Philippines/Calabarzon\nMain products Security system\nGasgoo not only offers timely news and profound insight about China auto industry, but also help with business connection and expansion for suppliers and purchasers via multiple channels and methods. Buyer service: buyer-support@gasgoo.com Seller Service: seller-support@gasgoo.com\nAll Rights Reserved. Do not reproduce, copy and use the editorial content without permission. Contact us: autonews@gasgoo.com\nRelated Documents ( 3 ) Download All Attachments\nRankings of smart cockpit component suppliers in China (Jan.-Sept. 2026) .7z\nDownload\nChina Passenger Vehicle Export Rankings for Jan.-Sept. 2026 .7z\nDownload\nRankings of ADAS component suppliers in China (Jan. - Sept. 2026) .7z\nDownload\nRelated Articles\nBattery\nBattery Passport Countdown: Running Two Sets of Books, or Moving Factories? Nov. 28 , 2026\nSmart driving\nSmart Driving Installation Rate Exceeds 70%, Trust Test Has Just Begun Nov. 28 , 2026\nFORVIA HELLA\nPersonnel Changes | Forvia Hella China Electronics Business Changes Leadership, Stephen Wan to Succeed Bai Binyi Nov. 28 , 2026\nXPENG\nXPENG IRON Plans Global Launch in Second Half of Next Year, First Batch to Enter Auto Dealerships Nov. 28 , 2026",
+      "text_status": "ok"
+    },
+    {
+      "id": "3ab67fc4a4a6",
+      "title": "CirCode Biomed Raises Tens of Millions of Dollars in Series A+ Round to Advance Circular RNA Therapies",
+      "publisher": "BioPharma APAC",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRXFGQlZlNUhwWFAtQUpJRklRQ2VqRjFXaU1XYk1pUVhVdERENjB5NmsxRTNRQ1dUSmFuZWNrR3lUOWtJcDFUc3ZqTGdKcjJmSTFVNXA2OEJUVS11QWFqVGZoaTQ0eEZkeHp1ODFtYXpYbklBXzRLbFF1azVKLXhqcUdGd1FTUE5ncFVra2xaVE5HRjJ1YWljbkwwQTlHN3NNRWFzWDRyWFF0bnpkbmFvNVZ6bUNPdE5ub092WUdobVdDd2poUkZLcGx5UU5UMEdaV2hGenBOT1BKNjdJbWc?oc=5",
+      "published_at": "2026-11-28T12:14:53.000Z",
+      "publisher_url": "https://biopharmaapac.com",
+      "snippet": "CirCode Biomed Raises Tens of Millions of Dollars in Series A+ Round to Advance Circular RNA Therapies BioPharma APAC",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "CirCode Biomed",
+      "group_key": "circode biomed",
+      "group_rank": 0,
+      "resolved_url": "https://biopharmaapac.com/news/31/8730/circode-biomed-raises-tens-of-millions-of-dollars-in-series-a-round-to-advance-circular-rna-therapies.html",
+      "text": "30 November, 2026 | Monday\nBioPharma America\nBioPharma Europe\nBioPharma Middle East\nBioPharma Africa\nBioPharma APAC\nEvents\nMedia Pack\nLogin\nBioPharma\nPharma & Biopharma Manufacturing\nPharma Research\nPharma QC\nClinical Trials\nDrug Discovery\nDrug Approval\nBioSimilar\nPharma Packaging\nLAB\nLAB Business\nLAB Health & Safety\nLAB Products\nLAB Design\nLAB Testing\nLifeScience\nBiotech\nBiologics\nBioSimilar\nClinical & Diagnostic\nEmerging Biotech\nVaccines\nBioChemicals\nCell & Gene\nAntibody Drug Conjugates\nContract Services\nContract Research\nClinical Research\nContract Manufacturing\nMethods Development\nPre-Clinical Outsourcing\nBio Digital\nDigital Health\nDigital CRO’s\nHealth CIO\nDigital Innovation\nArtificial Intelligence\nPatent\nMedtech\nMed’s Industry\nMedical Devices\nMedical Diagnostic\nBio Marketing\nBio Jobs\nBio Special\nWhitePaper\nProduct in Action\nPremium Article\nBioInvest\nBio Informatics\nWebinar\nMasterControl Resource Centre\nSpecial Report\nSustainable Biopharma\nMergers and Acquisitions\nBio Insight\nBio Analysis\nBio Feature\nBio Reports\nBio-Interaction\nBioResources\nConsumer Health\nHealthcare\nFemHealth Focus\nEndocrinology\nNeurology\nCancer / Immunology\nCancer / Oncology\nCOVID19\nMental Health\nDiabetes\nNutraceutical & Supplement Medicine\nLongevity\nCountries\nAustralia\nNew Zealand\nSouth Korea\nJapan\nMalaysia\nThailand\nSingapore\nIndonesia\nIndia\nChina\nTaiwan\nHong Kong\nVietnam\nSAARC Countries\nSEA Countries\nEMEA (Middle East & Africa)\nNorth America\nEurope\nWorld\nBioPharma\nClinical Trials\nCirCode Biomed Raises Tens of Millions of Dollars in Series A+ Round to Advance Circular RNA Therapies\nCirCode Biomed Raises Tens of Millions of Dollars in Series A+ Round to Advance Circular RNA Therapies\n27 November 2026 | Friday | News\nLed by Fosun Health Capital, the round will fund the ongoing Phase I trial of HM2002 for ischaemic heart disease, support development of HM2003 for ischaemic limb disease and move in vivo CAR-T and CAR-M programmes towards clinical trials.\nShanghai CirCode Biomed Co., Ltd. (\"CirCode\"), a clinical-stage biopharmaceutical company pioneering in circular RNA (circRNA) therapeutics, announced the closing of a Series A+ financing round in the tens of millions of dollars.\nThis financing round was led by Fosun Health Capital, the healthcare investment platform established with Fosun Pharma as its cornerstone shareholder, with continued participation from existing investors, including a global corporate venture.\nThe funds raised will be used to advance CirCode's lead drug candidates through clinical development, including the ongoing Phase I trial of HM2002 in treating ischemic heart disease and the clinical development of HM2003 for ischemic limb disease, as well as advancing its in vivo CAR-T and in vivo CAR-M programs toward clinical evaluation. In addition, CirCode continues to further strengthen its proprietary technology platform spanning the AI-empowered sequence design and LNP optimization, as well as to improve its proprietary circularization system and scalable circular RNA manufacturing.\n\"We are excited to welcome our new investor, Fosun Health Capital, who brings strong industry expertise and resources. We are also grateful to all our investors for their continuous support. Within a relatively short period, circular RNA has proceeded from a compelling scientific concept to a drug candidate being studied in patients, and CirCode is at the forefront of that transition,\" said Dr. Chenxiang Tang, Chief Executive Officer of CirCode . \"This round of financing enables us to keep innovating and leading in the circular RNA therapeutic space.\"\n\" Fosun Health Capital has always been optimistic about the innovative opportunities presented by next-generation nucleic acid therapeutics, and continues to refine its investment portfolios in this space. CirCode Biomed has built an internationally leading circular RNA technology platform with original innovations. As the first company to advance a clinical-stage candidate targeting angiogenesis-related diseases, CirCode directly addresses a long-standing clinical bottleneck in this field. With its unique technological advantages, we think that CirCode is well positioned to open an entirely new therapeutic pathway for these diseases.\" said Ms. Irene Li (Li Fan), Global Partner of Fosun and CEO of Fosun Health Capital. \"Meanwhile, the circular RNA platform offers broad potential for expansion into additional therapeutic areas, including next-generation immunotherapy, frontier oncology treatment, and beyond. Built on a shared vision, Fosun Health Capital is pleased to lead this financing round in CirCode Biomed. Going forward, leveraging our deep industry expertise and resources, Fosun Health Capital will continue to empower CirCode Biomed in their effort in developing next-generation of RNA drugs.\"\nClinical and regulatory momentum\nHM2002 (VEGF-A, ischemic heart disease) &mdash; The world's first circRNA therapeutic to be administered to patients, with the first patient dosed in 2024. HM2002 has received three IND clearances from China's National Medical Products Administration (NMPA), covering ischemic heart disease, refractory angina and chronic coronary syndromes, together with an FDA IND clearance and, in January 2026, FDA Fast Track Designation . It is currently in Phase I development.\nHM2003 (HGF, ischemic limb disease) &mdash; CirCode's second circRNA drug candidate has secured four U.S. regulatory milestones: FDA IND clearance, Orphan Drug Designation for thromboangiitis obliterans (TAO), Rare Pediatric Disease Designation , and Fast Track Designation .\nIn vivo CAR portfolio &mdash; CC2401, a circRNA-based in vivo CAR-T program for autoimmune disease, together with a next-generation in vivo CAR-T program CC2402, and HM3008, an in vivo CAR-M program delivered intraperitoneally for malignant ascites in solid tumors, are advancing toward clinical evaluation.\nPlatform &mdash; CirCode has built a fully proprietary, end-to-end technology platform that spans the entire dr",
+      "text_status": "ok"
+    },
+    {
+      "id": "e6e503ddbc32",
+      "title": "Golf Classic Raises $307,000 for Caribbean Schools",
+      "publisher": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb3ZhMFJ0RlU3SVhqS2NMLUhhck0xMUNQTG14MkxyNEZxa1hjMDB0eGlEOGN0QkFxUTJaTElNb0VHd21oSmNKdW12OEo3VEkza045TVNUMFA0TWEyYjBLTEE3THB0LVNYU2VIWi1YMzVVT24tV0s0MEdYNGlDX29YWXhnckNCbzU2eDAyWEhmZkpHSXBid1VmdzBXdXk?oc=5",
+      "published_at": "2026-11-28T12:17:33.000Z",
+      "publisher_url": "https://wisevoter.com",
+      "snippet": "Golf Classic Raises $307,000 for Caribbean Schools Wisevoter",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Golf Classic",
+      "group_key": "golf classic",
+      "group_rank": 0,
+      "resolved_url": "https://wisevoter.com/world/us/fl/weston/2026/11/28/golf-classic-raises-307000-caribbean-schools",
+      "text": "Home\n› World\n› U.S.\n› Florida\n› Weston\n› Business\n› Philanthropy\nGolf Classic Raises $307,000 for Caribbean Schools\nThe third annual Unique Vacations Golf Classic in Weston, Florida, funded education initiatives led by the Sandals Foundation.\nUpdated on Nov. 28, 2026 in Philanthropy\nUnique Vacations' third annual golf classic in Weston, Florida, raised $307,000 for education initiatives led by the Sandals Foundation across the Caribbean. AI Illustration. Upload story photo >\nThe third annual Unique Vacations Golf Classic was held in Weston, Florida, on November 16, drawing more than 200 golfers and 82 sponsors. The tournament raised US$307,000, approximately $48.5 million Jamaican dollars, for education initiatives led by the Sandals Foundation across the Caribbean.\nWhy it matters\nThe funds support schools that serve communities across the Caribbean, including schools along Jamaica's West Coast affected by Hurricane Melissa. Earlier proceeds from the tournament helped install solar energy infrastructure in schools and community centres.\nThe tournament raised US$307,000, roughly $48.5 million Jamaican dollars, from more than 200 golfers and 82 sponsors. The source does not indicate how the proceeds will be divided among the Sandals Foundation's education projects.\nThe players\nUnique Vacations\nA travel company that hosted the golf classic to raise funds for Caribbean education initiatives.\nSandals Foundation\nThe charitable arm of the Sandals resort group that leads education initiatives across the Caribbean.\nThe details\nTeams competed in the tournament on November 16, hosted by Unique Vacations in Weston, Florida. Proceeds go to education initiatives led by the Sandals Foundation across the Caribbean.\nTimeline\nNovember 16, 2026: Third annual Unique Vacations Golf Classic held in Weston, Florida.\nPhilanthropy Track\nThe fundraiser continues a pattern of tourism-linked charity in which the Sandals Foundation channels proceeds from partner events into school infrastructure. Earlier tournament proceeds funded solar installations in Caribbean schools and community centres, and this year's total extends that model to education programs.\nDonors and sponsors who participate in events like this one see their contributions directed toward school programs in the Caribbean. Local residents in Weston may find the tournament a point of civic engagement, though no direct local benefit is reported.\nThe takeaway\nCorporate-hosted charity events can channel visible community fundraising into specific school projects, and readers interested in the outcomes can track how the Sandals Foundation reports on fund use.\nFurther reading\nExplore more philanthropy coverage to see how corporate-backed charity events fund community projects.\nSource note: This article includes information reported by Jamaica Observer.\nWE Participate i\nUpload story photo ↗\nUpdate this story ↗\nSubmit a new story ↗\nToday's stories\nBasketball 1\nMagic Sidelines Banchero, Signs Porter Jr.\nBusiness 2\nEdison Bridge Lane Closes to Northbound Traffic\nNatural Disasters 3\nSeminole Tribe Pumps Floodwater Underground in Hollywood\nBusiness 4\nDelray Beach Arts Launches Fundraiser for St Patrick's Parade\nCity Hall 5\nMiami Gardens Cancels 2027 Jazz in the Gardens\nFootball 6\nDolphins' Malik Washington Carted Off With Knee Injury\nTrending polls\nData Centers\nDo you expect the growing demand for AI computing to raise your everyday costs?\n▲ Yes ▼ No\nInternational Trade\nDo you expect the new tariffs to raise prices on goods you buy?\n▲ Yes ▼ No\nPublic Companies\nDo you think now is a good time to invest in the stock market?\n▲ Yes ▼ No\nFootball\nWould you attend a Steelers game this season despite the coaching drama?\n▲ Yes ▼ No",
+      "text_status": "ok"
+    },
+    {
+      "id": "6c8aa008c226",
+      "title": "Jordan Raises Anti-Corruption Authority Budget to JD 7 Million...",
+      "publisher": "Jordan News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQndyc3ptQTc0S3ZRb013NEdVM21xbWlCOGtBSGVHa2NTSnkxUmNha0FlWnZSejZVT2RGNkdhclFneGoyZzd5Z0x4blZZWDR0MEV3bFpEMmREZzRLWmF1TVZraXlPcTI2UllwSHZQbHFDQ3ZUQmhreV9oRzNtbE1ZNzJvb01pbTlXaU1CblNMSDRwWWdKX1B0el9DdkNPSDE2VDAyTk9OX2JNTk9vMjlVRQ?oc=5",
+      "published_at": "2026-11-29T11:18:03.000Z",
+      "publisher_url": "https://www.jordannews.jo",
+      "snippet": "Jordan Raises Anti-Corruption Authority Budget to JD 7 Million... Jordan News",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Jordan",
+      "group_key": "jordan",
+      "group_rank": 0,
+      "resolved_url": "https://www.jordannews.jo/Section-109/News/Jordan-Raises-Anti-Corruption-Authority-Budget-to-JD-7-Million-59505",
+      "text": "Home Page\nNational\nNews\nJordan Raises Anti-Corruption Authority Budget to JD 7 Million\nlast updated:\n9 h ago\nJordan Raises Anti-Corruption Authority Budget to JD 7 Million\n+\n-\nThe Parliamentary Finance Committee, chaired by MP Dr Suleiman Al-Kharabsheh, discussed the 2027 budget of the Integrity and Anti-Corruption Commission on Sunday. اضافة اعلان\nThe meeting was attended by Commission President Dr Hazem Al-Majali, Vice-President Sami Al-Salayta, Secretary-General Amjad Narmouq, and Director-General of the General Budget Department Ayman Abu Al-Rub, as part of discussions on the draft General Budget Law for the 2027 fiscal year.\nAl-Kharabsheh stressed the importance of strengthening the national integrity framework, enforcing the law, preventing corruption and limiting its impact in line with international best practices. He said these efforts would help build a national environment that rejects corruption and strengthen public confidence in state institutions.\nHe noted that the Commission’s budget stands at approximately JD 7 million, an increase of JD 784,000 compared with the previous year. He added that the committee is keen to monitor spending and assess whether the allocated funds are sufficient to achieve the Commission’s objectives and implement the National Integrity Strategy for 2026–2033, alongside improving institutional performance, developing staff capabilities and raising public awareness.\nDuring the meeting, committee members discussed Jordan’s position in international integrity indicators, where it scored 50 out of 100, and examined how these results affect investor confidence and whether the national integrity index aligns with international standards.\nThey also raised questions about mechanisms for tracking funds and imports, recovering proceeds from corruption-related crimes and returning them to the state treasury or their rightful owners. Other issues included the reasons behind lengthy investigations in certain cases and challenges arising from shortages of specialised personnel and expertise.\nCommittee members stressed the need to strengthen human resources, accelerate investigations, activate deterrence and accountability mechanisms, and expand the automation of government transactions to reduce human intervention and limit opportunities for bribery and corruption. They affirmed Parliament’s support for the Commission’s efforts and its institutional capacity, describing the fight against corruption as a shared national responsibility.\nFor his part, Al-Majali explained that the Commission’s budget amounts to approximately JD 7 million, comprising JD 5.5 million in current expenditure and JD 1.5 million in capital expenditure. He noted that salaries account for the largest share of current spending.\nHe said the Commission is seeking to modernise its working methods by moving away from traditional procedures and making greater use of artificial intelligence technologies, while attracting young professionals and specialised expertise to improve efficiency and overall performance in combating corruption.\nAl-Majali added that the Commission is working to develop the National Integrity Index in preparation for issuing its third edition next year. The index is intended to measure the performance of the government and various institutions and agencies, identify strengths and weaknesses, and support improvements to the national integrity framework.\nHe also highlighted the Commission’s efforts to promote a culture of integrity and raise public awareness by incorporating integrity concepts into school curricula and academic programmes. He stressed the importance of expanding the automation of government transactions and reducing human intervention to minimise opportunities for violations and corruption.\nAl-Majali also addressed the legal framework governing the Commission’s financial and administrative independence, as well as challenges related to the salaries of its board members and linking them to those of members of the judicial authority in light of relevant legal amendments.\nMeanwhile, Al-Salayta explained that investigation periods vary depending on the nature and complexity of each case. Some cases are completed within two weeks, while others take several months because they require specialised expertise in financial auditing and the investigation of financial fraud offences.\nHe pointed to difficulties in attracting specialised technical professionals, particularly in forensic financial expertise, due to limited salaries compared with the wages available for such specialists in the labour market. He also noted legal differences between public-sector employees and non-public-sector individuals regarding the possibility of reaching settlements in economic crimes.\nRead More\nPublic Security: Director Has No Official Social Media Accounts\nJordanian Charity Delivers Hundreds of Shelter Tents and Aid Supplies to Gaza\nJordanian Tour Bus Accident in Syria Leaves 36 Injured\nJordan\nJordan News\nThe Integrity and Anti-Corruption Commission\nthe parliamentary Finance Committee\nNEWS RELATED TO\nJordan Audit Bureau Reports JD23 Million in Savings\nNov 28,2026 | News\nJordan Is a Land of Peace, Economy on Right Track, Crown Prince Says\nNov 20,2026 | News\nTarawneh Meets Integrity and Anti-Corruption Commission Board\nNov 12,2026 | News",
+      "text_status": "ok"
+    }
+  ]
+}
