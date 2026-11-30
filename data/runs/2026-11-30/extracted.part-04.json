@@ -1,0 +1,366 @@
+{
+ "run_date": "2026-11-30",
+ "extractor": "claude-code routine",
+ "notes": "Part 4: Flyer Financial is a minority PE-style investment (labelled Other, not AI per own text). Archimedes Vascular is US but medtech non-AI. Ziina groups duplicate part 3.",
+ "rows": [
+  {
+   "group_key": "uae based ziina",
+   "candidate_ids": [
+    "797a97ab42c9"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Ziina",
+   "website": null,
+   "amount_usd": 52000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "AE",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Duplicate of Ziina Series B (part 3).",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "UAE-Based Ziina Secures $52 Million Series B Led by US Investors",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTE1RcWF5YTh4SW5IVnJ6TVRtdmFoNlk1VEVLNDZkbTZFTzdvbWNGTEpqcG4xaU9zeWlRUWw4dHdBZXNrQk8w?oc=5"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "exclusive uae fintech",
+   "candidate_ids": [
+    "3a17f904e80f"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Ziina",
+   "website": null,
+   "amount_usd": 52000000,
+   "amount_disclosed": true,
+   "currency_note": "Series B per other headlines in the group; HQ city Dubai not in text, left as UAE only.",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Altos Ventures",
+    "Spice Expeditions"
+   ],
+   "investors": [
+    "Altos Ventures",
+    "Spice Expeditions",
+    "Long Journey Ventures"
+   ],
+   "hq_city": "Dubai",
+   "hq_state": null,
+   "hq_country": "AE",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Payments app; no AI claim in text.",
+   "description": "UAE fintech/payments app expanding across the Middle East and launching banking products.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "raised $52 million from a US-led group of investors",
+    "round": "Series B",
+    "lead": "Altos Ventures and New York-based Spice Expeditions led the round",
+    "investors": "Altos Ventures and New York-based Spice Expeditions led the round, with participation from funds including Long Journey Ventures"
+   },
+   "source_urls": [
+    "https://www.semafor.com/article/11/30/2026/uae-fintech-ziina-raises-52-million-in-silicon-valley-vc-led-round"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "flyer financial",
+   "candidate_ids": [
+    "0b6eb9949695"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Flyer Financial Technologies",
+   "website": null,
+   "amount_usd": 45000000,
+   "amount_disclosed": true,
+   "currency_note": "Minority PE strategic investment, round type not venture-labelled.",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Primus Capital"
+   ],
+   "investors": [
+    "Primus Capital"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Trading/connectivity infrastructure; AI only mentioned as a planned use of proceeds.",
+   "description": "Provider of trading and connectivity infrastructure for wealth management; $45M strategic minority investment from Primus Capital.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "secured a $45 million strategic investment led by Primus Capital",
+    "round": "strategic investment",
+    "lead": null,
+    "investors": "led by Primus Capital"
+   },
+   "source_urls": [
+    "https://www.citybiz.co/article/939094/flyer-financial-technologies-secures-45-million-strategic-investment-led-by-primus-capital/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "over 25 million in",
+   "candidate_ids": [
+    "a0e08b539e15"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Rocket.new",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Surat",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI startup per headline.",
+   "description": "Indian AI startup reported to be shutting down after due diligence found inflated ARR.",
+   "confidence": 0.4,
+   "evidence": {
+    "amount": "Over $25 million in funding",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwdUpUMzJRVEx1XzhqVmN5a1ZFaHpuaHBxaloxNDk1ZURldkFLLTdCRVFxc3pBaEFhbjByR2V0WVlOcXk4NjBsZ1I"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "indiana university",
+   "candidate_ids": [
+    "87640551e17f"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Indiana University",
+   "website": null,
+   "amount_usd": 25000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Grant",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-29",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "University grant.",
+   "description": "University receiving a $25M Lilly Endowment grant for AI education.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Lilly Endowment has awarded Indiana University $25 million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/indiana-university-receives-25-million-to-expand-ai-education-and-student-support-across-nine-campuses/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "former unit 81 commander",
+   "candidate_ids": [
+    "b0562ae6359f"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Unnamed drone-detection startup",
+   "website": null,
+   "amount_usd": 23000000,
+   "amount_disclosed": true,
+   "currency_note": "Company name not given in headline; Israeli (IDF) so out of scope.",
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IL",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Israeli drone-detection startup founded by former IDF officers; name and round details not in headline.",
+   "confidence": 0.3,
+   "evidence": {
+    "amount": "raise $23 million for drone-detection startup",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JT21Bc3E4TE9TYlZnaFc3bUN1enZITXpPV1N0UkpZb21mMGs2Z3FDSkVURUFoNWtqQUNjeTdEZzdoZEs3TmdYOHh"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "water finance exchange",
+   "candidate_ids": [
+    "7216a3b5dff3"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Water Finance Exchange",
+   "website": null,
+   "amount_usd": 20000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Washington",
+   "hq_state": "DC",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Nonprofit fund.",
+   "description": "Nonprofit launching a $20M revolving loan fund for rural water systems.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "aims to raise $20 million in the fund’s pilot year",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/water-finance-exchange-launches-fund-targeting-20-million-for-small-and-rural-water-systems/"
+   ],
+   "exclude_reason": "fund"
+  },
+  {
+   "group_key": "mediwound",
+   "candidate_ids": [
+    "cd059721cb01"
+   ],
+   "run_date": "2026-11-30",
+   "company": "MediWound",
+   "website": null,
+   "amount_usd": 19200000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IL",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Public biotech.",
+   "description": "Public biotech exercising warrants.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "MediWound Announces Exercise of Series A Warrants for Proceeds of $19.2 Million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQmVtRTIxVTJTYXFjRU53Znp3N3JCQzNXUVhSY21PZ0FjN3lqaks3NklpeEFSNGdCOTlRaVFJbnZ6SHFWVkFmeks"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "dhps 11 health startups",
+   "candidate_ids": [
+    "4c26e1accb78"
+   ],
+   "run_date": "2026-11-30",
+   "company": "DHP accelerator cohort",
+   "website": null,
+   "amount_usd": 18000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Eleven health startups raising $18M combined via an accelerator.",
+   "confidence": 0.3,
+   "evidence": {
+    "amount": "DHP's 11 health startups raise $18M",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmotMmZsWVl3Y1NOb3BZZHFGLW1PV0RMQmVrSkhNSG9ITzQ5eDk4RWM1dmxjMzFTd0hIcDdJRmF1blh3czBtNWZ"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "archimedes vascular",
+   "candidate_ids": [
+    "77f0aa294f69",
+    "68156e4a7f27"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Archimedes Vascular",
+   "website": null,
+   "amount_usd": 16000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Star51 Capital"
+   ],
+   "investors": [
+    "Star51 Capital",
+    "Omega Funds",
+    "Sherpa Healthcare Partners",
+    "MedNovo"
+   ],
+   "hq_city": "Irvine",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Implantable device; no AI claim.",
+   "description": "Pre-clinical medtech company developing Barostent, an endovascular implant for uncontrolled hypertension.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "closing of a $16 million Series B equity financing",
+    "round": "Series B equity financing",
+    "lead": "The financing was led by Star51 Capital",
+    "investors": "The financing was led by Star51 Capital. The syndicate of investors includes Omega Funds, existing investors Sherpa Healthcare Partners, MedNovo"
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/archimedes-vascular-secures-16-million-series-b-financing-for-a-novel-device-treatment-for-uncontrolled-hypertension-302950873.html"
+   ],
+   "exclude_reason": null
+  }
+ ]
+}

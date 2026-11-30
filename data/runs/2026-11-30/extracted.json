@@ -1,0 +1,1864 @@
+{
+ "run_date": "2026-11-30",
+ "extractor": "parallel agents",
+ "notes": "[extracted.part-01.json] Part 1: mostly M&A/funds/debt noise; two real rounds (Nuvacore, Riverlane).\n[extracted.part-02.json] Part 2: no US in-scope rounds. Kepler is Canadian (Toronto); Nuvacore/Kepler groups duplicate other groups. Axios link was a generic Digg-style page.\n[extracted.part-03.json] Part 3: no US in-scope rounds. Riverlane group duplicates part 1 (articles here say Series D). Ziina groups are the same round; Astrobase groups the same round.\n[extracted.part-04.json] Part 4: Flyer Financial is a minority PE-style investment (labelled Other, not AI per own text). Archimedes Vascular is US but medtech non-AI. Ziina groups duplicate part 3.\n[extracted.part-05.json] Part 5: no US in-scope rounds (KICKS CREW is a US-datelined $15M non-AI marketplace round). Imvision duplicated across two groups.\n[extracted.part-06.json] Part 6: two non-round items.",
+ "rows": [
+  {
+   "group_key": "cambridge associates to",
+   "candidate_ids": [
+    "4d4ae0757881"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Palladio Partners",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Frankfurt",
+   "hq_state": null,
+   "hq_country": "DE",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Asset manager, not AI.",
+   "description": "Frankfurt-based private markets investment specialist being majority-acquired by Cambridge Associates.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Financial terms of the transaction were not disclosed",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.citybiz.co/article/938969/cambridge-associates-to-acquire-majority-stake-in-palladio-partners-expanding-private-infrastructure-capabilities/"
+   ],
+   "exclude_reason": "acquisition"
+  },
+  {
+   "group_key": "10 robotics",
+   "candidate_ids": [
+    "5a48c858a2f5"
+   ],
+   "run_date": "2026-11-30",
+   "company": "10 robotics companies (roundup headline)",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-29",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Aggregate stat, not a round.",
+   "description": "Aggregate headline on robotics funding; no single round identifiable.",
+   "confidence": 0.3,
+   "evidence": {
+    "amount": "10 robotics companies capture $47 billion of 2026 funding",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://jawlah.co/en/68827"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "advance to take lindblad",
+   "candidate_ids": [
+    "e29262384da6"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Lindblad Expeditions",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Travel company, not AI.",
+   "description": "Public expedition travel company being taken private by Advance in an all-cash deal.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "all-cash transaction with an enterprise value of approximately $3.2 billion",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/advance-to-take-lindblad-expeditions-private-in-3-2-billion-all-cash-deal/"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "next gen cpu startup",
+   "candidate_ids": [
+    "f29e0c690520"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Nuvacore",
+   "website": null,
+   "amount_usd": 200000000,
+   "amount_disclosed": true,
+   "currency_note": "Reported as \"more than $200 million\"; 200M used. Offices in Silicon Valley and Austin; HQ city not stated. Seed was led by Sequoia Capital (earlier round, not this one).",
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Coatue"
+   ],
+   "investors": [
+    "Coatue",
+    "Sequoia Capital"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Builds energy-efficient CPUs aimed at AI agent/inference workloads.",
+   "description": "Chip startup founded by ex-Apple/Nuvia engineers building an energy-efficient CPU for AI inference and agent workloads.",
+   "confidence": 0.85,
+   "evidence": {
+    "amount": "raised more than $200 million in a Series A round",
+    "round": "Series A round, led by Coatue",
+    "lead": "led by Coatue",
+    "investors": "led by Coatue"
+   },
+   "source_urls": [
+    "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "nvidea backed uk quantum start up",
+   "candidate_ids": [
+    "ad2899b3f369"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Riverlane",
+   "website": null,
+   "amount_usd": 140000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Planet First Partners"
+   ],
+   "investors": [
+    "Planet First Partners",
+    "AMD Ventures",
+    "Nvidia",
+    "Rigetti Computing"
+   ],
+   "hq_city": "London",
+   "hq_state": null,
+   "hq_country": "GB",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Quantum error correction; no AI/ML product claim in text.",
+   "description": "UK quantum computing start-up specialising in quantum error correction, spun out of Cambridge.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "has raised $140 million in a funding round",
+    "round": "a funding round valuing it at $1.2 billion",
+    "lead": "the round was led by Planet First Partners",
+    "investors": "led by Planet First Partners, with participation from AMD Ventures, Nvidia and quantum computing company Rigetti Computing"
+   },
+   "source_urls": [
+    "https://electronics.economictimes.indiatimes.com/news/startups-funding/nvidea-backed-uk-quantum-start-up-riverlane-valued-at-1-2-billion-after-fund-raising/136292707"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "f2i",
+   "candidate_ids": [
+    "2ff2c0047047"
+   ],
+   "run_date": "2026-11-30",
+   "company": "F2i SGR",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IT",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Fund close.",
+   "description": "Italian infrastructure asset manager closing two infrastructure funds.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "approximately €1.24 billion in commitments across two infrastructure funds",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/f2i-secures-more-than-e1-2-billion-across-two-infrastructure-funds-and-agrees-to-buy-luxida-stake/"
+   ],
+   "exclude_reason": "fund"
+  },
+  {
+   "group_key": "core scientific",
+   "candidate_ids": [
+    "c9705858dd10",
+    "faaade72a401"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Core Scientific",
+   "website": null,
+   "amount_usd": 1125000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Public company; debt.",
+   "description": "Public data center operator closing a $1.125B bridge credit facility.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Core Scientific has closed a $1.125 billion delayed-draw bridge credit agreement",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/core-scientific-closes-1-125-billion-bridge-facility-with-925-million-initial-draw/"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "merit financial advisors",
+   "candidate_ids": [
+    "a56245f5f55e"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Roof Eidam Maycock Peralta",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Wealth advisory.",
+   "description": "RIA with ~$930M AUM acquired by Merit Financial Advisors.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Financial terms were not disclosed",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/merit-financial-advisors-acquires-930-million-advisory-firm-roof-eidam-maycock-peralta-to-establish-san-francisco-flagship/"
+   ],
+   "exclude_reason": "acquisition"
+  },
+  {
+   "group_key": "vornado agrees to sell",
+   "candidate_ids": [
+    "fa178c6da745"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Vornado Realty Trust",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Real estate.",
+   "description": "REIT selling 49% of 90 Park Avenue.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Vornado Realty Trust has agreed to sell a 49% interest in 90 Park Avenue",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/vornado-agrees-to-sell-49-of-90-park-avenue-at-a-722-5-million-property-valuation/"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "canada adds c 700 million",
+   "candidate_ids": [
+    "835e890c7c4a"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Canada AI Compute Access Fund",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Grant",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-29",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CA",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Government program.",
+   "description": "Canadian government program expanded by C$700M to subsidize AI compute for SMEs.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Canada is adding C$700 million to its AI Compute Access Fund",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/canada-adds-c700-million-to-ai-compute-access-fund-and-opens-health-sector-applications/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "kepler series d",
+   "candidate_ids": [
+    "c27b7a9aa360"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Kepler Communications",
+   "website": "kepler.space",
+   "amount_usd": 430000000,
+   "amount_disclosed": true,
+   "currency_note": "C$615M = US$430M as stated by publisher.",
+   "round_type": "Series D",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Georgian"
+   ],
+   "investors": [
+    "Georgian"
+   ],
+   "hq_city": "Toronto",
+   "hq_state": null,
+   "hq_country": "CA",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Optical data relay satellites / on-orbit computing; no AI/ML claim in text.",
+   "description": "Toronto satellite operator building an optical data relay network with on-orbit computing.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "raised $615 million ($US 430 million) in a Series D round led by growth equity firm Georgian",
+    "round": "Series D round",
+    "lead": "led by growth equity firm Georgian",
+    "investors": "led by growth equity firm Georgian"
+   },
+   "source_urls": [
+    "https://spaceq.ca/kepler-series-d-615-million/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "kepler",
+   "candidate_ids": [
+    "254401f92e80",
+    "9d370311f2a0",
+    "7600ccaef682"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Kepler Communications",
+   "website": null,
+   "amount_usd": 430000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series D",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Toronto",
+   "hq_state": null,
+   "hq_country": "CA",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Duplicate of group \"kepler series d\".",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Kepler raises $430M Series D",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.bloomberg.com/news/articles/2026-11-30/canada-s-kepler-raises-430-million-to-build-out-satellite-infrastructure"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "uk sets out to",
+   "candidate_ids": [
+    "2f23f0aa5949"
+   ],
+   "run_date": "2026-11-30",
+   "company": "UK DefenceTech funding initiative",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "GB",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "UK government defence-tech funding programme headline.",
+   "confidence": 0.4,
+   "evidence": {
+    "amount": "UK sets out to close its DefenceTech funding gap with €598 million to support 5,000 jobs",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.eu-startups.com/2026/11/uk-sets-out-to-close-its-defencetech-funding-gap-with-e598-million-to-support-5000-jobs/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "uk",
+   "candidate_ids": [
+    "b781a6658b89"
+   ],
+   "run_date": "2026-11-30",
+   "company": "UK defence industry partnership",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "GB",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "UK government defence industry partnership headline.",
+   "confidence": 0.4,
+   "evidence": {
+    "amount": "UK Secures £500 Million Partnership to Expand Defence Industry",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://demokratis.co.id/en/uk-defence-investment-partnership"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "ontario wsibs 328 million",
+   "candidate_ids": [
+    "8f38da16eba6"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Ontario WSIB",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CA",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Ontario workers compensation board technology investment story.",
+   "confidence": 0.4,
+   "evidence": {
+    "amount": "Ontario WSIB’s $328 million tech investment raises claims concerns",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.insurancebusinessmag.com/ca/news/breaking-news/ontario-wsibs-328-million-tech-investment-raises-claims-concerns-599267.aspx"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "cosmic dawn",
+   "candidate_ids": [
+    "3dc600319da6"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Cosmic Dawn",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Agent operating system startup per headline.",
+   "description": "Chinese agent-OS startup that raised a seed round at a $300M valuation; amount not stated in snippet.",
+   "confidence": 0.4,
+   "evidence": {
+    "amount": "Chinese agent-OS startup Cosmic Dawn raises seed at $300M valuation",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://app.dealroom.co/news/note/chinese-agent-os-startup-cosmic-dawn-raises-seed-at-300m-valuation"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "ajman bank",
+   "candidate_ids": [
+    "f6df544b0a67"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Horizon Egypt Developments",
+   "website": null,
+   "amount_usd": 280000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "EG",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Real estate.",
+   "description": "Egyptian real estate developer receiving syndicated bank financing.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "syndicated financing agreement worth EGP15.5 billion ($280 million)",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://gulfnews.com/business/banking/ajman-bank-national-bank-of-egypt-sign-280-million-real-estate-financing-deal-1.500765883"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "r4 capital completes its",
+   "candidate_ids": [
+    "07fb9f2d472d",
+    "73529bbe96c4"
+   ],
+   "run_date": "2026-11-30",
+   "company": "R4 Capital",
+   "website": null,
+   "amount_usd": 234500000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Fund close.",
+   "description": "Affordable housing investment firm closing a California housing equity fund.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "R4 Cal X finished at $234.5 million of investor capital",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/r4-capital-completes-its-largest-california-fund-to-date-at-234-5mm-302949899.html"
+   ],
+   "exclude_reason": "fund"
+  },
+  {
+   "group_key": "nuvacore",
+   "candidate_ids": [
+    "6b45c1c8ae93",
+    "b7c67f2ac327"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Nuvacore",
+   "website": null,
+   "amount_usd": 200000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI data center CPU.",
+   "description": "Duplicate of group \"next gen cpu startup\" (part 1).",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "axios",
+   "candidate_ids": [
+    "72f52c6082a5"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Nuvacore",
+   "website": null,
+   "amount_usd": 200000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI data center CPU.",
+   "description": "Duplicate of group \"next gen cpu startup\" (part 1).",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Ex-Apple chip veterans’ Nuvacore is finalizing $200M-plus round at valuation above $2.2B",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "chase properties and tru",
+   "candidate_ids": [
+    "98483ebd0061"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Chase Properties / Tru Arrow Partners",
+   "website": null,
+   "amount_usd": 148000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Real estate funds.",
+   "description": "Retail real estate funds closing with $148M combined commitments.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "more than $148 million in combined capital commitments",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/chase-properties-and-tru-arrow-partners-secure-more-than-148-million-across-two-retail-real-estate-funds/"
+   ],
+   "exclude_reason": "fund"
+  },
+  {
+   "group_key": "riverlane",
+   "candidate_ids": [
+    "3e271b4a9a93",
+    "1c70d36af7e9",
+    "d672014b64c7"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Riverlane",
+   "website": null,
+   "amount_usd": 140000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series D",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Planet First Partners"
+   ],
+   "investors": [
+    "Planet First Partners",
+    "AMD Ventures",
+    "NVIDIA"
+   ],
+   "hq_city": "London",
+   "hq_state": null,
+   "hq_country": "GB",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Duplicate of part 1 Riverlane round (Series D, UK).",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "Riverlane Raises $140 Million in Series D Led by Planet First Partners, With Backing From AMD Ventures and NVIDIA",
+    "round": "Series D",
+    "lead": "Led by Planet First Partners",
+    "investors": "With Backing From AMD Ventures and NVIDIA"
+   },
+   "source_urls": [
+    "https://electronics.economictimes.indiatimes.com/news/startups-funding/nvidea-backed-uk-quantum-start-up-riverlane-valued-at-1-2-billion-after-fund-raising/136292707"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "deutsche telekoms t capital invests",
+   "candidate_ids": [
+    "450b44c2caa4"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Mistral AI",
+   "website": "mistral.ai",
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": "EUR 100M is only T.Capital's share; total round not stated, so amount left null.",
+   "round_type": "Series D",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [
+    "Deutsche Telekom’s T.Capital Tech Fund"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "FR",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Frontier AI model developer.",
+   "description": "French AI lab; Deutsche Telekom T.Capital invested €100M in its Series D. Total round size not stated in this article.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "has invested €100 million in Mistral’s Series D round",
+    "round": "Mistral’s Series D round",
+    "lead": null,
+    "investors": "Deutsche Telekom’s T.Capital Tech Fund has invested €100 million"
+   },
+   "source_urls": [
+    "https://pulse2.com/deutsche-telekoms-t-capital-invests-e100-million-in-mistral-to-advance-sovereign-ai-in-germany/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "cmi financial group",
+   "candidate_ids": [
+    "7adc00453df5"
+   ],
+   "run_date": "2026-11-30",
+   "company": "CMI Financial Group",
+   "website": null,
+   "amount_usd": 100000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CA",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Mortgage lender; capital commitment, no AI claim.",
+   "description": "Canadian non-bank mortgage lender securing a $100M institutional commitment.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "secured a $100 million institutional commitment",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/cmi-financial-group-secures-100-million-to-launch-flexpath-for-self-employed-borrowers/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "megaport",
+   "candidate_ids": [
+    "8b86a93687ee"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Aryaka Networks",
+   "website": null,
+   "amount_usd": 84000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Acquisition.",
+   "description": "Cloud-delivered security and networking company being acquired by Megaport.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "agreed to acquire Aryaka Networks for up to $84 million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/megaport-acquires-aryaka-networks-in-deal-worth-up-to-84-million-to-expand-enterprise-security/"
+   ],
+   "exclude_reason": "acquisition"
+  },
+  {
+   "group_key": "astrobase",
+   "candidate_ids": [
+    "5cf5d2277ad0",
+    "531a0acf1d51",
+    "375f0ce0c3ef"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Astrobase",
+   "website": null,
+   "amount_usd": 75000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-29",
+   "lead_investors": [
+    "Peak XV Partners"
+   ],
+   "investors": [
+    "Peak XV Partners",
+    "Abu Dhabi Investment Authority",
+    "Stargazer Fund",
+    "All In Capital"
+   ],
+   "hq_city": "Bangalore",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Reusable rocket developer; no AI claim.",
+   "description": "Indian space startup developing reusable rockets.",
+   "confidence": 0.85,
+   "evidence": {
+    "amount": "raised $75 million in fresh funding",
+    "round": "The all-equity Series A round was led by Peak XV Partners",
+    "lead": "led by Peak XV Partners",
+    "investors": "Peak XV Partners"
+   },
+   "source_urls": [
+    "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "foreign investors bet big",
+   "candidate_ids": [
+    "e0b7a102e1de"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Astrobase",
+   "website": null,
+   "amount_usd": 75000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Bangalore",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Duplicate of group \"astrobase\".",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Astrobase raises $75 million in a Series A round",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://coinedition.com/foreign-investors-bet-big-on-indias-space-sector-as-astrobase-raises-75m/"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "allink biotherapeutics",
+   "candidate_ids": [
+    "80ae21c304b7",
+    "d07d9fec676c"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Allink Biotherapeutics",
+   "website": null,
+   "amount_usd": 70000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "SDIC Unity Capital"
+   ],
+   "investors": [
+    "SDIC Unity Capital",
+    "Huagai Capital",
+    "TEDAVC"
+   ],
+   "hq_city": "Shanghai",
+   "hq_state": null,
+   "hq_country": "CN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "ADC biotech; no AI claim.",
+   "description": "Shanghai clinical-stage biotech developing antibody-drug conjugates and multispecific antibodies.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "raised over $70 million in Series B financing",
+    "round": "Series B financing",
+    "lead": "The round was led by SDIC Unity Capital",
+    "investors": "led by SDIC Unity Capital and included new investments from Huagai Capital, TEDAVC"
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/allink-biotherapeutics-raises-over-70-million-in-series-b-financing-to-accelerate-clinical-development-of-lead-adc-programs-and-advance-next-generation-technology-platforms-302952581.html"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "uae fintech ziina",
+   "candidate_ids": [
+    "59438e8be72a",
+    "35dcbdded899",
+    "ba27cb28a486"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Ziina",
+   "website": null,
+   "amount_usd": 52000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "AE",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "UAE payments app; no AI claim seen.",
+   "description": "UAE fintech/payments app that raised a $52M Series B from U.S. investors.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "ZIINA RAISES $52 MILLION SERIES B FROM U.S. INVESTORS",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMDZHeEdVQUlOaE1LZWdWMkhfU3ZFLVVvYXRnd3Bia1BoTmlNc2NqbWJOc21HYWwxREFhRHhOa2JwbEd2LTlGWHR"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "uaes ziina",
+   "candidate_ids": [
+    "1017fb760cd9"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Ziina",
+   "website": null,
+   "amount_usd": 52000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "AE",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Duplicate of group \"uae fintech ziina\".",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "UAE's Ziina raises $52 million in Series B funding round",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMiP0FVX3lxTFAtTmdHRXc1X01jb3FYUDBSd3gxcWlQXzlyNm9rQ3NodUZGeDVzVUZxUWU1X3BYMHp4UzhvZTZQQQ?oc=5"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "uae based ziina",
+   "candidate_ids": [
+    "797a97ab42c9"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Ziina",
+   "website": null,
+   "amount_usd": 52000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "AE",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Duplicate of Ziina Series B (part 3).",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "UAE-Based Ziina Secures $52 Million Series B Led by US Investors",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTE1RcWF5YTh4SW5IVnJ6TVRtdmFoNlk1VEVLNDZkbTZFTzdvbWNGTEpqcG4xaU9zeWlRUWw4dHdBZXNrQk8w?oc=5"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "exclusive uae fintech",
+   "candidate_ids": [
+    "3a17f904e80f"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Ziina",
+   "website": null,
+   "amount_usd": 52000000,
+   "amount_disclosed": true,
+   "currency_note": "Series B per other headlines in the group; HQ city Dubai not in text, left as UAE only.",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Altos Ventures",
+    "Spice Expeditions"
+   ],
+   "investors": [
+    "Altos Ventures",
+    "Spice Expeditions",
+    "Long Journey Ventures"
+   ],
+   "hq_city": "Dubai",
+   "hq_state": null,
+   "hq_country": "AE",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Payments app; no AI claim in text.",
+   "description": "UAE fintech/payments app expanding across the Middle East and launching banking products.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "raised $52 million from a US-led group of investors",
+    "round": "Series B",
+    "lead": "Altos Ventures and New York-based Spice Expeditions led the round",
+    "investors": "Altos Ventures and New York-based Spice Expeditions led the round, with participation from funds including Long Journey Ventures"
+   },
+   "source_urls": [
+    "https://www.semafor.com/article/11/30/2026/uae-fintech-ziina-raises-52-million-in-silicon-valley-vc-led-round"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "flyer financial",
+   "candidate_ids": [
+    "0b6eb9949695"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Flyer Financial Technologies",
+   "website": null,
+   "amount_usd": 45000000,
+   "amount_disclosed": true,
+   "currency_note": "Minority PE strategic investment, round type not venture-labelled.",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Primus Capital"
+   ],
+   "investors": [
+    "Primus Capital"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Trading/connectivity infrastructure; AI only mentioned as a planned use of proceeds.",
+   "description": "Provider of trading and connectivity infrastructure for wealth management; $45M strategic minority investment from Primus Capital.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "secured a $45 million strategic investment led by Primus Capital",
+    "round": "strategic investment",
+    "lead": null,
+    "investors": "led by Primus Capital"
+   },
+   "source_urls": [
+    "https://www.citybiz.co/article/939094/flyer-financial-technologies-secures-45-million-strategic-investment-led-by-primus-capital/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "over 25 million in",
+   "candidate_ids": [
+    "a0e08b539e15"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Rocket.new",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Surat",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI startup per headline.",
+   "description": "Indian AI startup reported to be shutting down after due diligence found inflated ARR.",
+   "confidence": 0.4,
+   "evidence": {
+    "amount": "Over $25 million in funding",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwdUpUMzJRVEx1XzhqVmN5a1ZFaHpuaHBxaloxNDk1ZURldkFLLTdCRVFxc3pBaEFhbjByR2V0WVlOcXk4NjBsZ1I"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "indiana university",
+   "candidate_ids": [
+    "87640551e17f"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Indiana University",
+   "website": null,
+   "amount_usd": 25000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Grant",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-29",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "University grant.",
+   "description": "University receiving a $25M Lilly Endowment grant for AI education.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Lilly Endowment has awarded Indiana University $25 million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/indiana-university-receives-25-million-to-expand-ai-education-and-student-support-across-nine-campuses/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "former unit 81 commander",
+   "candidate_ids": [
+    "b0562ae6359f"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Unnamed drone-detection startup",
+   "website": null,
+   "amount_usd": 23000000,
+   "amount_disclosed": true,
+   "currency_note": "Company name not given in headline; Israeli (IDF) so out of scope.",
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IL",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Israeli drone-detection startup founded by former IDF officers; name and round details not in headline.",
+   "confidence": 0.3,
+   "evidence": {
+    "amount": "raise $23 million for drone-detection startup",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JT21Bc3E4TE9TYlZnaFc3bUN1enZITXpPV1N0UkpZb21mMGs2Z3FDSkVURUFoNWtqQUNjeTdEZzdoZEs3TmdYOHh"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "water finance exchange",
+   "candidate_ids": [
+    "7216a3b5dff3"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Water Finance Exchange",
+   "website": null,
+   "amount_usd": 20000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Washington",
+   "hq_state": "DC",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Nonprofit fund.",
+   "description": "Nonprofit launching a $20M revolving loan fund for rural water systems.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "aims to raise $20 million in the fund’s pilot year",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/water-finance-exchange-launches-fund-targeting-20-million-for-small-and-rural-water-systems/"
+   ],
+   "exclude_reason": "fund"
+  },
+  {
+   "group_key": "mediwound",
+   "candidate_ids": [
+    "cd059721cb01"
+   ],
+   "run_date": "2026-11-30",
+   "company": "MediWound",
+   "website": null,
+   "amount_usd": 19200000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IL",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Public biotech.",
+   "description": "Public biotech exercising warrants.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "MediWound Announces Exercise of Series A Warrants for Proceeds of $19.2 Million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQmVtRTIxVTJTYXFjRU53Znp3N3JCQzNXUVhSY21PZ0FjN3lqaks3NklpeEFSNGdCOTlRaVFJbnZ6SHFWVkFmeks"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "dhps 11 health startups",
+   "candidate_ids": [
+    "4c26e1accb78"
+   ],
+   "run_date": "2026-11-30",
+   "company": "DHP accelerator cohort",
+   "website": null,
+   "amount_usd": 18000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Eleven health startups raising $18M combined via an accelerator.",
+   "confidence": 0.3,
+   "evidence": {
+    "amount": "DHP's 11 health startups raise $18M",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmotMmZsWVl3Y1NOb3BZZHFGLW1PV0RMQmVrSkhNSG9ITzQ5eDk4RWM1dmxjMzFTd0hIcDdJRmF1blh3czBtNWZ"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "archimedes vascular",
+   "candidate_ids": [
+    "77f0aa294f69",
+    "68156e4a7f27"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Archimedes Vascular",
+   "website": null,
+   "amount_usd": 16000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Star51 Capital"
+   ],
+   "investors": [
+    "Star51 Capital",
+    "Omega Funds",
+    "Sherpa Healthcare Partners",
+    "MedNovo"
+   ],
+   "hq_city": "Irvine",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Implantable device; no AI claim.",
+   "description": "Pre-clinical medtech company developing Barostent, an endovascular implant for uncontrolled hypertension.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "closing of a $16 million Series B equity financing",
+    "round": "Series B equity financing",
+    "lead": "The financing was led by Star51 Capital",
+    "investors": "The financing was led by Star51 Capital. The syndicate of investors includes Omega Funds, existing investors Sherpa Healthcare Partners, MedNovo"
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/archimedes-vascular-secures-16-million-series-b-financing-for-a-novel-device-treatment-for-uncontrolled-hypertension-302950873.html"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "kicks crew",
+   "candidate_ids": [
+    "8b51688d8301"
+   ],
+   "run_date": "2026-11-30",
+   "company": "KICKS CREW",
+   "website": null,
+   "amount_usd": 15000000,
+   "amount_disclosed": true,
+   "currency_note": "Series Pre-B has no enum; mapped to Venture - Unspecified. HQ from press-release dateline.",
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Kickstart Ventures"
+   ],
+   "investors": [
+    "Kickstart Ventures",
+    "Gobi Partners",
+    "Pacific Century Group",
+    "K. Don Cornwell"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Footwear/apparel marketplace; no AI claim.",
+   "description": "Global digital marketplace for authentic footwear, apparel and collectibles.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "a $15 million Series Pre-B round led by Kickstart Ventures",
+    "round": "Series Pre-B",
+    "lead": "led by Kickstart Ventures",
+    "investors": "led by Kickstart Ventures, with participation from existing investors Gobi Partners and Pacific Century Group, as well as K. Don Cornwell"
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/kicks-crew-raises-15-million-series-pre-b-led-by-kickstart-ventures-and-backed-by-nba-stars-302952134.html"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "trustbank amanah",
+   "candidate_ids": [
+    "ca1b17db706a"
+   ],
+   "run_date": "2026-11-30",
+   "company": "TrustBank Amanah",
+   "website": null,
+   "amount_usd": 15000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "SR",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Bank.",
+   "description": "Surinamese bank securing trade finance facilities from Afreximbank.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "secured $15 million in financing capacity from the African Export-Import Bank",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/trustbank-amanah-secures-15-million-from-afreximbank-to-support-surinamese-businesses/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "princeton university teams to",
+   "candidate_ids": [
+    "39b9deb26780"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Princeton University",
+   "website": null,
+   "amount_usd": 15000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Grant",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-29",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Research grant.",
+   "description": "Federally funded university research grants.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Each university-led collaboration is expected to receive approximately $7.5 millio",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/princeton-university-teams-to-lead-15-million-in-wireless-and-solar-materials-research/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "synature",
+   "candidate_ids": [
+    "48fd9caad80e"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Synature",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": "CHF 5M is below $15M threshold; amount not converted.",
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CH",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Bioacoustics AI models.",
+   "description": "Swiss bioacoustics company with recorders and AI models for biodiversity monitoring; raised CHF 5M seed.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Synature raises CHF 5 million in seed funding",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://synature.ai/company"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "ripik",
+   "candidate_ids": [
+    "8dbcc145d9fb",
+    "041f8792b959",
+    "9d802247ca36"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Ripik.ai",
+   "website": null,
+   "amount_usd": 14000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Gaja Capital"
+   ],
+   "investors": [
+    "Gaja Capital"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI company per name/headline.",
+   "description": "Indian industrial AI company that raised $14M Series B.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "Ripik.ai Raises $14 Mn In Series B Funding Led By Gaja Capital",
+    "round": "Series B Funding",
+    "lead": "Led By Gaja Capital",
+    "investors": "Led By Gaja Capital"
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmJsRXRwQVI5MVdsNGhpZC1odDRQblNwTHk3YmI5emNJVzA5bnVobGhaVlhaYjJjQ2o3RHItbmg2djd5TUU3UG9"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "084cee8b471a",
+   "candidate_ids": [
+    "084cee8b471a"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Imvision Innovation",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": "RMB 1B not converted (~US$140M); amount left null.",
+   "round_type": "Series C",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Chengtong’s reform investment fund"
+   ],
+   "investors": [
+    "Chengtong’s reform investment fund"
+   ],
+   "hq_city": "Wuxi",
+   "hq_state": null,
+   "hq_country": "CN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Edge AI chips.",
+   "description": "Chinese AI chip developer for on-device inference; Series C exceeding RMB 1 billion.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "completed a Series C round exceeding RMB 1 billion",
+    "round": "Series C round",
+    "lead": "led by Chengtong’s reform investment fund",
+    "investors": "led by Chengtong’s reform investment fund"
+   },
+   "source_urls": [
+    "https://technode.com/2026/11/30/ai-chipmaker-imvision-innovation-raises-over-rmb-1-billion-in-series-c/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "future sequence",
+   "candidate_ids": [
+    "cf655a646025"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Future Sequence",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Lighthouse Founders' Fund"
+   ],
+   "investors": [
+    "Lighthouse Founders' Fund"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI tools for interactive games.",
+   "description": "Chinese startup building NEX, an AI tool for creating interactive visual novels; multimillion-dollar seed.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "has raised a multimillion-dollar seed round led by Lighthouse Founders' Fund",
+    "round": "seed round",
+    "lead": "led by Lighthouse Founders' Fund",
+    "investors": "led by Lighthouse Founders' Fund"
+   },
+   "source_urls": [
+    "https://dealroom.co/news/177102-future-sequence-raises-seed-round-for-ai-interactive-games/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "turkeys noktune",
+   "candidate_ids": [
+    "b19c94cbe267"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Noktune",
+   "website": null,
+   "amount_usd": 400000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Pre-Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "TR",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI-personalised puzzle games.",
+   "description": "Turkish startup making AI-personalised puzzle games; $400K pre-seed.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "Turkey's Noktune raises $400K pre-seed for AI-personalised puzzle games",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGpzM09fTEJYMVoxZS0tc3p5dll0WjFJdE43aXB6VFhYVTZmU3dod1NiSkpuY2pWdFdUeDFEYTRyVE5JdlRmQ1g"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "chinese edge",
+   "candidate_ids": [
+    "f08550b88332"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Imvision Innovation",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Series C",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Edge AI chips.",
+   "description": "Duplicate of group \"084cee8b471a\".",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Chinese edge AI chipmaker Imvision raises over 1 billion yuan in Series C",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://technode.com/2026/11/30/ai-chipmaker-imvision-innovation-raises-over-rmb-1-billion-in-series-c/"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "kookmin spinoff swan",
+   "candidate_ids": [
+    "069dbd08e777"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Swan Robotics",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": "2.5B KRW not converted; amount left null.",
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "KR",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Robotics startup.",
+   "description": "Korean university spinoff robotics startup; raised 2.5 billion won (~$1.7M).",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Kookmin lab spinoff Swan Robotics raises 2.5 billion won",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85ak9QaHU4aDFVMTkwV1dSOHBxUGc1ODYtVU94dkd4QklpckducW5fZTJRMFoyQjNoZHlKVVJpdW5sZnRGb2R4TnN"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "big tech is buying",
+   "candidate_ids": [
+    "d65fad600489"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Euno",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI context layer company.",
+   "description": "Opinion/news piece about Euno CEO and AI context layer; no funding round indicated.",
+   "confidence": 0.3,
+   "evidence": {
+    "amount": "Big Tech Is Buying AI's Context Layer. Euno's CEO Bets Against It",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN3oyWTRjVkNLbnNYMzFKa3J6Y0FMOVhKQzJkTElQSUZReWV0aUdkOWo3RG1lZkpqWmZ2WHJFSHFOb0lOVW9HOUx"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "rocket doctor",
+   "candidate_ids": [
+    "ee8982c6b2b9"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Rocket Doctor AI",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CA",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI in name.",
+   "description": "Listed Canadian company closing a convertible debenture tranche; amount not stated.",
+   "confidence": 0.4,
+   "evidence": {
+    "amount": "Closing of First Tranche of Oversubscribed Unsecured Convertible Debenture Financing",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMingJBVV95cUxORTFUWWlPbXJXYmdaWWVyWnNYd0twZjBjaUQzblVLdDQtU1JfUFRjWTB3cThNOWJFTE1EWWRwdkFJT0dwdUNySzF"
+   ],
+   "exclude_reason": "public-company"
+  }
+ ]
+}
