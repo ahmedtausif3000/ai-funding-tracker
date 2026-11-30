@@ -1,0 +1,375 @@
+{
+ "run_date": "2026-11-30",
+ "extractor": "claude-code routine",
+ "notes": "Part 3: no US in-scope rounds. Riverlane group duplicates part 1 (articles here say Series D). Ziina groups are the same round; Astrobase groups the same round.",
+ "rows": [
+  {
+   "group_key": "chase properties and tru",
+   "candidate_ids": [
+    "98483ebd0061"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Chase Properties / Tru Arrow Partners",
+   "website": null,
+   "amount_usd": 148000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Real estate funds.",
+   "description": "Retail real estate funds closing with $148M combined commitments.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "more than $148 million in combined capital commitments",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/chase-properties-and-tru-arrow-partners-secure-more-than-148-million-across-two-retail-real-estate-funds/"
+   ],
+   "exclude_reason": "fund"
+  },
+  {
+   "group_key": "riverlane",
+   "candidate_ids": [
+    "3e271b4a9a93",
+    "1c70d36af7e9",
+    "d672014b64c7"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Riverlane",
+   "website": null,
+   "amount_usd": 140000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series D",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Planet First Partners"
+   ],
+   "investors": [
+    "Planet First Partners",
+    "AMD Ventures",
+    "NVIDIA"
+   ],
+   "hq_city": "London",
+   "hq_state": null,
+   "hq_country": "GB",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Duplicate of part 1 Riverlane round (Series D, UK).",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "Riverlane Raises $140 Million in Series D Led by Planet First Partners, With Backing From AMD Ventures and NVIDIA",
+    "round": "Series D",
+    "lead": "Led by Planet First Partners",
+    "investors": "With Backing From AMD Ventures and NVIDIA"
+   },
+   "source_urls": [
+    "https://electronics.economictimes.indiatimes.com/news/startups-funding/nvidea-backed-uk-quantum-start-up-riverlane-valued-at-1-2-billion-after-fund-raising/136292707"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "deutsche telekoms t capital invests",
+   "candidate_ids": [
+    "450b44c2caa4"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Mistral AI",
+   "website": "mistral.ai",
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": "EUR 100M is only T.Capital's share; total round not stated, so amount left null.",
+   "round_type": "Series D",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [
+    "Deutsche Telekom’s T.Capital Tech Fund"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "FR",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Frontier AI model developer.",
+   "description": "French AI lab; Deutsche Telekom T.Capital invested €100M in its Series D. Total round size not stated in this article.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "has invested €100 million in Mistral’s Series D round",
+    "round": "Mistral’s Series D round",
+    "lead": null,
+    "investors": "Deutsche Telekom’s T.Capital Tech Fund has invested €100 million"
+   },
+   "source_urls": [
+    "https://pulse2.com/deutsche-telekoms-t-capital-invests-e100-million-in-mistral-to-advance-sovereign-ai-in-germany/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "cmi financial group",
+   "candidate_ids": [
+    "7adc00453df5"
+   ],
+   "run_date": "2026-11-30",
+   "company": "CMI Financial Group",
+   "website": null,
+   "amount_usd": 100000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CA",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Mortgage lender; capital commitment, no AI claim.",
+   "description": "Canadian non-bank mortgage lender securing a $100M institutional commitment.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "secured a $100 million institutional commitment",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/cmi-financial-group-secures-100-million-to-launch-flexpath-for-self-employed-borrowers/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "megaport",
+   "candidate_ids": [
+    "8b86a93687ee"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Aryaka Networks",
+   "website": null,
+   "amount_usd": 84000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Acquisition.",
+   "description": "Cloud-delivered security and networking company being acquired by Megaport.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "agreed to acquire Aryaka Networks for up to $84 million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/megaport-acquires-aryaka-networks-in-deal-worth-up-to-84-million-to-expand-enterprise-security/"
+   ],
+   "exclude_reason": "acquisition"
+  },
+  {
+   "group_key": "astrobase",
+   "candidate_ids": [
+    "5cf5d2277ad0",
+    "531a0acf1d51",
+    "375f0ce0c3ef"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Astrobase",
+   "website": null,
+   "amount_usd": 75000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-29",
+   "lead_investors": [
+    "Peak XV Partners"
+   ],
+   "investors": [
+    "Peak XV Partners",
+    "Abu Dhabi Investment Authority",
+    "Stargazer Fund",
+    "All In Capital"
+   ],
+   "hq_city": "Bangalore",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Reusable rocket developer; no AI claim.",
+   "description": "Indian space startup developing reusable rockets.",
+   "confidence": 0.85,
+   "evidence": {
+    "amount": "raised $75 million in fresh funding",
+    "round": "The all-equity Series A round was led by Peak XV Partners",
+    "lead": "led by Peak XV Partners",
+    "investors": "Peak XV Partners"
+   },
+   "source_urls": [
+    "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "foreign investors bet big",
+   "candidate_ids": [
+    "e0b7a102e1de"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Astrobase",
+   "website": null,
+   "amount_usd": 75000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Bangalore",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Duplicate of group \"astrobase\".",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Astrobase raises $75 million in a Series A round",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://coinedition.com/foreign-investors-bet-big-on-indias-space-sector-as-astrobase-raises-75m/"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "allink biotherapeutics",
+   "candidate_ids": [
+    "80ae21c304b7",
+    "d07d9fec676c"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Allink Biotherapeutics",
+   "website": null,
+   "amount_usd": 70000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "SDIC Unity Capital"
+   ],
+   "investors": [
+    "SDIC Unity Capital",
+    "Huagai Capital",
+    "TEDAVC"
+   ],
+   "hq_city": "Shanghai",
+   "hq_state": null,
+   "hq_country": "CN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "ADC biotech; no AI claim.",
+   "description": "Shanghai clinical-stage biotech developing antibody-drug conjugates and multispecific antibodies.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "raised over $70 million in Series B financing",
+    "round": "Series B financing",
+    "lead": "The round was led by SDIC Unity Capital",
+    "investors": "led by SDIC Unity Capital and included new investments from Huagai Capital, TEDAVC"
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/allink-biotherapeutics-raises-over-70-million-in-series-b-financing-to-accelerate-clinical-development-of-lead-adc-programs-and-advance-next-generation-technology-platforms-302949800.html"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "uae fintech ziina",
+   "candidate_ids": [
+    "59438e8be72a",
+    "35dcbdded899",
+    "ba27cb28a486"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Ziina",
+   "website": null,
+   "amount_usd": 52000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "AE",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "UAE payments app; no AI claim seen.",
+   "description": "UAE fintech/payments app that raised a $52M Series B from U.S. investors.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "ZIINA RAISES $52 MILLION SERIES B FROM U.S. INVESTORS",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMDZHeEdVQUlOaE1LZWdWMkhfU3ZFLVVvYXRnd3Bia1BoTmlNc2NqbWJOc21HYWwxREFhRHhOa2JwbEd2LTlGWHR"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "uaes ziina",
+   "candidate_ids": [
+    "1017fb760cd9"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Ziina",
+   "website": null,
+   "amount_usd": 52000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "AE",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Duplicate of group \"uae fintech ziina\".",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "UAE's Ziina raises $52 million in Series B funding round",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.google.com/rss/articles/CBMiP0FVX3lxTFAtTmdHRXc1X01jb3FYUDBSd3gxcWlQXzlyNm9rQ3NodUZGeDVzVUZxUWU1X3BYMHp4UzhvZTZQQQ?oc=5"
+   ],
+   "exclude_reason": "duplicate"
+  }
+ ]
+}

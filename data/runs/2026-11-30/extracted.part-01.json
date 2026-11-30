@@ -1,0 +1,360 @@
+{
+ "run_date": "2026-11-30",
+ "extractor": "claude-code routine",
+ "notes": "Part 1: mostly M&A/funds/debt noise; two real rounds (Nuvacore, Riverlane).",
+ "rows": [
+  {
+   "group_key": "cambridge associates to",
+   "candidate_ids": [
+    "4d4ae0757881"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Palladio Partners",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Frankfurt",
+   "hq_state": null,
+   "hq_country": "DE",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Asset manager, not AI.",
+   "description": "Frankfurt-based private markets investment specialist being majority-acquired by Cambridge Associates.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Financial terms of the transaction were not disclosed",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.citybiz.co/article/938969/cambridge-associates-to-acquire-majority-stake-in-palladio-partners-expanding-private-infrastructure-capabilities/"
+   ],
+   "exclude_reason": "acquisition"
+  },
+  {
+   "group_key": "10 robotics",
+   "candidate_ids": [
+    "5a48c858a2f5"
+   ],
+   "run_date": "2026-11-30",
+   "company": "10 robotics companies (roundup headline)",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-29",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Aggregate stat, not a round.",
+   "description": "Aggregate headline on robotics funding; no single round identifiable.",
+   "confidence": 0.3,
+   "evidence": {
+    "amount": "10 robotics companies capture $47 billion of 2026 funding",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://jawlah.co/en/68827"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "advance to take lindblad",
+   "candidate_ids": [
+    "e29262384da6"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Lindblad Expeditions",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Travel company, not AI.",
+   "description": "Public expedition travel company being taken private by Advance in an all-cash deal.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "all-cash transaction with an enterprise value of approximately $3.2 billion",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/advance-to-take-lindblad-expeditions-private-in-3-2-billion-all-cash-deal/"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "next gen cpu startup",
+   "candidate_ids": [
+    "f29e0c690520"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Nuvacore",
+   "website": null,
+   "amount_usd": 200000000,
+   "amount_disclosed": true,
+   "currency_note": "Reported as \"more than $200 million\"; 200M used. Offices in Silicon Valley and Austin; HQ city not stated. Seed was led by Sequoia Capital (earlier round, not this one).",
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Coatue"
+   ],
+   "investors": [
+    "Coatue",
+    "Sequoia Capital"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Builds energy-efficient CPUs aimed at AI agent/inference workloads.",
+   "description": "Chip startup founded by ex-Apple/Nuvia engineers building an energy-efficient CPU for AI inference and agent workloads.",
+   "confidence": 0.85,
+   "evidence": {
+    "amount": "raised more than $200 million in a Series A round",
+    "round": "Series A round, led by Coatue",
+    "lead": "led by Coatue",
+    "investors": "led by Coatue"
+   },
+   "source_urls": [
+    "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "nvidea backed uk quantum start up",
+   "candidate_ids": [
+    "ad2899b3f369"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Riverlane",
+   "website": null,
+   "amount_usd": 140000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Planet First Partners"
+   ],
+   "investors": [
+    "Planet First Partners",
+    "AMD Ventures",
+    "Nvidia",
+    "Rigetti Computing"
+   ],
+   "hq_city": "London",
+   "hq_state": null,
+   "hq_country": "GB",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Quantum error correction; no AI/ML product claim in text.",
+   "description": "UK quantum computing start-up specialising in quantum error correction, spun out of Cambridge.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "has raised $140 million in a funding round",
+    "round": "a funding round valuing it at $1.2 billion",
+    "lead": "the round was led by Planet First Partners",
+    "investors": "led by Planet First Partners, with participation from AMD Ventures, Nvidia and quantum computing company Rigetti Computing"
+   },
+   "source_urls": [
+    "https://electronics.economictimes.indiatimes.com/news/startups-funding/nvidea-backed-uk-quantum-start-up-riverlane-valued-at-1-2-billion-after-fund-raising/136292707"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "f2i",
+   "candidate_ids": [
+    "2ff2c0047047"
+   ],
+   "run_date": "2026-11-30",
+   "company": "F2i SGR",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IT",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Fund close.",
+   "description": "Italian infrastructure asset manager closing two infrastructure funds.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "approximately €1.24 billion in commitments across two infrastructure funds",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/f2i-secures-more-than-e1-2-billion-across-two-infrastructure-funds-and-agrees-to-buy-luxida-stake/"
+   ],
+   "exclude_reason": "fund"
+  },
+  {
+   "group_key": "core scientific",
+   "candidate_ids": [
+    "c9705858dd10",
+    "faaade72a401"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Core Scientific",
+   "website": null,
+   "amount_usd": 1125000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Public company; debt.",
+   "description": "Public data center operator closing a $1.125B bridge credit facility.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Core Scientific has closed a $1.125 billion delayed-draw bridge credit agreement",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/core-scientific-closes-1-125-billion-bridge-facility-with-925-million-initial-draw/"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "merit financial advisors",
+   "candidate_ids": [
+    "a56245f5f55e"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Roof Eidam Maycock Peralta",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Wealth advisory.",
+   "description": "RIA with ~$930M AUM acquired by Merit Financial Advisors.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Financial terms were not disclosed",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/merit-financial-advisors-acquires-930-million-advisory-firm-roof-eidam-maycock-peralta-to-establish-san-francisco-flagship/"
+   ],
+   "exclude_reason": "acquisition"
+  },
+  {
+   "group_key": "vornado agrees to sell",
+   "candidate_ids": [
+    "fa178c6da745"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Vornado Realty Trust",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Real estate.",
+   "description": "REIT selling 49% of 90 Park Avenue.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Vornado Realty Trust has agreed to sell a 49% interest in 90 Park Avenue",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/vornado-agrees-to-sell-49-of-90-park-avenue-at-a-722-5-million-property-valuation/"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "canada adds c 700 million",
+   "candidate_ids": [
+    "835e890c7c4a"
+   ],
+   "run_date": "2026-11-30",
+   "company": "Canada AI Compute Access Fund",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Grant",
+   "stage_bucket": "Other",
+   "announced_date": "2026-11-29",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CA",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Government program.",
+   "description": "Canadian government program expanded by C$700M to subsidize AI compute for SMEs.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Canada is adding C$700 million to its AI Compute Access Fund",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/canada-adds-c700-million-to-ai-compute-access-fund-and-opens-health-sector-applications/"
+   ],
+   "exclude_reason": "not-funding"
+  }
+ ]
+}
