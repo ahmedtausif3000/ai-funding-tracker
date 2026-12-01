@@ -1,0 +1,151 @@
+{
+ "run_date": "2026-12-01-2238",
+ "extractor": "claude-code routine",
+ "notes": "Aggregate/roundup groups skipped (alleywatch monthly report, Austin November roundup covering CesiumAstro $630M Series D and Nominal $240M Series C dated Nov 5/9 with no investor detail, Zayo ABS, PBT, Generation Mining, JXO/CKX). Nuvacore round is reported as being finalized.",
+ "rows": [
+  {
+   "group_key": "openai struggles to",
+   "candidate_ids": [
+    "ae87943c908a"
+   ],
+   "company": "OpenAI",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-01",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Frontier AI lab.",
+   "description": "Developer of ChatGPT and frontier AI models; reportedly struggling to close a planned funding round.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "$20 billion funding round",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "khosla ventures files to",
+   "candidate_ids": [
+    "ccad9fe2a503"
+   ],
+   "company": "Khosla Ventures",
+   "website": null,
+   "amount_usd": 6200000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-01",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Menlo Park",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Venture capital firm.",
+   "description": "Venture firm filing to raise three new funds totaling $6.2B.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "$6.2 billion across three funds",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+   ],
+   "exclude_reason": "fund"
+  },
+  {
+   "group_key": "sequoia backed nuvacore targets 2 2b",
+   "candidate_ids": [
+    "401093c289b4"
+   ],
+   "company": "Nuvacore",
+   "website": null,
+   "amount_usd": 200000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-30",
+   "lead_investors": [
+    "Coatue"
+   ],
+   "investors": [
+    "Coatue",
+    "Arm",
+    "Sequoia Capital"
+   ],
+   "hq_city": "Santa Clara",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Builds WarpCore CPUs for AI data centers.",
+   "description": "Chip startup from former Nuvia founders building data-center CPUs for AI workloads.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "$200M+ Series A",
+    "round": "Series A",
+    "lead": "Series A led by Coatue",
+    "investors": "Sequoia-backed Nuvacore targets $2.2B+ valuation in $200M+ Series A led by Coatue, with Arm planning to invest"
+   },
+   "source_urls": [
+    "https://techfundingnews.com/sequoia-backed-nuvacore-targets-2-2b-valuation-in-200m-series-a-led-by-coatue-with-arm-planning-to-invest/",
+    "https://siliconangle.com/2026/11/30/ai-optimized-processor-startup-nuvacore-to-raise-200m-in-funding/",
+    "https://thenextweb.com/news/nuvacore-200m-series-a-2-2bn-valuation-coatue-arm-cpu"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "news today",
+   "candidate_ids": [
+    "02a612d62378"
+   ],
+   "company": "Soket AI",
+   "website": null,
+   "amount_usd": 27000000,
+   "amount_disclosed": true,
+   "currency_note": "Includes ~$21M of compute support plus ~$6M private investment",
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-01",
+   "lead_investors": [],
+   "investors": [
+    "Bajaj Finserv",
+    "Pennant Technologies",
+    "Finvolve"
+   ],
+   "hq_city": "Bengaluru",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Builds a foundational AI model.",
+   "description": "Bengaluru startup developing a 120-billion-parameter foundational AI model.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "$27 million in seed funding",
+    "round": "seed funding",
+    "lead": null,
+    "investors": "backers including Bajaj Finserv, Pennant Technologies and Finvolve"
+   },
+   "source_urls": [
+    "https://www.tice.news/tice-dispatch/startup-news-today-ai-funding-rebound-regulatory-shifts-india-12856475"
+   ],
+   "exclude_reason": null
+  }
+ ]
+}
