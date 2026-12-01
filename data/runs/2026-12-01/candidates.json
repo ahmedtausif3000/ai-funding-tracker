@@ -1,0 +1,707 @@
+{
+  "run_date": "2026-12-01",
+  "generated_at": "2026-12-01T01:57:54.016Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 49
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 42
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 55
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 30
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 30
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 52
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 43
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 5
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 25
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 21
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 35
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 32
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 58
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 18
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 13
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 24
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 776,
+    "prefiltered": 86,
+    "dropped": {
+      "not_funding": 223,
+      "no_ai_hint": 65,
+      "below_min": 118,
+      "fund_close": 20,
+      "seen": 220,
+      "duplicate_link": 41,
+      "known_round": 67,
+      "noise": 3
+    },
+    "groups": 53,
+    "selected_groups": 17,
+    "candidates": 19,
+    "articles_fetched": 13,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "johns hopkins endowment surges",
+      "company_guess": "Johns Hopkins Endowment Surges",
+      "amount_hint_usd": 5300000000,
+      "candidate_ids": [
+        "e7ba223a05f2"
+      ]
+    },
+    {
+      "key": "kepler",
+      "company_guess": "Kepler",
+      "amount_hint_usd": 615000000,
+      "candidate_ids": [
+        "137fadaad19b"
+      ]
+    },
+    {
+      "key": "bridgepoint group",
+      "company_guess": "Bridgepoint Group",
+      "amount_hint_usd": 500000000,
+      "candidate_ids": [
+        "6089c06f2ad9"
+      ]
+    },
+    {
+      "key": "digit 5 orders and",
+      "company_guess": "Digit 5 Orders and",
+      "amount_hint_usd": 465000000,
+      "candidate_ids": [
+        "2d3b5266cde7"
+      ]
+    },
+    {
+      "key": "smart logistics global",
+      "company_guess": "Smart Logistics Global Limited",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "1df17223f980",
+        "8580b506f1f3"
+      ]
+    },
+    {
+      "key": "astrobases 75 million",
+      "company_guess": "Astrobase's $75 Million",
+      "amount_hint_usd": 75000000,
+      "candidate_ids": [
+        "3c8cc4b4945f"
+      ]
+    },
+    {
+      "key": "tech3",
+      "company_guess": "Tech3",
+      "amount_hint_usd": 75000000,
+      "candidate_ids": [
+        "935270692727"
+      ]
+    },
+    {
+      "key": "bengaluru startup",
+      "company_guess": "Bengaluru startup",
+      "amount_hint_usd": 75000000,
+      "candidate_ids": [
+        "c15a5d9c0152"
+      ]
+    },
+    {
+      "key": "trading app sahi in",
+      "company_guess": "Trading app Sahi in",
+      "amount_hint_usd": 60000000,
+      "candidate_ids": [
+        "5a4df6bb10f5"
+      ]
+    },
+    {
+      "key": "flyerft",
+      "company_guess": "FlyerFT",
+      "amount_hint_usd": 45000000,
+      "candidate_ids": [
+        "8418caa99669",
+        "8697554e3695"
+      ]
+    },
+    {
+      "key": "forterra",
+      "company_guess": "Forterra",
+      "amount_hint_usd": 45000000,
+      "candidate_ids": [
+        "44dafa12af3c"
+      ]
+    },
+    {
+      "key": "greystone provides 19 million",
+      "company_guess": "Greystone Provides $19 Million",
+      "amount_hint_usd": 19000000,
+      "candidate_ids": [
+        "2941de53572f"
+      ]
+    },
+    {
+      "key": "airhart aeronautics",
+      "company_guess": "Airhart Aeronautics",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "2dfc65810a8a"
+      ]
+    },
+    {
+      "key": "ambak",
+      "company_guess": "Ambak",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "09fcf7ce5476"
+      ]
+    },
+    {
+      "key": "core",
+      "company_guess": "Core",
+      "amount_hint_usd": 12300000,
+      "candidate_ids": [
+        "e4ec9d436f35"
+      ]
+    },
+    {
+      "key": "arto",
+      "company_guess": "Arto AI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "418488f4aee9"
+      ]
+    },
+    {
+      "key": "forbes 30 under 30",
+      "company_guess": "Forbes 30 Under 30",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "242854b54c19"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "e7ba223a05f2",
+      "title": "Johns Hopkins Endowment Surges $5.3 Billion to Record $19 Billion Amid Federal Funding Cuts",
+      "publisher": "Kevin Parker",
+      "link": "https://www.citybiz.co/article/939423/johns-hopkins-endowment-surges-5-3-billion-to-record-19-billion-amid-federal-funding-cuts/",
+      "published_at": "2026-11-30T22:24:43.000Z",
+      "publisher_url": null,
+      "snippet": "Johns Hopkins University’s endowment climbed nearly 40% during fiscal year 2026, reaching more than $19 billion and strengthening the Baltimore-based... Read More\nThe post Johns Hopkins Endowment Surges $5.3 Billion to Record $19 Billion Amid Federal Funding Cuts appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 5300000000,
+        "currency": "USD",
+        "raw": "$5.3 Billion"
+      },
+      "company_guess": "Johns Hopkins Endowment Surges",
+      "group_key": "johns hopkins endowment surges",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/939423/johns-hopkins-endowment-surges-5-3-billion-to-record-19-billion-amid-federal-funding-cuts/",
+      "text": "Baltimore , Global\nGeneral Business , Internet / Technology\nJohns Hopkins Endowment Surges $5.3 Billion to Record $19 Billion Amid Federal Funding Cuts\nNovember 30, 2026\nJohns Hopkins University’s endowment climbed nearly 40% during fiscal year 2026, reaching more than $19 billion and strengthening the Baltimore-based research institution’s financial position amid continued uncertainty surrounding federal research funding.\nThe university’s endowment increased from $13.7 billion to more than $19 billion in the fiscal year ended June 2026, according to audited financial statements released this fall and reported by The Baltimore Banner.\nUniversity officials attributed the $5.3 billion increase primarily to strong investment performance and successful fundraising efforts. Hopkins did not disclose the composition of its investment portfolio or its specific investment returns.\nFinancial Strength Amid Federal Funding Challenges\nThe substantial increase comes at a critical time for Johns Hopkins, which faces ongoing reductions in the number and value of federal research awards under the Trump administration.\nUniversity officials said years of careful financial management have positioned Hopkins to withstand disruptions in government funding while protecting its academic and research programs.\nDespite the federal funding challenges, Hopkins ended its fiscal year with an operating margin consistent with recent years.\nIn 2025, university leadership announced plans to deploy flexible financial resources, including endowment earnings, to help offset shortfalls in federal research funding.\nElite Universities Post Significant Endowment Growth\nJohns Hopkins was among several leading private research universities reporting substantial endowment gains during the fiscal year.\nStrong financial markets helped bolster university endowments, although investment experts caution that annual performance can fluctuate considerably.\nHow Hopkins Allocates Its Endowment\nThe university’s endowment represents a collection of invested charitable gifts designed to provide permanent financial support for its educational and research missions.\nJohns Hopkins typically draws approximately 5% of its endowment annually to support university activities. However, donor agreements restrict much of that funding.\nThe university received approximately 3,600 new endowment gifts during the fiscal year, with most designated for specific academic programs or institutional priorities.\nA Long-Term Advantage for Baltimore\nThe endowment’s expansion gives Johns Hopkins greater financial flexibility to sustain research, recruit faculty, support students, and pursue strategic investments.\nAs one of Maryland’s largest private employers and a central institution in Baltimore’s innovation economy, Hopkins’ financial strength also has broader implications for the region’s biotechnology, life sciences and healthcare sectors.\nHowever, the increase is unlikely to translate into immediate tuition reductions or significant increases in university spending, given donor restrictions and the institution’s long-term investment strategy.\nThe nearly $19 billion endowment provides Johns Hopkins with a substantial financial cushion as research universities navigate an increasingly uncertain federal funding environment.",
+      "text_status": "ok"
+    },
+    {
+      "id": "137fadaad19b",
+      "title": "Kepler raises $615 million as it advances in the space-data market",
+      "publisher": "Rich Picks Daily",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaTVsOEtrV014SHJYek9TcWxucktjcGNFMHoydUJfbVVxTXF1bjFndnlQdTFkci1YMVpZdVd1NmF5bkx3UkhYUWkwcDdJNTNLT2ZNWTFfYU5GZ3lBenhwWUhfSVkxY1dISXF0Y3RhWTJ6VXBFTFdOQlM3YjBZZThzRW9hSUE0dDBTYUJic3BLcVJVdw?oc=5",
+      "published_at": "2026-11-30T23:00:00.000Z",
+      "publisher_url": "https://richtv.io",
+      "snippet": "Kepler raises $615 million as it advances in the space-data market Rich Picks Daily",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 615000000,
+        "currency": "USD",
+        "raw": "$615 million"
+      },
+      "company_guess": "Kepler",
+      "group_key": "kepler",
+      "group_rank": 0,
+      "resolved_url": "https://richtv.io/news/kepler-raises-615-million-as-it-advances-in-the-space-data-market",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "6089c06f2ad9",
+      "title": "Bridgepoint Group Lands £500 Million UK Defence Deal to Back British Technology Firms and 5,000 Jobs",
+      "publisher": "Speaks Media",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOemVTNjA0M1luRmpkQ3dFYVBKOEJGdDk5bTJreExHNWtacXJZOGFCSWlMM0NpWDMzcjlCOWpvQUowMzIwbzhhcHJ0QXY3SzB1RUJoc05Xb1dXYXc1WHJsdjZGQ0lVUHBLcDFzVU81ay1kRkN0NlQxMGR5WDlXY1phbjF1ampmbXotZFhXdlp4Z1k?oc=5",
+      "published_at": "2026-11-30T17:09:36.000Z",
+      "publisher_url": "https://speaks.co.in",
+      "snippet": "Bridgepoint Group Lands £500 Million UK Defence Deal to Back British Technology Firms and 5,000 Jobs Speaks Media",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 500000000,
+        "currency": "GBP",
+        "raw": "£500 Million"
+      },
+      "company_guess": "Bridgepoint Group",
+      "group_key": "bridgepoint group",
+      "group_rank": 0,
+      "resolved_url": "https://speaks.co.in/business/bridgepoint-group-500-million-uk-defence-investment-deal/",
+      "text": "Latest News | Business\nBridgepoint Group Lands £500 Million UK Defence Deal to Back British Technology Firms and 5,000 Jobs\nSpeaks Desk\nNov 30, 2026\n|\n12:09 PM\nAdd as a preferred\nsource on Google\nSHARE\nNovember 30, 2026 | 12:09 pm by Speaks Desk\nBridgepoint Group has secured a major partnership with the UK Ministry of Defence to mobilise at least £500 million in private investment for British defence and security businesses.\nAnnounced on November 30, the initiative aims to help innovative companies expand production, develop advanced technologies and strengthen the UK’s military capabilities.\nUnder the agreement, eligible businesses could receive investments ranging from £10 million to £250 million. The funding will target companies struggling to secure capital between the start-up stage and larger-scale operations.\nThe partnership could support approximately 5,000 skilled jobs across the UK, according to the Ministry of Defence. Potential beneficiaries include businesses working in defence technology, security and dual-use innovation.\nAlso Read: Intel stock falls 28%, everything from Nvidia to Dell is in trouble, is the AI ​​bubble bursting in America?\nThe investment could help companies establish manufacturing facilities, recruit engineers and technicians, and increase spending on research and development.\nBridgepoint expects to deploy capital from its existing investment funds alongside money raised through a dedicated European Security and Defence Fund.\nFundraising for the new fund is expected to begin in early 2027, with its first investments anticipated later that year, the government said.\nThe Ministry of Defence will help identify operational challenges and priority technology areas that could guide investment opportunities. These include artificial intelligence, autonomous systems and other emerging defence technologies.\nBridgepoint will independently evaluate potential investments, while the ministry’s Commercial X team will help connect innovative businesses with opportunities to supply the armed forces.\nAlso Read: What will be the price of gold and silver this week? Get an expert opinion on the US-Iran crisis\nDefence Readiness and Industry Minister Luke Pollard said private investment would strengthen government spending rather than replace it. He described the partnership as an opportunity to support British innovation and employment.\nBridgepoint Chief Executive Raoul Hughes said the agreement would help address the shortage of long-term funding available to growing defence businesses.\nThe announcement comes as Britain prepares to expand defence spending and attract additional private-sector participation in military infrastructure and technology.\nThe government’s Defence Finance and Investment Strategy is scheduled to be presented at the first Defence Investment Summit in London on December 1.\nA further investment roadmap is expected next spring, outlining potential opportunities for private investors across areas such as ammunition, training facilities, infrastructure and critical supply chains.\nAlso Read: Delta Flight 1972 Aborts Landing at LAX as 5.2 Earthquake Shakes Los Angeles\nBridgepoint already has investment experience in defence-related businesses, including Danish counter-drone technology company MyDefence and Norwegian tactical communications manufacturer Comrod.\nThe partnership also reflects a wider effort to keep promising British defence companies growing domestically rather than relocating overseas or being acquired by larger international defence groups.\nCategories Business\nTullygally Shopping Centre Incident: Police Say Explosive Device May Have Been a Firework\nKate Flannery Reveals Secret Romance With 1960s Music Star in New Memoir: ‘He Made Me Giddy’\nEnjoy reading Speaks Media?\nFollow us on Google for the latest news.\nSpeaks Desk\nAuthor | Speaks Media\nView Author Profile\nSpeaks Desk is the editorial team at Speaks Media, covering the latest news, entertainment, business, technology, sports, and lifestyle developments. The team focuses on delivering accurate, timely, and informative news updates to readers.\nEmail:\nhello@speaks.co.in\nRelated News\nCyber Monday 2026 Deals: Apple, Dyson, UGG and Kate Spade Discounts Worth Checking Today\nNovember 30, 2026 | 12:04 pm\nLindblad Expeditions Sold for $3.2 Billion: Vogue Owner Advance Makes Major Move Into Adventure Travel\nNovember 30, 2026 | 10:16 am\nDelta Flight 1972 Aborts Landing at LAX as 5.2 Earthquake Shakes Los Angeles\nNovember 29, 2026 | 3:48 am\nQantas Boeing 787 Turns Back to Melbourne After 8.5 Hours as Runway Debris Triggers Safety Concern\nNovember 29, 2026 | 3:37 am\nPhilippine Airlines Confirms Major Boeing 787 Dreamliner Deal With Plans to Buy Up to 20 Aircraft\nNovember 28, 2026 | 10:51 pm\nJetBlue Adds 2 New Fort Lauderdale Routes for 2027, Grand Cayman and Honduras\nNovember 28, 2026 | 10:10 am",
+      "text_status": "ok"
+    },
+    {
+      "id": "2d3b5266cde7",
+      "title": "Digit 5 Orders and a $465 Million Raise in Focus as Agility Robotics (NASDAQ:AGLT) Jumps 22% Today",
+      "publisher": "kalkine.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSlJ1VlQyaTBGYWRSbUFIS3RiUW9KMGNsallGZUFTNkRKeXpObHlVYlJGc3NBVGdEMmRsOFkzTnRoazVocVl5ZlhvbVJRNXVoUUFTeUt1UmoxMFl3Mk8xT181OVVnVTN2YW1fQkpxSk1oVUMtSDZudENTMnVQbTdjeEw3LWFVdFRpM1ZaWHl4a2xYUUIzWjBlbW1WWExiUDRtVDFPdF9xbnhaeHVSbS1uZlFMVm5hRU1EUWhVYkFkOEhvS0NTYV9tZQ?oc=5",
+      "published_at": "2026-11-30T18:32:00.000Z",
+      "publisher_url": "https://kalkine.com",
+      "snippet": "Digit 5 Orders and a $465 Million Raise in Focus as Agility Robotics (NASDAQ:AGLT) Jumps 22% Today kalkine.com",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 465000000,
+        "currency": "USD",
+        "raw": "$465 Million"
+      },
+      "company_guess": "Digit 5 Orders and",
+      "group_key": "digit 5 orders and",
+      "group_rank": 0,
+      "resolved_url": "https://kalkine.com/news/technology/digit-5-orders-and-a-465-million-raise-in-focus-as-agility-robotics-nasdaqaglt-jumps-22-today",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "1df17223f980",
+      "title": "Smart Logistics Global Limited Announces US$100 Million Equity Line Facility and US$500,000 Debenture Financing",
+      "publisher": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPYWNIOFBqVXlfZjBXbEJtSVEwc242QWZhRUdmVkpzMzdFc29scVJONlUxQy1FZC15YkNQY0MtcFQ2S1ZzYlVsbjNvZlpNZHRyRURqQnNpclJPVFdyZWNicFV0YWs1Y3gwTHNldTNkV2p6ckM3YUNwT2VLLWQ5OElaZDVKZWl1ZDZJRE9CTkFjLVJKdlVja01UeHpDSHFVRGxPSjBVMlg3WGJKeEhQSGFlWFJfN2NYYlJVaUpNR2xWWlRaWm91SFZGZ0ViRzlSWkFCTXlSdlU0OVphandISFJNVXl4VVhuYUxuOUtlaTRqRTVtSjRLVW5JYzhZU0NaZ1M5VUZYb2h6WTFDaFMtQ2tZ0gGUAkFVX3lxTE56MkJEYWVEYVZLM25VYWM1TWRfNzFlNEpMZDI1dlRWWV84NDBDd05Hc2g5US04VUJXUFgxbUd6eG1kX19kUU1WSi1FclJsZzF2dUxBOFZzbVFJSUh3YjdSWFU0UTRuMjlhWFBDUUZRMFd2bTc4NV94TjRRZFFpQ3RBOTl0TUNnZE1JUnRYUFprbW9ZckF4cDI3YmZ2YUNZcFlaOFZwQVZYbzhZVVJFVmR2MUF2bjJMUEVJLWVudUswVW5oNEoweU1TTklEUDZXZEZIckp5X1I2Z3dFSVdETC1GazV1eHVMU2JfbkpGNl9IYjRpVGdGQVpRaUlJUEM3QzVJMlpYS1JnX0tjZ3hsSVh6d2t1TA?oc=5",
+      "published_at": "2026-11-30T13:45:10.000Z",
+      "publisher_url": "https://www.manilatimes.net",
+      "snippet": "Smart Logistics Global Limited Announces US$100 Million Equity Line Facility and US$500,000 Debenture Financing The Manila Times",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "US$100 Million"
+      },
+      "company_guess": "Smart Logistics Global Limited",
+      "group_key": "smart logistics global",
+      "group_rank": 0,
+      "resolved_url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/smart-logistics-global-limited-announces-us100-million-equity-line-facility-and-us500000-debenture-financing/2480168",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "8580b506f1f3",
+      "title": "Smart Logistics Global Announces US$100 Million Equity Line and US$500,000 Debenture Financing",
+      "publisher": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONzFkcnh5VmRCaHJrU0NKdmxvWnlKclIwRXBqQldpejhVTkRtWmJ0R0lCdnhvcUJ3OTQyMmVpRUEzeXpYcXlMa0RzZnBEMEdCaFo2NzFKMEtfZzJpZHdiT0Yzb21QVmxRVDE0T0N4a2pacjhiR0ctbTN5VnpEOGMzQ3laV3pHbWhuanhJRkNsNTFTOEUyYzBtazA0Z19ZRHhONWVmWHdzS21DR2V6ZjNIQ0xRb1BmWmREM05CR05VV25uZlZJbEs4T0tWd1ZrMTNGU0JvR216XzZjamc?oc=5",
+      "published_at": "2026-11-30T16:15:57.000Z",
+      "publisher_url": "https://www.tipranks.com",
+      "snippet": "Smart Logistics Global Announces US$100 Million Equity Line and US$500,000 Debenture Financing TipRanks",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "US$100 Million"
+      },
+      "company_guess": "Smart Logistics Global",
+      "group_key": "smart logistics global",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "3c8cc4b4945f",
+      "title": "Astrobase's $75 Million Raise, Rocket's Shutdown and Startup News",
+      "publisher": "TICE News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa0tiYnltdnlLLVJiRkg0b1hCU05UektTMVBzdHlXeV9mNlhTRlBybWlHaE9yRldYaWlsTVB2RHhub3ZPZ3JKc2hLaGhoS0hjNmZqdVlVandKcC02SzFoaS1FMVJ1bFZaLTNfaE1TdVUtV3BabkpYWW91a05QM28wdjRnbUwzTDVRWlB1ZHFMckhKdTFvN3RN0gGXAUFVX3lxTE5rS2JieW12eUstUmJGSDRvWEJTTlR6S1MxUHN0eVd5X2Y2WFNGUHJtaUdoT3JGV1hpaWxNUHZEeG5vdk9nckpzaEtoaGhLSGM2Zmp1WVVqd0pwLTZLMWhpLUUxUnVsVlotM19oTVN1VS1XcFpuSlhZb3VrTlAzbzB2NGdtTDNMNVFaUHVkcUxySEp1MW83dE0?oc=5",
+      "published_at": "2026-11-30T15:27:10.000Z",
+      "publisher_url": "https://www.tice.news",
+      "snippet": "Astrobase's $75 Million Raise, Rocket's Shutdown and Startup News TICE News",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 75000000,
+        "currency": "USD",
+        "raw": "$75 Million"
+      },
+      "company_guess": "Astrobase's $75 Million",
+      "group_key": "astrobases 75 million",
+      "group_rank": 0,
+      "resolved_url": "https://www.tice.news/tice-dispatch/indian-startup-news-astrobase-rocket-fintech-ai-12854421",
+      "text": "TICE Dispatch\nTop Startup News: Astrobase Raises $75 Million; Rocket to Shut Down\nAstrobase's $75 million Series A, Rocket's shutdown and reported fintech regulatory searches headline a day of contrasting developments across India's startup ecosystem.\nTeam TICE\n30 Nov 2026\n20:57\nIST\nFollow Us\nNew Update\nInsights Beyond Headlines\nIndia's startup ecosystem delivered a revealing mix of signals on November 30. Bengaluru-based Astrobase Space Technologies reportedly raised $75 million in a Series A round, AI software startup Rocket announced plans to shut down, and fintech firms Aspora and Dodo Payments reportedly faced Enforcement Directorate scrutiny.\nTaken together, the developments reflect an ecosystem where investor enthusiasm for frontier technologies remains intact, but where success increasingly depends on execution, regulatory discipline and commercial viability rather than funding alone.\nAstrobase Brings Space-Tech Back Into Focus\nBengaluru-based Astrobase Space Technologies has reportedly secured $75 million in a Series A round led by Peak XV Partners, valuing the company at nearly $500 million.\nFounded by Neeraj Khandelwal and Devakumar Thammisetty, the startup is building reusable launch systems and rocket propulsion technologies. Its technology stack includes the methane-and-liquid-oxygen-powered Everest engine and additive manufacturing techniques aimed at simplifying rocket-engine production.\nThe funding reinforces growing investor interest in India's private space ecosystem, where startups are developing launch vehicles, propulsion systems, satellites and related infrastructure. Yet space remains one of the most capital-intensive segments of the startup economy. Raising funding is only the beginning. Commercial launches, customer acquisition and operational reliability remain the larger challenge.\nRocket's Shutdown Offers a Reality Check for AI\nWhile Astrobase highlighted investor optimism, Rocket highlighted the pressures of competing in the AI economy.\nThe Accel-backed startup, formerly known as DhiWise, has reportedly announced plans to cease operations by December 31, 2026. The company operated in AI-assisted software development, helping developers build applications through AI-powered workflows.\nIts closure serves as a reminder that strong demand for AI does not automatically create sustainable businesses. As AI tools become more accessible and competition intensifies, differentiation, customer retention and monetisation increasingly determine which companies survive.\nThe AI opportunity remains enormous. The commercial barriers are becoming harder.\nCompliance Is Becoming a Competitive Requirement\nFintech firms Aspora and Dodo Payments reportedly came under Enforcement Directorate scrutiny following searches linked to suspected FEMA-related violations.\nInvestigations do not establish wrongdoing, and the outcome remains unclear. However, the reported searches highlight a broader reality facing cross-border fintech businesses.\nAs payment companies scale internationally, compliance infrastructure is becoming as important as technology infrastructure. Businesses handling global transactions are increasingly required to build stronger systems for monitoring, governance and regulatory reporting.\nFor a sector built around moving money seamlessly across borders, regulatory readiness is becoming a critical part of business strategy.\nStrategic Capital Continues to Flow\nBeyond the headline developments, established companies continued to make targeted bets on emerging sectors.\nMarico acquired an additional 20% stake in wellness startup Cosmix Wellness for ₹114 crore, deepening its position in the health and nutrition market. The move reflects a broader trend of large consumer companies using acquisitions and strategic investments to strengthen their presence in high-growth categories.\nIndustrial deeptech also attracted attention. Grevoro reportedly acquired a 26% stake in SciDenAi, with both companies collaborating on energy-efficiency technologies for steel manufacturing.\nSuch partnerships illustrate how industrial innovation is increasingly moving beyond laboratories and into sectors where efficiency, sustainability and decarbonisation are becoming business priorities.\nGrowth Remains Expensive in Frontier Sectors\nHealthcare AI startup Qure.ai reportedly generated ₹120 crore in revenue during FY26 while posting a net loss of ₹223 crore.\nThe figures underline the economics of building AI businesses in highly regulated sectors. Healthcare companies often face substantial costs associated with product development, clinical validation, regulatory approvals and international expansion before profitability becomes realistic.\nGlobally, investor interest in frontier technologies remained strong. Quantum computing startup Riverlane reportedly raised $140 million in Series D funding at a valuation of $1.2 billion, while CPU startup Nuvacore reached a valuation of $2.2 billion.\nMeanwhile, Cars24 unveiled 32 proprietary AI systems, including six enterprise-grade models, reflecting how established technology companies are increasingly embedding AI across operations rather than treating it as a standalone product.\nThe developments point to a common trend. Investors remain willing to back ambitious technologies, but expectations around execution and business performance are becoming more demanding.\nIndia's startup ecosystem is no longer constrained by a lack of ideas or capital. The differentiator is increasingly execution. Whether in space technology, artificial intelligence, fintech or industrial innovation, the startups that endure will be those that can convert technological promise into sustainable businesses while navigating regulation, competition and operational complexity.\nFunding may still open doors, but keeping them open is proving to be the harder part.\nstartup funding news\nIndian startup news\nBusiness News\nSubscribe to our Newsletter!\nBe the first to get exclusive offers and the la",
+      "text_status": "ok"
+    },
+    {
+      "id": "935270692727",
+      "title": "Tech3 | Astrobase raises $75 million to build reusable rockets; Sahi valuation zooms to $600 million; and more",
+      "publisher": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQ2oxdnJxNGpvZTNmWkczblBOVElUaWwwTXE0VU1wQTgwRmQ1N2ZweDFuX3BjNTJfZlhuQ1VwYmF6cF9XX3ZWZVBiMmtvLVF3WjJmMFo3aFZkTHVFTi0xUjRmWXhZUFY2d0RPSFlDOWZpMkhtcTlRRnh2QUhJS21iVUgxbTZHRnlFZUNCQnpmZ1UwQ0ozZXgwcGFCOVFyb2ZvdktfY0loYXFVT1kwbVB6ajFrZEdOdnVWekhibEVlSVcxOFJGRUdpVjMwUUVOeWhha3VsUWRHa2pLanAxaGVGSXo3X1lRZjlXcmVlTWFQOHN1Y19ieUR1WUl0UjBxbVg2aEd0dVdnZHgzZw?oc=5",
+      "published_at": "2026-11-30T14:56:18.000Z",
+      "publisher_url": "https://www.moneycontrol.com",
+      "snippet": "Tech3 | Astrobase raises $75 million to build reusable rockets; Sahi valuation zooms to $600 million; and more Moneycontrol.com",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 75000000,
+        "currency": "USD",
+        "raw": "$75 million"
+      },
+      "company_guess": "Tech3",
+      "group_key": "tech3",
+      "group_rank": 0,
+      "resolved_url": "https://www.moneycontrol.com/news/technology-startup/newsletters/MCTech3/tech3-astrobase-raises-75-million-to-build-reusable-rockets-sahi-valuation-zooms-to-600-million-and-more/",
+      "text": "Select language English\nHindi\nGujarati\nSpecials\nSearch Quotes, News, Mutual Fund NAVs\nQuotes\nMutual Funds\nETFs\nCommodities\nFutures & Options\nUnlisted Shares\nCurrency\nNews\nTopic\nCryptocurrency\nForum\nNotices\nVideos\nGlossary\nAll\nMy Alerts\nGo Ad-Free\nHello, Login\nHello, Login\nLog-in or Sign-Up\nMy Account\nMy Profile\nMy Portfolio\nMy Watchlist\nMy Alerts\nMy Messages\nPrice Alerts\nMy Profile\nMy PRO\nMy Portfolio\nMy Watchlist\nMy Alerts\nMy Messages\nPrice Alerts\nLogout\nLoans up to ₹50 LAKHS\nFixed Deposits\nCredit Cards Lifetime Free\nCredit Score\nLoan against MFs\nChat with Us\nDownload App\nFollow us on:\n->->Moneycontrol/MC_News/MC_News_Internal_728x90|~|Moneycontrol/MC_News/MC_News_Internal_300x600_4|~|Moneycontrol/MC_ROS/MC_ROS_Slider_2x2|~|Moneycontrol/MC_News/MC_News_Internal_728x90_3|~|Moneycontrol/MC_News/MC_News_Internal_Native_RHS_320x100|~|Moneycontrol_Mobile_WAP/MC_WAP_News/MC_WAP_News_Internal_300x250_Middle_5|~|Moneycontrol_Mobile_WAP/MC_WAP_ROS/MC_WAP_ROS_Audio_1x1|~|Moneycontrol_Mobile_WAP/MC_WAP_News/MC_WAP_News_Internal_Masthead_300x250|~|MC_ENG_PWA/MC_ENG_PWA_ROS/MC_ENG_PWA_ROS_AL/MC_ENG_PWA_ROS_AL_PG_slider_1x1\nGo PRO Now PRO\nAdvertisement\nRemove Ad\nPRO\nMarkets\nHOME\nINDIAN INDICES\nGLOBAL MARKETS\nSTOCK ACTION\nAll Stats\nTop Gainers\nTop Losers\nOnly Buyers\nOnly Sellers\n52 Week High\n52 Week Low\nPrice Shockers\nVolume Shockers\nMost Active Stocks\nTECHNICAL TRENDS\nASSET CLASS RETURNS\nOPEN INTEREST TRENDS\nTRENDING STOCKS\nTECHNICAL ANALYSIS\nUNLISTED SHARES\nCORP LENS\nECONOMIC CALENDAR\nECONOMIC INDICATORS\nSTOCK SCANNER\nFundamental Scanner\nTechnical Scanner\nEARNINGS\nSECTOR ANALYSIS\nIPO\nUS MARKETS\nINDEX CONTRIBUTION\nPRE MARKET\nMARKET ACTION\nF&O\nFII & DII Activity\nMarket Turnover\nCorporate Action\nCorporate Filings\nPRO STOCK LISTS\nSEASONALITY ANALYSIS\nETFs\nBIG SHARK PORTFOLIOS\nBUSINESS GROUPS\nSTOCK IDEAS\nBONDS\nDEALS (Bulk, Block & Intraday)\nCOMMODITY\nCURRENCY\nCRYPTOCURRENCY\nNews\nLATEST NEWS\nElections 2026\nBUSINESS\nEconomy\nCompanies\nMutual Funds\nPersonal Finance\nIPO\nStartup\nDeals & Mergers\nBank Holidays 2026\nBanking\nNATION & WORLD\nIndia\nCity\nWorld\nPolitics\nDefence\nMARKETS\nStocks\nTechnical Analysis\nEquity Research\nCommodities\nCurrency\nGold Rate\nSilver Rate\nAQI\nEarnings\nSPECIAL\nTrends\nOpinion\nExplainers\nMC Buzz\nMC Features\nTECHNOLOGY\nPersonal Tech\nAuto\nFintech\nMEDIA\nPodcast\nPhotos\nVideos\nWeb Stories\nCRYPTO DASHBOARD\nIFSC CODE FINDER\nPETROL PRICE IN INDIA\nDIESEL PRICE IN INDIA\nECO PULSE\nMC LEARN\nOTHERS\nEntertainment\nSports\nLifestyle\nHealth and Fitness\nEducation\nJobs\nScience\nAstro\nReligion\nTravel\nEditor’s Picks\nTech\nIndia\nGamechangers\nPortfolio\nWatchlist\nCommodities\nMutual Funds\nEXPLORE\nHome\nTop Rated Funds\nCategory-wise MFs\nETFs\nLoan Against Mutual Funds\nGold Loan\nNFO\nLearn\nTOOLS\nReturns Calculator\nLumpsum SIP Balancer\nDelay Cost Calculator\nDISCOVER\nLong Term Wealth Generators\nNifty Outperformers\nSIP Leaders\nMF FORUM\nTRACK\nYour MF Investment\nMF Prices\nPersonal Finance\nEXPLORE\nHome\nInvesting\nInsurance\nBanking\nFinancial Planning\nProperty\nTools\nVideo\nAsk Expert\nExplainer\nNPS\nFIXED DEPOSIT\nFDs @ 8.15% p.a.\nFixed Deposit Comparison\nFixed Deposit Interest Calculator\nCorporate Deposits\nTAX\nIncome tax Filing Guide\nIncome Tax Calculator\nLTCG Tax on Property\nBANK HOLIDAYS 2026\nLOANS & CREDIT CARDS\nLoans\nLoans up to ₹50 LAKHS\nPick your Loan Amount\n₹50K Personal Loan\n₹1L Personal Loan\n₹2L Personal Loan\n₹5L Personal Loan\n₹10L Personal Loan\n₹15L Personal Loan\nTop Loan Providers\nRING\nPREFR\nL&T Finance\nFIBE\nCASHE\nBajaj Finserv\nAditya Birla Finance\nPersonal Loan\nLoan Against Mutual Funds\nGold Loan\nInstant Loan\nEMI Calculator\nPersonal Loan Articles\nTOOLS\nProvident Fund Calculator\nAssets Allocation Planning\nDebt Reduction Planner\nDebt Evaluation Calculator\nCurrent Expense Calculator\nMore Calculators →\nCREDIT CARDS LIFETIME FREE\nCredit Score\nFINANCE TRACKER\nREAL ESTATE : TRENDS & ANALYTICS\nGOLD PRICE TODAY\nUpcoming Chat | Previous Transcripts\nAll Schedule | Previous Transcript\nForum\nEXPLORE FORUM\nHomepage\nMembership Rules\nForum Topics\nAsk the Expert\nTop Boarders\nUSER PROFILE\nFORUM TOPICS\nLatest Threads\nStocks\nIndex\nGold\nPersonal Finance\nJust Posted\nMF FORUM\nPOLLS\nLatest Polls\nHistorical Polls\nMarket Sentiments\nSUPPORT\nFAQs\nCode of Conduct\nFeedback\nWrite to us\nVideos\nVIDEOS\nHomepage\nVideo on Demand\nMarkets With Moneycontrol\nMC Specials with Nalin Mehta\nWealth Formula\nLatha and the Leaders\nPolitical Economy\nInternational\nPODCAST\nHomepage\nPodcast on Demand\nThe Week on Dalal Street\nMarket Minutes\nMC Special Podcast\nSimply Save\nPolicy Talks\nLIVE TV\nHindi\nGujarati\nInvest Now\nInvest in Unlisted Shares\nPowered By\nInvest in Top Unlisted || Pre-IPO Stocks\nDiscover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they hit the markets\nInvest Now\nWealth Review\nPowered By\nYour portfolio. Reviewed by experts.\nA complementary check for gaps and risk.\nStart Free review\nInvest in U.S. Stocks & ETFs\nPowered By\nBuild a Global Portfolio. Diversify Beyond India\nInvest in Apple, Nvidia, Microsoft, Tesla and 9,000+ U.S. stocks & ETFs. Start from just ₹1.\nInvest Now\nBusiness\nMarkets\nStocks\nEconomy\nCompanies\nTrends\nIPO\nOpinion\nEV Special\nEco Pulse\n15\nHome\nNews\nTechnology startup\nMCTech3\nPrevious\nView All Editions\nPublished on November 30, 2026\nQuick Summary\nOne quick thing : Roblox India and South Asia MD Sunil Rao quits in less than a year of joining.\nIn today&rsquo;s newsletter :\nAstrobase raises $75 million to build reusable rockets\nSahi valuation zooms to $600 million in new round\nGroww beats Zerodha in F&O trader count\nP.S.: Tune into Tech3 Podcast, your daily dose of tech and startup insights. Monday to Friday! Check it out on Spotify or Apple Podcasts . And don&rsquo;t forget to sign up to The AI Edge , our weekly newsletter on all things artificial intelligence (AI).\nWas this newsletter forwarded to you? You can sign up for Tech3 here\nTop 3 Stories\nAstrobase raises $75 million to build reusable rockets\nAstrobase is looking to take Indian rockets places, and investors are willing to fuel the journey.\nF",
+      "text_status": "ok"
+    },
+    {
+      "id": "c15a5d9c0152",
+      "title": "Bengaluru startup raises $75 million to develop reusable rockets",
+      "publisher": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb3VKd0ZWa3NyZTBFaTFPSjNHWC1vbFFLYm1lMDhrY1MwWk5nZDVSRTFsOV9ndGhLa3dXVklaY2JDYXlOS3JhLTNVb0E5dnA5aVJhNlFHQTlDM3N2NWtDU1hITTJHNHl2X2xTd2Q3Y19UQ0s0S0NmZkhvVUV5d3RMQkp2UEM5ZzBzZHlKZkczZjVwTlY5UHAxazBuOElyY1ZUUUw2RVhTSHhGSjVsUkw5OF9uTjAtMXlPcjJteEF1dzYwVkRjRlZmMTktQmR1NlZBRTM0azlKckRQNUM5a281UDd0NNIB6AFBVV95cUxQWjRXQmtYUHE2bGMzV2cycjM0UUR6c2E0cDdGNEpMUVlTUjRRV2NYN2E2Q1czQjZrNGV0dDUxb080eHVONWNJN2VacXJVSV9ka0VwRnpRRFdXMmJoc0Q2aTFNT1FrQ2xScE9JYjVlcUN3X21URGRjMVZLUFE5RUZ2RW9UcGhBMF9KaXcyUkYzaUtBeV9FbXgwWk40X3JlM1VHOVFiRnpTTXhmY1NFYTZSenRfMVIwSUhnN3dVOGZqWmhkTS1tWG9jbHBucmg5V3FMVXIwMkQ2Z0RVeFFoUlY5S01vd3c3NlhS?oc=5",
+      "published_at": "2026-11-30T07:12:00.000Z",
+      "publisher_url": "https://timesofindia.indiatimes.com",
+      "snippet": "Bengaluru startup raises $75 million to develop reusable rockets The Times of India",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 75000000,
+        "currency": "USD",
+        "raw": "$75 million"
+      },
+      "company_guess": "Bengaluru startup",
+      "group_key": "bengaluru startup",
+      "group_rank": 0,
+      "resolved_url": "https://timesofindia.indiatimes.com/business/india-business/bengaluru-startup-raises-75-million-to-develop-reusable-rockets/articleshow/136285724.cms",
+      "text": "Edition\nIN\nIN\nUS\nUK\nGCC\nEnglish\nEnglish\nहिन्दी\nमराठी\nಕನ್ನಡ\nதமிழ்\nবাংলা\nമലയാളം\nతెలుగు\nગુજરાતી\nWeather\nSign In\nTOI\nBusiness\nIndia Business\nBudget 2026\nMutual Funds\nInfrastructure\nGold Rates Today\nSilver Rates Today\nPlatinum Rates Today\nPetrol Price\nDiesel Price\nCNG Price\nLPG Price\nFinancial Literacy\nDon't Get Scammed\nFinancial Calculators\nInternational Business\nCybersecurity\nIFSC Code\nVideos\nFinancial Literacy Summit\nEconomy\nToday's ePaper Live\nBudget\nIFSC\nPAN Card\nAadhaar Card\nIPO\nIncome Tax\nSavings Growth Calculator\nNews\nBusiness News\nIndia Business News\nBengaluru startup raises $75 million to develop reusable rockets\nTrending\nGold Price Fall\nStock Market Live\nRBI\nPiyush Goyal\nVaidya Spaces\nNvidia\nTata Sons\nGold Price Fall\nStock Market Live\nRBI\nPiyush Goyal\nVaidya Spaces\nNvidia\nTata Sons\nGold Price Fall\nStock Market Live\nRBI\nPiyush Goyal\nVaidya Spaces\nNvidia\nTata Sons\nBengaluru startup raises $75 million to develop reusable rockets\nTNN / Nov 30, 2026, 12:42 IST\nSave\nComments\nShare\nAa\n+ Text Size\nSmall\nMedium\nLarge Print\nFrom left to right - Devakumar Thammisetty, Co-founder & Director and Neeraj Khandelwal, Co-founder & CEO, Astrobase Space Technologies\nBENGALURU: Astrobase Space Technologies, a Bengaluru-based space startup, has raised $75 million (around Rs 700 crore) in a Series A funding round led by Peak XV Partners, with participation from a wholly owned subsidiary of the Abu Dhabi Investment Authority (ADIA), among others. Founded in 2024 by Neeraj Khandelwal, co-founder of CoinDCX, and Devakumar Thammisetty, a former Isro rocket propulsion scientist, the company plans to use the funding to develop medium-lift reusable rockets and expand its space infrastructure capabilities across design, manufacturing, testing and launch. Astrobase is developing rockets powered by full-flow staged combustion (FFSC) engines, using liquid oxygen and methane as propellants, with stainless steel structures. The company said only a handful of firms worldwide have succeeded in developing an FFSC engine. Its first orbital launch is targeted for early 2029. The company aims to build an annual space transportation capacity of 1,000 tonnes from India, enabling it to carry satellites and cargo, and eventually people, to space and back, said Khandelwal, CEO and co-founder. The funding round also saw participation from domestic investors, including Stargazer Fund and All In Capital.\nAstrobase operates a manufacturing facility in Bengaluru, which it plans to expand with an investment of Rs 500 crore. The expanded facility is expected to have the capacity to manufacture 40 rocket engines annually. It also operates a test facility in Andhra Pradesh, which the company describes as India’s first private test facility for high-thrust cryogenic rocket engines.\nJoin conversation View All Comments →\nShare your thoughts in the comments\nPost Comment\nBe respectful · TOI community guidelines The company’s plans are part of its ambition to build launch capabilities and reusable rocket systems in India, with the stated goal of helping the country become one of the world's top three space-launch nations. GV Ravishankar, managing director of Peak XV Partners, said the development of reusable rockets and the infrastructure needed to operate them at scale was a difficult undertaking, but offered significant long-term potential. He said the founders' technical expertise and approach to building the company had impressed the investor. Astrobase said it was building its technology, manufacturing and testing capabilities in India to strengthen the country's space infrastructure and provide more assured access to orbit.\nMoney habits form by age 7. Is your child learning the right ones? Join the TOI Money Masterclass.\nEnd of Article\nFollow Us On Social Media\nPhotostories\nBeyond money plant: 5 lesser-known climbing plants that can thrive in small balconies and add a touch of greenery, natural beauty and vertical charm to compact home spaces\n8 simple diet tweaks that could boost your health: From freezing bread to cooking tomatoes\n7 New Hollywood series to premiere in December 2026\n6 fruits that are commonly mistaken for vegetables\n10 baby boy names that mean eternal and immortal\n5 animals that can survive in extremely harsh conditions\n5 things people do when they are secretly falling in love\n5 things in supermarkets designed to influence your shopping\n5 best places to visit with family this Christmas holiday: Scenic destinations and festive getaways for a memorable year-end vacation with your loved ones\n5 foods that were once used as medicine\n1\n2\n3\nHot Picks\nSpain elections\nAP Panchayat elections result\nUP Super TET admit card\nAlaska earthquake\nMann Ki Baat\nGurgaon DHBVN Revenue\nBengaluru Women\nParliament Delimitation Bill\nDelhi Consumer Commission\nOdisha Women Insurance Claim\nTop Trending\nDr Athira Sugathan\nOdisha Women Insurance Claim\nUP Acid Attack\nLucknow Murder\nBombay High Court\nPeter Mandelson\nGwalior Consumer Commission\nDelhi Consumer Commission\nMaharashtra Two Storey Toilet Complexes\nDallas Assault\nTired of too many ads? go ad free now\nTrending Stories\nIn Business\nEntire Website\nWhat's the gold and silver price outlook for November 30, 2026 week?\nTop stocks to buy: Stock recommendations for November 30, 2026 week - check list\nStock market today: BSE Sensex rallies over 700 pts, Nifty50 above 25,700\nOpec+ fails to agree on 2027 oil output plan: What is driving the rift\nRate hike certain; but will it be 25 or 50 bps?\nBAT arm to exit ITC Hotels through Rs 2.3k crore block deal\nSpiceJet seeks 5,500 crore. Will investors bail out airline?\nBuyers yet to benefit from scotch duty cut\nE-vehicle growth driven almost totally by SUVs\nIIT: RBI should regulate UPI MDR to protect consumers\nCanada ends remote border crossing programme used by 11,000 travellers; new reporting rules begin December 1\n97-year-old Hawaii veteran finally received seven military decorations decades after serving in World War II and the Korean War\nQueensland man los",
+      "text_status": "ok"
+    },
+    {
+      "id": "5a4df6bb10f5",
+      "title": "Trading app Sahi in talks to raise $60M at $600M valuation, 3x its April price",
+      "publisher": "Next Unicorn Ventures",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QYUY5azlBbkpDbVVWUTdjZW9LRTVlOE5LYWYwa1gxWmN2MXpUUWs4MmYxWXJpX2RxTE5Qd1dqdDd1SkFXc2RLcG5RWnVROGwtanZ1b0lLa1pPLVdnbUJXT09pNVJKMzhFNWszTnc5eWhTa3M0WWNQTnEzMUYtZw?oc=5",
+      "published_at": "2026-11-30T07:09:00.000Z",
+      "publisher_url": "https://nextunicorn.ventures",
+      "snippet": "Trading app Sahi in talks to raise $60M at $600M valuation, 3x its April price Next Unicorn Ventures",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 60000000,
+        "currency": "USD",
+        "raw": "$60M"
+      },
+      "company_guess": "Trading app Sahi in",
+      "group_key": "trading app sahi in",
+      "group_rank": 0,
+      "resolved_url": "https://nextunicorn.ventures/sahi-talks-raise-60m-600m-valuation-360-one/",
+      "text": "Business\nTrading app Sahi in talks to raise $60M at $600M valuation, 3x its April price\nDiana Wardani\nNovember 30, 2026\nSahi, the Bengaluru stock-trading app founded by former Swiggy CTO Dale Vaz, is in talks to raise about $60 million at a $600 million valuation, Moneycontrol reported on Monday morning, citing people aware of the talks. New investors including wealth manager 360 One are in the mix, with existing backers Accel and Elevation Capital expected to take part.\nSahi and 360 One did not respond to Moneycontrol’s queries, and the round is not final.\nA fast climb\nIf it closes at that price, Sahi’s valuation would triple in about seven months. The company raised a $33 million Series B in April at around $200 million, after a $10.5 million round from Accel and Elevation in June 2025 that valued it at about $60 million.\nThe size of the round has also grown. In October, Mint reported that Sahi had hired an investment bank and was pitching for $40 million to $50 million at a valuation of $400 million to $500 million.\nBuilt for active traders\nVaz co-founded Sahi in 2023 with former Kotak Securities executive Manish Jain, and the app launched in December 2024. It targets frequent traders rather than passive investors, with in-house charting tied directly to order execution, risk tools and AI-powered market insights. It charges about Rs 10 per order, roughly half the Rs 20 that several discount brokers charge.\nThe growth numbers are what investors are paying for. Sahi said it had passed four lakh (400,000) demat accounts by May 2026, up from about 1.1 lakh in February. According to NSE data cited by Moneycontrol, it was the fastest-growing broker among the top 20 in October, adding 34,372 active clients to reach about 3.15 lakh.\nIt is still small next to the leaders. Mint noted that Groww had about 13.45 million active NSE clients in September, against Zerodha’s 6.79 million.\nThe Next Unicorn take\nIndia’s broking market keeps proving that a well-built product can still win share from giants. Groww’s listing and Dhan’s large raise last year reset what investors will pay for trading platforms, and Sahi is riding that wave. But a 3x markup in seven months prices in a lot. Low fees are easy to copy, regulators keep tightening derivatives trading, and active traders are the most fickle customers there are. Sahi’s real test is whether its charting and execution stack keeps traders loyal when rivals cut prices too.\nMore stories\nMicrochip to spin off its data center chip unit as PMC Solutions and plans an IPO\nNovember 30, 2026\nRipik.ai raises $14M Series B led by Gaja Capital to take factory vision AI into robotics\nNovember 30, 2026\nIndia’s Astrobase raises $75M Series A led by Peak XV to build reusable rockets\nNovember 30, 2026\nHaleon in early talks to buy control of HealthKart at up to $1.4B valuation\nNovember 27, 2026\n« Ripik.ai raises $14M Series B led by Gaja Capital to take factory vision AI into robotics\nMicrochip to spin off its data center chip unit as PMC Solutions and plans an IPO »\nDiana Wardani\nLatest posts\nNovember 30, 2026\n.\nDiana Wardani\nMicrochip to spin off its data center chip unit as PMC Solutions and plans an IPO\nNovember 30, 2026\n.\nDiana Wardani\nTrading app Sahi in talks to raise $60M at $600M valuation, 3x its April price\nNovember 30, 2026\n.\nDiana Wardani\nRipik.ai raises $14M Series B led by Gaja Capital to take factory vision AI into robotics\nNovember 30, 2026\n.\nDiana Wardani\nIndia’s Astrobase raises $75M Series A led by Peak XV to build reusable rockets\nNovember 27, 2026\n.\nDiana Wardani\nHaleon in early talks to buy control of HealthKart at up to $1.4B valuation",
+      "text_status": "ok"
+    },
+    {
+      "id": "8418caa99669",
+      "title": "FlyerFT Secures $45M to Expand Wealth Management Trading and AI Platform",
+      "publisher": "Ventureburn",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrbS1QMGJmWWhjRkROMDNDR1lFaVlrdzlpVmdiZGt0S2RkR01zbHdrUmZpVU5oNkNGWW52LVVmU2dxaWZHSXdpUDFUYk1qcjBkWXV4Y2tLeHJ3cHpOMVdNdUVVeFQ4Y25Wc3BONGNXSDZhWFXSAXNBVV95cUxQa20tUDBiZlloY0ZETjAzQ0dZRWlZa3c5aVZnYmRrdEtkZEdNc2x3a1JmaVVOaDZDRlludi1VZlNncWlmR0l3aVAxVGJNanIwZFl1eGNrS3hyd3B6TjFXTXVFVXhUOGNuVnNwTjRjV0g2YVhV?oc=5",
+      "published_at": "2026-11-30T22:15:47.000Z",
+      "publisher_url": "https://ventureburn.com",
+      "snippet": "FlyerFT Secures $45M to Expand Wealth Management Trading and AI Platform Ventureburn",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 45000000,
+        "currency": "USD",
+        "raw": "$45M"
+      },
+      "company_guess": "FlyerFT",
+      "group_key": "flyerft",
+      "group_rank": 0,
+      "resolved_url": "https://ventureburn.com/flyerft-45m-wealth-management-investment/",
+      "text": "Venture Capital\n1 week ago\nSierra Raises $1.75B Series F at $30B Valuation to Expand Enterprise AI Agents",
+      "text_status": "thin"
+    },
+    {
+      "id": "8697554e3695",
+      "title": "FlyerFT Secures $45 Million Investment To Expand Wealth Management Trading Infrastructure",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/flyerft-secures-45-million-investment-to-expand-wealth-management-trading-infrastructure/",
+      "published_at": "2026-11-30T21:27:08.000Z",
+      "publisher_url": null,
+      "snippet": "Flyer Financial Technologies has secured a $45 million strategic investment led by Primus Capital to expand its trading and connectivity platform for wealth management firms.\nThe post FlyerFT Secures $45 Million Investment To Expand Wealth Management Trading Infrastructure appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 45000000,
+        "currency": "USD",
+        "raw": "$45 Million"
+      },
+      "company_guess": "FlyerFT",
+      "group_key": "flyerft",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "44dafa12af3c",
+      "title": "Maryland defense tech unicorn Forterra secures $45M as autonomous vehicle systems developer ramps up growth",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmFwT3ByRm1OZ2xEQ0FTdkFSSHE4VUdxbXUtalNSbmFHeFFFM09pX2RvRmIwNDhPNmp4Q0cxaDZBV245ZGpkUFBDaU5fSVB2TEVqSnlUbDExbkhBczE2T3ZBUEtBMHpsYTcxc0c4RllNTmdKV1YycG5QZWs3NkxTaXZFdHdXaklmeWVGMy1IZ2JIUG5MZW94U2p6bzd1Y1ZOR3ZYbDFwNXltZlk?oc=5",
+      "published_at": "2026-11-30T20:20:00.000Z",
+      "publisher_url": "https://www.bizjournals.com",
+      "snippet": "Maryland defense tech unicorn Forterra secures $45M as autonomous vehicle systems developer ramps up growth The Business Journals",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 45000000,
+        "currency": "USD",
+        "raw": "$45M"
+      },
+      "company_guess": "Forterra",
+      "group_key": "forterra",
+      "group_rank": 0,
+      "resolved_url": "https://www.bizjournals.com/washington/news/2026/11/30/forterra-45-million-financing-disclosure-growth.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "2941de53572f",
+      "title": "Greystone Provides $19 Million in Bridge Financing for St. Louis Multifamily Property",
+      "publisher": "Paul Bluemner",
+      "link": "https://www.citybiz.co/article/939153/greystone-provides-19-million-in-bridge-financing-for-st-louis-multifamily-property/",
+      "published_at": "2026-11-30T15:45:48.000Z",
+      "publisher_url": null,
+      "snippet": "Greystone, a national commercial real estate finance company, has provided $19 million in bridge-to-HUD financing to refinance 11th & Spruce... Read More\nThe post Greystone Provides $19 Million in Bridge Financing for St. Louis Multifamily Property appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 19000000,
+        "currency": "USD",
+        "raw": "$19 Million"
+      },
+      "company_guess": "Greystone Provides $19 Million",
+      "group_key": "greystone provides 19 million",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/939153/greystone-provides-19-million-in-bridge-financing-for-st-louis-multifamily-property/",
+      "text": "Global , New York\nCommercial Real Estate , General Business , Venture Capital\nGreystone Provides $19 Million in Bridge Financing for St. Louis Multifamily Property\nNovember 30, 2026\n11th & Spruce Stadium Apartments\nGreystone , a national commercial real estate finance company, has provided $19 million in bridge-to-HUD financing to refinance 11th & Spruce Stadium Apartments , a 148-unit multifamily property in downtown St. Louis, Missouri.\nThe financing was originated by a team led by Arvind Bajaj , senior managing director at Greystone.\nThe floating-rate bridge loan carries a 24-month term with interest-only payments. Proceeds will refinance the property’s existing debt and support the borrower’s anticipated transition to long-term permanent financing insured by the U.S. Department of Housing and Urban Development (HUD).\nThe transaction closed within 50 days through coordination between Greystone’s bridge lending and HUD financing teams, with final loan terms consistent with the initial financing quote.\nLocated at 1014 Spruce Street, 11th & Spruce Stadium Apartments is a six-story, mixed-use development completed in 2024. The property comprises 148 residential units and approximately 2,800 square feet of ground-floor commercial space.\nSituated one block from Busch Stadium , home of the St. Louis Cardinals, the property provides access to downtown employment centers, entertainment, dining and transportation.\nResidential amenities include a fitness center, coworking space, clubroom, landscaped courtyard, outdoor lounges and garage parking.\n“We moved from initial package to closing in just 50 days while holding firm on our initial quoted financing terms,” said Arvind Bajaj , senior managing director at Greystone.\nThe financing provides Balboa Real Estate Partners with an interim capital solution while it pursues longer-term HUD-insured financing.\n“The team moved quickly, and Arvind did a fantastic job coordinating between Greystone’s in-house Bridge Lending and HUD teams. The process was seamless,” said Tom Calahan , managing principal of Balboa Real Estate Partners LLC.\nGreystone is a privately held commercial real estate finance company specializing in multifamily and healthcare financing, including FHA, Fannie Mae, Freddie Mac and bridge lending programs.\nThe transaction highlights Greystone’s integrated lending capabilities, combining short-term bridge financing with access to government-insured permanent mortgage programs for multifamily property owners.",
+      "text_status": "ok"
+    },
+    {
+      "id": "2dfc65810a8a",
+      "title": "Airhart Aeronautics Raises $15M Series A to Scale Simplified-Flight Avionics Production - Avi-Go",
+      "publisher": "Avi-Go",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCR1FKbkRrdjgxOEN3aVhOSGtpQW9Lbk4zRkhkcU5icjAtMHA4b0NNVFRqOXB5eXRCcFJGbXh5NEF6RnVOeUJGQ3VzeDZCOWhOMDZzR3E4bU5EMjBWcXUxS3BXUU1DZzNJRGo3aGctTVotb1E?oc=5",
+      "published_at": "2026-11-30T22:41:22.000Z",
+      "publisher_url": "https://avi-go.com",
+      "snippet": "Airhart Aeronautics Raises $15M Series A to Scale Simplified-Flight Avionics Production Avi-Go",
+      "source_feed": "gnews-g1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "Airhart Aeronautics",
+      "group_key": "airhart aeronautics",
+      "group_rank": 0,
+      "resolved_url": "https://avi-go.com/news/articles/6ccd1fb20ee66755401d26dd55fa443d",
+      "text": "Daily Brief My Watchlist Saved\n/\nLanguage English 简体中文\nBack\nNorth America Market Technology OEM\nAirhart Aeronautics Raises $15M Series A to Scale Simplified-Flight Avionics Production\nWhy It Matters Fresh capital for light-aircraft flight automation puts simplified-flight avionics and fly-by-wire in direct competition with better-funded rivals, and tests whether easier-to-fly cockpits can reach the general-aviation fleet.\nNov 30 Disclaimer Dealroom\nSave\nAirhart Aeronautics has raised $15 million in a Series A round to scale production and installation of its simplified-flight avionics platform. The company also plans to expand its engineering team and advance its fly-by-wire flight control system and a future personal aircraft.\nAirhart builds cockpit hardware intended to make light aircraft easier and safer to fly. Its $50,000 avionics system features redundant 14-inch touchscreens, Starlink connectivity for over-the-air updates, and an AI model that transcribes air traffic control communications in real time. A later phase would replace traditional controls with a single sidestick and speed lever, automatically managing stabilisation, coordination and landing flares to prevent loss-of-control accidents. The founders, who previously worked at SpaceX and Apple, aim to reduce the dropout rate among student pilots; 70% to 80% abandon training before earning a licence.\nThe round ranks in the 90th percentile among US travel-sector Series A deals, based on 324 comparable rounds. Airhart has been backed by United Airlines Ventures since April 2026 and is sequencing its path: avionics first, then fly-by-wire, then a clean-sheet four-seat aircraft. Rival Skyryse raised more than $300 million in February 2026 to advance its own fly-by-wire system and FAA certification.\nOriginal Source Airhart raises $15M Series A to scale simplified-flight avionics | Dealroom News Dealroom\nAsk AI about this story\nWhat else would you like to know about this story? How many light jets and light aircraft flew business-aviation movements in the US over the past 3 months? Rank the busiest US business-aviation airports by flight volume over the past 30 days. Leading US business-jet operators by flight count and fleet utilisation, past 3 months.\nKeep Exploring\nCharter Market Market Technology OEM\nVistaJet Competes on Services Beyond the Flight as Private Jet Demand Hits Record\nVistaJet is competing on curated experiences, wellness services and onboard technology as global business aviation departures reached a record 3.9 million in 2025, with fractional operators gaining share of flight hours.\nNov 30\nMarket Europe Technology Sustainability OEM\nAscendance Flight Technologies and Beyond Aero Among Seven Firms Selected for Up to €113 Million in EU EIC Equity Backing\nThe European Innovation Council selected seven companies, including Toulouse-area developers Ascendance Flight Technologies and Beyond Aero, for potential equity investments of up to €113 million under its STEP Scale Up scheme, announced on 26 November.\nNov 30\nMarket Europe Technology OEM\nEuropean Countries Show Interest in IAI's ELLYON Multi-Mission Special Aircraft After Israeli G550 Role in Iran War\nSome European countries are showing interest in Israel Aerospace Industries' ELLYON (ELI-3150) multi-mission special aircraft, unveiled at Farnborough in July 2026 and in final operational testing, after Israeli G550 special-mission aircraft served in the Iran war.\nNov 30\nCharter Market Market Technology OEM\nBlackJet Guide Names Gulfstream G700, G800, Airbus A350 and Boeing 787 Among 2027's Standout Aircraft\nBlackJet's Altitude Blog has published a guide setting criteria for judging the best aircraft in 2027, naming the Gulfstream G700 and G800, Airbus A350, Boeing 787, F-35 Lightning II and Cessna Citation Latitude as standout examples.\nNov 30\nNorth America Market Technology OEM\nDoroni Aerospace Reaches $60 Million Funding Milestone\nDoroni Aerospace, maker of the two-seat H1-X personal flying vehicle designed to fit in a home garage, has reached a $60 million funding milestone.\nNov 29\nNorth America Market Technology OEM\nCirrus SR22, Introduced in 2001, Became Best-Selling High-Performance Piston Single with Composite Airframe, Parachute System and Glass Cockpit\nCirrus delivered 691 SR Series airplanes in 2025 and says the family, led by the SR22 introduced in 2001, has been the best-selling high-performance single-engine piston aircraft for 24 years running.\nNov 29\nNorth America Market Technology OEM Events\nTransportation Secretary Sean Duffy Pilots $148,000 Jetson ONE Over NASA's Kennedy Space Center\nTransportation Secretary Sean Duffy flew a Jetson ONE solo over NASA's Kennedy Space Center, which Jetson says makes him the first sitting transportation secretary to pilot a personal eVTOL; the aircraft costs $148,000.\nNov 28\nMarket Europe Technology OEM\nAirbus A350's Airspace Cabin Design Centers on Passenger Wellbeing as Fleet Passes 700 Aircraft\nAirbus says its A350 cabin design targets passenger wellbeing on long flights, and around 730 aircraft were in service with roughly 40 operators by summer 2026, led by Singapore Airlines, Qatar Airways and Cathay Pacific.\nNov 28\nMarket Technology Maintenance OEM\nRolls-Royce Trent 1000 Estimated at About $20 Million, but Shop Visits and Durability Fixes Drive Real Cost\nRolls-Royce publishes no Trent 1000 list price, so the roughly $20 million per-engine figure is an estimate, while unscheduled shop visits above $5 million and durability fixes drive the real cost of ownership.\nNov 28\nNorth America Market Technology OEM\nAirbus A220 to Get Airspace Cabin This Year and 160-Seat A220-300 Option From 2027; A220-500 Still Unannounced\nAirbus will fit new A220 deliveries with its Airspace interior this year and offer a 160-seat A220-300 layout from 2027, while the A220-500 stretch remains unannounced.\nNov 28\nNorth America Market Technology OEM\nBombardier and BAE Systems Sign MOU to Explore Next-Generation Combat Air Collaboration ",
+      "text_status": "ok"
+    },
+    {
+      "id": "09fcf7ce5476",
+      "title": "Home loan distribution startup Ambak raises $15 million from Z47, Quona Capital, others",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORzh1SUlydnpDVUNwMTNVOE5vRUVKUEdsOEhta1NfeV9qbk9zekRBd3lhRWZKU0VnSGVGcEd6bWVTcFJJNTRVZktlM1NWOG1DMkpmSkxncmpJSl9fejlocENjRExWdmgzcFBUS2RSYUNwN05pdUxLMDlpTlZoMHpQQVhMeEZmUFF3M1RfMHktTVJ2VXZhQkZBWkEzZWNBcUxHenBzZTFrdElfSU9CY0QwVjRpRW9rUG9oOWtUbDIzMDFMbGNxb2NFVldDSnE3TmF1ZV9VX3VnMm40RGhsdzM2SmNZaHVoU2fSAewBQVVfeXFMUDBSRWdoZGlJS3JzMGowN0NndWJ6c1Awd2lRalZndENyWnRaa0VGZkpyN0RWUzg5bUkzUkUyZUdmM2RXM1BIc05LYTh5NGxVTm5jakd5RjJ1TS1VcHJsc0kwZzU3N1B3NlVOLTRDelUwZFdtel91alVoaUkzcXRRd0cyazItRy15Ung5d2lZR1M0YmEtYjlTVzNRY1RidklKNHZabVVrZXB0OWZkRmc0OVk4VmhyNFpRZm5VQmd2YUwtYmN6aUJYUEtPV1hhSndmUzc5WUFCUU9meUtaZ0pjeThkcXF1N1RxMVQxaHg?oc=5",
+      "published_at": "2026-12-01T00:30:00.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "Home loan distribution startup Ambak raises $15 million from Z47, Quona Capital, others The Economic Times",
+      "source_feed": "gnews-g5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15 million"
+      },
+      "company_guess": "Ambak",
+      "group_key": "ambak",
+      "group_rank": 0,
+      "resolved_url": "https://m.economictimes.com/tech/startups/home-loan-distribution-startup-ambak-raises-15-million-from-z47-quona-capital-others/articleshow/136302334.cms",
+      "text": "Bengaluru: Home loan distribution startup Ambak has raised $15 million in a round co-led by venture capital firms Z47 (formerly Matrix Partners India) and Quona Capital, with participation from existing investors Peak XV Partners, AdvantEdge VC, and DeVC.The Gurugram-based firm will use the fresh capital to expand into construction finance and secured business loan distribution, develop affordable housing loan products in partnership with",
+      "text_status": "ok"
+    },
+    {
+      "id": "e4ec9d436f35",
+      "title": "Core Secures £12.3 Million BGF Investment To Expand Microsoft Services",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/core-secures-12-3-million-bgf-investment-to-expand-microsoft-services/",
+      "published_at": "2026-11-30T21:13:09.000Z",
+      "publisher_url": null,
+      "snippet": "Core Technology Systems has secured a £12.3 million minority investment from BGF to expand its Microsoft capabilities, invest in specialist employees and develop services across cloud, cybersecurity, data, automation and AI.\nThe post Core Secures £12.3 Million BGF Investment To Expand Microsoft Services appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 12300000,
+        "currency": "GBP",
+        "raw": "£12.3 Million"
+      },
+      "company_guess": "Core",
+      "group_key": "core",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/core-secures-12-3-million-bgf-investment-to-expand-microsoft-services/",
+      "text": "Core Secures £12.3 Million BGF Investment To Expand Microsoft Services\nBy Amit Chowdhry\nToday at 4:13 PM\nCore Secures £12.3 Million BGF Investment To Expand Microsoft Services\nCore Technology Systems has secured a £12.3 million minority investment from BGF to expand its Microsoft capabilities, invest in specialist employees and develop services across cloud, cybersecurity, data, automation and AI.\nThe London-based managed and professional services provider will remain independently managed by its existing leadership team.\nThe partnership will support organic growth and selective acquisitions that complement Core’s capabilities and customer base.\nInvestment Builds On Three Decades Of Microsoft Experience\nCore supports customers across Microsoft 365, Azure, security, licensing, automation, data and AI.\nIts services connect strategic consultancy with implementation, optimization and ongoing management, allowing customers to work with the company throughout technology modernization programs.\nThe business combines advisory services, blended delivery teams, automation and proprietary platforms and frameworks.\nWith BGF’s backing, Core plans to strengthen specialist skills, develop new offerings and apply emerging technology to customer requirements.\nThe companies will develop detailed investment plans, with further initiatives to be announced as they progress.\nBen Marnham Joins As Non-Executive Chairman\nBen Marnham has joined Core as non-executive chairman through BGF’s Talent Network, bringing experience leading technology and managed services organizations.\nCEO Conor Callanan said more than 60 employees benefited from the transaction.\nCore also acknowledged former M&A board adviser Neil Cross for his contribution to completing the investment.\nBGF has invested £5 billion in 650 businesses since 2011. Its minority investment approach provides growth capital alongside strategic and operational support.\nCanaccord Genuity advised Core financially, with Squire Patton Boggs providing legal advice. BGF’s advisers included Mills & Reeve, Claritas, BDO, Fairgrove, Confidas and Omaxx.\nThe financing gives Core additional resources while preserving its existing management structure and approach to customer service.\nKEY QUOTES\n“I’m proud of what our people have built at Core, and particularly pleased that 60-plus employees have benefited from this transaction. BGF’s backing is a real vote of confidence in that team and gives us the investment and experience to move forward with our plans. For us, growth is about investing in our people, deepening our Microsoft expertise and turning innovation into practical improvements for our customers. We’re ambitious about what comes next, but we’ll do it as an independently managed business, staying true to our culture and values.”\nConor Callanan, CEO Of Core\n“I am delighted to be joining Conor and the Core team at such an exciting stage in their journey. Core has built an excellent reputation and is exceptionally well placed to accelerate its growth with BGF’s investment and support. I look forward to working with the team as they build on their strong foundations and pursue the opportunities ahead.”\nBen Marnham, Non-Executive Chairman Of Core\n“Conor and the team have established a strong position in the market through their deep Microsoft expertise, long-standing customer relationships and clear vision. With demand growing across cloud, cybersecurity, data and AI services, we see considerable potential to build on that success. We look forward to working alongside the business to support its next stage of development.”\nMark Nunny, Investor At BGF\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "418488f4aee9",
+      "title": "Arto AI raises seed from Mashup Ventures for on-device voice AI in noisy MRO",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEdtUWQ3SmdUdnFpVFlibDdCODl6eEFtSXdtUDJHeC1jcUhrQ2pvd3R2UmdjZVBEbjRlYVJfVjFBbW5kSC1wS2dHczFINlBadk93NTJRWlNjN0ZiZHZiYWlwMXRWN0xsZTRjRlgwcnV2NzU1TXJabDVmY0RlODlBQm5YVjJ4djlNTDEyNVdaM2U0VjBuY1F5VGx2ZmFBLTRLcFVtNUdtU2VpMVJycEM4?oc=5",
+      "published_at": "2026-12-01T00:47:24.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Arto AI raises seed from Mashup Ventures for on-device voice AI in noisy MRO Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Arto AI",
+      "group_key": "arto",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/arto-ai-raises-seed-from-mashup-ventures-for-on-device-voice-ai-in-noisy-mro",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "242854b54c19",
+      "title": "Forbes 30 Under 30 Honorees Raise More Than 8 Billion",
+      "publisher": "Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5b1RHRFJzSmtxWmFUZHhaNGdzbDBkSU5jaTNxempETkozdmdQR1JqOXREN1g0NTMxdWlLS0xvVWtLeC1HZXFuN3Z0eEliOW05TTJiR3BWeHNMaXM3WlZTcVlOMWRTT1dmdzZ1UFpUaDE?oc=5",
+      "published_at": "2026-11-30T15:20:36.000Z",
+      "publisher_url": "https://demokratis.co.id",
+      "snippet": "Forbes 30 Under 30 Honorees Raise More Than 8 Billion Demokratis.co.id",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Forbes 30 Under 30",
+      "group_key": "forbes 30 under 30",
+      "group_rank": 0,
+      "resolved_url": "https://demokratis.co.id/en/forbes-under-30-funding-record-2027",
+      "text_status": "blocked:403"
+    }
+  ]
+}
