@@ -1,0 +1,14 @@
+# Run 2026-12-01-2238
+- Feed health: all listed feeds returned HTTP 200 (see candidates.json stats); 65 groups in 7 parts.
+- Counts: 65 groups, 25 rows extracted, 21 inserted, 4 merged into existing rounds, 276 rounds in view (1462 total).
+- In-scope rounds added (US, AI/ML, >= $15M):
+  - TerraFirma — $290M Series B, led by Felicis
+  - Eon — $250M (Series E per web lookup), led by Georgian
+  - Nuvacore — $200M+ Series A, led by Coatue (reported as being finalized)
+  - Augment — $100M Series B, led by Generation Investment Management
+  - Rox — $100M Series B, co-led by General Catalyst and March Capital (announced Nov 11; may be a merge)
+  - Tacit — $93.5M (round type unspecified), no lead named
+  - KERNEL — $60M Series B, led by Lightspeed Venture Partners
+  - Petual — $25M Series A, led by ICONIQ
+- Suspicious: Nuvacore headlines say "raised" but the round is not closed. Cenotian HQ disputed (London vs Dublin). Many aggregate/roundup groups skipped. OpenAI $20B round is a report of difficulty, kept as not-funding.
+- Lookups used: 4 web searches (Nuvacore, Eon, Augment/Rox, Cenotian, Mint).
