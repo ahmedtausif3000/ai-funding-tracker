@@ -1,0 +1,1072 @@
+{
+ "run_date": "2026-12-03",
+ "extractor": "parallel agents",
+ "notes": "[extracted.part-01.json] Merged group \"san diego biotech alterome\" into alterome therapeutics. Discovery Loop investors/leads and US HQ come from WebSearch result summaries (publisher pages blocked/unreachable); HQ not explicitly stated in any retrieved text, US assumed for ex-Google founders (confidence lowered). Genesis AI row comes from a French monthly roundup; round was in November, exact date unknown. Milo etc. not in this part.\n[extracted.part-02.json] Merged duplicate groups: marine nuclear startup + ocean atomics; eqt life sciences leads + relief cardiovascular. Ora HQ taken from CTech headline (Israeli); Ora round is combined seed + Series A, labelled Series A. Delafield body blocked (403), title only, amount $50M below nothing special but HQ unknown.\n[extracted.part-03.json] Merged rangeview + rangeviews cameron schiller thinks, narrative + b3fdfe404803. GovAI total US$18M includes a US$10M Series A. RealSenseID HQ not stated; amount is \"up to $19M\". FarMart leads taken from Moneycontrol headline.\n[extracted.part-04.json] Both rows far below $15M threshold.",
+ "rows": [
+  {
+   "group_key": "marvell reports record 3 155",
+   "candidate_ids": [
+    "da6939ccfb7f"
+   ],
+   "company": "Marvell Technology",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Public company earnings report, not a venture round.",
+   "description": "Public semiconductor company reporting quarterly revenue and a proposed Lumentum acquisition.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "record revenue of $3.155 billion",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/marvell-reports-record-3-155-billion-fiscal-q3-revenue-and-targets-over-11-billion-in-lumentum-merger-synergies/"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "discovery loop",
+   "candidate_ids": [
+    "eb731b800b63",
+    "fda7c520601f",
+    "10611093c762",
+    "15395e89f646",
+    "440d6f4aa7fa"
+   ],
+   "company": "Discovery Loop",
+   "website": null,
+   "amount_usd": 1200000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "Radical Ventures",
+    "Khosla Ventures"
+   ],
+   "investors": [
+    "Radical Ventures",
+    "Khosla Ventures",
+    "Lightspeed",
+    "Kleiner Perkins",
+    "Doerr Capital",
+    "Alphabet"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Builds AI agents for automated scientific and engineering research.",
+   "description": "AI startup founded by Jeff Dean and ex-Google researchers building AI agents that run experiments to accelerate science and engineering.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "raises $1.2 billion in seed round",
+    "round": "raises $1.2 billion in seed round",
+    "lead": "led by Radical Ventures and Khosla Ventures (per web search of TechCrunch/newscord coverage)",
+    "investors": "Lightspeed, Kleiner Perkins, Doerr Capital, and Google's parent Alphabet (web search result)"
+   },
+   "source_urls": [
+    "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+    "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+    "https://newscord.org/article/discovery-loop-closes-12-billion-seed-round-led-by-radical-ventures-and-khosla-v--Story_20261202_JeffDeansnewstartupD9a656f51"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "riverlane",
+   "candidate_ids": [
+    "ed6febdf6b58"
+   ],
+   "company": "Riverlane",
+   "website": null,
+   "amount_usd": 140000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series D",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "Planet First Partners"
+   ],
+   "investors": [
+    "Planet First Partners",
+    "NVIDIA",
+    "AMD Ventures",
+    "Rigetti Computing",
+    "Fidelity International",
+    "Ten Eleven Ventures",
+    "Railpen",
+    "Liberty Global",
+    "Future Planet Capital",
+    "Cambridge Innovation Capital",
+    "ETF Partners",
+    "Paeonia Group"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "GB",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Quantum error correction; no AI/ML product claim in the article.",
+   "description": "Quantum error correction technology provider (Deltaflow hardware, Deltakit software) for quantum computers.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "has raised $140 mn in Series D funding",
+    "round": "raised $140 mn in Series D funding",
+    "lead": "Planet First Partners led the financing round",
+    "investors": "Planet First Partners led the financing round, joined by NVIDIA, AMD Ventures, quantum computing company Rigetti Computing and financial investors Fidelity International, acting for and on behalf of certain funds, Ten Eleven Ventures, Railpen, Liberty Global and Future Planet Capital. Existing shareholders Cambridge Innovation Capital, ETF Partners and Paeonia Group also participated."
+   },
+   "source_urls": [
+    "https://beinsure.com/news/riverlane-raises-140mn-for-quantum-error-correction/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "series a to pre ipo",
+   "candidate_ids": [
+    "ead0a0802b4a"
+   ],
+   "company": "Glade Brook Capital Partners",
+   "website": null,
+   "amount_usd": 1100000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Venture fund close, not a company.",
+   "description": "Growth equity firm closing its fifth Strategic Growth Fund, SG V.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "closed SG V at $1.1 billion",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.unite.ai/series-a-to-pre-ipo-glade-brooks-sg-v-fund-raises-1-1b-beating-750m-goal/"
+   ],
+   "exclude_reason": "fund"
+  },
+  {
+   "group_key": "french startups",
+   "candidate_ids": [
+    "ca8343ddb3c2"
+   ],
+   "company": "Genesis AI",
+   "website": null,
+   "amount_usd": 491400000,
+   "amount_disclosed": true,
+   "currency_note": "EUR 455M converted at 1.08",
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [
+    "Bpifrance",
+    "Ericsson",
+    "AMD Ventures",
+    "Nvidia",
+    "Khosla Ventures",
+    "Premji Invest",
+    "Zoom",
+    "Samsung Next",
+    "Eclipse Ventures",
+    "HSG",
+    "Durable Capital Partners"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "FR",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Develops AI-driven intelligent robots.",
+   "description": "French startup developing intelligent robots; round reported in a monthly French funding roundup (November).",
+   "confidence": 0.4,
+   "evidence": {
+    "amount": "Genesis AI brought in €455 million",
+    "round": null,
+    "lead": null,
+    "investors": "Genesis AI 455 Bpifrance, Ericsson, AMD Ventures, Nvidia, Khosla Ventures, Premji Invest, Zoom, Samsung Next, Eclipse Ventures, HSG, Durable Capital Partners, Business Angels"
+   },
+   "source_urls": [
+    "https://www.journaldunet.com/en/1559639-french-startups-raise-680-million-in-november-boosted-by-genesis-ai-round/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "vodafone",
+   "candidate_ids": [
+    "cf8635a21965"
+   ],
+   "company": "Vodafone",
+   "website": null,
+   "amount_usd": 470000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "GB",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Public telecom company; debt financing.",
+   "description": "Telecom operator securing European financing for African network expansion.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Vodafone secures $470M in European funding",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.connectingafrica.com/investment/vodafone-secures-470m-in-european-funding-for-african-network-expansion"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "dyna robotics",
+   "candidate_ids": [
+    "9ac2dfa6716c"
+   ],
+   "company": "Dyna Robotics",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Builds robots and the AI that controls them.",
+   "description": "Bay Area robotics startup building AI-controlled robots; reported to be in talks to raise, round not closed.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "is in talks to raise $300 million at a $3 billion valuation",
+    "round": "The funding round has not closed.",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://wisevoter.com/world/us/ca/san-francisco/2026/12/02/dyna-robotics-talks-raise-300-million"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "catalym",
+   "candidate_ids": [
+    "0eddf3deb2d4",
+    "a47d8bdd3a74",
+    "766c19f3248d"
+   ],
+   "company": "CatalYm",
+   "website": null,
+   "amount_usd": 153000000,
+   "amount_disclosed": true,
+   "currency_note": "EUR 140.8M reported as approximately USD 153M",
+   "round_type": "Series E",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "Pacific Bridge NY",
+    "Forbion",
+    "Gilde Healthcare"
+   ],
+   "investors": [
+    "Pacific Bridge NY",
+    "Forbion",
+    "Gilde Healthcare",
+    "ATHOS AG",
+    "Kos Biotechnology Partners",
+    "TaiAx Life Science Fund",
+    "Omega Funds",
+    "Jeito Capital",
+    "Canaan Partners",
+    "Novartis Venture Fund",
+    "Brandon Capital Partners"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Clinical-stage oncology antibody developer; no AI/ML claim.",
+   "description": "Munich- and San Francisco-based biotech developing visugromab, a GDF-15 neutralizing antibody for cancer.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "closed a EUR 140.8 million (approximately USD 153 million) Series E financing",
+    "round": "Series E financing",
+    "lead": "Pacific Bridge NY, a new investor, led the round, with existing investors Forbion and Gilde Healthcare as co-leads.",
+    "investors": "New investors ATHOS AG, Kos Biotechnology Partners , and TaiAx Life Science Fund joined, as did existing investors including Omega Funds, Jeito Capital, Canaan Partners, Novartis Venture Fund, and Brandon Capital Partners."
+   },
+   "source_urls": [
+    "https://allsci.com/news/biotech/gdf-15-antibody-catalym-raises-1408m-series-e-to/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "alterome therapeutics",
+   "candidate_ids": [
+    "3b8317ce21ad",
+    "49594c290e0c"
+   ],
+   "company": "Alterome Therapeutics",
+   "website": null,
+   "amount_usd": 140000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series C",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "Boxer Capital Management",
+    "Life Sciences at Goldman Sachs Alternatives",
+    "Nextech"
+   ],
+   "investors": [
+    "Boxer Capital Management",
+    "Life Sciences at Goldman Sachs Alternatives",
+    "Nextech",
+    "OrbiMed",
+    "Vida Ventures",
+    "Canaan",
+    "Invus",
+    "Deerfield Management",
+    "BB Biotech",
+    "Perceptive Advisors",
+    "Norwest",
+    "Brahma Capital"
+   ],
+   "hq_city": "San Diego",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Precision oncology biotech; no AI/ML claim in the article.",
+   "description": "San Diego precision oncology biotech developing KRAS-targeting cancer therapies such as ALTA3263.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "raised $140 million in a series C financing",
+    "round": "series C financing",
+    "lead": "series C financing led by Boxer Capital Management, Life Sciences at Goldman Sachs Alternatives, and Nextech",
+    "investors": "Existing backers OrbiMed, Vida Ventures, Canaan, and Invus joined the series C alongside Deerfield Management, BB Biotech, Perceptive Advisors, Norwest, and Brahma Capital."
+   },
+   "source_urls": [
+    "https://wisevoter.com/world/us/ca/san-diego/2026/12/02/alterome-therapeutics-140-million-series-c"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "milo",
+   "candidate_ids": [
+    "e25303cf467e"
+   ],
+   "company": "Milo",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Crypto-backed mortgage lender; interview piece with no new round.",
+   "description": "Fintech offering crypto-backed mortgages; profile interview, mentions earlier $24M equity raised.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "raised $24 million in equity funding",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/milo-profile-josip-rupena-interview/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "barings and counterpointesre provide",
+   "candidate_ids": [
+    "dd113d103b15"
+   ],
+   "company": "SolTerra (Cascada Bend)",
+   "website": null,
+   "amount_usd": 84200000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Real estate construction financing.",
+   "description": "Construction financing package for a real estate development, not a venture round.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "$84.2 million joint financing package",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.citybiz.co/article/940845/barings-and-counterpointesre-provide-84-2-million-in-construction-financing-for-cascada-bend/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "outset",
+   "candidate_ids": [
+    "54f78399f206",
+    "dee5b54d0bfc",
+    "1b61492f031f",
+    "88c2ab6f8938",
+    "89057120b0d3"
+   ],
+   "company": "Outset",
+   "website": null,
+   "amount_usd": 80000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series C",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "Scale Venture Partners"
+   ],
+   "investors": [
+    "Scale Venture Partners",
+    "Dropbox Ventures",
+    "Figma Ventures",
+    "HubSpot Ventures",
+    "Y Combinator",
+    "Adverb Ventures",
+    "8VC",
+    "Radical Ventures",
+    "Lightbank",
+    "Blue Cloud Ventures",
+    "01 Advisors"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI-native platform with an AI moderator for customer research.",
+   "description": "AI-native customer understanding platform running AI-moderated interviews, surveys and simulations.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "announced $80 million in Series C funding",
+    "round": "$80 million in Series C funding",
+    "lead": "Series C funding led by Scale Venture Partners",
+    "investors": "The full list of investors includes Scale Venture Partners, Dropbox Ventures, Figma Ventures, HubSpot Ventures, Y Combinator, Adverb Ventures, 8VC, Radical Ventures, Lightbank, Blue Cloud Ventures, 01 Advisors."
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/outset-raises-80-million-series-c-to-bring-customer-understanding-into-every-decision-302954622.html"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "ora",
+   "candidate_ids": [
+    "92462089909f",
+    "638ed500a5f8",
+    "f1a45280fc62"
+   ],
+   "company": "Ora",
+   "website": null,
+   "amount_usd": 75000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "Sequoia",
+    "Index Ventures",
+    "Bessemer Venture Partners"
+   ],
+   "investors": [
+    "Sequoia",
+    "Index Ventures",
+    "Bessemer Venture Partners",
+    "Innovation Endeavors",
+    "Vine Ventures",
+    "Lukach Ventures"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IL",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Builds infrastructure and standards for AI agents.",
+   "description": "Israeli AI startup building infrastructure and open standards (AgentReady) so AI agents can use websites.",
+   "confidence": 0.75,
+   "evidence": {
+    "amount": "raised $75 million across seed and Series A financing",
+    "round": "across seed and Series A financing",
+    "lead": "Sequoia and Index Ventures led the seed round, while Bessemer Venture Partners led the Series A.",
+    "investors": "Innovation Endeavors, Vine Ventures and Lukach Ventures also joined the Series A."
+   },
+   "source_urls": [
+    "https://www.unite.ai/ora-raises-75m-across-seed-and-series-a-to-build-an-agent-ready-web/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "ocean atomics",
+   "candidate_ids": [
+    "0785bb0c282d",
+    "048c8abd19ee",
+    "1d888118b6e2",
+    "cf285eb55faa",
+    "862f6bf12e79"
+   ],
+   "company": "Ocean Atomics",
+   "website": null,
+   "amount_usd": 75000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Bethesda",
+   "hq_state": "MD",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Marine nuclear reactor developer; no AI claim.",
+   "description": "Developing 50-megawatt pressurized water reactors for installation on ships.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "raised a $75 million seed round",
+    "round": "$75 million seed round",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://wisevoter.com/world/us/2026/12/02/ocean-atomics-75m-seed-ship-reactors"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "relief cardiovascular",
+   "candidate_ids": [
+    "1245b49a5656",
+    "f8545cdac026",
+    "139796dc3533"
+   ],
+   "company": "Relief Cardiovascular",
+   "website": null,
+   "amount_usd": 62000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "EQT Life Sciences"
+   ],
+   "investors": [
+    "EQT Life Sciences",
+    "415 Capital",
+    "Angelini Ventures",
+    "Longview Ventures",
+    "Advent Life Sciences"
+   ],
+   "hq_city": "Irvine",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Heart failure implant device; no AI/ML claim.",
+   "description": "Medical device company developing a valve-and-sensor implant for heart failure congestion.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "oversubscribed $62M Series B financing",
+    "round": "$62M Series B financing",
+    "lead": "The round was led by new investor EQT Life Sciences",
+    "investors": "alongside 415 Capital , Angelini Ventures (together with the European Investment Bank's Aurea co-investment facility), Longview Ventures (an affiliate of Broadview Ventures) and a new undisclosed strategic investor"
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/relief-cardiovascular-announces-oversubscribed-62m-series-b-financing-to-expand-clinical-program-for-device-based-decongestion-therapy-in-heart-failure-302954398.html"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "loftyinc capital",
+   "candidate_ids": [
+    "c205d8bcfde3"
+   ],
+   "company": "LoftyInc Capital",
+   "website": null,
+   "amount_usd": 60000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Venture fund close.",
+   "description": "Venture capital fund closing $60M+ to back African startups.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "Closes $60 Million-Plus Fund",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.techinafrica.com/loftyinc-capital-closes-60-million-plus-fund-to-accelerate-african-startup-growth/"
+   ],
+   "exclude_reason": "fund"
+  },
+  {
+   "group_key": "delafield energy",
+   "candidate_ids": [
+    "7021ed700819"
+   ],
+   "company": "Delafield Energy",
+   "website": null,
+   "amount_usd": 50000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Solar-plus-storage developer; no AI claim in title.",
+   "description": "Developer raising US$50M for a 3GW solar-plus-storage pipeline.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "raises US$50 million for 3GW solar-plus-storage pipeline",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.pv-tech.org/delafield-energy-raises-us50-million-for-3gw-solar-plus-storage-pipeline/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "greystone provides 46 2 million",
+   "candidate_ids": [
+    "4c320dfa1f50"
+   ],
+   "company": "Greystone",
+   "website": null,
+   "amount_usd": 46200000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Real estate financing.",
+   "description": "Real estate lender providing debt and equity financing for a Florida affordable housing community.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "approximately $46.2 million in combined debt and equity financing",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.citybiz.co/article/940940/greystone-provides-46-2-million-in-financing-for-florida-affordable-housing-community/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "rangeview",
+   "candidate_ids": [
+    "a88428d26eee",
+    "82dcc0b647e1",
+    "76e2d1a9b6b1",
+    "32732b5942e7"
+   ],
+   "company": "Rangeview",
+   "website": null,
+   "amount_usd": 43000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "Sequoia Capital"
+   ],
+   "investors": [
+    "Sequoia Capital"
+   ],
+   "hq_city": "El Segundo",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Press release says it combines 3D printed tooling, automation and machine learning in a software-defined foundry.",
+   "description": "Advanced investment casting company running an automated, software-defined foundry for defense, energy and aerospace parts.",
+   "confidence": 0.85,
+   "evidence": {
+    "amount": "raised $43 million in a Series A round led by Sequoia Capital",
+    "round": "Series A round",
+    "lead": "Series A round led by Sequoia Capital",
+    "investors": "Series A round led by Sequoia Capital"
+   },
+   "source_urls": [
+    "https://www.globenewswire.com/news-release/2026/12/02/3413922/0/en/rangeview-raises-43-million-series-a-led-by-sequoia-capital-to-expand-u-s-manufacturing-capacity.html"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "farmart",
+   "candidate_ids": [
+    "1a9117cf98a8",
+    "10e03980cf10",
+    "2dfed5994066",
+    "f2e7c48c8f25"
+   ],
+   "company": "FarMart",
+   "website": null,
+   "amount_usd": 35000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series C",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "IFDK",
+    "Orios Capital",
+    "BIO"
+   ],
+   "investors": [
+    "IFDK",
+    "Orios Capital",
+    "BIO"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Headlines say funding will scale AI capabilities at the agrifood platform.",
+   "description": "Indian agrifood services platform; Series C to scale AI capabilities and farmer network.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "FarMart raises $35M Series C",
+    "round": "raises $35M Series C",
+    "lead": "led by IFDK, Orios Capital and BIO",
+    "investors": "led by IFDK, Orios Capital and BIO"
+   },
+   "source_urls": [
+    "https://app.dealroom.co/news/note/farmart-raises-35m-series-c-to-build-out-ai-farmer-network"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "narrative",
+   "candidate_ids": [
+    "73088cd5223a",
+    "7caf84d14914",
+    "596052492d49",
+    "b3fdfe404803"
+   ],
+   "company": "Narrative",
+   "website": null,
+   "amount_usd": 30000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "Threshold Ventures",
+    "Slow Ventures"
+   ],
+   "investors": [
+    "Threshold Ventures",
+    "Slow Ventures"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI platform with agents for risk and compliance teams.",
+   "description": "New York AI platform for risk and compliance teams at regulated firms; emerged from stealth.",
+   "confidence": 0.85,
+   "evidence": {
+    "amount": "raised $30 million in total funding, co-led by Threshold Ventures and Slow Ventures",
+    "round": null,
+    "lead": "co-led by Threshold Ventures and Slow Ventures",
+    "investors": "co-led by Threshold Ventures and Slow Ventures"
+   },
+   "source_urls": [
+    "https://wisevoter.com/world/us/ny/new-york-city/2026/12/02/narrative-raises-30m-ai-compliance-platform",
+    "https://www.law360.com/pulse/amp/articles/2561910"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "tilray brands ceo irwin",
+   "candidate_ids": [
+    "0b14d954abd2"
+   ],
+   "company": "Tilray Brands",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Public company, no AI.",
+   "description": "Public cannabis and beverage company; CEO interview about cost savings.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "approximately US$20 million in annualized savings",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/tilray-brands-ceo-irwin-simon-evolving-the-business/"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "realsenseid",
+   "candidate_ids": [
+    "0faaca7ddac2",
+    "9aa9755093cd"
+   ],
+   "company": "RealSenseID",
+   "website": null,
+   "amount_usd": 19000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "dormakaba"
+   ],
+   "investors": [
+    "dormakaba"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Facial authentication technology described as intelligent biometric authentication.",
+   "description": "Biometric facial authentication access-control company spun off from RealSense Inc.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "backed by up to $19 million from a Series B funding round",
+    "round": "Series B funding round",
+    "lead": "The latest funding round for RealSenseID was led by dormakaba",
+    "investors": "led by dormakaba"
+   },
+   "source_urls": [
+    "https://www.biometricupdate.com/202612/realsenseid-launches-with-growing-biometric-access-control-pipeline-19m-series-b"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "govai",
+   "candidate_ids": [
+    "6d3f7ca6cafd",
+    "7b0df310ac67"
+   ],
+   "company": "GovAI",
+   "website": null,
+   "amount_usd": 18000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "Inovia"
+   ],
+   "investors": [
+    "Inovia",
+    "Spider",
+    "FCVC",
+    "Garage"
+   ],
+   "hq_city": "Waterloo",
+   "hq_state": null,
+   "hq_country": "CA",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI work platform and AI agents for local government.",
+   "description": "AI work platform for local government; US$18M total funding including a US$10M Series A.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "announced US$18 million in total funding",
+    "round": "a US$10 million Series A led by Inovia",
+    "lead": "Series A led by Inovia",
+    "investors": "with participation from Spider, FCVC, Garage and nearly all of the company's earlier investors"
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "legion health",
+   "candidate_ids": [
+    "b36f2cd71a73",
+    "b5c5b98c2b7e",
+    "df77ac004c08",
+    "3a20fb47483f"
+   ],
+   "company": "Legion Health",
+   "website": null,
+   "amount_usd": 17000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "Nava Ventures"
+   ],
+   "investors": [
+    "Nava Ventures",
+    "Y Combinator",
+    "Alumni Ventures"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI-native virtual clinic with an agentic care platform.",
+   "description": "AI-native virtual psychiatry clinic with an agentic care platform and a Utah AI prescription renewal pilot.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "announced $17 million in Series A funding led by Nava Ventures",
+    "round": "$17 million in Series A funding",
+    "lead": "Series A funding led by Nava Ventures",
+    "investors": "with participation from Y Combinator, Alumni Ventures, and many existing investors"
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/legion-health-raises-17-million-series-a-announces-utah-pilot-for-ai-assisted-psychiatric-prescription-renewals-302954960.html"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "listener com",
+   "candidate_ids": [
+    "77b489b52da2"
+   ],
+   "company": "Listener.com",
+   "website": null,
+   "amount_usd": 500000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Pre-Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Title says AI-powered podcast campaign reporting.",
+   "description": "AI-powered podcast campaign reporting platform.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "Raises $500,000 Pre-Seed Round",
+    "round": "Pre-Seed Round",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.usatoday.com/press-release/story/61435/listener-com-raises-500000-pre-seed-round-for-ai-powered-podcast-campaign-reporting/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "zimbabwes procode platforms",
+   "candidate_ids": [
+    "4c9009f375ec"
+   ],
+   "company": "Procode Platforms",
+   "website": null,
+   "amount_usd": 30000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "ZW",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Blockchain securities trading, no AI.",
+   "description": "Zimbabwe blockchain-based securities trading platform.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "Raises $30,000",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.techinafrica.com/zimbabwes-procode-platforms-raises-30000-to-expand-blockchain-based-securities-trading/"
+   ],
+   "exclude_reason": null
+  }
+ ]
+}

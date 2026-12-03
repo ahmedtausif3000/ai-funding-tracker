@@ -1,0 +1,316 @@
+{
+ "run_date": "2026-12-03",
+ "extractor": "claude-code routine",
+ "notes": "Merged duplicate groups: marine nuclear startup + ocean atomics; eqt life sciences leads + relief cardiovascular. Ora HQ taken from CTech headline (Israeli); Ora round is combined seed + Series A, labelled Series A. Delafield body blocked (403), title only, amount $50M below nothing special but HQ unknown.",
+ "rows": [
+  {
+   "group_key": "milo",
+   "candidate_ids": [
+    "e25303cf467e"
+   ],
+   "company": "Milo",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Crypto-backed mortgage lender; interview piece with no new round.",
+   "description": "Fintech offering crypto-backed mortgages; profile interview, mentions earlier $24M equity raised.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "raised $24 million in equity funding",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/milo-profile-josip-rupena-interview/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "barings and counterpointesre provide",
+   "candidate_ids": [
+    "dd113d103b15"
+   ],
+   "company": "SolTerra (Cascada Bend)",
+   "website": null,
+   "amount_usd": 84200000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Real estate construction financing.",
+   "description": "Construction financing package for a real estate development, not a venture round.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "$84.2 million joint financing package",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.citybiz.co/article/940845/barings-and-counterpointesre-provide-84-2-million-in-construction-financing-for-cascada-bend/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "outset",
+   "candidate_ids": [
+    "54f78399f206",
+    "dee5b54d0bfc",
+    "1b61492f031f",
+    "88c2ab6f8938",
+    "89057120b0d3"
+   ],
+   "company": "Outset",
+   "website": null,
+   "amount_usd": 80000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series C",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "Scale Venture Partners"
+   ],
+   "investors": [
+    "Scale Venture Partners",
+    "Dropbox Ventures",
+    "Figma Ventures",
+    "HubSpot Ventures",
+    "Y Combinator",
+    "Adverb Ventures",
+    "8VC",
+    "Radical Ventures",
+    "Lightbank",
+    "Blue Cloud Ventures",
+    "01 Advisors"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI-native platform with an AI moderator for customer research.",
+   "description": "AI-native customer understanding platform running AI-moderated interviews, surveys and simulations.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "announced $80 million in Series C funding",
+    "round": "$80 million in Series C funding",
+    "lead": "Series C funding led by Scale Venture Partners",
+    "investors": "The full list of investors includes Scale Venture Partners, Dropbox Ventures, Figma Ventures, HubSpot Ventures, Y Combinator, Adverb Ventures, 8VC, Radical Ventures, Lightbank, Blue Cloud Ventures, 01 Advisors."
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/outset-raises-80-million-series-c-to-bring-customer-understanding-into-every-decision-302954622.html"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "ora",
+   "candidate_ids": [
+    "92462089909f",
+    "638ed500a5f8",
+    "f1a45280fc62"
+   ],
+   "company": "Ora",
+   "website": null,
+   "amount_usd": 75000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "Sequoia",
+    "Index Ventures",
+    "Bessemer Venture Partners"
+   ],
+   "investors": [
+    "Sequoia",
+    "Index Ventures",
+    "Bessemer Venture Partners",
+    "Innovation Endeavors",
+    "Vine Ventures",
+    "Lukach Ventures"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IL",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Builds infrastructure and standards for AI agents.",
+   "description": "Israeli AI startup building infrastructure and open standards (AgentReady) so AI agents can use websites.",
+   "confidence": 0.75,
+   "evidence": {
+    "amount": "raised $75 million across seed and Series A financing",
+    "round": "across seed and Series A financing",
+    "lead": "Sequoia and Index Ventures led the seed round, while Bessemer Venture Partners led the Series A.",
+    "investors": "Innovation Endeavors, Vine Ventures and Lukach Ventures also joined the Series A."
+   },
+   "source_urls": [
+    "https://www.unite.ai/ora-raises-75m-across-seed-and-series-a-to-build-an-agent-ready-web/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "ocean atomics",
+   "candidate_ids": [
+    "0785bb0c282d",
+    "048c8abd19ee",
+    "1d888118b6e2",
+    "cf285eb55faa",
+    "862f6bf12e79"
+   ],
+   "company": "Ocean Atomics",
+   "website": null,
+   "amount_usd": 75000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Bethesda",
+   "hq_state": "MD",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Marine nuclear reactor developer; no AI claim.",
+   "description": "Developing 50-megawatt pressurized water reactors for installation on ships.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "raised a $75 million seed round",
+    "round": "$75 million seed round",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://wisevoter.com/world/us/2026/12/02/ocean-atomics-75m-seed-ship-reactors"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "relief cardiovascular",
+   "candidate_ids": [
+    "1245b49a5656",
+    "f8545cdac026",
+    "139796dc3533"
+   ],
+   "company": "Relief Cardiovascular",
+   "website": null,
+   "amount_usd": 62000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [
+    "EQT Life Sciences"
+   ],
+   "investors": [
+    "EQT Life Sciences",
+    "415 Capital",
+    "Angelini Ventures",
+    "Longview Ventures",
+    "Advent Life Sciences"
+   ],
+   "hq_city": "Irvine",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Heart failure implant device; no AI/ML claim.",
+   "description": "Medical device company developing a valve-and-sensor implant for heart failure congestion.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "oversubscribed $62M Series B financing",
+    "round": "$62M Series B financing",
+    "lead": "The round was led by new investor EQT Life Sciences",
+    "investors": "alongside 415 Capital , Angelini Ventures (together with the European Investment Bank's Aurea co-investment facility), Longview Ventures (an affiliate of Broadview Ventures) and a new undisclosed strategic investor"
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/relief-cardiovascular-announces-oversubscribed-62m-series-b-financing-to-expand-clinical-program-for-device-based-decongestion-therapy-in-heart-failure-302954398.html"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "loftyinc capital",
+   "candidate_ids": [
+    "c205d8bcfde3"
+   ],
+   "company": "LoftyInc Capital",
+   "website": null,
+   "amount_usd": 60000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Venture fund close.",
+   "description": "Venture capital fund closing $60M+ to back African startups.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "Closes $60 Million-Plus Fund",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.techinafrica.com/loftyinc-capital-closes-60-million-plus-fund-to-accelerate-african-startup-growth/"
+   ],
+   "exclude_reason": "fund"
+  },
+  {
+   "group_key": "delafield energy",
+   "candidate_ids": [
+    "7021ed700819"
+   ],
+   "company": "Delafield Energy",
+   "website": null,
+   "amount_usd": 50000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-02",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Solar-plus-storage developer; no AI claim in title.",
+   "description": "Developer raising US$50M for a 3GW solar-plus-storage pipeline.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "raises US$50 million for 3GW solar-plus-storage pipeline",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.pv-tech.org/delafield-energy-raises-us50-million-for-3gw-solar-plus-storage-pipeline/"
+   ],
+   "exclude_reason": null
+  }
+ ]
+}

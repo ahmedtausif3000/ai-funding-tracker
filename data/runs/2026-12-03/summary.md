@@ -1,0 +1,11 @@
+# Run 2026-12-03
+- Feed health: all gnews feeds returned HTTP 200 (see candidates.json stats); many publisher pages blocked (401/403/429) or skipped.
+- Counts: 32 groups across 4 parts; 27 rows extracted; 25 inserted, 2 merged into existing rounds; 281 rounds in view (1507 total).
+- In-scope rounds added:
+  - Discovery Loop: $1.2B Seed, led by Radical Ventures and Khosla Ventures
+  - Outset: $80M Series C, led by Scale Venture Partners
+  - Rangeview: $43M Series A, led by Sequoia Capital
+  - Narrative: $30M (unspecified venture), co-led by Threshold Ventures and Slow Ventures
+  - Legion Health: $17M Series A, led by Nava Ventures
+- Suspicious: Discovery Loop HQ not stated in any retrievable text (US assumed, confidence 0.6); leads/investors come from web search summaries since Reuters/TechCrunch pages were unreachable. Genesis AI row comes from a French monthly roundup (round was in November). Dyna Robotics ($300M) is only "in talks" and is excluded as not-funding.
+- Out of scope noted: Riverlane (GB), Ora (IL), GovAI (CA), FarMart (IN), CatalYm and Alterome (biotech, no AI claim), Ocean Atomics (nuclear, no AI claim).
