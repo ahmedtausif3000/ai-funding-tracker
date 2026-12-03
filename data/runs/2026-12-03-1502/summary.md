@@ -1,0 +1,19 @@
+# Run 2026-12-03-1502
+- Feed health: all listed feeds returned HTTP 200; many article bodies were blocked (403/401) or skipped, so several rows rely on headlines or web search.
+- Counts: 48 groups, 47 rows extracted (1 dropped), 34 inserted, 13 merged, 31 excluded on insert; 284 in view of 1541 total.
+- In-scope rounds added:
+  - Discovery Loop: $1.2B Seed, led by Radical Ventures and Khosla Ventures
+  - Nuvacore: $200M Series A, led by Coatue
+  - Nominal: $240M Series C (announced 2026-11-09; leads not in text)
+  - Model ML: $250M Series B (announced 2026-11-17), co-led by General Atlantic and QED
+  - Method Security: $140M Series B (lead unknown)
+  - Kernel: $60M Series B, led by Lightspeed
+  - Pangram: $50M Series A, led by Andreessen Horowitz
+  - Roger Healthcare: $30M Series A, led by M13
+- Suspicious:
+  - Pangram: web search showed only a $9M round in July 2026. The $50M a16z round is from headlines only.
+  - Method Security: search did not confirm the $140M (headline only). HQ assumed US.
+  - Roger Healthcare: "$30M" may be total funding, not the Series A.
+  - Eon: $250M round led by Georgian, HQ unknown, so not in scope.
+  - OpenAI $20B: reported as not closed, excluded.
+  - Ex-DeepMind $40M group dropped (company unnamed).
