@@ -1,0 +1,11 @@
+# Run 2026-12-04
+- Feed health: all feeds in candidates.json returned HTTP 200; many publisher pages blocked (403), so two lookups were done via web search (Panthalassa, Antidote Health).
+- Counts: 46 groups -> 46 rows extracted (1 stale row dropped), 39 inserted, 7 merged, 288 in view (1580 total).
+- In-scope rounds added (US, AI/ML, >= $15M):
+  - Baseten, $3B Series G, led by Sands Capital and Altimeter Capital
+  - Cognition, $3B+ (unspecified round), led by Founders Fund, General Catalyst, Lightspeed, Khosla, Avenir
+  - Panthalassa, $250M "Series B Plus", leads from web search only (Resilience Reserve, ARENA, 8090, Hanwha)
+  - Antidote Health, $200M Series B (includes debt), led by Flint Capital
+  - Sirona Medical, $40M Series D, led by Avidity Partners (older round, Oct)
+  - Ora, $50M Series A (Bessemer) and $25M seed (Sequoia, Index); HQ unknown
+- Suspicious: Tacit ($93.5M is cumulative, amount left null); Traysar seed (June) dropped as stale; Cardiology $62M startup unnamed and skipped; Narrative lead partially paywalled.
