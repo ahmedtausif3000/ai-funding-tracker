@@ -1,0 +1,465 @@
+{
+ "run_date": "2026-12-04",
+ "extractor": "claude-code routine",
+ "notes": "Part 3: Ora emitted as two rows (seed + Series A), HQ unknown. Tacit $93.5M is total funding across rounds, amount left null. General Medicine/Sirona are older rounds (Oct) in a Dec 3 roundup. Cardiology startup ($62M, blocked, unnamed, medical device) skipped. Elroy Air is a SPAC listing.",
+ "rows": [
+  {
+   "website": null,
+   "amount_usd": 175000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "No AI/ML claim.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Bay Area drone company Elroy Air goes public via SPAC after raising $175 million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "exclude_reason": "not-funding",
+   "group_key": "bay area drone",
+   "candidate_ids": [
+    "78b251754a6c"
+   ],
+   "company": "Elroy Air",
+   "description": "Autonomous cargo aircraft developer going public via SPAC.",
+   "announced_date": "2026-12-03",
+   "source_urls": [
+    "https://www.bizjournals.com/sanfrancisco/news/2026/12/03/elroy-air-ipo-spac-contra-costa-byron.html"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 145000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "No AI/ML claim.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "Cyient bags large $145 million multi-year deal from Europe telecom player",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "exclude_reason": "not-funding",
+   "group_key": "cyient",
+   "candidate_ids": [
+    "21c224abffa2"
+   ],
+   "company": "Cyient",
+   "description": "Service contract win, not funding.",
+   "announced_date": "2026-12-03",
+   "source_urls": [
+    "https://economictimes.indiatimes.com/tech/funding/cyient-bags-large-145-million-multi-year-deal-from-europe-telecom-player/articleshow/136409993.cms"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 153000000,
+   "amount_disclosed": true,
+   "currency_note": "EUR 140.8M as reported ($153M)",
+   "round_type": "Series E",
+   "stage_bucket": "Late Stage Venture",
+   "lead_investors": [
+    "Pacific Bridge NY",
+    "Forbion",
+    "Gilde Healthcare"
+   ],
+   "investors": [
+    "Pacific Bridge NY",
+    "Forbion",
+    "Gilde Healthcare",
+    "ATHOS KG",
+    "TaiAx Life Science Fund",
+    "Omega Funds",
+    "Jeito Capital",
+    "Canaan Partners",
+    "Brandon Capital Partners",
+    "Bioqube Ventures",
+    "Novartis Venture Fund",
+    "Vesalius Biocapital III",
+    "Kos Biotechnology Partners"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "DE",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Clinical-stage biopharma with no AI claim.",
+   "confidence": 0.85,
+   "evidence": {
+    "amount": "€140.8M ($153M) Series E financing round for CatalYm",
+    "round": "Series E financing",
+    "lead": "The Series E financing was led by Pacific Bridge NY and co-led by Forbion and Gilde Healthcare",
+    "investors": "participation from ATHOS KG, TaiAx Life Science Fund and existing investors Omega Funds, Jeito Capital, Canaan Partners, Brandon Capital Partners, Bioqube Ventures, Novartis Venture Fund and Vesalius Biocapital III"
+   },
+   "exclude_reason": null,
+   "group_key": "kos biotechnology",
+   "candidate_ids": [
+    "3b2ce04ebddb"
+   ],
+   "company": "CatalYm",
+   "announced_date": "2026-12-03",
+   "description": "Clinical-stage biopharma developing GDF-15-neutralizing antibody immunotherapies for oncology.",
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/kos-biotechnology-partners-invests-in-catalym-140-8m-153m-series-e-302957136.html"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 120000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "lead_investors": [
+    "Andreessen Horowitz"
+   ],
+   "investors": [
+    "Andreessen Horowitz",
+    "Matrix",
+    "VXI Capital",
+    "Eli Lilly and Company",
+    "Mercy Health",
+    "Granger Management",
+    "BoxGroup"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Online healthcare store; text makes no AI claim.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "today announced $120 million in Series B financing led by Andreessen Horowitz (a16z)",
+    "round": "$120 million in Series B financing",
+    "lead": "led by Andreessen Horowitz (a16z)",
+    "investors": "with participation from Matrix, VXI Capital, Eli Lilly and Company, Mercy Health through Granger Management, and BoxGroup"
+   },
+   "exclude_reason": null,
+   "group_key": "general medicine",
+   "candidate_ids": [
+    "c17abf647518"
+   ],
+   "company": "General Medicine",
+   "announced_date": "2026-10-06",
+   "description": "Nationwide online healthcare store to search, compare and buy care with upfront prices.",
+   "source_urls": [
+    "https://www.healthcareittoday.com/2026/12/03/general-medicine-raises-120-million-sirona-medical-raises-40m-series-d-otter-health-launches-with-8-million/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 40000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series D",
+   "stage_bucket": "Late Stage Venture",
+   "lead_investors": [
+    "Avidity Partners"
+   ],
+   "investors": [
+    "Avidity Partners",
+    "8VC",
+    "GreatPoint Ventures",
+    "KLT",
+    "Rose Park Advisors"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Cloud and AI-native radiology software platform with workflow AI.",
+   "confidence": 0.75,
+   "evidence": {
+    "amount": "$40 million in Series D financing led by Avidity Partners",
+    "round": "Series D financing",
+    "lead": "led by Avidity Partners",
+    "investors": "with participation from 8VC, GreatPoint Ventures, KLT, Rose Park Advisors"
+   },
+   "exclude_reason": null,
+   "group_key": "general medicine",
+   "candidate_ids": [
+    "c17abf647518"
+   ],
+   "company": "Sirona Medical",
+   "announced_date": "2026-10-15",
+   "description": "Cloud-native radiology software platform unifying PACS, reporting and workflow AI.",
+   "source_urls": [
+    "https://www.healthcareittoday.com/2026/12/03/general-medicine-raises-120-million-sirona-medical-raises-40m-series-d-otter-health-launches-with-8-million/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 8000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "lead_investors": [
+    "Fika Ventures",
+    "Evidenced"
+   ],
+   "investors": [
+    "Fika Ventures",
+    "Evidenced",
+    "Slow Ventures",
+    "Metrodora",
+    "CoFound Partners",
+    "Layout Ventures",
+    "Patient Capital",
+    "Semper Virens"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI-powered utilization management platform.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "$8 million in seed funding co-led by Fika Ventures and Evidenced",
+    "round": "seed funding",
+    "lead": "co-led by Fika Ventures and Evidenced",
+    "investors": "with participation from Slow Ventures, Metrodora, CoFound Partners, Layout Ventures, Patient Capital, and Semper Virens"
+   },
+   "exclude_reason": null,
+   "group_key": "general medicine",
+   "candidate_ids": [
+    "c17abf647518"
+   ],
+   "company": "Otter Health",
+   "announced_date": "2026-12-03",
+   "description": "AI-powered utilization management platform for payers and providers.",
+   "source_urls": [
+    "https://www.healthcareittoday.com/2026/12/03/general-medicine-raises-120-million-sirona-medical-raises-40m-series-d-otter-health-launches-with-8-million/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 100000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Metals refiner, no AI claim.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "Westwin Elements raises $100M for nickel refining plans",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "exclude_reason": null,
+   "group_key": "westwin elements",
+   "candidate_ids": [
+    "17628cc09073"
+   ],
+   "company": "Westwin Elements",
+   "description": "Nickel refining company.",
+   "announced_date": "2026-12-03",
+   "source_urls": [
+    "https://journalrecord.com/2026/12/03/westwin-elements-100-million-nickel-refinery-financing/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 100000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "No AI/ML claim.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "IREDA raises $100 million through ECB facility from SBI",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "exclude_reason": "public-company",
+   "group_key": "ireda",
+   "candidate_ids": [
+    "fcb75dd22e76"
+   ],
+   "company": "IREDA",
+   "description": "Indian state lender raising an external commercial borrowing.",
+   "announced_date": "2026-12-03",
+   "source_urls": [
+    "https://psuwatch.com/newsupdates/ireda-raises-100-million-through-ecb-facility-from-sbi"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Early Stage Venture",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Silent-speech headphones using ML to turn jaw/lip/tongue movement into text.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "A San Francisco startup has raised $93.5 million to develop headphones",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "exclude_reason": null,
+   "group_key": "san francisco startup",
+   "candidate_ids": [
+    "ea522adcab54"
+   ],
+   "company": "Tacit",
+   "announced_date": "2026-12-01",
+   "description": "Headphones that read silently mouthed words using radio sensing and machine learning.",
+   "source_urls": [
+    "https://timesofindia.indiatimes.com/technology/tech-news/a-san-francisco-startup-has-raised-93-5-million-to-develop-headphones-that-can-turn-movements-of-the-lips-tongue-and-jaw-into-written-words-without-the-wearer-making-a-sound/articleshow/136423529.cms",
+    "https://www.techspot.com/news/114795-startup-building-headphones-allow-you-talk-ai-without.html"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 83300000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CA",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "No AI/ML claim.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "Sitka Gold Closes $83.3 Million Financing with Participation from AngloGold Ashanti",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "exclude_reason": "public-company",
+   "group_key": "sitka gold",
+   "candidate_ids": [
+    "beb63fc48ada"
+   ],
+   "company": "Sitka Gold",
+   "description": "Public mining company financing.",
+   "announced_date": "2026-12-03",
+   "source_urls": [
+    "https://www.streetinsider.com/Newsfile/Sitka+Gold+Closes+%2483.3+Million+Financing+with+Participation+from+AngloGold+Ashanti/27432359.html"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 50000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "lead_investors": [
+    "Bessemer Venture Partners"
+   ],
+   "investors": [
+    "Bessemer Venture Partners",
+    "Sequoia",
+    "Index Ventures",
+    "Vine Ventures"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Builds agent-ready internet infrastructure for AI agents.",
+   "confidence": 0.75,
+   "evidence": {
+    "amount": "a $50 million Series A in November led by Bessemer Venture Partners",
+    "round": "Series A",
+    "lead": "led by Bessemer Venture Partners",
+    "investors": "Sequoia and Index also participated in the Series A, and Vine Ventures backed the company"
+   },
+   "exclude_reason": null,
+   "candidate_ids": [
+    "70f7b8001f7a"
+   ],
+   "group_key": "internet for",
+   "company": "Ora",
+   "description": "Builds infrastructure that adapts websites for AI agents to complete tasks and purchases.",
+   "announced_date": "2026-12-02",
+   "source_urls": [
+    "https://en.cryptonomist.ch/2026/12/03/internet-for-ai-agents/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 25000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "lead_investors": [
+    "Sequoia",
+    "Index Ventures"
+   ],
+   "investors": [
+    "Sequoia",
+    "Index Ventures"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Builds agent-ready internet infrastructure for AI agents.",
+   "confidence": 0.75,
+   "evidence": {
+    "amount": "a $25 million seed round in September led by Sequoia and Index Ventures",
+    "round": "seed round",
+    "lead": "led by Sequoia and Index Ventures",
+    "investors": "led by Sequoia and Index Ventures"
+   },
+   "exclude_reason": null,
+   "candidate_ids": [
+    "70f7b8001f7a"
+   ],
+   "group_key": "internet for",
+   "company": "Ora",
+   "description": "Builds infrastructure that adapts websites for AI agents to complete tasks and purchases.",
+   "announced_date": "2026-12-02",
+   "source_urls": [
+    "https://en.cryptonomist.ch/2026/12/03/internet-for-ai-agents/"
+   ]
+  }
+ ]
+}
