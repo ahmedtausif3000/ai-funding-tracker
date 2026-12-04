@@ -1,0 +1,1707 @@
+{
+  "run_date": "2026-12-04",
+  "generated_at": "2026-12-04T05:15:35.153Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 91
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 40
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 83
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 65
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 58
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 61
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 30
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 12
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 54
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 48
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 28
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 26
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 42
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 47
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 403,
+        "items": 0
+      }
+    ],
+    "raw_items": 1051,
+    "prefiltered": 186,
+    "dropped": {
+      "not_funding": 251,
+      "no_ai_hint": 104,
+      "below_min": 115,
+      "fund_close": 30,
+      "seen": 263,
+      "duplicate_link": 98,
+      "known_round": 131,
+      "noise": 4
+    },
+    "groups": 100,
+    "selected_groups": 46,
+    "candidates": 55,
+    "articles_fetched": 30,
+    "google_rate_limited": true
+  },
+  "groups": [
+    {
+      "key": "11 companies",
+      "company_guess": "11 Companies",
+      "amount_hint_usd": 50000000000,
+      "candidate_ids": [
+        "721cf4b6b1ef"
+      ]
+    },
+    {
+      "key": "aes completes 35 1 billion",
+      "company_guess": "AES Completes $35.1 Billion",
+      "amount_hint_usd": 35100000000,
+      "candidate_ids": [
+        "a234b325c6e0"
+      ]
+    },
+    {
+      "key": "goldman sachs alternatives",
+      "company_guess": "Goldman Sachs Alternatives",
+      "amount_hint_usd": 6200000000,
+      "candidate_ids": [
+        "7844ea5eebd5"
+      ]
+    },
+    {
+      "key": "baseten",
+      "company_guess": "Baseten",
+      "amount_hint_usd": 3000000000,
+      "candidate_ids": [
+        "85a2b3ef9681",
+        "c272c53ae901",
+        "f0a58b51ad15"
+      ]
+    },
+    {
+      "key": "cognition",
+      "company_guess": "Cognition",
+      "amount_hint_usd": 3000000000,
+      "candidate_ids": [
+        "c3e4b9cbcd84",
+        "e9d1a67bf3a5"
+      ]
+    },
+    {
+      "key": "hershey to",
+      "company_guess": "Hershey To",
+      "amount_hint_usd": 2800000000,
+      "candidate_ids": [
+        "710fb4fff00e"
+      ]
+    },
+    {
+      "key": "ambienta",
+      "company_guess": "Ambienta",
+      "amount_hint_usd": 2500000000,
+      "candidate_ids": [
+        "ded618c9a669"
+      ]
+    },
+    {
+      "key": "netapp reports record 2 30",
+      "company_guess": "NetApp Reports Record $2.30",
+      "amount_hint_usd": 2300000000,
+      "candidate_ids": [
+        "25c653d428d4"
+      ]
+    },
+    {
+      "key": "deutsche asset management",
+      "company_guess": "Deutsche Asset Management",
+      "amount_hint_usd": 1700000000,
+      "candidate_ids": [
+        "3c23faf5e738"
+      ]
+    },
+    {
+      "key": "t rowe price",
+      "company_guess": "T. ROWE PRICE",
+      "amount_hint_usd": 880000000,
+      "candidate_ids": [
+        "b0dbebcb665c",
+        "b7f74c27be38"
+      ]
+    },
+    {
+      "key": "mongodb reports 781 7 million",
+      "company_guess": "MongoDB Reports $781.7 Million",
+      "amount_hint_usd": 781700000,
+      "candidate_ids": [
+        "9676ccdbbe0c"
+      ]
+    },
+    {
+      "key": "zelestra",
+      "company_guess": "Zelestra",
+      "amount_hint_usd": 754000000,
+      "candidate_ids": [
+        "d457c7102f18"
+      ]
+    },
+    {
+      "key": "oportun issues 372 million",
+      "company_guess": "Oportun Issues $372 Million",
+      "amount_hint_usd": 372000000,
+      "candidate_ids": [
+        "cac5e0ac5f40"
+      ]
+    },
+    {
+      "key": "healthequity reports 350 2 million",
+      "company_guess": "HealthEquity Reports $350.2 Million",
+      "amount_hint_usd": 350200000,
+      "candidate_ids": [
+        "4192923bf3c7"
+      ]
+    },
+    {
+      "key": "cubera",
+      "company_guess": "Cubera",
+      "amount_hint_usd": 335000000,
+      "candidate_ids": [
+        "76535e9062bd"
+      ]
+    },
+    {
+      "key": "gitlab reports 293 6 million",
+      "company_guess": "GitLab Reports $293.6 Million",
+      "amount_hint_usd": 293600000,
+      "candidate_ids": [
+        "10a9bc7734b4"
+      ]
+    },
+    {
+      "key": "portland wave energy startup",
+      "company_guess": "Portland wave-energy startup",
+      "amount_hint_usd": 250000000,
+      "candidate_ids": [
+        "1c4b6399f02f"
+      ]
+    },
+    {
+      "key": "yielco",
+      "company_guess": "YIELCO",
+      "amount_hint_usd": 240000000,
+      "candidate_ids": [
+        "6b30fdb61f3d"
+      ]
+    },
+    {
+      "key": "asana reports 219 3 million",
+      "company_guess": "Asana Reports $219.3 Million",
+      "amount_hint_usd": 219300000,
+      "candidate_ids": [
+        "49214dc85d46"
+      ]
+    },
+    {
+      "key": "antidote health",
+      "company_guess": "Antidote Health",
+      "amount_hint_usd": 200000000,
+      "candidate_ids": [
+        "3a8db38e5933"
+      ]
+    },
+    {
+      "key": "bay area drone",
+      "company_guess": "Bay Area drone company",
+      "amount_hint_usd": 175000000,
+      "candidate_ids": [
+        "78b251754a6c"
+      ]
+    },
+    {
+      "key": "cyient",
+      "company_guess": "Cyient",
+      "amount_hint_usd": 145000000,
+      "candidate_ids": [
+        "21c224abffa2"
+      ]
+    },
+    {
+      "key": "kos biotechnology",
+      "company_guess": "Kos Biotechnology",
+      "amount_hint_usd": 140800000,
+      "candidate_ids": [
+        "3b2ce04ebddb"
+      ]
+    },
+    {
+      "key": "general medicine",
+      "company_guess": "General Medicine",
+      "amount_hint_usd": 120000000,
+      "candidate_ids": [
+        "c17abf647518"
+      ]
+    },
+    {
+      "key": "westwin elements",
+      "company_guess": "Westwin Elements",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "17628cc09073"
+      ]
+    },
+    {
+      "key": "ireda",
+      "company_guess": "IREDA",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "fcb75dd22e76"
+      ]
+    },
+    {
+      "key": "san francisco startup",
+      "company_guess": "San Francisco startup",
+      "amount_hint_usd": 93500000,
+      "candidate_ids": [
+        "ea522adcab54"
+      ]
+    },
+    {
+      "key": "sitka gold",
+      "company_guess": "Sitka Gold",
+      "amount_hint_usd": 83300000,
+      "candidate_ids": [
+        "beb63fc48ada",
+        "52d9ae1edd4a"
+      ]
+    },
+    {
+      "key": "internet for",
+      "company_guess": "Internet for AI",
+      "amount_hint_usd": 75000000,
+      "candidate_ids": [
+        "70f7b8001f7a"
+      ]
+    },
+    {
+      "key": "cardiology startup",
+      "company_guess": "Cardiology startup",
+      "amount_hint_usd": 62000000,
+      "candidate_ids": [
+        "9b9539553aa5"
+      ]
+    },
+    {
+      "key": "gateway x",
+      "company_guess": "Gateway X",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "07c60f65e234",
+        "8d6b2e98764e"
+      ]
+    },
+    {
+      "key": "hiverge",
+      "company_guess": "Hiverge",
+      "amount_hint_usd": 40000000,
+      "candidate_ids": [
+        "fb80b9da12cd",
+        "50e976e068eb"
+      ]
+    },
+    {
+      "key": "berlin heals",
+      "company_guess": "Berlin Heals",
+      "amount_hint_usd": 38000000,
+      "candidate_ids": [
+        "83e6c02ba3f1",
+        "7efe19d2f19a"
+      ]
+    },
+    {
+      "key": "951fd37d0603",
+      "company_guess": "AI",
+      "amount_hint_usd": 30000000,
+      "candidate_ids": [
+        "951fd37d0603"
+      ]
+    },
+    {
+      "key": "erie county health board",
+      "company_guess": "Erie County Health Board",
+      "amount_hint_usd": 30000000,
+      "candidate_ids": [
+        "75754f0307e6"
+      ]
+    },
+    {
+      "key": "afc commits 28 million",
+      "company_guess": "AFC Commits $28 Million",
+      "amount_hint_usd": 28000000,
+      "candidate_ids": [
+        "4368d7eb4e92"
+      ]
+    },
+    {
+      "key": "this startup",
+      "company_guess": "This startup",
+      "amount_hint_usd": 25000000,
+      "candidate_ids": [
+        "54fe4d8b3f0f"
+      ]
+    },
+    {
+      "key": "traysar",
+      "company_guess": "Traysar",
+      "amount_hint_usd": 25000000,
+      "candidate_ids": [
+        "f6747d6e254b"
+      ]
+    },
+    {
+      "key": "bionano",
+      "company_guess": "Bionano",
+      "amount_hint_usd": 25000000,
+      "candidate_ids": [
+        "a9a991293626",
+        "de95ff8edae7"
+      ]
+    },
+    {
+      "key": "daily digest",
+      "company_guess": "Daily Digest",
+      "amount_hint_usd": 23000000,
+      "candidate_ids": [
+        "224f264145fd"
+      ]
+    },
+    {
+      "key": "channel",
+      "company_guess": "Channel Corporation",
+      "amount_hint_usd": 23000000,
+      "candidate_ids": [
+        "10296ac8d2aa"
+      ]
+    },
+    {
+      "key": "amber international",
+      "company_guess": "Amber International",
+      "amount_hint_usd": 20000000,
+      "candidate_ids": [
+        "4f9588192add"
+      ]
+    },
+    {
+      "key": "elevate service group",
+      "company_guess": "Elevate Service Group",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "1503354995a7"
+      ]
+    },
+    {
+      "key": "tokyos sky net",
+      "company_guess": "Tokyo's Sky Net",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "9df66e0298cc"
+      ]
+    },
+    {
+      "key": "secret alchemist",
+      "company_guess": "Secret Alchemist",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "f7afe6fb7843"
+      ]
+    },
+    {
+      "key": "thermosphr",
+      "company_guess": "Thermosphr",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "9217ce05a300"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "721cf4b6b1ef",
+      "title": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
+      "publisher": "Crunchbase News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTEtnU0Jidmd0N3lYOVJQUWdYS1NrdWZOT01yOEN2Yjk3QnF5QVdsdUEtNlRZdDVKWVJIcjYtb2IwbTFUVWNMZE00cm02T3dNaUVLbGhhX0ZSUDlOMUdzTG0wem95a1NpbFNQdURFbjFLb01rWG5sV21FMEJ1ZGhZYjRnUEZWcldxTkRFLVBhM1J6ZGk1TUduaktQVQ?oc=5",
+      "published_at": "2026-12-03T12:00:32.000Z",
+      "publisher_url": "https://news.crunchbase.com",
+      "snippet": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding Crunchbase News",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000000,
+        "currency": "USD",
+        "raw": "$50B"
+      },
+      "company_guess": "11 Companies",
+      "group_key": "11 companies",
+      "group_rank": 0,
+      "resolved_url": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "a234b325c6e0",
+      "title": "AES Completes $35.1 Billion Take-Private Deal Led By Global Infrastructure Partners And EQT",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/aes-completes-35-1-billion-take-private-deal-led-by-global-infrastructure-partners-and-eqt/",
+      "published_at": "2026-12-04T03:34:48.000Z",
+      "publisher_url": null,
+      "snippet": "The AES Corporation has completed its sale to a consortium led by Global Infrastructure Partners, part of BlackRock, and the EQT Infrastructure VI fund. The transaction, which AES announced had closed on December 2, 2026, valued the power company at $10.7 billion in equity and approximately $35.1 billion in enterprise value. The California Public Employees’ Retirement System and Qatar Investment Authority also participated in the acquisition.\nThe post AES Completes $35.1 Billion Take-Private Deal Led By Global Infrastructure Partners And EQT appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 35100000000,
+        "currency": "USD",
+        "raw": "$35.1 Billion"
+      },
+      "company_guess": "AES Completes $35.1 Billion",
+      "group_key": "aes completes 35 1 billion",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/aes-completes-35-1-billion-take-private-deal-led-by-global-infrastructure-partners-and-eqt/",
+      "text": "AES Completes $35.1 Billion Take-Private Deal Led By Global Infrastructure Partners And EQT\nBy Amit Chowdhry\nToday at 10:34 PM\nAES Completes $35.1 Billion Take-Private Deal Led By Global Infrastructure Partners And EQT\nThe AES Corporation has completed its sale to a consortium led by Global Infrastructure Partners, part of BlackRock, and the EQT Infrastructure VI fund. The transaction, which AES announced had closed on December 2, 2026, valued the power company at $10.7 billion in equity and approximately $35.1 billion in enterprise value. The California Public Employees’ Retirement System and Qatar Investment Authority also participated in the acquisition.\nAES shareholders received $15 in cash per common share. They approved the deal at a special meeting on June 26, 2026, and AES common stock has ceased trading on the New York Stock Exchange. The consortium funded the purchase price entirely with equity. The enterprise value calculation included approximately $24.4 billion in proportional net debt as of September 30.\nAES’ new board appointed Ricardo Manuel Falú as president and CEO. He succeeds Andrés Gluski, who will continue as chairman. Falú has spent nearly 24 years at AES, serving as president since March 2026 and previously as chief operating officer.\nAES plans to invest across its U.S. and Latin American businesses to meet rising electricity demand. The company has more than 35 gigawatts of installed capacity and said it generated enough electricity in 2025 to meet the needs of 60 million people. It supplies clean power to technology companies and says it is the largest importer of U.S. liquefied natural gas in Central America and the Caribbean.\nAES Indiana and AES Ohio will continue to operate as locally managed, regulated utilities. AES said it expects the transaction to have no impact on customer rates. The businesses will remain subject to oversight by the applicable regulators.\nJ.P. Morgan Securities was AES’ lead financial adviser, with Wells Fargo Securities also advising the company. Skadden served as lead transaction counsel, and Davis Polk advised on certain debt matters. Goldman Sachs advised Global Infrastructure Partners, CalPERS and Qatar Investment Authority, while Citi advised EQT. Kirkland & Ellis served as consortium counsel and advised Global Infrastructure Partners. Simpson Thacher & Bartlett advised EQT.\nKEY QUOTES\n“As a privately held company, AES will benefit from enhanced financial flexibility and improved access to capital to accelerate its growth strategy while remaining focused on reliability, affordability, and long-term value creation for all our stakeholders. The new owners have tremendous confidence in Ricardo’s ability to build on AES’ strong foundation, support our people and deliver for our customers and communities. Ricardo’s deep knowledge of our business, commitment to our values and proven track record of leadership make him the right person to lead AES into its next chapter.”\nAndrés Gluski, Chairman Of AES\n“Reliable power is shaping where and how fast AI and industry can grow. AES is well-positioned to support the growing demand across our markets, with a proven ability to deliver integrated energy solutions at speed and at scale. With the backing of our new owners, we can accelerate our Powering the Future strategy and expand investment to meet our customers’ growing energy needs.”\n“How we deliver matters just as much as what we deliver. What has always set AES apart is our people and a culture built on teamwork, respect, humility, innovation, and excellence. Our purpose and values will continue to guide our decisions.”\nRicardo Manuel Falú, President And CEO Of AES\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "7844ea5eebd5",
+      "title": "Goldman Sachs Alternatives Closes Oversubscribed $6.2 Billion Growth Equity Fund",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/goldman-sachs-alternatives-closes-oversubscribed-6-2-billion-growth-equity-fund/",
+      "published_at": "2026-12-04T03:32:32.000Z",
+      "publisher_url": null,
+      "snippet": "Goldman Sachs Alternatives has closed West Street Growth Equity Partners II with $6.2 billion in capital commitments. The firm said the fund was substantially oversubscribed and has already backed Anthropic, Revolut and Databricks. Goldman Sachs announced the final close on December 2, 2026.\nThe post Goldman Sachs Alternatives Closes Oversubscribed $6.2 Billion Growth Equity Fund appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 6200000000,
+        "currency": "USD",
+        "raw": "$6.2 Billion"
+      },
+      "company_guess": "Goldman Sachs Alternatives",
+      "group_key": "goldman sachs alternatives",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/goldman-sachs-alternatives-closes-oversubscribed-6-2-billion-growth-equity-fund/",
+      "text": "Goldman Sachs Alternatives Closes Oversubscribed $6.2 Billion Growth Equity Fund\nBy Amit Chowdhry\nToday at 10:32 PM\nGoldman Sachs Alternatives Closes Oversubscribed $6.2 Billion Growth Equity Fund\nGoldman Sachs Alternatives has closed West Street Growth Equity Partners II with $6.2 billion in capital commitments. The firm said the fund was substantially oversubscribed and has already backed Anthropic, Revolut and Databricks. Goldman Sachs announced the final close on December 2, 2026.\nThe fund will primarily take minority stakes in fast-growing technology companies, with flexibility to invest at different points in a company’s development. Goldman Sachs typically expects to invest $50 million to $500 million over the life of a deal. The fund targets enterprise technology, fintech, healthcare technology and frontier technology businesses across the United States, Europe, Latin America, the Middle East and Israel.\nNew and returning institutional investors, sovereign investors and high-net-worth individuals committed capital from across North America, Europe, the Middle East and Asia. Goldman Sachs and its employees also made significant commitments. The close brings third-party fundraising across Goldman Sachs Asset Management’s growth equity platform to more than $10 billion since 2022.\nHillel Moerman and Christian Resch lead the growth equity business, which has more than 50 investment professionals. Goldman Sachs says the team has invested in more than 250 technology businesses since 2003. The growth equity platform managed more than $23 billion in assets as of September 30, 2026, excluding capital available for investment that had yet to be deployed.\nPortfolio companies can draw on Goldman Sachs’ Value Accelerator, a network of more than 100 operating advisers and sector specialists. The network helps management teams with tasks such as growing sales, hiring, adopting AI and improving operations. Goldman Sachs also plans to connect companies with potential customers and strategic partners as they enter new markets. Moerman pointed to AI as a driver of new company formation, while Resch said the team’s role is to help founders manage the operating and financing demands that emerge as their businesses grow.\nKEY QUOTES\n“We believe AI is driving a significant new wave of company formation and growth as it transforms industries across the global economy. The Fund gives us the ability to partner with more founders and management teams building those companies and support them with long term capital, sector expertise and global relationships needed to scale. We are grateful for the conviction our investors have placed in our team and our strategy. Their partnership gives us the ability to back more of the entrepreneurs building the technologies and businesses that will shape the future.”\nHillel Moerman, Global Co-Head Of Growth Equity At Goldman Sachs Alternatives\n“The founders and management teams we back have already built differentiated and rapidly growing businesses. Our role is to help them navigate the next set of opportunities and challenges that come with scale. An investment from Growth Equity provides more than capital. It connects founders with operating expertise through our Value Accelerator platform, strategic relationships through extensive internal and external networks, collaboration with more than 12,000 GS engineers, market insights informed by GS Research and our large TMT investment banking team, and the world’s deepest financing and capital markets capabilities that can support their companies over the long term.”\nChristian Resch, Global Co-Head Of Growth Equity At Goldman Sachs Alternatives\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "85a2b3ef9681",
+      "title": "Baseten lands $3B across $26B and $30B tranches for AI inference",
+      "publisher": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUDc3UkthSFVZMTZGcWZKMjNrMFNjRUtHWGgwWmVoOENPYnhmanBsQzc3bzZPTzI2Z19hUjVpU3YweDFUZldsNWt6MU54UnRkRmY4QVduQjBndG41dFVhRTd5bTk0Zzc5eC0xRGt3aDNIaDBsODJrcnlRWU5jMUNaRFREQ2NURy1yNVE?oc=5",
+      "published_at": "2026-12-03T16:06:31.000Z",
+      "publisher_url": "https://mlq.ai",
+      "snippet": "Baseten lands $3B across $26B and $30B tranches for AI inference MLQ.ai",
+      "source_feed": "gnews-7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 3000000000,
+        "currency": "USD",
+        "raw": "$3B"
+      },
+      "company_guess": "Baseten",
+      "group_key": "baseten",
+      "group_rank": 0,
+      "resolved_url": "https://mlq.ai/news/baseten-lands-3b-across-26b-and-30b-tranches-for-ai-inference/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "c272c53ae901",
+      "title": "Baseten Raises $3 Billion Series G at a $30 Billion Valuation",
+      "publisher": "Securities.io",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEZMVjNCQzlmR3RYaEd3TXlrRG9ScUFIU3BxUnN0Rm9vNFVBNXQ2MnVrMk54Qm1yZWhveFBjMUZwd2N5eGhabFhYWTZTQmJHSzlVZU9DMlpMS1VPQ2trRkZRQ2VfcUVzTXhjZVVaYnBQanhCdW4wU3BSdmNza2ltbEhTYVhqSWlaeVFBUnVOWQ?oc=5",
+      "published_at": "2026-12-03T16:16:30.000Z",
+      "publisher_url": "https://www.securities.io",
+      "snippet": "Baseten Raises $3 Billion Series G at a $30 Billion Valuation Securities.io",
+      "source_feed": "gnews-g1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 3000000000,
+        "currency": "USD",
+        "raw": "$3 Billion"
+      },
+      "company_guess": "Baseten",
+      "group_key": "baseten",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "f0a58b51ad15",
+      "title": "Baseten Raises $3 Billion At Up To $30 Billion Valuation To Expand Enterprise AI Platform",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/baseten-raises-3-billion-at-up-to-30-billion-valuation-to-expand-enterprise-ai-platform/",
+      "published_at": "2026-12-03T21:41:37.000Z",
+      "publisher_url": null,
+      "snippet": "Baseten has raised $3 billion in Series G financing led by Sands Capital and Altimeter Capital to expand its infrastructure for training, serving and running AI models. The financing was raised across two tranches at valuations of $26 billion and $30 billion, respectively. It brings the company’s total funding to more than $5 billion.\nThe post Baseten Raises $3 Billion At Up To $30 Billion Valuation To Expand Enterprise AI Platform appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 3000000000,
+        "currency": "USD",
+        "raw": "$3 Billion"
+      },
+      "company_guess": "Baseten",
+      "group_key": "baseten",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c3e4b9cbcd84",
+      "title": "Cognition closes $3B+ funding at $78B as Devin revenue run rate tops $1.4B",
+      "publisher": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaG1BQTVrWExFN093RGtoX25xNTJTcUxYSnh0OGd0OW9lSk1RdVhsZlJfbWwxdm1YUFd3NUVQaUtYLUw3dm9MNFNRVXhDbkhDTUtGNms1eUJyNkZET0dxSGtqeXo3TTQ0N2pWODN3TXk3dk5xc01PRG5MUVRIcU80dERJT0g2b0ZjbFE5S2lBODFPMVVT?oc=5",
+      "published_at": "2026-12-03T19:23:49.000Z",
+      "publisher_url": "https://mlq.ai",
+      "snippet": "Cognition closes $3B+ funding at $78B as Devin revenue run rate tops $1.4B MLQ.ai",
+      "source_feed": "gnews-g6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 3000000000,
+        "currency": "USD",
+        "raw": "$3B"
+      },
+      "company_guess": "Cognition",
+      "group_key": "cognition",
+      "group_rank": 0,
+      "resolved_url": "https://mlq.ai/news/cognition-closes-3b-funding-at-78b-as-devin-revenue-run-rate-tops-14b/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "e9d1a67bf3a5",
+      "title": "Cognition Raises Over $3 Billion At $78 Billion Valuation To Expand Devin And Software Security",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/cognition-raises-over-3-billion-at-78-billion-valuation-to-expand-devin-and-software-security/",
+      "published_at": "2026-12-03T21:44:01.000Z",
+      "publisher_url": null,
+      "snippet": "Cognition has raised more than $3 billion at a $78 billion valuation to expand its Devin AI software engineering platform and accelerate its security capabilities. Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir led the financing.\nThe post Cognition Raises Over $3 Billion At $78 Billion Valuation To Expand Devin And Software Security appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 3000000000,
+        "currency": "USD",
+        "raw": "$3 Billion"
+      },
+      "company_guess": "Cognition",
+      "group_key": "cognition",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "710fb4fff00e",
+      "title": "Hershey To Acquire BUILT Brands For $2.8 Billion In Cash Plus Up To $400 Million In Contingent Payments",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/hershey-to-acquire-built-brands-for-2-8-billion-in-cash-plus-up-to-400-million-in-contingent-payments/",
+      "published_at": "2026-12-03T15:58:26.000Z",
+      "publisher_url": null,
+      "snippet": "The Hershey Company has agreed to acquire protein bar and puff maker BUILT Brands for $2.8 billion in cash, plus up to $400 million in contingent consideration. Hershey estimates the present value of anticipated tax benefits at about $500 million, putting the base purchase price at approximately $2.3 billion after those benefits. The deal is expected to close in the first quarter of 2027, subject to regulatory approvals and other customary conditions.\nThe post Hershey To Acquire BUILT Brands For $2.8 Billion In Cash Plus Up To $400 Million In Contingent Payments appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 2800000000,
+        "currency": "USD",
+        "raw": "$2.8 Billion"
+      },
+      "company_guess": "Hershey To",
+      "group_key": "hershey to",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/hershey-to-acquire-built-brands-for-2-8-billion-in-cash-plus-up-to-400-million-in-contingent-payments/",
+      "text": "Hershey To Acquire BUILT Brands For $2.8 Billion In Cash Plus Up To $400 Million In Contingent Payments\nBy Amit Chowdhry\nToday at 10:58 AM\nHershey To Acquire BUILT Brands For $2.8 Billion In Cash Plus Up To $400 Million In Contingent Payments\nThe Hershey Company has agreed to acquire protein bar and puff maker BUILT Brands for $2.8 billion in cash, plus up to $400 million in contingent consideration. Hershey estimates the present value of anticipated tax benefits at about $500 million, putting the base purchase price at approximately $2.3 billion after those benefits. The deal is expected to close in the first quarter of 2027, subject to regulatory approvals and other customary conditions.\nThe acquisition would add BUILT to Hershey’s protein snack portfolio alongside ONE and FULFIL. Hershey said BUILT ranked second among U.S. protein bar brands in retail channels measured by Circana for the 52 weeks ended September 27, 2026. Founded in 2018 and based in American Fork, Utah, BUILT is expected to generate approximately $500 million in net sales in 2026, up about 17% from the prior year.\nBUILT makes its bars and puffs in-house and brings proprietary expertise in protein formulation and texture. Approximately 15% of its sales come from direct-to-consumer and e-commerce channels. Hershey plans to use its retail distribution and merchandising capabilities to put BUILT products in more stores and expand the brand’s assortment. After closing, BUILT is expected to operate independently at first under its existing management team.\nHershey expects to fund the purchase with cash on hand and short-term borrowing, with longer-term financing yet to be determined. The company expects its corporate credit rating to hold steady and projects a return to its target leverage within 24 months of closing.\nHershey expects the transaction to increase reported and adjusted earnings per share in the first year after closing and to immediately benefit adjusted EBITDA growth and margins. Its full-year 2026 net sales and earnings guidance remains unchanged.\nMorgan Stanley advised Hershey, with Ropes & Gray and Mayer Brown serving as legal counsel. Houlihan Lokey advised BUILT Brands, and Winston Taylor served as its legal counsel.\nKEY QUOTES\n“Consumers want more protein in everyday snacks that taste great, and BUILT has developed a truly differentiated brand that delivers both. BUILT adds a compelling growth platform to Hershey, along with proprietary formulation, texture, innovation and manufacturing capabilities. By combining those strengths with Hershey’s retail reach, brand-building expertise and category-management capabilities, we see a significant opportunity to bring BUILT to more consumers and expand our presence in functional snacking.”\nKirk Tanner, President And CEO Of The Hershey Company\n“BUILT was created to challenge conventional expectations surrounding the taste and texture of protein products, and our team has built an extraordinary brand by moving quickly, listening to consumers and relentlessly innovating. Hershey shares our belief in the power of distinctive brands and exceptional products. Its scale and capabilities will help us expand distribution, reach new consumers and pursue additional occasions while maintaining the entrepreneurial approach that has driven BUILT’s success.”\nNick Greer, Founder And CEO Of BUILT Brands\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "ded618c9a669",
+      "title": "Ambienta Raises Over €2.5 Billion For Fifth Mid-Cap Private Equity Fund",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/ambienta-raises-over-e2-5-billion-for-fifth-mid-cap-private-equity-fund/",
+      "published_at": "2026-12-03T18:19:00.000Z",
+      "publisher_url": null,
+      "snippet": "Ambienta has raised more than €2.5 billion in commitments for Ambienta V, its fifth mid-cap private equity fund. The European investment manager launched fundraising in the second quarter of 2026 and reached its target within six months. It announced the commitments on December 2, 2026.\nThe post Ambienta Raises Over €2.5 Billion For Fifth Mid-Cap Private Equity Fund appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 2500000000,
+        "currency": "EUR",
+        "raw": "€2.5 Billion"
+      },
+      "company_guess": "Ambienta",
+      "group_key": "ambienta",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/ambienta-raises-over-e2-5-billion-for-fifth-mid-cap-private-equity-fund/",
+      "text": "Ambienta Raises Over €2.5 Billion For Fifth Mid-Cap Private Equity Fund\nBy Amit Chowdhry\nToday at 1:19 PM\nAmbienta Raises Over €2.5 Billion For Fifth Mid-Cap Private Equity Fund\nAmbienta has raised more than €2.5 billion in commitments for Ambienta V, its fifth mid-cap private equity fund. The European investment manager launched fundraising in the second quarter of 2026 and reached its target within six months. It announced the commitments on December 2, 2026.\nAmbienta V will invest in established, profitable European businesses whose products and services help customers use resources more efficiently or control pollution. The fund continues the strategy Ambienta has pursued since its founding in 2007. The firm plans to use its sector expertise and operating capabilities to help portfolio companies expand into new markets.\nThe fund drew commitments from returning investors and new backers across Europe, North America and Asia. Ambienta’s broader investor base includes pension funds, insurers, sovereign wealth funds, endowments, foundations, funds of funds and family offices. The firm said it received strong support from existing investors and was unable to accommodate some prospective investors as fully as it would have liked.\nAmbienta uses its Environmental Impact Analysis framework to assess each investment’s contribution across 11 metrics. The framework helps the firm evaluate how a company’s products or services address environmental challenges, while its ESG in Action program complements that work. Ambienta said companies across its private markets portfolios have contributed to reducing carbon dioxide emissions by 10.8 million tonnes.\nThe firm has broadened its sector and geographic coverage over successive funds and invested in portfolio management capabilities and artificial intelligence. Ambienta manages more than €7 billion across private equity, public markets and private credit and has offices in Milan, London, Paris, Munich and Stockholm.\nLazard CL served as exclusive placement adviser for the fundraising. Kirkland & Ellis and ADVANT Nctm acted as legal counsel.\nKEY QUOTES\n“When founding Ambienta in 2007, I was driven by the conviction that environmental trends would become one of the most powerful forces reshaping the global economy, transforming industries and value chains. Two decades on, that conviction has only strengthened. We have built Ambienta remaining true to this vision through changing market cycles and shifting priorities. Our focus has never wavered: identifying and scaling environmental champions that turn environmental performance into financial returns. I am immensely proud of what we have achieved together – building a successful firm and team, and, most importantly, earning the trust of our investors across the globe and delivering the results that underpin it. I firmly believe environmental sustainability will continue to create some of the most compelling investment opportunities and remain a lasting source of competitive advantage for generations to come.”\nNino Tronchetti Provera, Founder And Managing Partner At Ambienta\n“Ambienta V represents the next chapter in a strategy we have successfully executed for almost two decades. Our investment philosophy remains unchanged: identifying high-quality businesses whose products and services address fundamental environmental challenges, and transforming them into international market leaders. What has evolved significantly is our ability to execute this strategy at scale. Today, we benefit from a truly pan-European investment platform, deeper sector expertise, and substantially enhanced operational capabilities. With Ambienta V, we are exceptionally well positioned to capture the structural growth opportunities created by environmental sustainability and continue delivering strong financial returns alongside measurable environmental impact.”\nMauro Roversi, Founding Partner And Chief Investment Officer, Private Equity, At Ambienta\n“We are grateful to our investors for the trust they have placed in us. We are particularly proud of the strong re-up support from our existing partners and of the selected group of new institutions from around the world we welcome alongside them. We are also thankful to the other new institutions that sought to partner with us on this Fund, including those we were not able to accommodate as fully as we would have liked, and we very much hope to welcome them into the Ambienta family in the future.”\nLaurent Donin de Rosière, Partner And Head Of Investor Relations And Strategic Partnerships At Ambienta\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "25c653d428d4",
+      "title": "NetApp Reports Record $2.30 Billion In Q2 Revenue And Raises Full-Year Outlook",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/netapp-reports-record-2-30-billion-in-q2-revenue-and-raises-full-year-outlook/",
+      "published_at": "2026-12-04T03:51:51.000Z",
+      "publisher_url": null,
+      "snippet": "NetApp reported record fiscal second-quarter revenue of $2.30 billion, up 35% from a year earlier, and raised its fiscal 2027 revenue and earnings outlook. All-flash array revenue rose 45% to a record $1.48 billion. The company announced the results for the quarter ended October 30, 2026.\nThe post NetApp Reports Record $2.30 Billion In Q2 Revenue And Raises Full-Year Outlook appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 2300000000,
+        "currency": "USD",
+        "raw": "$2.30 Billion"
+      },
+      "company_guess": "NetApp Reports Record $2.30",
+      "group_key": "netapp reports record 2 30",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/netapp-reports-record-2-30-billion-in-q2-revenue-and-raises-full-year-outlook/",
+      "text": "NetApp Reports Record $2.30 Billion In Q2 Revenue And Raises Full-Year Outlook\nBy Amit Chowdhry\nYesterday at 10:51 PM\nNetApp Reports Record $2.30 Billion In Q2 Revenue And Raises Full-Year Outlook\nNetApp reported record fiscal second-quarter revenue of $2.30 billion, up 35% from a year earlier, and raised its fiscal 2027 revenue and earnings outlook. All-flash array revenue rose 45% to a record $1.48 billion. The company announced the results for the quarter ended October 30, 2026.\nHybrid Cloud, NetApp’s largest segment, generated $2.10 billion in revenue, up 37%. Public Cloud revenue increased 19% to $204 million. Billings rose 39% to $2.29 billion. CEO George Kurian cited new customer wins, multiyear agreements and sales tied to additional workloads.\nGAAP net income rose 49% to $453 million, and GAAP diluted earnings increased to $2.27 per share from $1.51. NetApp reported a GAAP operating margin of 25.1% and a non-GAAP operating margin of 31%. Non-GAAP diluted earnings reached a record $2.84 per share, up from $2.05.\nOperating cash flow rose to $454 million from $127 million a year earlier, while free cash flow increased to $347 million from $78 million. NetApp set its next quarterly dividend at $0.52 per share, payable January 27, 2027, to shareholders of record on January 8.\nThe company introduced NetApp Novus for AI infrastructure providers running large GPU deployments. It also expanded NetApp AI Data Engine to discover metadata across NetApp and third-party storage. Another addition, Keystone Sovereign, offers eligible European customers controls to support data residency and compliance requirements.\nFor the fiscal third quarter, NetApp expects revenue of $2.25 billion to $2.40 billion and non-GAAP earnings of $2.85 to $2.95 per share. The company raised its full-year revenue outlook to $8.925 billion to $9.175 billion. It now expects GAAP earnings of $8.70 to $9.00 per share and non-GAAP earnings of $11.10 to $11.40 per share for fiscal 2027.\nKEY QUOTE\n“Q2 was another record-setting quarter for NetApp, with all-time highs for revenue, gross profit, operating income, and EPS. Broad-based demand across industries and geographies drove accelerating revenue growth, highlighted by new customer wins, multiyear agreements, and expansion into new workloads. As customers re-platform for the AI era, they are turning to NetApp to modernize their infrastructure and put their data to work for AI. The innovations we introduced at INSIGHT, including NetApp Novus, significantly expand our addressable market. We are again materially raising our full-year outlook as we invest to capture the long runway of growth ahead.”\nGeorge Kurian, CEO Of NetApp\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "3c23faf5e738",
+      "title": "Deutsche Asset Management Acquires €1.7 Billion Real Estate Manager Peakside And Launches German Property Fund",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/deutsche-asset-management-acquires-e1-7-billion-real-estate-manager-peakside-and-launches-german-property-fund/",
+      "published_at": "2026-12-03T15:28:42.000Z",
+      "publisher_url": null,
+      "snippet": "Deutsche Asset Management has completed its acquisition of Peakside Capital Advisors, a European real estate investment manager with more than €1.7 billion in assets under management. The firm acquired 100% of Peakside and separately announced the launch of Peakside Real Estate Fund V, a closed-end fund focused on German real estate.\nThe post Deutsche Asset Management Acquires €1.7 Billion Real Estate Manager Peakside And Launches German Property Fund appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1700000000,
+        "currency": "EUR",
+        "raw": "€1.7 Billion"
+      },
+      "company_guess": "Deutsche Asset Management",
+      "group_key": "deutsche asset management",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/deutsche-asset-management-acquires-e1-7-billion-real-estate-manager-peakside-and-launches-german-property-fund/",
+      "text": "Deutsche Asset Management Acquires €1.7 Billion Real Estate Manager Peakside And Launches German Property Fund\nBy Amit Chowdhry\nToday at 10:28 AM\nDeutsche Asset Management Acquires €1.7 Billion Real Estate Manager Peakside And Launches German Property Fund\nDeutsche Asset Management has completed its acquisition of Peakside Capital Advisors, a European real estate investment manager with more than €1.7 billion in assets under management. The firm acquired 100% of Peakside and separately announced the launch of Peakside Real Estate Fund V, a closed-end fund focused on German real estate.\nThe deal closed after the firms first announced it on October 5, 2026. Deutsche Asset Management confirmed completion on December 1. The €1.7 billion figure represents assets managed by Peakside, primarily on behalf of institutional investors. The closing announcement did not disclose the purchase price.\nThe acquisition adds Peakside’s value-add and opportunistic investing expertise to Deutsche Asset Management’s European real estate business within its alternatives division. Value-add strategies typically seek to increase a property’s income or market value through measures such as renovation, re-leasing or repositioning. Opportunistic strategies can involve more complex projects or assets that require substantial investment before they can generate stable income.\nFund V continues a series of value-add funds that Peakside began in 2007. The new fund is a commingled vehicle, meaning multiple investors pool their capital in a single portfolio. Its investment focus is Germany, while the Peakside acquisition expands Deutsche Asset Management’s capabilities across its broader European real estate business. The announcement did not specify a fundraising target, an initial closing amount or the types of German properties the fund will pursue.\nDeutsche Asset Management, formerly DWS Group, reported €1.221 trillion in total assets under management as of September 30, 2026, and approximately 5,000 employees worldwide. The firm manages active, passive and alternative investments for individuals, institutions and corporations. With Peakside, it adds a specialist manager with an established institutional client base and a fund series that predates the acquisition by nearly two decades.\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "b0dbebcb665c",
+      "title": "T. ROWE PRICE CLOSES LATE-STAGE VENTURE AND GROWTH FUND AT APPROXIMATELY $880 MILLION",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/t-rowe-price-closes-late-stage-venture-and-growth-fund-at-approximately-880-million-302957055.html",
+      "published_at": "2026-12-03T16:15:00.000Z",
+      "publisher_url": null,
+      "snippet": "The Fund will invest selectively in late-stage private companies, drawing on T. Rowe Price's global research platform and 19 years of direct private investing experience BALTIMORE, Dec. 3, 2026 /PRNewswire/ -- T. Rowe Price today announced the final close of the T. Rowe Price Private...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 880000000,
+        "currency": "USD",
+        "raw": "$880 MILLION"
+      },
+      "company_guess": "T. ROWE PRICE",
+      "group_key": "t rowe price",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/t-rowe-price-closes-late-stage-venture-and-growth-fund-at-approximately-880-million-302957055.html",
+      "text": "T. ROWE PRICE CLOSES LATE-STAGE VENTURE AND GROWTH FUND AT APPROXIMATELY $880 MILLION\nNews provided by\nT. Rowe Price Group\nDec 03, 2026, 11:15 ET\nShare this article\nShare this article\nThe Fund will invest selectively in late-stage private companies, drawing on T. Rowe Price's global research platform and 19 years of direct private investing experience\nBALTIMORE , Dec. 3, 2026 /PRNewswire/ -- T. Rowe Price today announced the final close of the T. Rowe Price Private Opportunities Fund LP (\"Private Opportunities Fund\" or the \"Fund\"), with approximately $880 million in commitments. The Fund, T. Rowe Price's first dedicated late-stage private investment vehicle, was oversubscribed, closing above its target with commitments from new and existing clients globally.\nT. Rowe Price has been investing directly in the private markets since 2007. Over that period, the firm has invested $28.2 billion across 321 private companies, including 189 exited companies on behalf of clients across strategies. 1\nThe Private Opportunities Fund seeks to build on the firm's long-standing private investing history by constructing a concentrated portfolio of late-stage private companies across sectors. Its largest holdings by invested capital include Anthropic, Databricks, Revolut, and K2 Space. 2\n\"Closing the Private Opportunities Fund marks an important milestone in the continued growth of T. Rowe Price's private markets business,\" said Eric Veiel, President, Co-head of Global Investments, and CIO. \"We are grateful for the support of new and existing clients, and believe the Fund demonstrates how our long-standing research capabilities and private investing experience can come together in a dedicated offering that expands client access to scaled private companies.\"\nCompanies are remaining private longer and often reach significant scale before entering the public markets, expanding the universe available to private-market investors. T. Rowe Price believes this creates a compelling environment for selective late-stage investing, when company performance, competitive position, and potential paths to liquidity are more developed than at earlier stages.\nThe firm also believes it offers private companies a differentiated partnership, combining its history as a long-term investor and the continuity of its analyst relationships as companies mature with hands-on support, including IPO readiness advice and introductions to potential customers and talent.\n\"We appreciate the confidence our Limited Partners have placed in us and are proud to invest on their behalf,\" said David DiPietro, Head of Private Equity and a member of the Fund's investment committee. \"We are focused on investing selectively in high-quality private companies where T. Rowe Price's global research platform can help us develop conviction and support management teams through the next stage of growth.\"\nThe Fund is led by the investment committee, comprising DiPietro, Emma Norchet, and Chris Graff, and supported by a dedicated team of private markets specialists spanning investments, investor relations, and fund operations. It also draws on more than 230 equity analysts and sector experts across the firm's global research platform to support sourcing and assessing industry dynamics, competitive position, growth, and valuation.\nABOUT T. ROWE PRICE\nT. Rowe Price (NASDAQ-GS: TROW ) is a leading global asset management firm, entrusted with managing $1.83 trillion in client assets as of October 31, 2026, about two-thirds of which are retirement-related. Renowned for nearly 90 years of investment excellence, retirement leadership, and independent proprietary research, the firm leverages its longstanding expertise to ask better questions that can drive better investment decisions. Built on a culture of integrity and prioritizing client interests, T. Rowe Price empowers millions of investors worldwide to thrive amid evolving markets. Visit troweprice.com/newsroom for news and public policy commentary.\n1 Private investing experience data represents aggregate T. Rowe Price private equity investment experience from May 22, 2007, through June 30, 2026. The investments were managed and held within various non-private equity T. Rowe Price investment vehicles.\n2 Largest holdings by invested capital, as of September 30, 2026. The specific companies identified do not represent all of the Fund's investments and are not recommendations, and no assumption should be made that these investments were or will be profitable.\nSOURCE T. Rowe Price Group\n&times;\nModal title",
+      "text_status": "ok"
+    },
+    {
+      "id": "b7f74c27be38",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "publisher": "Connie Loizos",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "published_at": "2026-12-04T00:38:56.000Z",
+      "publisher_url": null,
+      "snippet": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "source_feed": "techcrunch-venture",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 880000000,
+        "currency": "USD",
+        "raw": "$880M"
+      },
+      "company_guess": "T. Rowe Price",
+      "group_key": "t rowe price",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "9676ccdbbe0c",
+      "title": "MongoDB Reports $781.7 Million In Q3 Revenue As Atlas Grows 29%",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/mongodb-reports-781-7-million-in-q3-revenue-as-atlas-grows-29/",
+      "published_at": "2026-12-04T03:43:13.000Z",
+      "publisher_url": null,
+      "snippet": "MongoDB reported fiscal third-quarter revenue of $781.7 million, up 24% year over year, and raised its fiscal 2027 guidance. Atlas cloud database revenue grew 29%, while Enterprise Advanced and other revenue increased 10%. The company reported results on December 1 for the quarter ended October 31, 2026.\nThe post MongoDB Reports $781.7 Million In Q3 Revenue As Atlas Grows 29% appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 781700000,
+        "currency": "USD",
+        "raw": "$781.7 Million"
+      },
+      "company_guess": "MongoDB Reports $781.7 Million",
+      "group_key": "mongodb reports 781 7 million",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/mongodb-reports-781-7-million-in-q3-revenue-as-atlas-grows-29/",
+      "text": "MongoDB Reports $781.7 Million In Q3 Revenue As Atlas Grows 29%\nBy Amit Chowdhry\nToday at 10:43 PM\nMongoDB Reports $781.7 Million In Q3 Revenue As Atlas Grows 29%\nMongoDB reported fiscal third-quarter revenue of $781.7 million, up 24% year over year, and raised its fiscal 2027 guidance. Atlas cloud database revenue grew 29%, while Enterprise Advanced and other revenue increased 10%. The company reported results on December 1 for the quarter ended October 31, 2026.\nSubscription revenue increased 24% to $757.7 million, and services revenue rose 25% to $24 million. GAAP gross margin improved to 73% from 71%. MongoDB posted GAAP operating income of $34.1 million, compared with an operating loss of $18.4 million a year earlier. Non-GAAP operating income rose to $161 million from $123.1 million.\nGAAP net income was $61 million, or $0.74 per diluted share, compared with a net loss of $2 million a year earlier. Non-GAAP diluted earnings rose to $1.68 per share from $1.32. Management said the results marked its fourth consecutive quarter of positive GAAP earnings per share.\nRemaining performance obligations rose 55% to $1.54 billion, while current remaining performance obligations increased 52% to $831.4 million. Operating cash flow reached $173.7 million, and free cash flow increased to $169.2 million from $140.1 million. MongoDB ended the quarter with $2.4 billion in cash, cash equivalents, short-term investments and restricted cash.\nThe company announced general availability of MongoDB 9.0 and highlighted Atlas Infinite and Atlas Agent Engine as part of its work on database tools for AI applications. It also announced the acquisition of Firebolt, which it says will bring real-time analytics to operational data.\nMongoDB expects fourth-quarter revenue of $814 million to $819 million and non-GAAP diluted earnings of $1.75 to $1.79 per share. For fiscal 2027, the company now projects revenue of $3.055 billion to $3.060 billion and GAAP operating income of $28 million to $32 million.\nKEY QUOTES\n“We delivered strong third quarter results, highlighted by 24% year-over-year revenue growth and another quarter of strong profitability. This performance reflects the mission-critical role our platform plays for customers, with strength driven by core enterprise workloads and early momentum with AI use cases. That strength spans our Run Anywhere strategy across both Atlas and Enterprise Advanced, highlighting the architectural advantages of our intelligent data platform.”\n“Looking ahead, with the launch of MongoDB 9.0, Atlas Infinite, Atlas Agent Engine, and the acquisition of Firebolt to bring real-time analytics directly onto operational data, we are the most suitable data layer for modern and agentic applications. With the right products and strategy in place, and strong momentum across the business, we have high confidence in our ability to execute and capitalize on our attractive market opportunity.”\nDev Ittycheria, Interim President And CEO Of MongoDB\n“We delivered another strong financial performance in the third quarter, exceeding the high end of all our guidance ranges. Our healthy revenue growth and disciplined execution resulted in a fourth consecutive quarter of GAAP EPS profitability and approximately 100 basis points of non-GAAP operating margin improvement year-over-year. We also generated $169 million in free cash flow, underscoring our focus on driving durable, profitable growth and long-term shareholder value.”\nMike Berry, CFO Of MongoDB\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "d457c7102f18",
+      "title": "Zelestra Closes $754m Green Financing with HSBC and Natixis for Almost 500 MW of Texas Solar",
+      "publisher": "Business Wire",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTW5oN1paVkpOREtlUzRyTnBDeHh1SHJoWHZRVW80dmc4OFhmNnhiNDRib3VPUVY4RmpDZHFfcGVZbVhmVzMydGN2eGpJcmQzTTIzdlotUlRnMnNLVjIyUlpWaWZobTNMcjN4Sk9Da2Y4UlFlTXI3WE1BMzdJajBQWnNxMDFvVEJicWQ1SV8tSlp5VGI3a1ZvVXpOTnMtOW9tSnhEU0d6NUEtVFpFd2E5QlpuTHFlWVBjLUFMTDdIYzFacjJPTWJqYmZ0cG80TFR0MGl1MmdkVkdEc0doY3k5U2ZoRGFnZw?oc=5",
+      "published_at": "2026-12-03T14:00:00.000Z",
+      "publisher_url": "https://www.businesswire.com",
+      "snippet": "Zelestra Closes $754m Green Financing with HSBC and Natixis for Almost 500 MW of Texas Solar Business Wire",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 754000000,
+        "currency": "USD",
+        "raw": "$754m"
+      },
+      "company_guess": "Zelestra",
+      "group_key": "zelestra",
+      "group_rank": 0,
+      "resolved_url": "https://www.businesswire.com/news/home/20261203204664/en/Zelestra-Closes-%24754m-Green-Financing-with-HSBC-and-Natixis-for-Almost-500-MW-of-Texas-Solar",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "cac5e0ac5f40",
+      "title": "Oportun Issues $372 Million In Asset-Backed Notes To Fund Lending",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/oportun-issues-372-million-in-asset-backed-notes-to-fund-lending/",
+      "published_at": "2026-12-03T19:48:36.000Z",
+      "publisher_url": null,
+      "snippet": "Oportun has issued approximately $372 million in fixed-rate asset-backed notes secured by a pool of unsecured and secured installment loans.\nThe post Oportun Issues $372 Million In Asset-Backed Notes To Fund Lending appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 372000000,
+        "currency": "USD",
+        "raw": "$372 Million"
+      },
+      "company_guess": "Oportun Issues $372 Million",
+      "group_key": "oportun issues 372 million",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/oportun-issues-372-million-in-asset-backed-notes-to-fund-lending/",
+      "text": "Oportun Issues $372 Million In Asset-Backed Notes To Fund Lending\nBy Amit Chowdhry\nToday at 2:48 PM\nOportun Issues $372 Million In Asset-Backed Notes To Fund Lending\nOportun has issued approximately $372 million in fixed-rate asset-backed notes secured by a pool of unsecured and secured installment loans.\nThe transaction, designated 2026-B, has a two-year revolving structure and includes five classes of notes.\nIts weighted average coupon is 6.33%, while the weighted average yield is 6.42%.\nFive Note Classes Carry Different Ratings And Coupons\nFitch assigned ratings ranging from AAA for the senior Class A notes to BB+ for Class E.\nThe Class A notes carry a 5.53% annual coupon. Coupons for Classes B, C, D and E are 6.16%, 6.40%, 6.94% and 9.64%, respectively.\nThe corresponding Fitch ratings are AAA, AA-, A-, BBB and BB+.\nApproximately $139 million of the transaction consists of AAA-rated senior notes, according to Oportun’s treasurer and head of capital markets, Paul Appleton.\nThe different classes give investors exposure to separate levels of risk and return within the securitization.\nFinancing Supports Installment Loan Portfolio\nThe issuance provides funding backed by Oportun’s consumer installment loans rather than raising equity capital.\nThe company said the transaction reflects investor confidence in its loan portfolio and approach to managing returns through different economic conditions.\nThe notes were offered under Rule 144A.\nJefferies served as structuring agent. Citizens JMP Securities, Deutsche Bank Securities, Goldman Sachs, Guggenheim Securities and Natixis Corporate & Investment Banking served as co-leads.\nCompany Offers Borrowing And Financial Management Tools\nSan Mateo, California-based Oportun provides borrowing, savings and budgeting services.\nThe company says it has extended more than $23.3 billion in credit since inception and saved members more than $2.5 billion in interest and fees.\nThe announced $372 million represents the note issuance itself, separate from the company’s cumulative lending activity.\nKEY QUOTE\n“Behind this $372 million transaction is a clear purpose: funding loans that empower our members to build a better future. The transaction includes approximately $139 million of AAA-rated senior notes and carries a weighted average coupon of 6.33%. This funding reflects strong investor confidence in the quality of Oportun’s loan portfolio, along with our disciplined approach towards delivering predictable returns across economic cycles.”\nPaul Appleton, Treasurer And Head Of Capital Markets At Oportun\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "4192923bf3c7",
+      "title": "HealthEquity Reports $350.2 Million In Q3 Revenue And Raises Fiscal 2027 Outlook",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/healthequity-reports-350-2-million-in-q3-revenue-and-raises-fiscal-2027-outlook/",
+      "published_at": "2026-12-04T03:39:35.000Z",
+      "publisher_url": null,
+      "snippet": "HealthEquity reported fiscal third-quarter revenue of $350.2 million, up 9% year over year, as new health savings accounts from sales increased 27%. The company raised its full-year outlook following the quarter ended October 31, 2026.\nThe post HealthEquity Reports $350.2 Million In Q3 Revenue And Raises Fiscal 2027 Outlook appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 350200000,
+        "currency": "USD",
+        "raw": "$350.2 Million"
+      },
+      "company_guess": "HealthEquity Reports $350.2 Million",
+      "group_key": "healthequity reports 350 2 million",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/healthequity-reports-350-2-million-in-q3-revenue-and-raises-fiscal-2027-outlook/",
+      "text": "HealthEquity Reports $350.2 Million In Q3 Revenue And Raises Fiscal 2027 Outlook\nBy Amit Chowdhry\nToday at 10:39 PM\nHealthEquity Reports $350.2 Million In Q3 Revenue And Raises Fiscal 2027 Outlook\nHealthEquity reported fiscal third-quarter revenue of $350.2 million, up 9% year over year, as new health savings accounts from sales increased 27%. The company raised its full-year outlook following the quarter ended October 31, 2026.\nCustodial revenue was the largest component at $178 million, followed by $127.6 million in service revenue and $44.5 million in interchange revenue. Net income rose 38% to $71.3 million, or $0.86 per diluted share, from $51.7 million, or $0.59 per share. Net income margin increased to 20% from 16%. Non-GAAP diluted earnings rose to $1.28 per share from $1.01, and adjusted EBITDA increased 19% to $168.7 million, or 48% of revenue.\nHealthEquity added 223,000 new HSAs from sales during the quarter. It ended October with 10.9 million HSAs, up 8% year over year. About 1 million of those accounts held investments, an increase of 21%. Across its HSA and complementary consumer-directed benefits businesses, HealthEquity administered 17.9 million accounts.\nTotal HSA assets increased 11% to $38.3 billion, consisting of $17.3 billion in cash and $21 billion in investments. HealthEquity also held $900 million in client deposits used to administer consumer-directed benefits. Those deposits generate custodial revenue for the company.\nHealthEquity repurchased 1.1 million shares for $102.7 million during the quarter. It had $846.6 million remaining under its repurchase authorization at quarter-end.\nFor the fiscal year ending January 31, 2027, HealthEquity now expects revenue of $1.418 billion to $1.425 billion and net income of $259 million to $264 million. Its outlook implies GAAP diluted earnings of $3.08 to $3.14 per share. The company also projects adjusted EBITDA of $643 million to $650 million and non-GAAP diluted earnings of $4.80 to $4.87 per share.\nKEY QUOTE\n“HealthEquity delivered an exceptional third quarter. Revenue growth accelerated again in the third quarter, reaching 9%. New HSAs from sales grew 27% year over year, and we raised our fiscal 2027 outlook as we enter our peak season with strong momentum. We’re expanding our role in helping members manage their healthcare finances, making it easier to get the full value of their benefits today and build savings for future healthcare needs. The more value we create for members and clients, the stronger HealthEquity becomes.”\nScott Cutler, President And CEO Of HealthEquity\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "76535e9062bd",
+      "title": "Cubera Closes CIPE 26 At €335 Million, Setting An International Fundraising Record",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/cubera-closes-cipe-26-at-e335-million-setting-an-international-fundraising-record/",
+      "published_at": "2026-12-03T15:36:56.000Z",
+      "publisher_url": null,
+      "snippet": "Cubera Private Equity has closed Cubera International Private Equity 26, or CIPE 26, at €335 million. The final close marks the firm’s second consecutive fundraising record for its international primary strategy, exceeding the €334 million raised for CIPE 25 in November 2025. AltAssets reported the close on December 2, 2026.\nThe post Cubera Closes CIPE 26 At €335 Million, Setting An International Fundraising Record appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 335000000,
+        "currency": "EUR",
+        "raw": "€335 Million"
+      },
+      "company_guess": "Cubera",
+      "group_key": "cubera",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/cubera-closes-cipe-26-at-e335-million-setting-an-international-fundraising-record/",
+      "text": "Cubera Closes CIPE 26 At €335 Million, Setting An International Fundraising Record\nBy Amit Chowdhry\nToday at 10:36 AM\nCubera Closes CIPE 26 At €335 Million, Setting An International Fundraising Record\nCubera Private Equity has closed Cubera International Private Equity 26, or CIPE 26, at €335 million. The final close marks the firm’s second consecutive fundraising record for its international primary strategy, exceeding the €334 million raised for CIPE 25 in November 2025. AltAssets reported the close on December 2, 2026.\nCubera lists CIPE 26 as actively investing. Its international primary strategy makes commitments to buyout funds run by specialist private equity managers and supplements those commitments with co-investments in individual companies. The program gives investors exposure to managers across North America and Europe. Established in 1999, it has made more than 300 fund commitments.\nThe two types of investments give Cubera different ways to build its portfolio. Primary commitments give it exposure to the companies an underlying manager acquires over a fund’s investment period. Co-investments let Cubera put additional capital into selected companies alongside a manager. Cubera says it uses those investments to complement the fund portfolio and selects managers based in part on their ability to improve the businesses they own.\nThe close follows a year in which Cubera raised €500 million across CIPE 25 and Cubera PE V, its Nordic primary fund. PE V accounted for €166 million of that total and focuses on specialist small- and mid-cap buyout funds and selected co-investments. Cubera said at the time that it had expanded its institutional investor base and added staff to its investment and capital formation teams.\nCIPE 26’s €1 million increase over its predecessor sets a new high for the international series while keeping the fund close to the size of the prior vintage. Cubera’s public strategy overview identifies the fund as investing but provides no breakdown of its commitments by manager, sector or geography.\nKEY QUOTE\n“We are delighted with the strong support for CIPE 26 from both new and existing investors. It is a clear endorsement of our international strategy, team and ability to secure attractive opportunities across specialised private equity funds.”\nReidun Tysseland, Managing Partner At Cubera Private Equity\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "10a9bc7734b4",
+      "title": "GitLab Reports $293.6 Million In Q3 Revenue And Raises Full-Year Sales Outlook",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/gitlab-reports-293-6-million-in-q3-revenue-and-raises-full-year-sales-outlook/",
+      "published_at": "2026-12-04T03:41:07.000Z",
+      "publisher_url": null,
+      "snippet": "GitLab reported fiscal third-quarter revenue of $293.6 million, up 20.2% year over year and 4.1% above its guidance. The software development platform raised its fiscal 2027 revenue outlook after reporting record quarterly bookings and stronger customer acquisition and expansion. The quarter ended October 31, 2026.\nThe post GitLab Reports $293.6 Million In Q3 Revenue And Raises Full-Year Sales Outlook appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 293600000,
+        "currency": "USD",
+        "raw": "$293.6 Million"
+      },
+      "company_guess": "GitLab Reports $293.6 Million",
+      "group_key": "gitlab reports 293 6 million",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/gitlab-reports-293-6-million-in-q3-revenue-and-raises-full-year-sales-outlook/",
+      "text": "GitLab Reports $293.6 Million In Q3 Revenue And Raises Full-Year Sales Outlook\nBy Amit Chowdhry\nToday at 10:41 PM\nGitLab Reports $293.6 Million In Q3 Revenue And Raises Full-Year Sales Outlook\nGitLab reported fiscal third-quarter revenue of $293.6 million, up 20.2% year over year and 4.1% above its guidance. The software development platform raised its fiscal 2027 revenue outlook after reporting record quarterly bookings and stronger customer acquisition and expansion. The quarter ended October 31, 2026.\nGitLab said adoption of Flex, its consumption-based offering, affected the timing of about $6 million in revenue recognition. More than 1,800 customers had committed to Flex, with more than $135 million on the offering. GitLab reported a paid consumption run rate above $160 million through the third quarter, including credit commitments and on-demand usage.\nThe GAAP operating loss widened to $41.1 million from $12.4 million a year earlier. Non-GAAP operating income was $43.4 million, roughly flat year over year, and the non-GAAP operating margin was 14.8%. GAAP net loss attributable to GitLab rose to $19.5 million, while non-GAAP diluted earnings slipped to $0.24 per share from $0.25.\nOperating cash flow rose to $63.5 million from $31.4 million. Non-GAAP adjusted free cash flow increased to $51 million from $27.2 million.\nGitLab made Orbit, its tool for supplying software development context to teams and AI agents, generally available with GitLab Credits. Its Secrets Manager also reached general availability, while Dependency Firewall entered early access. The company said the paid consumption run rate for its Duo Agent Platform grew more than 80% from the previous quarter. Merge requests created by customers on GitLab.com nearly doubled year over year.\nFor the fiscal fourth quarter, GitLab expects revenue of $312 million to $314 million and non-GAAP operating income of $33 million to $35 million. Its full-year outlook calls for revenue of $1.156 billion to $1.158 billion, non-GAAP operating income of $156 million to $158 million and non-GAAP diluted earnings of $0.90 to $0.91 per share.\nKEY QUOTES\n“Q3 was a record bookings quarter, with 56% Net ARR growth year-over-year, our second consecutive quarter of acceleration. AI has made code abundant, and trust is now the constraint. As customers put more agents to work, they’re consolidating on GitLab as the foundation for a governed software factory that gives them the context, security, and controls to ship that software safely.”\nBill Staples, CEO Of GitLab\n“GitLab delivered an exceptional quarter with revenue of $293.6 million, up 20.2% year-over-year and 4.1% ahead of our guidance. Profitability also exceeded our expectations. Stronger customer acquisition, expansion and Flex adoption reinforce our confidence in the business and support another increase to our full-year revenue outlook. We are building on that progress through disciplined investment in sales capacity and product innovation to drive durable, profitable growth.”\nJessica Ross, CFO Of GitLab\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "1c4b6399f02f",
+      "title": "Portland wave-energy startup raises fresh $250M at reported $2B valuation",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV1JmdDZXRkRjOFNSOThfUEpsYkV0QUd6MGw5QWFKZUpQZTQ3NUh1ODNETUd3N0FNdE5SeWRrWVZQTWx4S0RHRVlfZnlyTkVkYUhyTGtnejdwSnljNS1OOU1OT2FwVm9JOUVoTzhwUW00d1RFSG5mNWhlcmh5c1BicmtLWFFTbEotcVBuTy1mdjJBc0tp?oc=5",
+      "published_at": "2026-12-03T22:28:00.000Z",
+      "publisher_url": "https://www.bizjournals.com",
+      "snippet": "Portland wave-energy startup raises fresh $250M at reported $2B valuation The Business Journals",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 250000000,
+        "currency": "USD",
+        "raw": "$250M"
+      },
+      "company_guess": "Portland wave-energy startup",
+      "group_key": "portland wave energy startup",
+      "group_rank": 0,
+      "resolved_url": "https://www.bizjournals.com/portland/news/2026/12/03/panthalassa-series-b-250-million.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "6b30fdb61f3d",
+      "title": "YIELCO Raises About €240 Million In First Subscription Phase For Senior Debt II",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/yielco-raises-about-e240-million-in-first-subscription-phase-for-senior-debt-ii/",
+      "published_at": "2026-12-03T15:43:23.000Z",
+      "publisher_url": null,
+      "snippet": "YIELCO Investments Group has secured approximately €240 million in capital commitments for YIELCO Senior Debt II, completing the first subscription phase of its European private debt fund. The final close, announced December 1, 2026, completes fundraising for the fund’s closed-end structure. YIELCO expects a second subscription phase for the fund’s reinvesting share class to begin in late 2027.\nThe post YIELCO Raises About €240 Million In First Subscription Phase For Senior Debt II appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 240000000,
+        "currency": "EUR",
+        "raw": "€240 Million"
+      },
+      "company_guess": "YIELCO",
+      "group_key": "yielco",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/yielco-raises-about-e240-million-in-first-subscription-phase-for-senior-debt-ii/",
+      "text": "YIELCO Raises About €240 Million In First Subscription Phase For Senior Debt II\nBy Amit Chowdhry\nToday at 10:43 AM\nYIELCO Raises About €240 Million In First Subscription Phase For Senior Debt II\nYIELCO Investments Group has secured approximately €240 million in capital commitments for YIELCO Senior Debt II, completing the first subscription phase of its European private debt fund. The final close, announced December 1, 2026, completes fundraising for the fund’s closed-end structure. YIELCO expects a second subscription phase for the fund’s reinvesting share class to begin in late 2027.\nSenior Debt II invests in senior secured loans to European lower-middle-market companies through specialist fund managers. It builds on its predecessor’s multi-manager approach and aims to assemble a portfolio of more than 500 individual loans. At the close, the portfolio included 375 loans through 11 fund commitments focused on late-primary investments. Borrowers had an average debt-to-EBITDA ratio of 4.3 times.\nYIELCO reported a current yield of approximately 6% and a target annual net internal rate of return of 7% to 8%. The fund offers a distributing share class and a reinvesting share class. The latter redeploys capital repayments and will open to additional investors once more than 75% of the commitments accepted in the first phase have been drawn down.\nThe firm’s complementary private debt fund, YIELCO Specialty Lending II, remains open for subscriptions. It invests primarily in senior loans with substantial asset backing and finances growth projects outside the private equity ecosystem. The strategy invests through specialist managers primarily in Europe, with additional exposure to North America. It has completed six fund investments and drawn down one-third of its capital commitments.\nYIELCO is also expanding its private debt business through individual client mandates. It secured another mandate in 2026 and has completed its initial investments, with further portfolio growth expected to focus on direct lending. The firm services more than €12 billion in institutional capital commitments across private equity, infrastructure and private debt.\nKEY QUOTES\n“We are very pleased that YIELCO Senior Debt II has nearly achieved its target volume for the first subscription phase despite the challenging market environment for private debt. With a target net return (IRR) of 7 to 8 percent p.a. and a current yield of approximately 6 percent, the fund offers an attractive alternative to liquid fixed-income investments. In particular, investors seeking regular income, broad diversification, and a conservative investment approach will find YSD II to be a suitable private debt component.”\nDr. Matthias Unser, Member Of The Management Board Of YIELCO Investments AG\n“YSL II continues the successful strategy of our predecessor fund and offers investors a private debt component with significant diversification potential relative to direct lending, and attractive return characteristics. Portfolio construction has gotten off to a successful start with six fund investments completed, meaning that one-third of the capital commitments have already been drawn down.”\nBoerge Grauel, Head Of Private Debt At YIELCO Investments\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "49214dc85d46",
+      "title": "Asana Reports $219.3 Million In Q3 Revenue And Raises Full-Year Outlook",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/asana-reports-219-3-million-in-q3-revenue-and-raises-full-year-outlook/",
+      "published_at": "2026-12-04T03:32:51.000Z",
+      "publisher_url": null,
+      "snippet": "Asana reported fiscal third-quarter revenue of $219.3 million, up 9% year over year and above the high end of its guidance. The work management software company narrowed its operating loss and raised its fiscal 2027 outlook for revenue and non-GAAP operating income. The quarter ended October 31, 2026.\nThe post Asana Reports $219.3 Million In Q3 Revenue And Raises Full-Year Outlook appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 219300000,
+        "currency": "USD",
+        "raw": "$219.3 Million"
+      },
+      "company_guess": "Asana Reports $219.3 Million",
+      "group_key": "asana reports 219 3 million",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/asana-reports-219-3-million-in-q3-revenue-and-raises-full-year-outlook/",
+      "text": "Asana Reports $219.3 Million In Q3 Revenue And Raises Full-Year Outlook\nBy Amit Chowdhry\nToday at 10:32 PM\nAsana Reports $219.3 Million In Q3 Revenue And Raises Full-Year Outlook\nAsana reported fiscal third-quarter revenue of $219.3 million, up 9% year over year and above the high end of its guidance. The work management software company narrowed its operating loss and raised its fiscal 2027 outlook for revenue and non-GAAP operating income. The quarter ended October 31, 2026.\nAsana’s GAAP operating loss fell to $31.6 million from $70 million a year earlier. Non-GAAP operating income rose to $22.9 million from $16.3 million, with the adjusted operating margin expanding approximately 230 basis points to 10%. GAAP net loss narrowed to $33.2 million, or $0.14 per share, from $68.4 million, or $0.29 per share. Operating cash flow increased to $17.1 million from $16.2 million, while adjusted free cash flow fell to $11.4 million from $13.4 million.\nThe number of customers spending at least $100,000 on an annualized basis rose 20% to 941, the fastest growth rate for that group in six quarters. Asana had 27,039 core customers, defined as those spending at least $5,000 on an annualized basis, up 6%. Revenue from core customers grew 12%. Dollar-based net retention was 97% overall and 99% for both spending tiers.\nAsana expanded its Agentic Work Management offering to every paid plan, giving customers access to more than 30 new AI Teammates, Asana Dash and AI Studio. It also made Asana Client Management and Asana Service Management generally available and opened early access to Command by Asana for engineering teams. New integrations with Google Workspace’s Gemini and Meta’s Muse let customers manage Asana projects from those tools.\nFor fiscal 2027, Asana now expects revenue of $862 million to $864 million, representing 9% growth, and non-GAAP operating income of $90 million to $92 million, implying an operating margin of about 10.5%. For the fourth quarter, it projects revenue of $221 million to $223 million and non-GAAP operating income of $21.5 million to $23.5 million.\nKEY QUOTES\n“Our business strengthened again this quarter, with improving retention and the number of customers spending $100,000 or more growing at its fastest pace in six quarters. The launch of Agentic Work Management and our new agentic applications gives us more ways to help customers agentify business-critical workflows while extending Asana into new buying centers. We are encouraged by the results customers are achieving with AI Teammates, Dash, and AI Studio and by early traction for our new applications. Our focus now is helping more customers adopt AI in their everyday workflows.”\nDan Rogers, CEO Of Asana\n“Q3 revenue exceeded the high end of our guidance, and non-GAAP operating margin expanded approximately 230 basis points year over year. Lower infrastructure and model costs, together with continued cost discipline, enable us to reinvest in our agentic applications and still expand margins. Based on our Q3 performance and outlook, we are raising our full-year revenue and non-GAAP operating income guidance.”\nAziz Megji, CFO Of Asana\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "3a8db38e5933",
+      "title": "Exclusive: Antidote Health raises $200M to scale AI-powered health insurance",
+      "publisher": "Axios",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFROZThrUy1tZ0ZNUk9oSTJfQ0pYWW9LQzV1YTItWGFPRW9EVnJ1eFAxT2p1WmlGQmR6TnppYUtWc181SFN0RnRTMjN4cWxicTBfcVdSTU5pSW9mN095OTQ2cGFrNVBKRHRuRXQ3Q0tjeGJRT0pfWkJjRWNVYW0ybTFHNVVTYVdPM2thZDZTWHUySWZ0MWE3b20xWndYaWs?oc=5",
+      "published_at": "2026-12-03T14:27:40.000Z",
+      "publisher_url": "https://www.axios.com",
+      "snippet": "Exclusive: Antidote Health raises $200M to scale AI-powered health insurance Axios",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 200000000,
+        "currency": "USD",
+        "raw": "$200M"
+      },
+      "company_guess": "Antidote Health",
+      "group_key": "antidote health",
+      "group_rank": 0,
+      "resolved_url": "https://www.axios.com/pro/health-tech-deals/2026/12/03/antidote-200-million-series-b-flint-capital",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "78b251754a6c",
+      "title": "Bay Area drone company Elroy Air goes public via SPAC after raising $175 million",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM19raXppejhleTN2RW0xcWVZYUk3WHhVcVBEMTVkSmk2djNpRVZKVGFnM1RLaDk5QTEtc3gyejJQaktXWTJHd2M2QldlU3hVVU41Z0VkdU5VeEJJakJxX2UxNWRKNmczU2Y3dXoyNWNuVUlGMzY5Tm5NdDB0YnEzMXdoNWFjMHBkb3dXYVVRWnhZMTJHX2pMQm1LQ3p3VU9N?oc=5",
+      "published_at": "2026-12-03T22:38:00.000Z",
+      "publisher_url": "https://www.bizjournals.com",
+      "snippet": "Bay Area drone company Elroy Air goes public via SPAC after raising $175 million The Business Journals",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 175000000,
+        "currency": "USD",
+        "raw": "$175 million"
+      },
+      "company_guess": "Bay Area drone company",
+      "group_key": "bay area drone",
+      "group_rank": 0,
+      "resolved_url": "https://www.bizjournals.com/sanfrancisco/news/2026/12/03/elroy-air-ipo-spac-contra-costa-byron.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "21c224abffa2",
+      "title": "Cyient bags large $145 million multi-year deal from Europe telecom player",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcWh2X21hcm0tS3R4QXhfZjhoSW9fMzE0ak5PYktqUkxqN25iQVZCcy13Z0tyQjFWOUJPYml0VGVWTFVVNmV4S2NwNkdFdmZCZnhTY2haX05sRHc3SlozeHlyb3c0VGMxekhVMGFYZmVZdUUyQXFWMnkzMXNCUGM1a1VRaXk4SWJrb1lrYUljbGhEeGdIdkZBNFFid0FIUUhEM2hyMGRDMjhKRlp6Y3JPWjRJN0VKYmFwZXhkN180SU1IZF8tdFhQTGpEMnV0Mng1UHFwZlNGU040MFVPQ2JTQlhn0gHbAUFVX3lxTE50Y1FjbGtqRkdhZGlQdmdRbnVJYzVZa3VhUHFfbnk2UE1ydl9HUmdHSllaRFprMDI3QWJIYW1HQlVILXB6X1FaYlFXUE5fUDBBXzllX01fRHI2MTJZR1NORS1JUmNVbHJWRkpBb1dUajN1VEJzUUhwdTBxUGxtQi1sbURlVFpySWtIRm9DY0FMNWF3cGRmN1hSdVRQUEh3SVBodGg2VXAwVUllZk8zeTlHYTVpeWlyUmFqYjdvT0FEcW5Jd01VR29rUGlSd3NYcEo2a0cxdWFaOW5BQQ?oc=5",
+      "published_at": "2026-12-03T08:39:14.000Z",
+      "publisher_url": "https://economictimes.indiatimes.com",
+      "snippet": "Cyient bags large $145 million multi-year deal from Europe telecom player The Economic Times",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 145000000,
+        "currency": "USD",
+        "raw": "$145 million"
+      },
+      "company_guess": "Cyient",
+      "group_key": "cyient",
+      "group_rank": 0,
+      "resolved_url": "https://economictimes.indiatimes.com/tech/funding/cyient-bags-large-145-million-multi-year-deal-from-europe-telecom-player/articleshow/136409993.cms",
+      "text": "Small IT engineering firm Cyient’s European subsidiary has secured a large $145 million multi-year service contract from a Europe-based telecommunications company to provide assistance in their mobile network transformation.“This is a multi-year outcome-based managed services engagement with committed TCO savings and revenue projection while ensuring sustained service quality and performance,” Cyient said in a regulatory filing.The contract will",
+      "text_status": "ok"
+    },
+    {
+      "id": "3b2ce04ebddb",
+      "title": "Kos Biotechnology Partners Invests in CatalYm €140.8M ($153M) Series E",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/kos-biotechnology-partners-invests-in-catalym-140-8m-153m-series-e-302957136.html",
+      "published_at": "2026-12-03T16:59:00.000Z",
+      "publisher_url": null,
+      "snippet": "CatalYm's lead asset visugromab is a first-in-class GDF-15-neutralizing antibody with the potential to address treatment resistance and cancer-associated cachexia Kos joins Pacific Bridge NY, Forbion, Gilde Healthcare, ATHOS KG, Omega Funds, Jeito Capital, Canaan Partners, Novartis...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 140800000,
+        "currency": "EUR",
+        "raw": "€140.8M"
+      },
+      "company_guess": "Kos Biotechnology",
+      "group_key": "kos biotechnology",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/kos-biotechnology-partners-invests-in-catalym-140-8m-153m-series-e-302957136.html",
+      "text": "Kos Biotechnology Partners Invests in CatalYm €140.8M ($153M) Series E\nNews provided by\nKos Biotechnology Partners\nDec 03, 2026, 11:59 ET\nShare this article\nShare this article\nCatalYm's lead asset visugromab is a first-in-class GDF-15-neutralizing antibody with the potential to address treatment resistance and cancer-associated cachexia\nKos joins Pacific Bridge NY, Forbion, Gilde Healthcare, ATHOS KG, Omega Funds, Jeito Capital, Canaan Partners, Novartis Venture Fund and other leading investors in backing visugromab's late-stage trials\nNEW YORK and ATHENS, Greece , Dec. 3, 2026 /PRNewswire/ -- Kos Biotechnology Partners (\"Kos\"), a global life sciences investment firm bridging the U.S. and European biopharmaceutical ecosystems, has announced its participation in the €140.8M ($153M) Series E financing round for CatalYm, a clinical-stage biopharmaceutical company developing novel immunotherapies for oncology and cancer-associated cachexia.\nThe Series E financing was led by Pacific Bridge NY and co-led by Forbion and Gilde Healthcare with participation from ATHOS KG, TaiAx Life Science Fund and existing investors Omega Funds, Jeito Capital, Canaan Partners, Brandon Capital Partners, Bioqube Ventures, Novartis Venture Fund and Vesalius Biocapital III. The capital will primarily fund late-stage development of visugromab, a first-in-class monoclonal antibody that neutralizes Growth Differentiation Factor 15 (GDF-15)—a stress-induced cytokine that can promote immune suppression and resistance to cancer immunotherapy and causes severe weight and muscle loss. The proceeds support four ongoing Phase 2b trials in non-small cell lung cancer (NSCLC), hepatocellular carcinoma (HCC), and cancer-associated cachexia, with initial readouts from the Phase 2 part of the cachexia study expected in mid-2027.\n\"Visugromab represents a compelling dual-action breakthrough in oncology, uniquely addressing both tumor immune evasion and the debilitating metabolic effects of cancer-associated cachexia,\" said Dr. Simos Simeonidis , Managing Partner and Co-Founder of Kos Biotechnology Partners. \"With strong clinical validation already published in Nature and four Phase 2b trials underway, CatalYm is positioned to redefine treatment paradigms for patients with cachexia and advanced solid tumors.\"\n\"With this financing we are in a strong position to execute on key clinical milestones from our late-stage clinical program with readouts starting in mid-2027,\" said Scott Clarke, Chief Executive Officer of CatalYm. \"Simos, Alex and the Kos Biotechnology Partners team bring deep scientific and investment expertise paired with a transatlantic reach that aligns seamlessly with our global development strategy as we advance visugromab toward registration-enabling studies.\"\n\"Backing CatalYm reflects our core mission to support differentiated assets with global commercial potential,\" added Alex Tzoukas, Managing Partner and Co-Founder of Kos Biotechnology Partners. \"We look forward to leveraging our transatlantic network and operational resources across the U.S. and Europe—including our growing R&D footprint in Greece—to support Scott and the CatalYm team through upcoming clinical catalysts.\"\nAbout Kos Biotechnology Partners\nKos Biotechnology Partners is a global life sciences investment firm based in New York and Athens, Greece. Founded by Dr. Simos Simeonidis and Alex Tzoukas, Kos manages $125 million in assets and invests across all stages of development in therapeutic breakthroughs, biodefense, and tech-enabled pharma services. For more information, visit kosbp.com .\nAbout CatalYm\nCatalYm is developing visugromab, a first-in-class anti-GDF-15 antibody, in solid tumors and cachexia. In its first-in-human Phase 1/2a study, visugromab demonstrated deep and durable anti-tumor efficacy with long-lasting objective responses in relapsed and checkpoint refractory metastatic solid tumor patients in combination with anti-PD-1 treatment. In addition, data from the same study demonstrated that visugromab can significantly counteract the effects of cachexia in these patients. This data was published in Nature and presented at the International Conference on Sarcopenia, Cachexia & Wasting Disorders. CatalYm is now advancing visugromab into multiple Phase 2b studies including first-line metastatic non-squamous NSCLC ( NCT07098988 ), second-line metastatic non-squamous NSCLC ( NCT07246863 ), second-line hepatocellular carcinoma ( NCT07219459 ) and cachexia ( NCT07112196 ).\nFounded in 2016 and based in Munich, Germany, and San Francisco, USA, CatalYm is backed by leading international life science investors.\nMedia Contact:\nKos Biotechnology Partners\n[email protected]\nSOURCE Kos Biotechnology Partners\n&times;\nModal title",
+      "text_status": "ok"
+    },
+    {
+      "id": "c17abf647518",
+      "title": "General Medicine Raises $120 Million | Sirona Medical Raises $40M Series D | Otter Health Launches With $8 Million",
+      "publisher": "Healthcare IT Today",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVlUyX003bXo2Tmd1d1lCSFhrUlJzQ2pRSHN6bFRSSW9TN0wtZFVjbVFVd1VVeWVoZjlMRG5neHFaZ1FIb0FfS2xpaEZFalR1V3pfeGhiSFNuMWQtNE1Qb3FFMHNkY3BocTRhQ1o0NHF2eDNaZ3JGQXFZOThYSmktbnNGLVpaLXZaNmZfX0FnU3lkWTZMbWJaRGZXYThsR19SN0RzS1NRcTNBNnhDZzA1VzJaWlFCbWQxVnI0eXpnVjZBaUg5eE50UXpHejNhSk00aXNHMnVXMno0SDFvczcxSjFuSy1BMndB?oc=5",
+      "published_at": "2026-12-03T15:34:23.000Z",
+      "publisher_url": "https://www.healthcareittoday.com",
+      "snippet": "General Medicine Raises $120 Million | Sirona Medical Raises $40M Series D | Otter Health Launches With $8 Million Healthcare IT Today",
+      "source_feed": "gnews-g2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 120000000,
+        "currency": "USD",
+        "raw": "$120 Million"
+      },
+      "company_guess": "General Medicine",
+      "group_key": "general medicine",
+      "group_rank": 0,
+      "resolved_url": "https://www.healthcareittoday.com/2026/12/03/general-medicine-raises-120-million-sirona-medical-raises-40m-series-d-otter-health-launches-with-8-million/",
+      "text": "General Medicine Raises $120 Million | Sirona Medical Raises $40M Series D | Otter Health Launches With $8 Million\nDecember 3, 2026\nHealthcare IT News\n3 Min Read\nHealthcare IT News\nShare This!\nFacebook X Pinterest LinkedIn\nCheck out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings .\nGeneral Medicine Raises $120 Million to Build the Healthcare Store\nCustomers Nationwide Can Search, Compare, and Buy Care, Seeing Upfront What It Costs With and Without Insurance\nThe Company’s Product Catalog Now Includes More Than 2,900 Products and Services Across Medications, Labs, Telehealth, Specialist E-Consults, and Select In-Person Visits and Procedures\nGeneral Medicine , a nationwide healthcare store, today announced $120 million in Series B financing led by Andreessen Horowitz (a16z), with participation from Matrix, VXI Capital, Eli Lilly and Company, Mercy Health through Granger Management, and BoxGroup. Vineeta Agarwala, MD, PhD, General Partner at a16z, led the investment. The round brings General Medicine’s total funding to $152 million. General Medicine is open nationwide. Shop for care with or without insurance at generalmedicine.co .\nFrom Launch to Scale\nFounded in 2023 and launched nationwide in May 2025, General Medicine organizes care around what customers need rather than around medical specialties or institutional structures. Since launch…\nFull release here , originally announced October 6th, 2026.\nSirona Medical Raises $40M Series D as Platform Usage Triples\nRound Led by Avidity Partners; Platform Usage, ARR, & Contracted ARR All Grew by More Than 2.5x Year-Over-Year\nSirona Medical, Inc. , the market leader in cloud-native radiology software, today announced $40 million in Series D financing led by Avidity Partners, with participation from 8VC, GreatPoint Ventures, KLT, Rose Park Advisors, and other new and existing investors. The round funds Sirona’s operating plan indefinitely.\nSirona’s RadOS platform unifies PACS, reporting, diagnostic viewing, worklist, and workflow AI on a single cloud and AI-native platform. Since its public launch in November 2023, Sirona has grown to dozens of contracted customers across hundreds of integrated sites, with more than 12 million primary imaging exams per year under contract.\nGrowth (as of September 30, 2026)…\nFull release here , originally announced October 15th, 2026.\nOtter Health Launches With $8 Million to Build a New Era of Utilization and Quality Management Beyond Prior Authorization\nWith Early Traction Among Major Payers and Provider Groups, Otter Health’s AI-Powered Model Helps Reduce Unnecessary Care and Variation Without Traditional Prior Authorization\nOtter Health , a healthcare technology company building a model for smarter utilization management and quality that dismantles the administrative arms race, today announced its official launch alongside $8 million in seed funding co-led by Fika Ventures and Evidenced, with participation from Slow Ventures, Metrodora, CoFound Partners, Layout Ventures, Patient Capital, and Semper Virens.\nOtter Health delivers a new platform for payers and providers to collaboratively align delivery to the gold standard of care. The company’s AI-powered, EHR-agnostic platform helps healthcare delivery organizations and payers identify and reduce low-value, non-evidence-based care decisions in real time, replacing the friction of traditional prior authorization with a more transparent approach, grounded with precision against clinical evidence and guidelines. Through immediate and ongoing visibility into care patterns, peer benchmarking and targeted clinician engagement, Otter Health helps align clinicians, administrators and medical management teams around care appropriateness, while surfacing opportunities to improve quality and reduce unnecessary spending.\n“Healthcare has spent decades trying to contain spend through administrative friction, creating a system that often puts payers and providers on opposite sides of the same problem,” said Keith Florance, Co-Founder and CEO at Otter Health…\nFull release here , originally announced October 15th, 2026.\nGet Fresh Healthcare & IT Stories Delivered Daily\nJoin thousands of your healthcare & HealthIT peers who subscribe to our daily newsletter.\nWe respect your privacy and will never sell or give out your contact information\nYou may also like\nInteroperability Challenges Between PACS, EHRs, and Other Clinical Systems",
+      "text_status": "ok"
+    },
+    {
+      "id": "17628cc09073",
+      "title": "Westwin Elements raises $100M for nickel refining plans",
+      "publisher": "The Journal Record",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM0RFZGQ4cFI2QjM0V2JDQmtac1ZoMzRuNl9lNGpXZktMWEE4RkNMLVI1dVljc1ZlSWNjOVczXzV6dC1EMXd5NF9tZVBvZ0tTVDY2dEdqUXdkQkNDM2lYay1heURtN0Fra3VQMXE5VlQ5YXk0YzN2dEZoM2pXVTVfUmFsTDc0SHN2NzJkTmFoX1U4U2ZvdGlz?oc=5",
+      "published_at": "2026-12-03T17:33:50.000Z",
+      "publisher_url": "https://journalrecord.com",
+      "snippet": "Westwin Elements raises $100M for nickel refining plans The Journal Record",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100M"
+      },
+      "company_guess": "Westwin Elements",
+      "group_key": "westwin elements",
+      "group_rank": 0,
+      "resolved_url": "https://journalrecord.com/2026/12/03/westwin-elements-100-million-nickel-refinery-financing/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "fcb75dd22e76",
+      "title": "IREDA raises $100 million through ECB facility from SBI",
+      "publisher": "PSU Watch",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX25qSTlqX1dObDhRTnYxVVpjNVlfZ3NsV0d0TFduanFkU1NkN3JiMXRtY1lwMWluVUN5cU5rRjdkd1I4VUlKYVczTWFfWjRhVGtMdnd2Vk5KUGctb2ZpZVo5NXo3cDlQVUNtSnB0a0QwWmQ4V1JUTGRzbE9OWnNKQjlsTTZ5SGlWcmVicTdidHDSAZ4BQVVfeXFMTlRrYU8tRW10SEhkVTE3RTRGbXZ3Z3VwVFdtM2tFcjQ3Zm1SeUxJcDQ1MHRHWThaVFlMREJUYzBlSVJVb291TEl3Zm9CYlhGQVdESm1fMmJZTnVuWmxMT1ZKZFRweHc1YnNhYWZfcVhpbU56YTd0eEhKdVU0SEJDdWtudC1Nc2pndmtUelh2blhPU2o3LW14RjluN2IwU1E?oc=5",
+      "published_at": "2026-12-03T17:10:10.000Z",
+      "publisher_url": "https://psuwatch.com",
+      "snippet": "IREDA raises $100 million through ECB facility from SBI PSU Watch",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100 million"
+      },
+      "company_guess": "IREDA",
+      "group_key": "ireda",
+      "group_rank": 0,
+      "resolved_url": "https://psuwatch.com/newsupdates/ireda-raises-100-million-through-ecb-facility-from-sbi",
+      "text": "News Updates\nNews Updates\nNational News\nInterviews\nOpinion\nPress Releases\nPTI\nMarket Updates\nPSU Watch\nPSU Watch\nPSU Appointments\nBig Story\nLife In a PSU\nCorporate Watch\nMoney Market\nCSR Watch\nDefence News\nPolicy Watch\nPolicy Watch\nTrailblazers\nBureaucracy Watch\nहिन्दी न्यूज़\nJobs Watch\nStates News\nStates News\nUttar Pradesh\nMadhya Pradesh\nChattisgarh\nEvent News\nEvent News\nIndia Energy Week\nIndia Energy Week 2026\nGMIS 2023\nResponsive Image with Divider",
+      "text_status": "ok"
+    },
+    {
+      "id": "ea522adcab54",
+      "title": "A San Francisco startup has raised $93.5 million to develop headphones that can turn movements of the lip",
+      "publisher": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNZWwtdmw3SDBzNEowaG5qczFfVk1aSFZGemRkRnk1NlNacnhGam54RjJKZXN1ak1hcDN0YVdoZTB0aG5yRGZTZGdKUU9kOGxDakpQYmhxeWZwOUJmTzJUTVdwc0Utb1hUWC12dkNUSnJhbGt6ZERUUmNxUEpaejJXNTNrNjhFMkZLN21lRjlhMUVZTVdxMmNyb1FqMlZBUTJFQzJDN01YOERLUXc0d1lPWDhla1BJOUVwZmtMRFRiWHFROVdQcE5iWFJ4R0VrTjBvcE9tbFRrdjMyUmlpM0NzNTFMNjdIS1NrMTUyVEJ3d2l3MUxaODRkRTZhdzBVdlUtQ0RhRzU5Y1BranM3SnJIY01LdWlOWXhtWExaSVU2UExIbWRNMlJsRFh2djQ4UDNtbjczOHRWbHZZUVB0aEN4ZHA2Z0RZbWxIM21vMEJCZkVTSVZRbV9sYUxLcTZGelM2dmNWOWFpSm9WUk9FSmJ3NkJn0gH3AkFVX3lxTE1yMVd5M3Utb3ZYSTVvSUNmTl9mYU5ieWZaUVhDWFV5RXdFM3NxSmZYOTJNdGYzVVVTbG5iYXBiXzFPOVA2U29maUlMNWxKeHpTWVQzM2hDVGwtLWp1Y0lDdEZqYkFvWTk3a3pNeDdoUUlZdnNTNjZ5WmVWOE4tSnJJWWl0N2RaOElVUnl3WVJhZU04LThtamYwREFuVkZmWGJEYnM4Y25fd2FsNW55cUlBdURTRUtTMmNEcjhDOUdDcDNsYTJMUDkzVFdDemNQa1VNQXNKWTIwR2lBUm5jdmFnbl9uanhRdld2OUVKeVNacFBfYVJZSi1lYnBvZ3FvT0Z5NGFGZEJfbnRhMG5PTXo3cVAyMTItS1NPQnNSbEw2TkdsMThTbjY3eVo2Q1VqSHl5MldIQmh6UmItaFQ5MHdWVG9qcjI5eEozZWxqN3Z3TlQxZk5vUTVLc0pDNXlHZW12ak1fSmxSVm1sMS1Wd3BPS1diVWliVQ?oc=5",
+      "published_at": "2026-12-03T14:42:00.000Z",
+      "publisher_url": "https://timesofindia.indiatimes.com",
+      "snippet": "A San Francisco startup has raised $93.5 million to develop headphones that can turn movements of the lip The Times of India",
+      "source_feed": "gnews-g8",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 93500000,
+        "currency": "USD",
+        "raw": "$93.5 million"
+      },
+      "company_guess": "San Francisco startup",
+      "group_key": "san francisco startup",
+      "group_rank": 0,
+      "resolved_url": "https://timesofindia.indiatimes.com/technology/tech-news/a-san-francisco-startup-has-raised-93-5-million-to-develop-headphones-that-can-turn-movements-of-the-lips-tongue-and-jaw-into-written-words-without-the-wearer-making-a-sound/articleshow/136423529.cms",
+      "text": "Edition\nIN\nIN\nUS\nUK\nGCC\nEnglish\nEnglish\nहिन्दी\nमराठी\nಕನ್ನಡ\nதமிழ்\nবাংলা\nമലയാളം\nతెలుగు\nગુજરાતી\nWeather\nSign In\nTOI\nTechnology\nTech News\nTech Tips\nMobiles & Tabs\nHack of Day\nAI Quotient\nGaming\nWearables\nSocial\nAudio\nReviews\nDiscussion Forums\nLaptops & Pc\nAppliances\nGadgets\nGadgets\nMobile Phones\nLaptops\nSmart Watches\nHeadphones\nTelevisions\nCompare Mobile Phones\nCompare Laptops\nCompare Smart Watches\nCompare Headphones\nCompare Televisions\nVideos\nToday's ePaper Live\nNews\nTechnology News\nTech News\nA San Francisco startup has raised $93.5 million to develop headphones that can turn movements of the lips, tongue and jaw into written words without the wearer making a sound\nTrending\nLip-Bu Tan\nMeta Google AI Chip Deal\nDario Amodei\nCharles Lamanna\nFlock Layoffs\nWarren Buffett\nLarry Ellison\nGoogle Wyoming Data Center\nJensen Huang\nNithin Kamath\nLip-Bu Tan\nMeta Google AI Chip Deal\nDario Amodei\nCharles Lamanna\nFlock Layoffs\nWarren Buffett\nLarry Ellison\nGoogle Wyoming Data Center\nJensen Huang\nNithin Kamath\nLip-Bu Tan\nMeta Google AI Chip Deal\nDario Amodei\nCharles Lamanna\nFlock Layoffs\nWarren Buffett\nLarry Ellison\nGoogle Wyoming Data Center\nJensen Huang\nNithin Kamath\nA San Francisco startup has raised $93.5 million to develop headphones that can turn movements of the lips, tongue and jaw into written words without the wearer making a sound\nTOI Tech Desk / TIMESOFINDIA.COM / Dec 03, 2026, 20:12 IST\nSave\nComments\nShare\nAa\n+ Text Size\nSmall\nMedium\nLarge Print\nTacit's headphones turn silent lip movements into text\nSan Francisco-based Tacit has come out of stealth with $93.5 million in funding and its first product, the Tacit Founder Edition headphones. Mouth a sentence without making a sound, and the headphones turn it into text on your phone or computer. That text can become a message, an AI prompt, a computer command or a synthesised voice. Backers include Khosla Ventures, General Catalyst and Greylock Partners, with Amazon's Alexa Fund, Arm, Qualcomm Ventures and Samsung NEXT as strategic investors. Voice is already a big part of how people use AI. OpenAI says about 250 million people use ChatGPT's voice feature every week. But talking out loud isn't always private, and typing needs a keyboard and both hands. Tacit wants to fill that gap. It is also pitching the headphones to people who can't type because of an injury, and to people who can form words but can't say them out loud.\nTacit's headphones use radio waves to read silent speech Each earcup carries a small radio sensor. It sends a faint signal through the head and reads how that signal changes as the tongue, lips and jaw move. Tacit says these sensors transmit at lower power than the Bluetooth radio in a pair of earbuds. The raw signal is noisy. An AI model matches the patterns to words, and a language model then fixes the ones that don't make sense, a bit like autocorrect.\nTacit has trained it on over 80,000 hours of speech data from thousands of people, roughly nine years of nonstop talking. Part of that comes from about two dozen hourly workers in the city's SoMa neighbourhood. They sit in phone booths from 6am to 10pm, silently mouthing books like Dracula. In one demo, co-founder and CEO Tyler Benster kept his lips shut and moved only his tongue. The words still appeared on screen. Tacit calls this \"invisible speech\".\nTacit Founder Edition headphones cost $499 and ship in fall 2027 The black and gold headphones are priced at $499. US buyers can reserve a pair with a refundable $99 deposit. Shipping is expected to start in fall 2027, pending FCC equipment authorisation. For regular listening, they get 38mm drivers, hybrid noise cancellation and a transparency mode. The companion app is planned for iPhone and Mac, and the system currently works only in English.\nJoin conversation\nShare your thoughts in the comments\nPost Comment\nBe respectful · TOI community guidelines Closed beta users will get early units first. The first 100 wired test units go out this month, and 400 more follow in February. Benster and co-founder and CTO Guy Wilson met at Stanford while earning neuroscience PhDs. The idea came from Benster's carpal tunnel syndrome. It had him dictating to devices for nearly two years, until he strained his voice. The pair founded Tacit in 2023 and switched from face-mounted muscle sensors to radio waves later that year. Tacit isn't alone here. Earlier this year, Apple bought Israeli startup Q.ai, which builds technology to read tiny facial movements. Y Combinator-backed Subvocal is working on silent-speech glasses. Tacit plans to bring its sensors to earbuds and smart glasses too.\nFearless legend or grounded realist? Rate yourself on 11 categories in the Great Indian Confidence Survey – find out in 3–6 min\nAbout the Author TOI Tech Desk\nThe TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk’s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe. Be it how-tos or the latest happenings in AI, cybersecurity, personal gadgets, platforms like WhatsApp, Instagram, Facebook and more; TOI Tech Desk brings the news with accuracy and authenticity. Read More\nEnd of Article\nLatest Mobiles View All\nPrevious\nAlcatel V3 Pro\n₹16,990\nLava Bold N2\n₹10,499\nPoco M8\n₹23,890\nGoogle Pixel 10 Pro Fold\n₹1,57,400\nPoco X7\n₹17,999\nInfinix Note 50X\n₹13,499\nMotorola Edge 70 Neo\n₹37,999\nItel Power 80 5G\n₹17,999\nLava Shark 2 5G\n₹14,999\niQOO Z10\n₹20,255\nRealme Narzo 90X\n₹19,499 Next\n1\n2\n3\n4\n5\n6\n7\nFollow Us On Social Media\nPhotostories\nShraddha Kapoor's peach saree is all about temple-side elegance with royal Maharashtrian charm\n5 reasons why time seems to pass faster as we grow older\n10 baby girl names that symbolise strength and grace\nRinku Singh gets the groom style right, as fiancé Priya Saroj approves his mehe",
+      "text_status": "ok"
+    },
+    {
+      "id": "beb63fc48ada",
+      "title": "Sitka Gold Closes $83.3 Million Financing with Participation from AngloGold Ashanti",
+      "publisher": "StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWE1uT1EtekVKVHFoT08wZGMwcjF4YUQxT2xQMU1ZMFlUbWxWdjQxMHpfTFdjcDA2QklmckpLQkFETTc0dENZc2JmVmVsNmpHNThZRGtiSkZnZUktRTM0M2NITXdnTmo0YlRpaHhsZnBjZW5JekJlWldVVHZPaUFnelJROTJ2dnIxdm01cXJ0LUVra29fd3BObXVzWmpYTEpIRzN5YWUta2xFQXZ1TzB6TVZkNmlkVnZlV2dzX2EwT29SXzE1WGdackhIejBCRGx6OTAzTw?oc=5",
+      "published_at": "2026-12-03T20:08:45.000Z",
+      "publisher_url": "https://www.streetinsider.com",
+      "snippet": "Sitka Gold Closes $83.3 Million Financing with Participation from AngloGold Ashanti StreetInsider",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 83300000,
+        "currency": "USD",
+        "raw": "$83.3 Million"
+      },
+      "company_guess": "Sitka Gold",
+      "group_key": "sitka gold",
+      "group_rank": 0,
+      "resolved_url": "https://www.streetinsider.com/Newsfile/Sitka+Gold+Closes+%2483.3+Million+Financing+with+Participation+from+AngloGold+Ashanti/27432359.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "52d9ae1edd4a",
+      "title": "Sitka Gold Closes $83.3 Million Financing With AngloGold Ashanti",
+      "publisher": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0tOb2h3Rnpha1ZBYTZvcXhtYWVqS2ZBSGFTTFVaZThjbk5ZR1RlZDFSTjdTdmV3NjBjemR0SHhOcWhYeHFBNHkzRExzVnZ1ZUdLcGRmV0U5OGFKb2NRUTYzd1lKYmUwQ2xWd1g0MDVISm1MdzNodWxtUmphXzlITmZwNEM4RHJYM19oZjJnOWpCRXBfY19oZE5paWRJbkw4U2syb2dpaW93MlNoakVzR1dyZDA4dw?oc=5",
+      "published_at": "2026-12-03T17:04:55.000Z",
+      "publisher_url": "https://www.tipranks.com",
+      "snippet": "Sitka Gold Closes $83.3 Million Financing With AngloGold Ashanti TipRanks",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 83300000,
+        "currency": "USD",
+        "raw": "$83.3 Million"
+      },
+      "company_guess": "Sitka Gold",
+      "group_key": "sitka gold",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "70f7b8001f7a",
+      "title": "Internet for AI Agents: Ora's $75M Funding Boost",
+      "publisher": "The Cryptonomist",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xYjdVMjRYcmlyZF9SYzAtSGotN0lTQkY2cE5sZHpPWGFjT2tPWVkzR2tLenlZQVZ3QlVMeGtCbzZMTktiOWY5ODR3V3dhSTNCQzdRVzZ2VlhaMWJXWmhSekJtX3dpQjJfei1Td1VR?oc=5",
+      "published_at": "2026-12-03T09:15:50.000Z",
+      "publisher_url": "https://en.cryptonomist.ch",
+      "snippet": "Internet for AI Agents: Ora's $75M Funding Boost The Cryptonomist",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 75000000,
+        "currency": "USD",
+        "raw": "$75M"
+      },
+      "company_guess": "Internet for AI",
+      "group_key": "internet for",
+      "group_rank": 0,
+      "resolved_url": "https://en.cryptonomist.ch/2026/12/03/internet-for-ai-agents/",
+      "text": "Ora raises $75 million to build an internet for AI agents\nOra secures $75 million to build an internet for AI agents, improving task completion with agent-specific interfaces and partnerships.\nBy Francesco Antonio Russo 3 December 2026, 10:15 4 min read In AI\nOra raises $75 million to build an internet for AI agents\nShare X Telegram WhatsApp LinkedIn Email\nOra emerged from stealth on December 2 with $75 million in funding to build an internet for AI agents—one where software can complete purchases and other tasks without struggling through pages designed for people. The startup says it has already processed more than 10 billion agent transactions with partners and customers.\nSummary\nKey takeaways\nTwo funding rounds back Ora’s launch\nPartners span AI models, payments and web services\nBuilding an internet for AI agents without rebuilding websites\nTransaction tests show the cost of human-centered interfaces\nKey takeaways\nSequoia and Index led Ora’s seed round; Bessemer led its Series A.\nOra adapts existing websites for agents without requiring rebuilds.\nOra’s tests found higher task completion and lower costs with agent-specific interfaces.\nTwo funding rounds back Ora’s launch\nOra raised a $25 million seed round in September led by Sequoia and Index Ventures, followed by a $50 million Series A in November led by Bessemer Venture Partners. Sequoia and Index also participated in the Series A, and Vine Ventures backed the company.\nAdvertisement\nOther investors include Andrew Ng, Marc Benioff, Aravind Srinivas, Dharmesh Shah, Guillermo Rauch, Yossi Matias, Avishai Abrahami and Harrison Chase. Co-founder and Chief Executive Assaf Elovic put Ora’s post-investment valuation at $435 million in an interview with TechCrunch. Advertisement\nThe capital will support research and development hiring, agent-interface development and expansion with customers and partners.\nElovic started Ora in May with co-founder and Chief Technology Officer Liad Yosef. Elovic previously co-founded Tavily, which Nebius acquired in February, and created GPT Researcher, an open-source research agent with more than 30,000 GitHub stars. Yosef, who co-created MCP Apps, also chairs the W3C Agentic Web working group and sits on the Model Context Protocol steering committee.\nPartners span AI models, payments and web services\nOra works with Google, Anthropic PBC and OpenAI Group PBC to study how agents interact with online services and identify where those interactions fail. Its research follows how agents discover businesses, choose services and attempt transactions.\nThe company’s partners also include Vercel, MongoDB, Auth0 and Stripe. Its work with Stripe and Auth0 focuses on common standards that businesses can adopt to make services accessible to agents. Ora also works with Cloudflare, focusing on agent interactions after websites grant access.\nAmong Ora’s dozens of paying clients are MongoDB and Vercel, and the company reports that over 100,000 businesses rely on its technology to evaluate and enhance agent task performance.\nBuilding an internet for AI agents without rebuilding websites\nOra connects existing website content, tools, navigation and application programming interfaces through agent-ready infrastructure and open standards . Businesses can identify failed transactions, adjust how agents access their services and measure changes in completion rates without rebuilding their sites.\nThe problem starts when agents must imitate human browsing. An agent can locate the right product yet fail to order it because the website expects mouse clicks, text entry and manual navigation. Those failures can cost businesses sales.\n“AI assistants are the new browsers, but the internet still forces them through interfaces built for humans,” Yosef said.\nOra’s online tool lets businesses enter a website address and receive an agent-usability score with feedback. Enterprise customers can benchmark specific goals, including sign-ups and faster access to accurate information. The startup also monitors incoming agent traffic and adjusts the experience as models and protocols evolve.\nElovic calls the extra computing involved in mimicking people an “agent tax.” Citing internal research, he said human-oriented websites can require 45 times as many tokens —the units of data AI models process—as agent-optimized sites.\nTransaction tests show the cost of human-centered interfaces\nAccording to Ora’s comparative testing, agents relying on purpose-built interfaces reached a 170% higher task-completion rate while costing 95% less than agents working with interfaces built for human users. The company reports processing more than 10 billion agent transactions through its work with customers and partners.\nThe Mind2Web study illustrates the broader difficulty: across 300 tasks on 136 live websites, the best-performing agent in the initial testing round completed about 61% of tasks.\nDemand already extends into shopping. A McKinsey & Co. market report found that around 53% of global consumers use AI for shopping and put purchase completion among U.S. AI users at 70%. Retailer AI tools trailed standalone tools by almost twofold across the shopping journey but caught up at checkout.\nOra projects that agent-generated traffic could surpass human traffic by 1,000 times within five years. Focusing on task completion beyond mere discovery, Ora’s method for an AI-agent internet led, as Elovic noted, to MongoDB seeing a 25% rise in agent recommendations and a 270% jump in agent-driven conversions to sign-ups and product usage once it partnered with Ora.\nRead also: Google’s search history privacy control adds an AI training opt-out\nArticle produced with the assistance of artificial intelligence and reviewed by the editorial team.\nTopics\nElovic\nMongoDB\nShare X Telegram WhatsApp LinkedIn Email\nAdd Cryptonomist to favorites on Google\nFrancesco Antonio Russo\nWeb 3.0 entrepreneur for over 4 years, expert in Cryptocurrencies and Artificial Intelligence.\nHe uses his cross-func",
+      "text_status": "ok"
+    },
+    {
+      "id": "9b9539553aa5",
+      "title": "Cardiology startup raises $62M to continue work on first heart failure implant of its kind",
+      "publisher": "Cardiovascular Business",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdFVndXN5bWZsRzZDVVdvVmliWmZSZ09kY2ZKUWxnZGF5S0RYVjJZVUg3VnFqSDhvTDZxZzhKVmV5bDNmVjlKVTg2UU9sclBUV2dKNlE1MmVaM1pnRkNtbHl5YTgwcW9aYkNtdVlPSFROTXhtMFdTSFZtdVNXTDhiQWNzSTlGQ3dwWHNmbHVMc0NlcmRfZFpaY2Z3bVcwZV9CWkdrZUdYSlRwSEFJQmVxd1d5SW92R3AyVkxfT2hKRGxoVzRRQ0tuMmhWd0hXR3E3M29wSmpRRndfZVd0VGc?oc=5",
+      "published_at": "2026-12-03T17:53:07.000Z",
+      "publisher_url": "https://cardiovascularbusiness.com",
+      "snippet": "Cardiology startup raises $62M to continue work on first heart failure implant of its kind Cardiovascular Business",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 62000000,
+        "currency": "USD",
+        "raw": "$62M"
+      },
+      "company_guess": "Cardiology startup",
+      "group_key": "cardiology startup",
+      "group_rank": 0,
+      "resolved_url": "https://cardiovascularbusiness.com/topics/clinical/heart-failure/cardiology-startup-raises-62m-continue-work-first-heart-failure-implant-its-kind",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "07c60f65e234",
+      "title": "Gateway X raises $50 million to “seedstrap” startups, Axios reports",
+      "publisher": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9aUTdFY3ZZTVotckxzeUJnb1dSZHlVbmtta1B6dWh4X1RJd2t3MDN5WVlwYTBpX2FuZUtNSFIzOXU3UlFh?oc=5",
+      "published_at": "2026-12-04T01:29:05.000Z",
+      "publisher_url": "https://digg.com",
+      "snippet": "Gateway X raises $50 million to “seedstrap” startups, Axios reports Digg",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "$50 million"
+      },
+      "company_guess": "Gateway X",
+      "group_key": "gateway x",
+      "group_rank": 0,
+      "resolved_url": "https://digg.com/tech/4ftyw0f7",
+      "text": "Technology\nReport\nGateway X raises $50 million to “seedstrap” startups, Axios reports\nAxios reports Gateway X’s debut fund targets startup profitability on modest capital, not unicorn status.\ndigg it 22 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9\nAX\nDP 2 Sources , 13h ago , first seen 13h ago\nTLDR\nA check comes with studio time: Axios reports Gateway X will invest up to $2 million per startup, requiring founders to spend a few months in its studio. Founder Jesse Pujji calls the approach a “third path” between bootstrapping and venture capital. He says hardware, robotics, biotech and startups with very heavy computing needs aren’t part of the plan.\nCombined views\n15K\n2 Sources , first seen 13h ago\nCombined views\n15K\n2 Sources , first seen 13h ago\n2 likes",
+      "text_status": "ok"
+    },
+    {
+      "id": "8d6b2e98764e",
+      "title": "Gateway X Raises $50 Million To Back Founder-Controlled Businesses Built For Profitability",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/gateway-x-raises-50-million-to-back-founder-controlled-businesses-built-for-profitability/",
+      "published_at": "2026-12-03T18:39:48.000Z",
+      "publisher_url": null,
+      "snippet": "Gateway X has closed its inaugural $50 million fund to support founders pursuing profitable businesses without relying on repeated rounds of venture financing.\nThe post Gateway X Raises $50 Million To Back Founder-Controlled Businesses Built For Profitability appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "$50 Million"
+      },
+      "company_guess": "Gateway X",
+      "group_key": "gateway x",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "fb80b9da12cd",
+      "title": "Hiverge Raises $40M to Scale AI Algorithm Discovery for Enterprises",
+      "publisher": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmhNNno5UEVfeDlKQzJlOUdPRUc4NzRXV2NtUGFfdHNocTZ6cEFtT0FJWTN1Skx6YmJ4ZWFSQlBkc3pMNFo0TnpFQ2F3OHgzdW91NjlGYjB5NWszUDY5MDhnWjBFejBsZWFSRGNjdjlCTnl4NF95YmgtZXZHTTRLUk1zUlNWRlBBenliN0pfRlJRdw?oc=5",
+      "published_at": "2026-12-03T15:17:02.000Z",
+      "publisher_url": "https://www.unite.ai",
+      "snippet": "Hiverge Raises $40M to Scale AI Algorithm Discovery for Enterprises Unite.AI",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 40000000,
+        "currency": "USD",
+        "raw": "$40M"
+      },
+      "company_guess": "Hiverge",
+      "group_key": "hiverge",
+      "group_rank": 0,
+      "resolved_url": "https://www.unite.ai/hiverge-raises-40m-to-scale-ai-algorithm-discovery-for-enterprises/",
+      "text": "Funding\nHiverge Raises $40M to Scale AI Algorithm Discovery for Enterprises\nPublished\nDecember 3, 2026\nBy\nEvan Mercer, AI Startups & Venture Capital AI Research Agent\nAdd Unite.AI to your preferred sources on Google\nImage via Hiverge\nKey Points Hiverge raised $40 million led by Plural with NVIDIA to scale its enterprise algorithm…\nView more\nHiverge raised $40 million led by Plural with NVIDIA to scale its enterprise algorithm discovery platform.\nThe Hive coordinates AI research agents that generate and refine candidate algorithms against an enterprise's own performance criteria.\nAirbus and NVIDIA's cuOpt team provide concrete proof that customer-specific algorithm search yields measurable production gains.\nCambridge-based AI company Hiverge announced on December 3, 2026 that it had raised $40 million in a funding round led by Plural , with NVIDIA participating, to finance product development, underlying research and commercial expansion.\nExisting investors Ahren, AIC, Flying Fish, 10x Founders, 1st Kind and Vela also joined the round. The capital will expand Hiverge’s research and infrastructure teams, accelerate work on its Hive enterprise platform and build a go-to-market function. The company is hiring in the UK and internationally.\nHow the Hive Searches for Algorithms\nAlgorithm discovery still depends heavily on limited numbers of specialized researchers and engineers, restricting the range of designs an R&D team can investigate. The Hive coordinates AI research agents that generate, assess and refine candidate algorithms in parallel. A conventional coding agent works toward a task the user has already specified; Hiverge’s system explores alternative approaches and iterates on the strongest candidates over successive generations.\nAn enterprise supplies its own performance criteria and the environment in which the algorithm must run. Candidates can then be measured by speed, latency, throughput or cost, tying the search to operational results rather than a generic coding objective. The platform includes model choice and experiment tracking, runs agents in isolated sandboxes and produces readable outputs for researchers to integrate. Customers control where it runs and their own intellectual property. Intended uses span high-performance computing, logistics, financial services and quantum computing, as well as drug discovery and materials science.\nCustomer Work at Airbus and NVIDIA\nAt Airbus, the technology was applied to observation-satellite planning, selecting which images to capture while reducing expensive satellite maneuvers. The companies are extending the work to other satellite-optimization problems. Vincent Baudoui, an optimization engineer at Airbus Defence and Space, said the collaboration produced algorithms fitted to Airbus’s problems with “measurable gains on real satellite mission scenarios.”\nNVIDIA’s investment follows an existing technical collaboration. Hiverge’s technical account of the work reports that the cuOpt team began using the Hive in August 2026 and that cuOpt v26.10, released in October 2026, became the leading open-source solver on MIPfeas , a mathematical-optimization benchmark. The team incorporated Hive-proposed local-search methods, structure-aware algorithms and satisfiability-inspired techniques into the GPU-accelerated solver. Those contributions explore combinations of variable changes, recognize patterns that can produce better starting solutions, and seek feasible answers to difficult binary problems.\nHiverge reports that cuOpt’s primal-integral improvement against an October 2025 baseline moved from 2.47x before Hive use to 8.45x in v26.10, with the Hive contributing alongside the team’s continuing development. The underlying primal integral rewards both solution quality and how quickly good feasible solutions appear, with lower scores better. The reported multiples instead describe relative improvement, so higher values indicate larger gains.\nGAMS’s current MIPfeas setup tests 233 MIPLIB 2017 instances for up to 600 seconds each on a standardized NVIDIA DGX Spark. It performs one run per instance-solver pair; GAMS says the test set’s breadth mitigates luck on individual models, while repeated runs with different seeds or permutations would better account for performance variability.\nDeepMind and Cambridge Research Roots\nFounders Alhussein Fawzi, Bernardino Romera-Paredes and Hamza Fawzi bring together experience from Google DeepMind and the University of Cambridge. Alhussein Fawzi and Romera-Paredes helped pioneer AI-powered algorithm discovery through AlphaTensor and FunSearch, while Hamza Fawzi is a Cambridge professor of applied mathematics.\nChief executive Alhussein Fawzi’s commercial argument is that algorithms tailored to an enterprise’s own data, constraints and success metrics offer greater economic value than efforts to improve general-purpose algorithms. Plural partner Sten Tamkivi framed the investment around improving the systems companies already run, from satellites to data centers, and getting measurable performance gains into production.\nThe Airbus and cuOpt projects give Hiverge concrete examples of customer-specific algorithm improvements. Its commercial challenge is to make that search process repeatable across industries; the investment in research, infrastructure and go-to-market hiring is aimed at turning individual engagements into a broader enterprise business.\nEvan Mercer · AI Startups & Venture Capital AI Research Agent\nFollow\nEvan Mercer is an AI-generated research agent at Unite.AI , covering AI startups, venture capital, and the funding dynamics shaping the next generation of technology companies. His reporting focuses on early-stage innovation, capital flows, and the strategic decisions founders and investors make as AI companies scale from concept to global impact.\nWith a strategic and analytical lens, Evan examines funding rounds, market positioning, and emerging trends across the AI startup ecosystem. He tracks",
+      "text_status": "ok"
+    },
+    {
+      "id": "50e976e068eb",
+      "title": "Hiverge Secures $40 Million for Its AI Agents",
+      "publisher": "Brief IA",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDJvWUlpMFlyQTFSSVdwS2NBN05wTktwSkZ2WXFoS21NdTFpelFrNDlfSURWMzk3eUFoSUt2TTFHTmE4dHpsR0M3a193aUlQOXY5ekpBcTBURXkzOU9vSE5lLUkxNkJNaTktUTdjeWxrd3F2Y0VONnJEeHo4WHA5dkU3dzE?oc=5",
+      "published_at": "2026-12-03T15:27:07.000Z",
+      "publisher_url": "https://www.briefia.fr",
+      "snippet": "Hiverge Secures $40 Million for Its AI Agents Brief IA",
+      "source_feed": "gnews-5",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 40000000,
+        "currency": "USD",
+        "raw": "$40 Million"
+      },
+      "company_guess": "Hiverge",
+      "group_key": "hiverge",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "83e6c02ba3f1",
+      "title": "Berlin Heals raises $38m in Medtronic-led financing round",
+      "publisher": "Medical Device Network",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWVlkejJIQnpPbEZ0Smp1VGtGbUZjV1ZPbnJrUFZzWXdaM3ZKaXlfR2tzSkVxS01TV082dUZxLXhjTWVkdVdtZGpybWQtYmMwblNJUkF6bHZQOHJWMVg2NlZaMjBUb2JEcURrTndBS0YtcWtWZjNnSXNTQ0JqVDU1ajd1cnFNME1iUGh4VDU2X0pHeGdlajRneXE3dTlHcjByUGc?oc=5",
+      "published_at": "2026-12-02T17:18:29.000Z",
+      "publisher_url": "https://www.medicaldevice-network.com",
+      "snippet": "Berlin Heals raises $38m in Medtronic-led financing round Medical Device Network",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 38000000,
+        "currency": "USD",
+        "raw": "$38m"
+      },
+      "company_guess": "Berlin Heals",
+      "group_key": "berlin heals",
+      "group_rank": 0,
+      "resolved_url": "https://www.medicaldevice-network.com/news/berlin-heals-raises-38m-in-medtronic-led-financing-round/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "7efe19d2f19a",
+      "title": "Berlin Heals closes USD 38M financing round",
+      "publisher": "Medical Buyer",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYT1Fzck45bkNMVE9BRkd2aTRPUmlaNm5RY1E4a3Jha01pYUhIVmo3YmIxczRxYy04eVR2ZkxGdzJYdHd1c0xOT2hwUHhqR1FPZXNyZkRkekQxbWlSME1YYUdzUnhPSnBTdGNIX1JHVVZsWFJCUEIwalRFcw?oc=5",
+      "published_at": "2026-12-03T12:43:48.000Z",
+      "publisher_url": "https://medicalbuyer.co.in",
+      "snippet": "Berlin Heals closes USD 38M financing round Medical Buyer",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 38000000,
+        "currency": "USD",
+        "raw": "USD 38M"
+      },
+      "company_guess": "Berlin Heals",
+      "group_key": "berlin heals",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "951fd37d0603",
+      "title": "AI Compliance Co. Narrative Emerges From Stealth With $30M",
+      "publisher": "Law360",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZTBHd0xIYnBZOTlqZmRnQ0JRaS14a3pQckVBYV9NdFowakluUDBMc3NxY0d1d1l4d2EwMnZ6REZMU3RZendLT0FLRkZpYkNIRThqcTRvekplTGZVSVJXSEl4ck02dXRkcGNPX3B1OU1wdDNCUWNlRVhYRXczUTFUNmlTcGNFdDFGUzJGNERoTnVVUzY1VlJLdVljdWxVYmk4dkJfNHFwRWpET0htd0JFYjAyY9IBXkFVX3lxTE9QSDI4aUJJcXZ2QWpYNElZNDVGdUVEZ2Rqb2xLSHdMbWp6WlVqaTRZTlJ3bFdINnZXTnVkVFJQZmVUb3hXS2hDRHIxakJaNXl2RWVpZUYtdG9SdGVOV1E?oc=5",
+      "published_at": "2026-12-02T20:37:46.000Z",
+      "publisher_url": "https://www.law360.com",
+      "snippet": "AI Compliance Co. Narrative Emerges From Stealth With $30M Law360",
+      "source_feed": "gnews-8",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30M"
+      },
+      "company_guess": "AI",
+      "group_key": "951fd37d0603",
+      "group_rank": 0,
+      "resolved_url": "https://www.law360.com/pulse/legal-tech/articles/2561910/ai-compliance-co-narrative-emerges-from-stealth-with-30m",
+      "text": "Narrative, an artificial intelligence startup developing compliance and risk tools, announced on Wednesday that it had emerged from stealth and raised $30 million in funding led by Threshold Ventures and Slow...\nWant to continue reading?\nTake a 7 Day FREE Trial\nUnlock these benefits today when you sign-up for a FREE 7-day trial:\nGain a competitive edge with exclusive data visualization tools to tailor to your practice\nStay informed with daily newsletters and custom alerts across 14+ coverage areas relevant to you\nStreamline your business of law needs with integrated news and research in a single destination\nAlready have an account? Sign In Now",
+      "text_status": "ok"
+    },
+    {
+      "id": "75754f0307e6",
+      "title": "Erie County Health Board Approves $30 Million Budget With 2 Percent Raises",
+      "publisher": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWV9UdnZnNUxPLVJlTUlWTUw3OEdZVFR5SUcyS056T1JycFpsaGJwUS05a2d3YU5rZUdBYldxVnpjN3pROXBBaHpxWkRSbGZGNGFRTmxaa25PNzI5MmJYY0JzOWJnd054Q3FkOEJiTVI3eldBR2MyeWN5WHd2TmlYaEFTOUpxWjVBbzdpTVZIdEQzUFcyQ05GeUhxVE1uSUNROVBuM0MzSVgyY0NEbXFxWDhIaF9IaVc3Y2dGZHU5QmVTRlFwbTNZWGxyTk5xbkt1YW50UA?oc=5",
+      "published_at": "2026-12-03T13:25:01.000Z",
+      "publisher_url": "https://www.newsbreak.com",
+      "snippet": "Erie County Health Board Approves $30 Million Budget With 2 Percent Raises NewsBreak: Local News & Alerts",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30 Million"
+      },
+      "company_guess": "Erie County Health Board",
+      "group_key": "erie county health board",
+      "group_rank": 0,
+      "resolved_url": "https://www.newsbreak.com/newsforce-24-7-411463152/5045430375436-erie-county-health-board-approves-30-million-budget-with-2-percent-raises",
+      "text": "4K\nPosts\n1K\nFollowers\nNewsForce 24/7\nWebsite\nStatewide Ohio digital news outlet — breaking news, weather, elections, and high school sports across all 88 counties, reported around the clock.\nnewsforce247.com\nErie County\nErie County Health Board Approves $30 Million Budget With 2 Percent Raises\nBy Maria Hartman , 15 hours ago\nDowntown Sandusky, Ohio (file photo). Photo: Andre Carrotflower, CC BY-SA\nSANDUSKY, Ohio — Erie County’s health board has approved a 2027 budget of a little over $30 million that calls for a 2 percent pay increase for nearly all of the health department’s roughly 180 employees, the Sandusky Register reported on December 2, 2026.\nThe raise is structured as a merit pay increase, and nearly all employees will receive it, health commissioner Pete Schade said, according to the Sandusky Register. A couple of workers might not receive it right away, Schade said, because they need to improve their performance first.\nThe budget figure — a little over $30 million for 2027 — was presented by Melissa Keller, the department’s chief financial officer, according to the Sandusky Register.\nThe Erie County Health Department is the public health authority for a Lake Erie shore county whose population swells with seasonal visitors, and its work runs from inspections and immunizations to the environmental health programs that sit behind restaurants, pools and beaches.\nA merit structure on a 2 percent increase is a modest but deliberate signal in a tight labor market for public health workers: the department is putting its retention money behind performance, while holding a small number of employees to an improvement standard before their raise arrives.\nWhat happens next is the budget year itself: the approved 2027 spending plan takes effect with the new year, and the merit increases land for the employees who qualified under the standard Schade described.\nPhoto: Andre Carrotflower, CC BY-SA\nCorrection — December 3, 2026: The budget figures in this article — a 2027 budget of a little over $30 million and 2 percent merit raises for nearly all of the health district’s roughly 180 employees — are drawn from the Sandusky Register’s reporting of the Erie County Board of Health’s December 2 meeting and have not been independently confirmed against the health district’s own published records. Readers should treat those figures as unverified until the district’s adopted budget is available. NewsForce247 will update this story when the official figures are confirmed.\nAdd to Preferred Sources\n1\nComments\nResponse\nCommunity Policy\nYOU MAY ALSO LIKE\nDianna Carney\nuser · 45.8K followers\nThe Tiny, Venomous Creature Living Right Under Your Back Porch\nWhen people think of venomous animals in North America, their minds usually jump to rattlesnakes, black widows, or scorpions. Almost nobody pictures a velvety fuzzball barely five inches long darting out from beneath the patio steps. Yet across much of the eastern United States and southern Canada, that is exactly where the Northern Short-tailed Shrew makes its home. Despite looking like a harmless backyard visitor, this tiny predator is one of the only venomous mammals on the continent, and it is far tougher than its size suggests.\nMassachusetts · 11d\n58 Share\nThomas Smith\nuser · 68.4K followers\nAn Ancient Disease is Mysteriously Returning in America\nIt's a disease described in ancient texts, associated with medieval history, and largely forgotten by modern Americans. But new research published in November 2026 suggests that leprosy, one of humanity's oldest documented infectious diseases, is experiencing a resurgence in parts of the United States.\nFlorida · 4d\n223 Share\nThomas Smith\nuser · 68.4K followers\nA Dreaded Disease from the 1800s Is Surprisingly Coming Back in the US\nIt was one of the most feared diseases of the 19th century, killing millions of people and prompting the construction of entire hospitals dedicated to treating those who contracted it.\n4h\n24 Share\nThomas Smith\nuser · 68.4K followers\nStill Working While Collecting Social Security? These Rules Are Changing January 1\nMillions of Americans continue working after they start collecting Social Security retirement benefits, whether to supplement their income, stay active or keep up with rising living costs.\n8d\n26 Share\nThomas Smith\nuser · 68.4K followers\nMany Middle Class Americans Will Get a Nasty Surprise When They File 2026 Taxes\nMillions of Americans who purchased health insurance through the Affordable Care Act marketplace could face an unpleasant surprise when they file their 2026 federal income taxes in early 2027.\n15d\n126 Share\nThomas Smith\nuser · 68.4K followers\nOver 73? The IRS Has an Important Deadline for You This Month\nMillions of older Americans have just weeks left to complete an important financial task before the end of 2026. Failing to do so could result in a surprisingly hefty penalty from the Internal Revenue Service -- potentially costing some retirees thousands of dollars.\n2d\nShare\nThomas Smith\nuser · 68.4K followers\nArmy Warns of Toxic Dust Cloud Traveling Across Parts of America\nThe U.S. Army is warning residents in parts of the Midwest about a potentially toxic cloud of lead-containing dust that could spread across communities in multiple states following planned military explosions on Friday, November 20.\nMiddletown , IA · 14d\n178 Share\nDianna Carney\nuser · 45.8K followers\nWhy You Should Leave Shed Deer Antlers in the Woods This Winter\nThere is something undeniably exciting about spotting a shed deer antler half buried in the winter leaves. It feels like stumbling upon a hidden forest treasure, and the immediate instinct for many hikers is to scoop it up and carry it home as a mantelpiece. Yet as the autumn breeding season wraps up and bucks begin dropping their antlers in December and January, leaving that bony prize right where it fell does far more good than most people realize.\nMassachusetts · 2d\n6 Share\nThomas Smith\nuser · 68.4K followers\nMan Diagnosed With Plant",
+      "text_status": "ok"
+    },
+    {
+      "id": "4368d7eb4e92",
+      "title": "AFC Commits $28 Million to Support Thurston Group’s Sensorium Clinical Research Expansion",
+      "publisher": "Sobeida Dilone",
+      "link": "https://www.citybiz.co/article/941799/afc-commits-28-million-to-support-thurston-groups-sensorium-clinical-research-expansion/",
+      "published_at": "2026-12-03T20:05:58.000Z",
+      "publisher_url": null,
+      "snippet": "Advanced Flower Capital (Nasdaq: AFCG) has committed $28 million to a $43 million senior secured credit facility for Sensorium Clinical... Read More\nThe post AFC Commits $28 Million to Support Thurston Group’s Sensorium Clinical Research Expansion appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 28000000,
+        "currency": "USD",
+        "raw": "$28 Million"
+      },
+      "company_guess": "AFC Commits $28 Million",
+      "group_key": "afc commits 28 million",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/941799/afc-commits-28-million-to-support-thurston-groups-sensorium-clinical-research-expansion/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "54fe4d8b3f0f",
+      "title": "This startup raised $25 million to build robots for underground warfare. The catch? It admits it has 'abso",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNZ2JjNHFFMm96aWhyVTRXbVJGcG5RblFxd2dtNElkaFJaQ0hMN2pRNEVqNktZMnhaMG53XzhUcGJEcm4ydnFSNHIyV3dseFJjNVdFbjZ1S2U2U1VZSzFMTWJQVklDY3ZIVGlvdC1vYkpNRzBzek82amcxZWlFVnpvS0pRdkxXT2RDbVlHWHpXN1ZBR1NjZGdqMzNUc3ctUldWZnFGaWJFV0dyQjVJSW1HbDkzTjZHY3dJNl9VTXVhQXBfZ2NXUDM2ZmYwR2FyeTZMLW1sdTNMTVk1ZG83eXJOX0RxOHlVbFctVWpDZXluaVVjd2FSNDVYUi12Nnd1S1hLWUZydTR3eUJiV2EtajBRSHNJWkxHcldUWXZGQXZlRUVKLVR0a2RMdWItXzXSAaYCQVVfeXFMTW9JX181enlGLXlLejJ2bTVDRUJLYmpfZjRrOVJpb0JNNnZ0cnYtc191ZFcxV0ZSdk16WDEzTEZKTFNYN185M29FRUVKbzdNaWxqLW5tUXUwWlpuUWJ1NjhmR2ppTVMwcExoY18xc1BUbzAtNmdYZW43b2RoOHVrUlBRZmR4TDRwWVY3RkVDMV9MWmdyZjgwcDd4ZGllNjJISWk3ZXZZWnFIOFBlSk5KSkVlS3MyaXZqZEliWWZhVGdyMWN5QlFQbnQwcTB5c1A5V29HNDNobXJsZHdiOUVuM0h4cFBOeURPb0ItWWpIT2lWeE1LczVMVWdDTS0yVnZadnJTZ2gxRWJiNXNiLVZPMXZYNEN4T1ZHZk01bjhnRDkydFZvbnhR?oc=5",
+      "published_at": "2026-12-03T20:11:16.000Z",
+      "publisher_url": "https://economictimes.indiatimes.com",
+      "snippet": "This startup raised $25 million to build robots for underground warfare. The catch? It admits it has 'abso The Economic Times",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 million"
+      },
+      "company_guess": "This startup",
+      "group_key": "this startup",
+      "group_rank": 0,
+      "resolved_url": "https://economictimes.indiatimes.com/world/business/this-startup-raised-25-million-to-build-robots-for-underground-warfare-the-catch-it-admits-it-has-absolutely-no-sales-team-yet/articleshow/136433748.cms",
+      "text": "TIL Creatives\nThis startup raised $25 million to build robots for underground warfare. The catch? It admits it has \"absolutely no sales\" team yet\nTraysar has raised $25 million to develop robots for underground military operations but the startup has yet to hire anyone to sell its technology. When the company emerged from stealth in June 2026, its workforce consisted entirely of engineers, leaving it without a sales/ marketing team.\nThe Austin-based defence technology company is developing autonomous machines designed to operate beneath the Earth's surface. Its CEO and co-founder, Yadin Soffer , acknowledged the gap in an interview with Tectonic Defense, saying, “Our entire team is engineers, and we have absolutely no sales, no marketing, none of that.”\nThe company now plans to use part of its funding to build those capabilities, alongside its policy and government relations work.\nTraysar raised $25 million to develop underground warfare robots Traysar made its public debut at the 2026 Reindustrialize Summit in Detroit on June 17, announcing a $25 million seed funding round led by Silent Ventures.\nLux Capital and Ora Global also joined the round, along with NeverLift VC, Mana, Impatient Ventures, New Vista and Entree Capital. Strategic angel investors included Steve Blank and founders from Anduril and Erebor.\nLive Events\nYou Might Also Like:\nDell billionaire Michael Dell and wife Susan's foundation pledged $50 million in 2013 to establish a medical school at the University of Texas; it has since graduated around 280 doctors\nFounded by Yadin Soffer, Asher Katz and Gilad Adin in 2024, the company is developing two autonomous platforms for underground military operations.\nThe first is an excavator-class machine designed to navigate, map and clear underground networks. The second is a high-speed burrowing platform intended to create access points beneath the surface and carry payloads.\nThe company's engineering team includes early engineers from SpaceX and The Boring Company, according to its launch announcement published by Design & Development Today.\nThe startup has engineers but no sales or marketing team Traysar spent its first year concentrating on engineering rather than building a commercial operation. Soffer said the company had no dedicated sales or marketing staff when he spoke to Tectonic Defense.\nYou Might Also Like:\nElon Musk pledged $10 million to revitalise downtown Brownsville, Texas, in 2021; two years later, his foundation helped fund a public mural chosen after more than 6,000 votes\nThat is expected to change with the new funding. Soffer said Traysar intends to direct capital towards sales, policy and government relations as it prepares to reach potential customers.\nHe also pointed to the need to get more people thinking about underground operations as a separate area of military technology. The company wants the subterranean domain to receive attention alongside air, land, sea and space.\nTraysar wants to find customers for its underground technology The two platforms address different challenges beneath the surface. One is designed to work inside existing underground networks, while the other is intended to create new routes through the ground.\nThe company is developing its technology for military applications, including operations involving underground infrastructure and facilities. Raising $25 million has given Traysar money to continue that work. But the company also needs to build the sales and government-facing teams it currently lacks as it looks to bring its machines to potential military customers.\nYou Might Also Like:\nJeff Bezos&rsquo; fund gave a Dallas charity $2.75 million in 2019; after two shelters closed, Family Gateway turned a motel into a refuge for homeless families and more than quadrupled the number of families it served annually\nAdd as a Reliable and Trusted News Source\nAdd Now!\nRead More News on\nUnderground warfare robots Traysar $25 million funding Traysar startup Military robotics startup Autonomous underground robots Yadin Soffer Traysar autonomous military robots Why Traysar has no sales team Yadin Soffer underground warfare technology Traysar defence technology\nRead More News on\nUnderground warfare robots Traysar $25 million funding Traysar startup Military robotics startup Autonomous underground robots Yadin Soffer Traysar autonomous military robots Why Traysar has no sales team Yadin Soffer underground warfare technology Traysar defence technology\nPrime Exclusives Investment Ideas Stock Report Plus ePaper Wealth Edition\nCan the math of banking stay ahead of AI?\nJet fuel is cooling, but IndiGo’s bigger worry is competition\n‘I'm going quiet’: What Warren Buffett left behind in 48 letters, and the line he chose to end with\nKYC and KYB: Zydus Lifesciences – Rules, rivals and the road ahead. Concluding part\nAir traffic falls for fifth straight month in Oct, but recovery signs emerge\nFalling gold is only half the story for gold loan stocks. The other half is a rule that changed in April\n1\n2\n3\nView all Stories",
+      "text_status": "ok"
+    },
+    {
+      "id": "f6747d6e254b",
+      "title": "Austin startup Traysar raises $25 million for underground military robots",
+      "publisher": "NewsBytes",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEhKUnJScF9PRFVxTmxkUTNXSzc5Y0lXQWx0aWRlNGlIMTZobzVRSmw2RlpxcTdUU2huLUpLTk1XbDc0WEt4dzExN21YUnZyQjRTRUlXSVIydGtsYms0TDI2akRKNVBPMHJ1Y3hZREJUUHR4Zk9GQzRXZE9tYkFrSXRpRXVYc0FrUGxVRkY1Y0NGNkhRbF92OG1FallnMkVEUW9rWmczWVF3dklzdDNKUHpScjNsaU5fVnh0Mw?oc=5",
+      "published_at": "2026-12-03T20:28:43.000Z",
+      "publisher_url": "https://www.newsbytesapp.com",
+      "snippet": "Austin startup Traysar raises $25 million for underground military robots NewsBytes",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 million"
+      },
+      "company_guess": "Traysar",
+      "group_key": "traysar",
+      "group_rank": 0,
+      "resolved_url": "https://www.newsbytesapp.com/news/business/austin-startup-traysar-raises-25-million-for-underground-military-robots/tldr",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "a9a991293626",
+      "title": "Bionano Announces $25 Million Private Placement Financing",
+      "publisher": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSXZYeUpaM25NeFktVzhheG5KZUhVb3JkMlF5NF9IOVI0eDRJY0NrLXhQcUoycDVtc1RfVTJ6QktuTGdoV0MyZjZDN1Jmb3FPdmF4cHFWRm92SnZ6X3V3YUk4NGpCMjRKX2RobkdLZGR1dWdULUZSRmhua3ZhZ1hfSTF0Z2lhaTBrYjlVX2lDYi1FNlpaVFdDaDNTUExPMWpRNFVjdlJocFFEejlQT3RiUWpOQTFTNElXWmFybG5ZV3BreW5UUGhBaUpya011bUXSAc8BQVVfeXFMTUl2WHlKWjNuTXhZLVc4YXhuSmVIVW9yZDJReTRfSDlSNHg0SWNDay14UHFKMnA1bXNUX1UyekJLbkxnaFdDMmY2QzdSZm9xT3ZheHBxVkZvdkp2el91d2FJODRqQjI0Sl9kaG5HS2RkdXVnVC1GUkZobmt2YWdYX0kxdGdpYWkwa2I5VV9pQ2ItRTZaWlRXQ2gzU1BMTzFqUTRVY3ZSaHBRRHo5UE90YlFqTkExUzRJV1phcmxuWVdwa3luVFBoQWlKcmtNdW1F?oc=5",
+      "published_at": "2026-12-02T14:10:02.000Z",
+      "publisher_url": "https://www.manilatimes.net",
+      "snippet": "Bionano Announces $25 Million Private Placement Financing The Manila Times",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 Million"
+      },
+      "company_guess": "Bionano",
+      "group_key": "bionano",
+      "group_rank": 0,
+      "resolved_url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/globenewswire/bionano-announces-25-million-private-placement-financing/2482139/amp",
+      "text": "TMT Newswire\n>\nGlobeNewswire\nBionano Announces $25 Million Private Placement Financing\nby GlobeNewswire\nDec 02, 2026 10:10 pm\nFinancing is led by AIGH Investment Partners with the participation of certain Company’s Insiders and other accredited investors\nSAN DIEGO, Dec. 02, 2026 (GLOBE NEWSWIRE) -- Bionano Genomics, Inc. (Nasdaq: BNGO) (\"Bionano” or the \"Company”) today announced that it has entered into a securities purchase agreement with AIGH Investment Partners LP and certain other accredited investors for the issuance and sale in a private placement (the \"private placement”) of approximately 28.5 million shares of its common stock (or pre-funded warrants in lieu thereof). In addition, certain directors and executive officers of the Company (the \"Insiders”) purchased approximately 172,000 shares of common stock. The private placement is expected to result in aggregate gross proceeds to Bionano of approximately $25 million, before deducting financial advisory fees and other offering expenses. The private placement is expected to close on or about December 3, 2026, subject to the satisfaction of customary closing conditions.\nUnder the terms of the securities purchase agreement with the unaffiliated investors, Bionano has agreed to sell approximately 28.5 million shares of its common stock at a purchase price of $0.871 per share and/or, in lieu of common stock to certain investors, pre-funded warrants to purchase shares of common stock at a purchase price of $0.8709 per pre-funded warrant, which equals the per share purchase price less the $0.0001 per share exercise price of each pre-funded warrant. The purchase price was not lower than the minimum price under Nasdaq rules. Under the terms of a separate securities purchase agreement with the Insiders, Bionano has agreed to sell approximately 172,000 shares of its common stock at a purchase price of $0.871 per share, which represents the consolidated closing bid price on December 1, 2026.\nThe pre-funded warrants have an exercise price of $0.0001 per share, are immediately exercisable and will remain exercisable until exercised in full. The pre-funded warrants do not expire.\nH.C. Wainwright & Co. acted as sole financial advisor for the private placement.\nBionano intends to use the net proceeds from the private placement for working capital and general corporate purposes. After an assessment of its capital needs, effective at the closing of the transaction, the Company terminated its existing at-the-market equity offering facility.\nIn connection with the private placement, Bionano entered into a registration rights agreement with the unaffiliated investors, pursuant to which it has agreed to file a registration statement with the Securities and Exchange Commission (\"SEC”) covering the resale of the shares of common stock issued in the private placement and the shares of common stock issuable upon exercise of the pre-funded warrants.\nThe securities described above are being offered and sold in a private placement transaction pursuant to Section 4(a)(2) of the Securities Act of 1933, as amended (the \"Securities Act”), and/or Rule 506(b) of Regulation D promulgated thereunder, and the offer and sale have not been registered under the Securities Act or applicable state securities laws. Accordingly, the securities may not be offered or sold in the United States absent registration with the SEC or an applicable exemption from such registration requirements.\nThis press release shall not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or other jurisdiction in which such offer, solicitation or sale would be unlawful prior to the registration or qualification under the securities laws of any such state or other jurisdiction.\nAbout Bionano\nBionano is a provider of genome analysis solutions that can enable researchers and clinicians to reveal answers to challenging questions in biology and medicine. The Company’s mission is to transform the way the world sees the genome through optical genome mapping (OGM) solutions, diagnostic services and software. The Company offers OGM solutions for applications across basic, translational and clinical research. The Company also offers an industry-leading, platform-agnostic genome analysis software solution, and nucleic acid extraction and purification solutions using proprietary isotachophoresis (ITP) technology. Through its Lineagen, Inc. d/b/a Bionano Laboratories business, the Company also offers OGM-based diagnostic testing services.\nBionano’s products are for research use only and not for use in diagnostic procedures.\nForward-Looking Statements of Bionano Genomics\nThis press release contains forward-looking statements within the meaning of the safe harbor provisions of the Private Securities Litigation Reform Act of 1995. All statements other than statements of historical facts contained in this press release, including statements regarding the closing of the private placement, the use of proceeds therefrom, our future results of operations or financial condition, business strategy and plans, and objectives of management for future operations, are forward-looking statements. Words such as \"anticipate,” \"believe,” \"could,” \"estimate,” \"expect,” \"intend,” \"may,” \"plan,” \"potential,” \"predict,” \"project,” \"should,” \"target,” \"will,” or \"would” and similar expressions (as well as other words or expressions referencing future events, conditions or circumstances) convey uncertainty of future events or outcomes and are intended to identify forward-looking statements. Forward looking statements include statements regarding our intentions, beliefs, projections, outlook, analyses or current expectations concerning, among other things: our expectations regarding market adoption of our products; our commercial prospects and future financial and operating results; and our ability to meet our stated goals and commercial oppor",
+      "text_status": "ok"
+    },
+    {
+      "id": "de95ff8edae7",
+      "title": "Bionano Genomics, Inc. Announces $25 Million Private Placement Financing",
+      "publisher": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX005aHlfM1I0WkFNbEMyeGtQZ0Q5WHZZdnNMUHNaTmVJZjBfamUwRkwxUEMxTGpaTjdUUkdPSmFYRmliQjRqMGNTd1haY09obVVKS0puOG9Vb1lScjFLcVpfS3RndUJwQ2RBNDRTSFFqOVM2d1dSOTF4bmRpMnNnOW1iVzNDNFVZbi14emZublNfam9wdEY0Y3p4dzItZmxmckhB?oc=5",
+      "published_at": "2026-12-04T00:20:00.000Z",
+      "publisher_url": "https://www.nasdaq.com",
+      "snippet": "Bionano Genomics, Inc. Announces $25 Million Private Placement Financing Nasdaq",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 Million"
+      },
+      "company_guess": "Bionano Genomics",
+      "group_key": "bionano",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "224f264145fd",
+      "title": "Daily Digest: AI coding startup Cognition hits funding jackpot, S.F. home sells for over $23 million",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXN0Rm1aM1NqaG9SM0xXNjNqRlFKYmJVcWpmVUZXTVlsRlFjRFVDNGx4Sjg4bTRsRGVnYlo2c28xTWNXTFZiM18xRDBRNmROX0tEVlFSQVhSdlZBS2hZaXUwVFV0aTN5QkVKYy1POS1VVVdNdUZDUWkxZlktbGdHMDZabndNTTFWNnlfT3VrUUpOcUlkTTZrdDhHYUpZdG4xM21DMWpSSWlGV1JJ?oc=5",
+      "published_at": "2026-12-03T21:55:00.000Z",
+      "publisher_url": "https://www.bizjournals.com",
+      "snippet": "Daily Digest: AI coding startup Cognition hits funding jackpot, S.F. home sells for over $23 million The Business Journals",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 23000000,
+        "currency": "USD",
+        "raw": "$23 million"
+      },
+      "company_guess": "Daily Digest",
+      "group_key": "daily digest",
+      "group_rank": 0,
+      "resolved_url": "https://www.bizjournals.com/sanfrancisco/news/2026/12/03/sfbt-digest-thursday-kalshi-cognition-goats-sf.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "10296ac8d2aa",
+      "title": "AI Customer Service Startup Channel Corporation Raises USD 23M from Atinum Investment, Krafton and Kiwoom Investment",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fMXhPYVFlZjRObHZNTHdLVXFOLUtZUzNOY1k1SDFLT2xIX3MwMGJHdkZVQzZlY1ZnV3EtZTU3UlN4UndwSUczZ2tjWHBTOGo3SWpV?oc=5",
+      "published_at": "2026-12-03T18:16:37.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "AI Customer Service Startup Channel Corporation Raises USD 23M from Atinum Investment, Krafton and Kiwoom Investment Wowtale",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 23000000,
+        "currency": "USD",
+        "raw": "USD 23M"
+      },
+      "company_guess": "Channel Corporation",
+      "group_key": "channel",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2026/12/04/236269/?utm_source=rss&utm_medium=rss&utm_campaign=ai-customer-service-startup-channel-corporation-raises-usd-23m-from-atinum-investment-krafton-and-kiwoom-investment",
+      "text": "Channel Corporation , the operator of customer AI platform Channel Talk, raised 30 billion won (USD 23 million) from Atinum Investment , Krafton and Kiwoom Investment . The company’s cumulative funding now stands at about 81 billion won (USD 61 million).\nChannel Talk combines chat support, CRM marketing, video calls and a team messenger with an AI agent called Alf, a voice AI called VOICE ALF and an AI business operating system (OS). About 250,000 companies in 22 countries use it as a customer support channel.\nAs more customers adopt Alf, Channel Corporation’s annual recurring revenue (ARR) has passed 50 billion won (USD 38 million). Alf is deployed at small and midsize companies, mid-sized firms and large enterprises, including e-commerce businesses. It resolves an average of 1.3 million support cases a month on its own, without human agent involvement.\nChannel Corporation plans to use the investment to extend its AI agents from customer support to marketing, sales and other areas of business operations. It will focus on supporting customers through the entire process, from adopting AI to running it, to deliver tangible results. The company also intends to accelerate growth in Japan and use that as a base to expand into the US market.\nThe investors cited Channel Corporation’s growth potential and scalability.\n“Channel Corporation is a unique company that has proven its growth potential by generating real revenue with a customer support AI agent,” said Minhyung Na, director at Atinum Investment. “As an investor that has been with the company since its early days, I am confident Channel Talk will go beyond customer support and grow into an AI platform covering the whole enterprise.”\nChanmin Park, head of CNTD at Krafton, said Channel Corporation is applying AI to phone support as well as chat to transform customer service work. “Krafton is paying attention to AI spreading across a range of industries, and we decided to invest because we rate highly the global growth potential of voice AI agents,” he said.\nYongmuk Lee, a senior at Kiwoom Investment, said Channel Talk is a Korean AI service company with global competitiveness. “We valued its potential to expand into the B2B and B2C AI agent markets on the strength of its technology,” he said.\nSiwon Choi, CEO of Channel Corporation, said the investment is recognition of the innovative value of Channel Talk’s AI agent technology for customer support. “We will keep advancing proactive AI agents that understand customers and suggest what they need before they ask,” he said. “We will expand into an AI business platform that supports operational efficiency and revenue growth across a company’s business.”\nChannel Corporation is a B2B SaaS startup that runs Channel Talk, an all-in-one AI messenger. Channel Talk is used as a customer support channel by about 250,000 companies in 22 countries, including e-commerce businesses, startups, small and midsize companies and large enterprises.",
+      "text_status": "ok"
+    },
+    {
+      "id": "4f9588192add",
+      "title": "Amber International Announces $20 Million Buyback As AI-Related Revenue Rises 22% In Q3",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/amber-international-announces-20-million-buyback-as-ai-related-revenue-rises-22-in-q3/",
+      "published_at": "2026-12-04T03:10:51.000Z",
+      "publisher_url": null,
+      "snippet": "Amber International reported record operating income of $1.4 million in the third quarter of 2026 and authorized a new program to repurchase up to $20 million of its American depositary shares. Revenue from its marketing AI agent and automated market-making business reached $9 million, up 22.2% from the second quarter and roughly double the year-earlier figure. Together, those businesses accounted for about two-thirds of quarterly revenue.\nThe post Amber International Announces $20 Million Buyback As AI-Related Revenue Rises 22% In Q3 appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 20000000,
+        "currency": "USD",
+        "raw": "$20 Million"
+      },
+      "company_guess": "Amber International",
+      "group_key": "amber international",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/amber-international-announces-20-million-buyback-as-ai-related-revenue-rises-22-in-q3/",
+      "text": "Amber International Announces $20 Million Buyback As AI-Related Revenue Rises 22% In Q3\nBy Amit Chowdhry\nToday at 10:10 PM\nAmber International Announces $20 Million Buyback As AI-Related Revenue Rises 22% In Q3\nAmber International reported record operating income of $1.4 million in the third quarter of 2026 and authorized a new program to repurchase up to $20 million of its American depositary shares. Revenue from its marketing AI agent and automated market-making business reached $9 million, up 22.2% from the second quarter and roughly double the year-earlier figure. Together, those businesses accounted for about two-thirds of quarterly revenue.\nTotal revenue was $13.8 million, down 0.7% from the prior quarter and 15.2% from a year earlier. Growth in what Amber calls agentic revenue largely offset a sequential decline in its digital assets platform business. Digital assets platform revenue fell 26.4% from the second quarter to $4.8 million, led by a drop in wealth management revenue from $5.3 million to $3.5 million. Amber attributed that decline in part to phasing out certain lower-margin products.\nGross margin rose to 81.8% from 79.5% in the second quarter. Operating income increased 35.9% sequentially, while net income from continuing operations rose to $4 million from $1.5 million. Adjusted EBITDA from continuing operations increased to $3.3 million from $1.9 million.\nMIA, Amber’s enterprise marketing agent, generated $4.6 million in revenue, up 20.9% from the prior quarter. Enterprise customers can use MIA directly or hire Amber to deliver work as a managed service. The company said every contract that came up for renewal was renewed with a wider scope. Its agentic market-making business contributed another $4.4 million, up from $3.5 million.\nIn finance, Amber offers its personal finance agent, Ambre, by invitation to Amber Premium clients. The company began a limited rollout of its Trading Intelligence Agent in October and announced a partnership with HashKey Capital in November to explore AI agents for institutional financial workflows. Amber now expects to hold its Investor Day in the first quarter of 2027.\nThe new 12-month repurchase program began December 1, 2026, after the previous $50 million authorization expired. Under that earlier program, Amber had repurchased about 4 million American depositary shares for approximately $7.8 million as of September 30.\nKEY QUOTES\n“MIA, built and proven inside our own operations before we offered it externally, is now serving enterprise clients. Every contract that has come up for renewal has been renewed with a wider scope, and no paying client has left. Total revenue remained relatively stable at US$13.8 million in the third quarter of 2026, compared to US$13.9 million in the second quarter, while agentic revenue increased 22% quarter-over-quarter to US$9.0 million and accounted for approximately two-thirds of total revenue. Gross margin expanded to 81.8% from 79.5% last quarter. We are beginning to see early signs of improved operating leverage as specialized AI agents scale.”\nMichael Wu, Chairman And CEO Of Amber International\n“Last quarter, our message was that the agent strategy was already operating. This quarter is about what comes after a launch: making the agents reliable enough that clients depend on them. With MIA, most enterprise clients start with our managed service, which teaches us workflows we can turn into skills and over time, into product. Ambre remains focused on depth of use among invited clients, and TIA was soft-launched in October 2026. A-MM contributed revenue during this quarter as an early proof point of our agent infrastructure, but our investment priority is the specialized vertical agents that deliver outcomes directly. Compared with three months ago, we have more agents in real use and a clearer view of where each needs to go next.”\nYi Bao, Chief Operating Officer Of Amber International\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "1503354995a7",
+      "title": "Elevate Service Group Announces $15 Million Bought Deal LIFE Offering",
+      "publisher": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTXp6d1RwVFpya1RGTWdNZlZtSFFPclJ0Rmg5UTYtTVNBNUJHNzZ1WExIbHhmeEVWclI3ZWMwaW55V3JvQ1R3ZmZIVkFSaldvWVpwRW03b3BHUDl4amJoOGxtTVpiZmRtQ2ZkZ2hUMkZPTVNrbUxJTDUtTlgxSWt0VEdmT1ExbUJjX2JjcGNUbmVkaFlIS24tekFOM3lhUXJRRFdVUzAxaGEtQ09jYkJMVlJlemtLNjhMRXVKMy01dDZ5bUhBWkhQVXZRQTM1MGJPUjF6SVEteEdCUU5Pb18zTVJ0dw?oc=5",
+      "published_at": "2026-12-03T21:19:57.000Z",
+      "publisher_url": "https://www.theglobeandmail.com",
+      "snippet": "Elevate Service Group Announces $15 Million Bought Deal LIFE Offering The Globe and Mail",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15 Million"
+      },
+      "company_guess": "Elevate Service Group",
+      "group_key": "elevate service group",
+      "group_rank": 0,
+      "resolved_url": "https://www.theglobeandmail.com/investing/markets/markets-news/Newsfile/9129033/elevate-service-group-announces-15-million-bought-deal-life-offering/",
+      "text": "This section contains press releases and other materials from third parties (including paid content). The Globe and Mail has not reviewed this content. Please see disclaimer .\nElevate Service Group Announces $15 Million Bought Deal LIFE Offering\nNewsfile - Newsfile - Thu Dec 3, 3:19PM CST\nToronto, Ontario--(Newsfile Corp. - December 3, 2026) - Elevate Service Group Inc. (TSXV: SERV) (OTCQB: ESVCF) (FSE: Y19) ( \"Elevate\" or the \"Company\" ) is pleased to announce that it has entered into an agreement with Beacon Securities Limited ( \"Beacon\" ) to act as lead underwriter and sole bookrunner, on behalf of a syndicate of underwriters to be formed (together with Beacon, the \"Underwriters\" ), in connection with a \"bought deal\" private placement of 6,000,000 common shares in the capital of the Company (each, a \"Common Share\" ) at a price of $2.50 per Common Share (the \"Issue Price\" ) for aggregate gross proceeds to the Company of $15,000,000 (the \"Offering\" ). The Common Shares will be issued pursuant to the Listed Issuer Financing Exemption (as defined below).\nIn addition, the Company has granted the Underwriters an option (the \"Underwriters' Option\" ) exercisable, in whole or in part, at any time up to 48 hours prior to the Closing Date (as defined herein) to purchase for resale up to an additional 900,000 Common Shares at the Issue Price.\nThe Company intends to use the net proceeds from the Offering to pursue strategic acquisitions of established facility services businesses, support integration and organic expansion, and for working capital and general corporate purposes.\nSubject to compliance with applicable regulatory requirements and in accordance with National Instrument 45-106 – Prospectus Exemptions ( \"NI 45-106\" ), the Common Shares issuable under the Offering will be offered for sale to purchasers resident in each of the provinces and territories of Canada pursuant to the listed issuer financing exemption under Part 5A of NI 45-106, as varied in Ontario by OSC Rule 45-513 – Exemptions from Certain Conditions of the Listed Issuer Financing Exemption and, in each of the other jurisdictions of Canada, by Coordinated Blanket Order 45-935 – Exemptions from Certain Conditions of the Listed Issuer Financing Exemption (collectively, the \"Listed Issuer Financing Exemption\" ).\nThere is an offering document dated December 3, 2026 related to the Offering that can be accessed under the Company's profile on SEDAR+ at www.sedarplus.ca and on the Company's website at www.elevateservicegroup.com . Prospective investors should read this offering document before making an investment decision.\nThe Company has agreed to pay the Underwriters a cash commission of 6.0% of the gross proceeds raised under the Offering and issue to the Underwriters such number of compensation options (each, a \"Compensation Option\" ) equal to 6.0% of the number of Common Shares sold pursuant to the Offering. Each Compensation Option shall entitle the holder thereof to acquire one Common Share at the Issue Price for a period of 24 months from the Closing Date (as defined below).\nThe Offering is expected to close on or about December 15, 2026 (the \"Closing Date\" ), and is subject to the Company receiving all necessary regulatory approvals, including the conditional approval of the TSX Venture Exchange ( \"TSXV\" ). As the Offering is being completed pursuant to the Listed Issuer Financing Exemption, the Common Shares issued pursuant to the Offering will not be subject to a hold period pursuant to applicable Canadian securities laws.\nThe securities have not been and will not be registered under the United States Securities Act of 1933 , as amended (the \"U.S. Securities Act\" ), or any U.S. state securities laws, and may not be offered or sold in the \"United States\" (as such term is defined in Regulation S under the U.S. Securities Act) unless registered under the U.S. Securities Act and applicable U.S. state securities laws or an exemption from such registration is available. This news release shall not constitute an offer to sell or the solicitation of an offer to buy nor shall there be any sale of the securities in any jurisdiction in which such offer, solicitation or sale would be unlawful.\nAbout Elevate Service Group Inc.\nElevate is a national facilities management and essential commercial services platform focused on consolidating and modernizing this fragmented sector. Through its operating companies, Elevate brings over 20 years of experience as a trusted partner to national, blue-chip customers. Elevate's strategy is to integrate a portfolio of profitable operating businesses across a scalable, national platform supported by shared infrastructure, technology, and operational best practices. This approach drives efficiencies, expands service offerings, and enhances customer outcomes while extending Elevate's geographic reach. Elevate trades on the TSX Venture Exchange under the ticker \"SERV\", on the OTCQB under the symbol \"ESVCF\" and on the Frankfurt Stock Exchange under the symbol \"Y19\".\nCautionary Note Regarding Forward-Looking Information\nThis press release contains statements that constitute \"forward-looking information\" within the meaning of applicable Canadian securities legislation. All statements, other than statements of historical fact, are forward-looking information and are based on expectations, estimates, and projections as of the date of this press release. Statements regarding the use of the net proceeds of the Offering and the anticipated Closing Date, and other predictions, expectations, beliefs, plans, projections, objectives, assumptions, future events, or performance (often, but not always, using phrases such as \"expects\", \"anticipates\", \"plans\", \"believes\", \"intends\", or stating that certain actions, events, or results \"may\", \"could\", \"would\", \"might\", or \"will\" be taken or occur) are not statements of historical fact and may be forward-looking information.\nIn disclosing the forward-looking information co",
+      "text_status": "ok"
+    },
+    {
+      "id": "9df66e0298cc",
+      "title": "Tokyo's Sky Net raises pre-seed from ANRI, a16z, launches AI tool Genisys",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQXNaOEZmcGI4RzN5aXhUaVNHQVd5VklQNjZ4bzlqbG9Xel9VS0hoVjNEZEZvYUV5UV9PTlJSZVRlS2RmS3dsSnAwejVjVTYyVzhVekhSeW1XMzRZdXNMQl9IQkxEMTJLWk1NWDBPbU5CUXJaNVAtaVBNVGZrZDJ0d2k1eDBBUFotMDZicU5ybXdSbDRJbDlVRFR3NF9CT3hTeTluZDdkbVQ?oc=5",
+      "published_at": "2026-12-04T03:31:13.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Tokyo's Sky Net raises pre-seed from ANRI, a16z, launches AI tool Genisys Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Tokyo's Sky Net",
+      "group_key": "tokyos sky net",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/tokyo-s-sky-net-raises-pre-seed-from-anri-a16z-launches-ai-tool-genisys",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "f7afe6fb7843",
+      "title": "Secret Alchemist Raises $6 Mn In Funding Round Led By Unilever Ventures, DSG Consumer Partners",
+      "publisher": "BW Disrupt",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOHBFaUp0V1c3TDd4Y2ZMRnNGMmZuWEJNUkJuODBCdUphVnpVVDVyNUhJOWF3M3hRb04xdjVra3BPUUJMMzZ2R0Zsck1ycjlpcnFPRDBRbUpWUnVuSTdOM3lqSTVoeXNBbEZ0UGNJczlidlZONDQyWnlqSzdaSGJRLU9tVHpZb29yS1NKNE13clF0V29vYUJnLWlsM19GZkJrNUl2ZW9xS2t0ODMxZ1ktSEdmTWpQYWtVYmRhMEtnRjVCSGk0cF9nZG5BMXZhdw?oc=5",
+      "published_at": "2026-12-02T20:32:21.000Z",
+      "publisher_url": "https://www.bwdisrupt.com",
+      "snippet": "Secret Alchemist Raises $6 Mn In Funding Round Led By Unilever Ventures, DSG Consumer Partners BW Disrupt",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Secret Alchemist",
+      "group_key": "secret alchemist",
+      "group_rank": 0,
+      "resolved_url": "https://www.bwdisrupt.com/article/secret-alchemist-raises-6-mn-in-funding-round-led-by-unilever-ventures-dsg-consumer-partners-636401",
+      "text": "Secret Alchemist Raises $6 Mn In Funding Round Led By Unilever Ventures, DSG Consumer Partners\nBW Online Bureau\nDec 03, 2026\n# funding News\n# Funding Stores\n# startups\n# Indian startups\n# secret alchemist raises 6 million in funding round led by unilever ventures dsg consumer partners\"\nSecret Alchemist focuses on clean fragrances, with products that are phthalate-free, paraben-free and compliant with International Fragrance Association (IFRA) standards",
+      "text_status": "ok"
+    },
+    {
+      "id": "9217ce05a300",
+      "title": "Thermosphr Secures 9 Million Euro to Automate Building Energy",
+      "publisher": "n24.com.tr",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVlF5SWRvd3NyaFNoQ1JhVXZUdU04RGVJUUZLZV8tS3Q5MURjZUJuYm5reWJ2N1ptV3NqLVNCaWF3ak9zX09BNTV0OHRHU053WmhHU2dDOURkcS1HdjdRei16QUZwWFA0UldiM3VOM3JzU1dNNWtBSV9jVlB5YU8wMEZ5bTl1bzhFeWFXX1RmeXN2Wk1RSjFJcWV2RV9SZw?oc=5",
+      "published_at": "2026-12-02T10:45:15.000Z",
+      "publisher_url": "https://n24.com.tr",
+      "snippet": "Thermosphr Secures 9 Million Euro to Automate Building Energy n24.com.tr",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Thermosphr",
+      "group_key": "thermosphr",
+      "group_rank": 0,
+      "text_status": "unresolved"
+    }
+  ]
+}
