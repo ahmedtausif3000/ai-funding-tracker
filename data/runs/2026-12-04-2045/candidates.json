@@ -1,0 +1,1589 @@
+{
+  "run_date": "2026-12-04-2045",
+  "generated_at": "2026-12-04T20:47:47.356Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 93
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 49
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 65
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 68
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 57
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 11
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 28
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 42
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 34
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 39
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 55
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 61
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 49
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 51
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 403,
+        "items": 0
+      }
+    ],
+    "raw_items": 1102,
+    "prefiltered": 203,
+    "dropped": {
+      "not_funding": 285,
+      "no_ai_hint": 101,
+      "below_min": 118,
+      "fund_close": 26,
+      "seen": 202,
+      "duplicate_link": 159,
+      "known_round": 151,
+      "noise": 8
+    },
+    "groups": 101,
+    "selected_groups": 41,
+    "candidates": 52,
+    "articles_fetched": 26,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "aa57ecb29a54",
+      "company_guess": "AI",
+      "amount_hint_usd": 78000000000,
+      "candidate_ids": [
+        "aa57ecb29a54"
+      ]
+    },
+    {
+      "key": "2997bb58a027",
+      "company_guess": "AI",
+      "amount_hint_usd": 78000000000,
+      "candidate_ids": [
+        "2997bb58a027"
+      ]
+    },
+    {
+      "key": "punch list aecom hunt",
+      "company_guess": "Punch List: AECOM Hunt",
+      "amount_hint_usd": 4200000000,
+      "candidate_ids": [
+        "f24f2babbdd4"
+      ]
+    },
+    {
+      "key": "aikido security",
+      "company_guess": "Aikido Security",
+      "amount_hint_usd": 4000000000,
+      "candidate_ids": [
+        "ddf7e9516683"
+      ]
+    },
+    {
+      "key": "devco",
+      "company_guess": "DevCo",
+      "amount_hint_usd": 1100000000,
+      "candidate_ids": [
+        "d7f34fa2f9bc",
+        "f4abe40024d4"
+      ]
+    },
+    {
+      "key": "f5",
+      "company_guess": "F5",
+      "amount_hint_usd": 700000000,
+      "candidate_ids": [
+        "3ce9fed07eef",
+        "f5f3988f093a"
+      ]
+    },
+    {
+      "key": "week 49",
+      "company_guess": "Week 49",
+      "amount_hint_usd": 511200000,
+      "candidate_ids": [
+        "42e90c3278c8"
+      ]
+    },
+    {
+      "key": "covenant",
+      "company_guess": "Covenant",
+      "amount_hint_usd": 500000000,
+      "candidate_ids": [
+        "d63985890276",
+        "31ba622ecbe4",
+        "e0c4c8e4134f",
+        "afda8b0fe9a0"
+      ]
+    },
+    {
+      "key": "week 49",
+      "company_guess": "Week 49",
+      "amount_hint_usd": 339730000,
+      "candidate_ids": [
+        "7bc01b499036"
+      ]
+    },
+    {
+      "key": "chinas jeyou",
+      "company_guess": "China's JeYou",
+      "amount_hint_usd": 255000000,
+      "candidate_ids": [
+        "251ccd60e124",
+        "255859675c11"
+      ]
+    },
+    {
+      "key": "jeyou pharmaceutical",
+      "company_guess": "JeYou Pharmaceutical Technology",
+      "amount_hint_usd": 255000000,
+      "candidate_ids": [
+        "0cb55e990057"
+      ]
+    },
+    {
+      "key": "five anz startups that",
+      "company_guess": "Five ANZ startups that",
+      "amount_hint_usd": 232700000,
+      "candidate_ids": [
+        "3e435fe5a24b"
+      ]
+    },
+    {
+      "key": "heygaz biomethane",
+      "company_guess": "Heygaz Biomethane",
+      "amount_hint_usd": 225000000,
+      "candidate_ids": [
+        "2381fd52e875"
+      ]
+    },
+    {
+      "key": "catalyms 153m series e",
+      "company_guess": "CatalYm's $153m Series E",
+      "amount_hint_usd": 153000000,
+      "candidate_ids": [
+        "8d8650f88a3f"
+      ]
+    },
+    {
+      "key": "indian renewable energy development",
+      "company_guess": "Indian Renewable Energy Development",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "44f07e1b2a24"
+      ]
+    },
+    {
+      "key": "barings and counterpointesre provide",
+      "company_guess": "Barings And CounterpointeSRE Provide",
+      "amount_hint_usd": 84200000,
+      "candidate_ids": [
+        "6c8dc226d84a"
+      ]
+    },
+    {
+      "key": "chinas beiyi",
+      "company_guess": "China's Beiyi",
+      "amount_hint_usd": 60000000,
+      "candidate_ids": [
+        "366ca3387963"
+      ]
+    },
+    {
+      "key": "new lantern",
+      "company_guess": "New Lantern",
+      "amount_hint_usd": 55000000,
+      "candidate_ids": [
+        "35682ec831dd"
+      ]
+    },
+    {
+      "key": "this founder",
+      "company_guess": "This Founder",
+      "amount_hint_usd": 47000000,
+      "candidate_ids": [
+        "66cc8b77f220"
+      ]
+    },
+    {
+      "key": "baba",
+      "company_guess": "Baba",
+      "amount_hint_usd": 40000000,
+      "candidate_ids": [
+        "11be2350e963"
+      ]
+    },
+    {
+      "key": "ex deepmind researchers",
+      "company_guess": "Ex DeepMind Researchers",
+      "amount_hint_usd": 40000000,
+      "candidate_ids": [
+        "beac28790241"
+      ]
+    },
+    {
+      "key": "metal recycler sun metalon",
+      "company_guess": "Metal recycler Sun Metalon",
+      "amount_hint_usd": 39000000,
+      "candidate_ids": [
+        "fae9820ac635",
+        "f35ba20aa828"
+      ]
+    },
+    {
+      "key": "commercial finance",
+      "company_guess": "Commercial Finance",
+      "amount_hint_usd": 36500000,
+      "candidate_ids": [
+        "c8062c436902"
+      ]
+    },
+    {
+      "key": "norrsken vc leads 34m",
+      "company_guess": "Norrsken VC Co-Leads $34M",
+      "amount_hint_usd": 34000000,
+      "candidate_ids": [
+        "f08ebcaa15fd"
+      ]
+    },
+    {
+      "key": "cyrebro",
+      "company_guess": "CYREBRO AI",
+      "amount_hint_usd": 25000000,
+      "candidate_ids": [
+        "c3589bfaa653",
+        "53ff7b557494"
+      ]
+    },
+    {
+      "key": "this startup",
+      "company_guess": "This startup",
+      "amount_hint_usd": 25000000,
+      "candidate_ids": [
+        "f463ece0c8ec"
+      ]
+    },
+    {
+      "key": "narrative",
+      "company_guess": "Narrative",
+      "amount_hint_usd": 25000000,
+      "candidate_ids": [
+        "36cac3449cb4"
+      ]
+    },
+    {
+      "key": "us israeli startup",
+      "company_guess": "US-Israeli startup",
+      "amount_hint_usd": 22000000,
+      "candidate_ids": [
+        "1050ce9ba165",
+        "4193a93947a3"
+      ]
+    },
+    {
+      "key": "terrawave",
+      "company_guess": "TerraWave",
+      "amount_hint_usd": 22000000,
+      "candidate_ids": [
+        "72efb5da3cee"
+      ]
+    },
+    {
+      "key": "simone development",
+      "company_guess": "Simone Development",
+      "amount_hint_usd": 21100000,
+      "candidate_ids": [
+        "92f73b28b0f4"
+      ]
+    },
+    {
+      "key": "mysa",
+      "company_guess": "Mysa",
+      "amount_hint_usd": 21000000,
+      "candidate_ids": [
+        "37e0d28b7765"
+      ]
+    },
+    {
+      "key": "sica invest",
+      "company_guess": "SICA Invest",
+      "amount_hint_usd": 20600000,
+      "candidate_ids": [
+        "cd28d0ad03af"
+      ]
+    },
+    {
+      "key": "amplify energy",
+      "company_guess": "Amplify Energy",
+      "amount_hint_usd": 20000000,
+      "candidate_ids": [
+        "5684753a0f21"
+      ]
+    },
+    {
+      "key": "beyond glp 1s oxford medical",
+      "company_guess": "Beyond GLP-1s: Oxford Medical",
+      "amount_hint_usd": 17130000,
+      "candidate_ids": [
+        "cc5fed99326c"
+      ]
+    },
+    {
+      "key": "trexity",
+      "company_guess": "Trexity",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "3bebb814334c",
+        "f0d1c86f70af",
+        "fa996e742006"
+      ]
+    },
+    {
+      "key": "brazils indocs",
+      "company_guess": "Brazil's InDocs",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "e29f49978709"
+      ]
+    },
+    {
+      "key": "4b65d2e52a5b",
+      "company_guess": "AI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "4b65d2e52a5b"
+      ]
+    },
+    {
+      "key": "pcg power",
+      "company_guess": "PCG Power",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "c434ff16e0f5"
+      ]
+    },
+    {
+      "key": "another robotics",
+      "company_guess": "Another Robotics",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "f21bc4a1b839"
+      ]
+    },
+    {
+      "key": "kookmin university startup",
+      "company_guess": "Kookmin University startup",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "88cf0e7cef9c"
+      ]
+    },
+    {
+      "key": "salesup",
+      "company_guess": "Sales’Up",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "fbaefca6fb24"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "aa57ecb29a54",
+      "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+      "publisher": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
+      "published_at": "2026-12-03T20:13:43.000Z",
+      "publisher_url": "https://www.reuters.com",
+      "snippet": "AI startup Cognition valued at $78 billion in $3 billion funding round Reuters",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 78000000000,
+        "currency": "USD",
+        "raw": "$78 billion"
+      },
+      "company_guess": "AI",
+      "group_key": "aa57ecb29a54",
+      "group_rank": 0,
+      "resolved_url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
+      "text_status": "blocked:401"
+    },
+    {
+      "id": "2997bb58a027",
+      "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNZXNqbEJNV3dwYko4bkFlbEstWFVxck9abGptbHFVLTMtcy1nX1VVODJ5dkdDUkZ3T0t3TVZPaS1nVDFsQUhfZHF5aHJHc0dDeDRQalJTWjVxYXg1anFWTXJKQnVleUNfZWhYTjNwUDBUR212T2xxSDY4UzlXYWdzN1VhR1NBMUd6a0dIakRTZTBnRzZINVJ1ZkdZb3Qwd2Z0c0NUSTd6aFhlUGhKb0gyQVZIdS05TWUwMmQ5dWFBSHdCTnNYa3IyOXhQeW5TLXVnSm9wbGdRYjBQaVJaRHFLTFNoWS0yTUpsNWJSUHJCbEYxU2Q5dGMzRFJhc2ZYcFJ3dmhWZmlHdE9BUWpaOXNBQ2M5NnFDTGlJQXNOdHlVX0lINWJRbTNXUkliODZ1SzROa2lvaEJGOVJUaC1BdF9qd2RXNNIB6wFBVV95cUxQNmhWYWhOZzkzcXhCOXE5VlA4dkdoblJDS291TzZ3czlWc3ZpM2hXOGgxYk9WUFViU0tNdGJNVnNEd2pHcVFxY1c3N082dUk3WGZoQWkwTFhBeE5kYzF5OG5BTzM5WDMzc2xOYmZKTF9kUWhJWlgwb3RjRElEamNNclB6dlZOV2VTbDh4X3d3emRXTks2R2ItZy1uWll5YVRXSVQzQ3Z6Mi1pUUJXMGpTT1N4Vk9YU0lfbERlYmFjWmRlMDVHWDRDN3JKQnZrbUFmWjZIVzJJS2l6YVVabDE2a0Q4N3otREQxcTdv?oc=5",
+      "published_at": "2026-12-04T03:01:14.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "AI startup Cognition valued at $78 billion in $3 billion funding round The Economic Times",
+      "source_feed": "gnews-g6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 78000000000,
+        "currency": "USD",
+        "raw": "$78 billion"
+      },
+      "company_guess": "AI",
+      "group_key": "2997bb58a027",
+      "group_rank": 0,
+      "resolved_url": "https://m.economictimes.com/tech/artificial-intelligence/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/articleshow/136438642.cms?UTM_Source=Google_Newsstand&UTM_Campaign=RSS_Feed&UTM_Medium=Referral",
+      "text": "Synopsis\nAI startup Cognition said on Thursday it has raised more than $3 billion at a $78 billion valuation, more than 60% higher than the $48 billion valuation it secured in September.\nListen to this article in summarized format Listen\nReuters The words 'AI Artificial Intelligence' and a keyboard are shown in this illustration created on October 19, 2026.\nAI startup Cognition said on Thursday it has raised more than $3 billion at a $78 billion valuation, more than 60% higher than the $48 billion valuation it secured in September.\nThe round was led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir\nThe developer of autonomous software-engineering agents said it will use the funding to build AI agents that work as teams of coworkers and help locate software vulnerabilities\nIts agent Devin can plan, write, test and deploy code with limited human intervention\nCognition said in a blog post its revenue run-rate has grown from nearly $900 million to over $1.4 billion since its last funding round\nThe company said it will focus on AI bots that can stay on top of an entire area of a company's software, and on securing software as AI models get better at finding vulnerabilities\nCognition's customers include Nvidia, Goldman Sachs, and Mercedes-Benz, the company said.\nAdd as a Reliable and Trusted News Source\nAdd Now!\nRead more news on\nCognition AI startup $3 billion funding $78 billion valuation autonomous software-engineering agents\n(Catch all the Technology News News , and Latest News Updates on The Economic Times .)\n...more\nAdd Comment",
+      "text_status": "ok"
+    },
+    {
+      "id": "f24f2babbdd4",
+      "title": "Punch List: AECOM Hunt delivers first phase of JFK’s $4.2B terminal, robotics startup raises $290M",
+      "publisher": "Construction Dive",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3Z0WE9HbzJWd0ctT2NTbGZQM3NfbElrRjFtY2pydjh5azQyekhSajhOWHlubHJZSnk5SWE2dnlIeWk1UHdHNmVnUkdQaUZpcHF2TVRTM3EzLXAxcVpwaGg5MW1WdUU4eDZVaGVxTnExZzJSazdxOTRHMFFndW9nVmZzVGs3M0hoUTQza0xNanBmajhMUThPWUl2bmoxSVZ2Zm1WWUZZU1RJR3NwaDhsb2d6ZGs2UQ?oc=5",
+      "published_at": "2026-12-04T13:35:26.000Z",
+      "publisher_url": "https://www.constructiondive.com",
+      "snippet": "Punch List: AECOM Hunt delivers first phase of JFK’s $4.2B terminal, robotics startup raises $290M Construction Dive",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 4200000000,
+        "currency": "USD",
+        "raw": "$4.2B"
+      },
+      "company_guess": "Punch List: AECOM Hunt",
+      "group_key": "punch list aecom hunt",
+      "group_rank": 0,
+      "resolved_url": "https://www.constructiondive.com/news/punch-list-aecom-hunt-jfk-terminal-terrafirma-robotics-jacobs-skanska/876350/",
+      "text": "An article from\nPunch List: AECOM Hunt delivers first phase of JFK’s $4.2B terminal, robotics startup raises $290M\nPlus Skanska and Jacobs announced awards, and Coastal Construction opened a new Miami headquarters.\nPublished Dec. 4, 2026\nBy\nConstruction Dive Staff\nShare\nCopy link\nEmail\nLinkedIn\nX/Twitter\nFacebook\nPrint\nLicense\nAdd us on Google\nNew York Gov. Kathy Hochul (middle, in green) and other stakeholders cut the ribbon on the new John F. Kennedy Terminal 6 in New York City, N.Y., on Dec. 1, 2026.\nCourtesy of JFK Millenium Partners\nListen to the article\n5 min\nThis audio is auto-generated. Please let us know if you have feedback .\nConstruction Dive’s Friday Punch List is a series dedicated to sharing major building headlines that contractors may have missed from the week.\nIn another busy week for construction, Turner Construction completed a $462 million neurosciences build in Connecticut, and Stantec won a 10-year, $75 million California dam contract .\nBut that’s not all execs in the industry should know about. Read on for other recent industry headlines.\nAECOM Hunt delivers first phase of $4.2B JFK build\nNew York Gov. Kathy Hochul joined stakeholders from the Port Authority of New York and New Jersey on Tuesday to celebrate the opening of the first phase of a new $4.2 billion Terminal 6 at John F. Kennedy International Airport . AECOM Hunt is the design-build partner on the project.\nThe terminal, which officially opened Thursday, arrives about four years after the project's groundbreaking . The new terminal features spacious interiors, public art, dining and retail and premium lounges.\nThe complete rebuild of T6 is part of the Port Authority’s $19 billion transformation of JFK, which includes two new anchor terminals, two expanded and modernized terminals, a new simplified roadway network and a new ground transportation network. T6 is the first new terminal to open at JFK since 2008, per the release.\nThe project is a public-private partnership between the Port Authority and JFK Millennium Partners, a consortium led by Vantage Group, which also developed Terminal B at LaGuardia Airport, per the release.\nPhase 2, set for completion in 2028, will turn T6 into an anchor terminal on the airport's north side, offering 1.2 million square feet of space.\n—Zachary Phillips\nTerraFirma raises $290M\nRobotic construction firm TerraFirma has raised $290 million in Series B funding, according to a Tuesday news release. The funding round, led by Felicis, brings the firm’s valuation to $2.9 billion, and the company expects to generate over $90 million in earned revenue in 2026, per the release.\nTerraFirma’s robotic construction crews remotely operate heavy machinery such as excavators, bulldozers and wheel loaders. The firm, led by former SpaceX engineers, brings its own people, machines and software to construction sites.\nSince raising $100 million in Series A funding in July, the company has:\nEnlarged its fleet to 80 machines.\nGrown its team from 53 people in June to 166 in November.\nExpanded work to over 16 projects.\nDoubled the size of its headquarters to 60,000 square feet.\nTerraFirma’s robot pilots supervise three to four machines at a time as they handle repetitive tasks with automation. Pilots take control when a machine encounters a situation the automation can’t resolve.\n—Zachary Phillips\nSkanska wins $275M data center\nSkanska has won a $275 million contract from an undisclosed existing client to build a new data center in Georgia , the builder announced Nov. 26.\nThe Stockholm-based company will construct a new 48-megawatt data center facility with a total square footage of 244,730 square feet. Scope includes building the shell and interior fit-out for technical spaces, support areas and office functions, as well as an 860-square-foot ancillary water treatment building.\nConstruction began in November and is expected to be completed in October 2028.\n—Zachary Phillips\nJacobs wins California wastewater design and construction award\nThe Sacramento Area Sewer District selected Jacobs to provide design and construction support services at the EchoWater Resource Recovery Facility in Sacramento County, California, according to a Tuesday news release.\nThe new build will provide permanent capacity to process and dewater anaerobically digested biosolids. The facility will use new mechanical dewatering systems, cake storage and truck loading facilities designed to enhance reliability and streamline biosolids management, according to the release.\nThe Sacramento Area Sewer District, which operates the EchoWater facility, serves about 1.6 million residents in the area. The plant treats on average 135 million gallons of wastewater each day, according to the release.\n—Sebastian Obando\nCoastal Construction opens new HQ\nMiami-based Coastal Construction, which was ranked number 76 on Engineering News-Record’s list of the Top 400 Contractors for 2026, has moved to 2600 Biscayne in Miami, according to a Wednesday announcement from the firm.\nThe office spans more than 35,000 square feet across the ninth and 10th floors of the building and can fit more than 100 employees, per the firm. It will act as the hub for the firm’s business across the Sunshine State.\nThis is another big move for the builder, which made its first CEO shift in almost 60 years this past May as Tom Murphy and Sean Murphy took over as co-CEOs from their father, business founder Thomas Murphy Jr.\n—Matthew Thibault\nAdd us on Google\nShare\nCopy link\nEmail\nLinkedIn\nX/Twitter\nFacebook\nPrint\nLicense\nFiled Under:\nCommercial Building",
+      "text_status": "ok"
+    },
+    {
+      "id": "ddf7e9516683",
+      "title": "Aikido Security raises $370 mn in Series C at $4 bn valuation to expand AI cyber defense",
+      "publisher": "Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBib0ZEU09ZZDIzM3k4enNKcU9LVjVTanNlbWduQy1IWGUyeGJ4RnBrQTdvdkpMb1loTjU3OE9uMWtKb2NxWmxtVlBCYWI3U3Ywbnl5YTFHOU4xR1ZwVXdjcVdLOVZiZ3ludVJtTjhNOHF6VXI2b3c?oc=5",
+      "published_at": "2026-12-04T10:15:15.000Z",
+      "publisher_url": "https://beinsure.com",
+      "snippet": "Aikido Security raises $370 mn in Series C at $4 bn valuation to expand AI cyber defense Beinsure",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 4000000000,
+        "currency": "USD",
+        "raw": "$4 bn"
+      },
+      "company_guess": "Aikido Security",
+      "group_key": "aikido security",
+      "group_rank": 0,
+      "resolved_url": "https://beinsure.com/news/aikido-security-raises-370mn-in-series-c/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "d7f34fa2f9bc",
+      "title": "DevCo Raises €1.1 Billion to Support Bluefors’ Next Phase of Growth",
+      "publisher": "The Quantum Insider",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPakxWVXppSU9iVjJGTXh0TG56Mm5yWllxY2t3aWhkT29HRWZ0dHRUb1VUTFMtNmhkYzdQSFVOQ0hLV3lfOHdDbl96RzhPTjlWZjZKYVlNdXF1d2NYMmxrdmVrSFBaQnh6RnhMT0ktMFRiSnBrRnA0aUIxWlFJd1lDRWF1cWlkSF9kZEdoTEJfek82anM0ZXo5dEtScmlLd2FyWnUxNWF5MzQxTUM0?oc=5",
+      "published_at": "2026-12-03T11:05:01.000Z",
+      "publisher_url": "https://thequantuminsider.com",
+      "snippet": "DevCo Raises €1.1 Billion to Support Bluefors’ Next Phase of Growth The Quantum Insider",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1100000000,
+        "currency": "EUR",
+        "raw": "€1.1 Billion"
+      },
+      "company_guess": "DevCo",
+      "group_key": "devco",
+      "group_rank": 0,
+      "resolved_url": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
+      "text": "Industry News\nXanadu and Bluefors Develop Cryogenic Infrastructure for Utility-Scale Quantum Computing\nMohib Ur Rehman\nSeptember 29, 2026",
+      "text_status": "thin"
+    },
+    {
+      "id": "f4abe40024d4",
+      "title": "DevCo Raises €1.1bn To Support Bluefors’ Quantum Expansion",
+      "publisher": "Quantum Zeitgeist",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrYWVCU1VMMnRtczh1Z3FhWTBlWlZJd3dlc29TZ0ZjTmJmRzQtTnMwdV93amlrQzRVdXFLWjRlR01PSGdjX0tQRUZXNVoybFMwcmJ4b2dzUnVXTEh1UVRqNGRxYzZNdXg1ZzVJZ25sUHlaaW1P?oc=5",
+      "published_at": "2026-12-03T18:46:16.000Z",
+      "publisher_url": "https://quantumzeitgeist.com",
+      "snippet": "DevCo Raises €1.1bn To Support Bluefors’ Quantum Expansion Quantum Zeitgeist",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1100000000,
+        "currency": "EUR",
+        "raw": "€1.1bn"
+      },
+      "company_guess": "DevCo",
+      "group_key": "devco",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "3ce9fed07eef",
+      "title": "F5 buys Zenity for $700 million and cuts 2027 EPS guidance 4% while raising revenue growth",
+      "publisher": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZFltQ19CMWxlYW9TaHdtQm51UHlIbklGdHAxMlNlM2xFWFUtcU95clktbmxYTE5WVDJOeXQ4YWdnZWNEM2xic2Ytb01UWEZ0aFRyWXJOLXN3cG9jaUV4Ry03RTVMNGVjTGNQTF9SRWNib01tOHI1ZE5TTlQ2X1RLVWt4UXIxaWFQWlUwQTlIVUVncXVJMlJzQmJWTjdKM1llN3c?oc=5",
+      "published_at": "2026-12-03T08:00:00.000Z",
+      "publisher_url": "https://www.quantisnow.com",
+      "snippet": "F5 buys Zenity for $700 million and cuts 2027 EPS guidance 4% while raising revenue growth Quantisnow",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 700000000,
+        "currency": "USD",
+        "raw": "$700 million"
+      },
+      "company_guess": "F5",
+      "group_key": "f5",
+      "group_rank": 0,
+      "resolved_url": "https://www.quantisnow.com/articles/f5-buys-zenity-for-700-million-and-trims-fiscal-2027-eps-outlook",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "f5f3988f093a",
+      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+      "publisher": "SecurityWeek",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ0p5V0FMRWZBUzJrUkdSSEU2TjhCbXZMTFBrWjduZEhKeURySlJURG1tdFFaV2tjZWVhWEZEeXkxdWVMZTM2S1JPV2IzcDdRTnNTdFU0Yzg2YlNuaGhUdEg2Q2piOUZDR1R4SlI4MFRPcm1qc1RZUTB6YlF2WVMzcVFTdmVjRm80anhiQXEzZUlRRWF6MkHSAZYBQVVfeXFMTWdKeVdBTEVmQVMya1JHUkhFNk44Qm12TExQa1o3bmRISnlEckpSVERtbXRRWldrY2VlYVhGRHl5MXVlTGUzNktST1diM3A3UU5zU3RVNGM4NmJTbmhoVHRINkNqYjlGQ0dUeEpSODBUT3JtanNUWVEwemJRdllTM3FRU3ZlY0ZvNGp4YkFxM2VJUUVhejJB?oc=5",
+      "published_at": "2026-12-04T08:57:39.000Z",
+      "publisher_url": "https://www.securityweek.com",
+      "snippet": "F5 Bets $700 Million on AI Agent Security With Zenity Deal SecurityWeek",
+      "source_feed": "gnews-g8",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 700000000,
+        "currency": "USD",
+        "raw": "$700 Million"
+      },
+      "company_guess": "F5",
+      "group_key": "f5",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "42e90c3278c8",
+      "title": "Week 49: Asia Startup Funding Reaches $511.2M, Led by Imvision Innovation",
+      "publisher": "Techloy",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOSmxZMFR1OG9EZ01xNVJEV1N2VWdYOHo3b09wOWNaQXBNQjJ0WWV1SFFyMER1eVFoUFdSYndsUlkxTXRMZ1NnYldVcVctekwyNXpoaUV2OWZQOEVZa3pMWWZOTE5LTU8ycXc?oc=5",
+      "published_at": "2026-12-04T13:32:22.000Z",
+      "publisher_url": "https://www.techloy.com",
+      "snippet": "Week 49: Asia Startup Funding Reaches $511.2M, Led by Imvision Innovation Techloy",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 511200000,
+        "currency": "USD",
+        "raw": "$511.2M"
+      },
+      "company_guess": "Week 49",
+      "group_key": "week 49",
+      "group_rank": 0,
+      "resolved_url": "https://www.techloy.com/week-49-2026-asia-startup-funding/",
+      "text": "/ Startups\n/ Startups\nTech in Asia\nTech in Asia\nWeek 49: Asia Startup Funding Reaches $511.2M, Led by Imvision Innovation\nImvision Innovation's $150M AI chip round led 19 deals as Asian startups raised about $511.2M in Week 49.\nOnly for members\nDec 4, 2026\nby\nOgbonda Chivumnovu\nAsian startups raised approximately $511.2 million this week, led by major investments in AI chips, space technology and biotechnology. India and China accounted for the largest deals, while startups across Japan and South Korea also secured fresh funding.\nThe Week’s Biggest Startup Funding Rounds\nHere are the biggest disclosed startup funding rounds across Asia from highest to lowest.\n1. Imvision Innovation, $150 Million, AI Chips, China\nChinese AI chip developer Imvision Innovation has raised more than CN¥1 billion (approximately $150 million) in a Series C funding round led by Chengtong’s reform investment fund. New investors and existing shareholders also participated in the round.\nSubscribe for free to continue reading this article\nSubscribe\nSubscribe\nAlready have an account?\nLog in\n&times;\nBy subscribing, you agree to receive emails from Techloy. You can unsubscribe at any time.\n/ Startups\n/ Startups\nTech in Asia\nTech in Asia\nOnly for members\nDec 4, 2026\nby\nOgbonda Chivumnovu\nDid you enjoy this story?\nShare it with others and make quality stories reach more people.\nBy signing up, I agree to the terms of service and community guidelines .\nRead Next\nBad Bunny Ruled 2026 Streaming. Afrobeats Showed Two Ways to Win",
+      "text_status": "ok"
+    },
+    {
+      "id": "d63985890276",
+      "title": "Covenant raises $500M Series C to mass-produce Anthem missile",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWlVbHpidXJvSk1VUEdNUzZlRUQ1VGY5elB6ZmQ3cW1IVjEwTUthZ1NjZ2duVzVmR3Nka2xsdjFScjM1ZkI0dzkyQVFzNVJkMDhqci1ZWl85RXliemxvcXRoS3BVOEhNR3pEa0JWSGhPX1lmNkFQMnREbG1jeVJWbng5T0NBakJMWUFyaUsybkxDcmxLNlFQNG1n?oc=5",
+      "published_at": "2026-12-04T20:17:18.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Covenant raises $500M Series C to mass-produce Anthem missile Dealroom",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 500000000,
+        "currency": "USD",
+        "raw": "$500M"
+      },
+      "company_guess": "Covenant",
+      "group_key": "covenant",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/covenant-raises-500m-series-c-to-mass-produce-anthem-missile",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "31ba622ecbe4",
+      "title": "Covenant Raises $500M Series C at $4B Valuation to Expand Defense Manufacturing",
+      "publisher": "citybiz",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWE1rUDE2QldYUl9Rcy1qS2prdU5DR3NtUjRiU0d4ekxEbGc4VVNFTTkwd1d2YjlZVFZTZ2VEYWJGbVRCa2JXa2xzMzBZd3pWS1RRelRCVnp2SmtwUHBhVnppR1RZWkx4VXFINGF5ckxSa0tuSlJja0YzS0t5bUw0dFhqbTRrRHJtT3RfalVoWU9JZEVROU0zRi1OMlRpbWNKNkpIQkpiSnpRdEJsMlVueXJHRmQwMTA?oc=5",
+      "published_at": "2026-12-04T16:47:13.000Z",
+      "publisher_url": "https://www.citybiz.co",
+      "snippet": "Covenant Raises $500M Series C at $4B Valuation to Expand Defense Manufacturing citybiz",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 500000000,
+        "currency": "USD",
+        "raw": "$500M"
+      },
+      "company_guess": "Covenant",
+      "group_key": "covenant",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "e0c4c8e4134f",
+      "title": "Covenant Raises $500M Series C at $4B Valuation to Deliver Anthem, Its Deep Precision Strike System, by the Thousands",
+      "publisher": "TMCnet",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2VWQ0RmaEd2Z3JGOS1mcmgyWXIwU1VhQkpNVjBOQTU1MUVMdjNyTVNJeXRNOXUzTnZ3TjZ6ci1VckdBZW1xeVV4TTh0MG5BT2I4a1pRRWhNUTdCc25UZHoyMmN1elBUbkY1cEVsWk9ZLWF5dE9BTmE4MkhndGFHNnA2TXFaQTBuN0ZhQnNxeW43bXdxeTVScFNJODFLRHMxRExkZlZfTWhvSmc?oc=5",
+      "published_at": "2026-12-04T15:34:45.000Z",
+      "publisher_url": "https://www.tmcnet.com",
+      "snippet": "Covenant Raises $500M Series C at $4B Valuation to Deliver Anthem, Its Deep Precision Strike System, by the Thousands TMCnet",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 500000000,
+        "currency": "USD",
+        "raw": "$500M"
+      },
+      "company_guess": "Covenant",
+      "group_key": "covenant",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "afda8b0fe9a0",
+      "title": "Covenant Raises $500M Series C at $4B Valuation to Expand Defense Manufacturing",
+      "publisher": "Win Warfield",
+      "link": "https://www.citybiz.co/article/942111/covenant-raises-500m-series-c-at-4b-valuation-to-expand-defense-manufacturing/",
+      "published_at": "2026-12-04T16:43:48.000Z",
+      "publisher_url": null,
+      "snippet": "Covenant, a Washington, D.C.-headquartered defense technology company, has raised $500 million in Series C financing at a $4 billion valuation... Read More\nThe post Covenant Raises $500M Series C at $4B Valuation to Expand Defense Manufacturing appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 500000000,
+        "currency": "USD",
+        "raw": "$500M"
+      },
+      "company_guess": "Covenant",
+      "group_key": "covenant",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "7bc01b499036",
+      "title": "Week 49: Africa & Middle East Startup Funding Hits $339.73M",
+      "publisher": "Techloy",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SbmI5SlpTa213elN0MFJhejEzdXU3Mnh4RENRdGoxQ01acFJHSWtFc05peUVWY18tUktyQm13RVNTMlBXa1pWNWZEUEZzaWJ3N1BzNEgybkhCODNUVUtCei1TbVdvU0dyVEVyVFZOMkFKTmQyM3RiRmtqRm8?oc=5",
+      "published_at": "2026-12-04T09:32:20.000Z",
+      "publisher_url": "https://www.techloy.com",
+      "snippet": "Week 49: Africa & Middle East Startup Funding Hits $339.73M Techloy",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 339730000,
+        "currency": "USD",
+        "raw": "$339.73M"
+      },
+      "company_guess": "Week 49",
+      "group_key": "week 49",
+      "group_rank": 0,
+      "resolved_url": "https://www.techloy.com/week-49-2026-africa-middle-east-startup-funding/",
+      "text": "/ Startups\n/ Startups\nTech in the Middle East\nTech in the Middle East\nTech in Africa\nTech in Africa\nWeek 49: Africa and Middle East Startup Funding Hits $339.73M, Led by Eon\nEon's $250M round made up about 74% of the $339.73M raised by Africa and Middle East startups in Week 49.\nOnly for members\nDec 4, 2026\nby\nDavid Adubiina\nStartups across Africa and the Middle East raised a combined $339.73 million this week, based on disclosed funding rounds tracked by Techloy, with investor capital flowing mostly into data infrastructure. That's down from $552.6 million last week, and Eon's $250 million funding round alone made up about 74% of this week's total.\n💡\nVoting is now open for the Techloy People's Choice Awards 2026. Choose the best smartphones and AI tools of the year by tapping the pop-up, VOTE: BEST TECH OF 2026 on the right. Voting closes 17 December and winners will be announced on 22 December.\nThe Week's Largest Startup Funding Rounds\nHere are the biggest disclosed startup funding rounds across Africa, the Middle East and Israel this week.\n1. Eon, $250M, Data Infrastructure, US/Israel\nEon, a New York City- and Tel Aviv-based startup helping companies recover critical data in minutes, raised $250 million in funding at a $7 billion post-money valuation.\nSubscribe for free to continue reading this article\nSubscribe\nSubscribe\nAlready have an account?\nLog in\n&times;\nBy subscribing, you agree to receive emails from Techloy. You can unsubscribe at any time.\n/ Startups\n/ Startups\nTech in the Middle East\nTech in the Middle East\nTech in Africa\nTech in Africa\nOnly for members\nDec 4, 2026\nby\nDavid Adubiina\nDid you enjoy this story?\nShare it with others and make quality stories reach more people.\nBy signing up, I agree to the terms of service and community guidelines .\nRead Next\nBad Bunny Ruled 2026 Streaming. Afrobeats Showed Two Ways to Win",
+      "text_status": "ok"
+    },
+    {
+      "id": "251ccd60e124",
+      "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
+      "publisher": "Fierce Biotech",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qTEtSa2l3dmJGbzNyeEgtQ1Zkd3RBNG9yYkZabWwyYTQza3c1SFB1RUlGaVdWa1dsengwSC1Ick53QUlRbTVPLWFpaEFfR3dLaFRLUkF1aE5KNVpwdU5OOFNwUVhkUEFkZ01WMndLQ3k1RTVwVHN6NzFn?oc=5",
+      "published_at": "2026-12-04T08:50:00.000Z",
+      "publisher_url": "https://www.fiercebiotech.com",
+      "snippet": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs Fierce Biotech",
+      "source_feed": "gnews-g2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 255000000,
+        "currency": "USD",
+        "raw": "$255M"
+      },
+      "company_guess": "China's JeYou",
+      "group_key": "chinas jeyou",
+      "group_rank": 0,
+      "resolved_url": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
+      "text": "Fierce Pharma\nFierce Biotech\nFierce Healthcare\nFierce Life Sciences Events\nAdvertise\nAbout Us\nBiotech\nCell & Gene Therapy\nClinical Data\nOncology\nVenture Capital\nDeals\nResearch\nMedtech\nDevices\nDiagnostics\nAI and Machine Learning\nCRO\nSpecial Reports\nTrending\nBiologics\nClinical Development\nOphthalmology\nCell & Gene Therapy\nDrug Development\nSmall Molecule Research & Development\nOncology\nFierce 50\nSpecial Report\nAwards Gala\nAwards\nOutsourcing Awards\nInnovation Awards\nResources\nFierce Events\nIndustry Events\nWebinars\nPodcasts\nWhitepapers\nSurvey\nEvents\nSubscribe\nSubscribe\nBiotech\nCell & Gene Therapy\nClinical Data\nOncology\nVenture Capital\nDeals\nResearch\nMedtech\nDevices\nDiagnostics\nAI and Machine Learning\nCRO\nSpecial Reports\nTrending\nBiologics\nClinical Development\nOphthalmology\nCell & Gene Therapy\nDrug Development\nSmall Molecule Research & Development\nOncology\nFierce 50\nSpecial Report\nAwards Gala\nAwards\nOutsourcing Awards\nInnovation Awards\nResources\nFierce Events\nIndustry Events\nWebinars\nPodcasts\nWhitepapers\nSurvey\nEvents\nSubscribe\nFierce Pharma\nFierce Biotech\nFierce Healthcare\nFierce Life Sciences Events\nAdvertise\nAbout Us\nBiotech\nChina's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs\nBy\nMichael Gibney\nDec 4, 2026 3:50am\nChina\nT-cell engagers\nantibody-drug conjugates\nOncology\nShanghai-based JeYou has a pipeline of over 40 candidates across oncology, nephrology and autoimmune diseases. (iStock / Getty Images Plus)\nJeYou Pharmaceutical has notched its second megaround of the year, picking up 1.7 billion yuan ($255 million) of series B funds to advance a pipeline of 40 programs spanning bispecifics, T-cell engagers and antibody-drug conjugates.\nThe series B was led by Vivo Capital and supported by the likes of China Life Equity Investment, Wuxi Capital Group and the Shanghai State-owned Capital Investment Leading Private Equity Fund, among others. The raise follows a 1.85 billion yuan ($280 billion) series A back in January.\nShanghai-based JeYou has a deep and wide-ranging pipeline of more than 40 drug candidates across oncology, nephrology and autoimmune diseases. They are led by Sosimerasib, a KRAS G12C inhibitor approved in China for advanced non-small cell lung cancer.\nThe biopharma also has more than 10 drugs in the clinic, including: a selective arginine vasopressin V2 receptor antagonist for edema and kidney disease; a phosphate absorption inhibitor for hyperphosphatemia; and an immunoglobulin E (IgE) antibody for various inflammatory diseases.\nJeYou was founded in Pudong, Shanghai in 2018 by spinning out Jemincare Pharmaceutical, which last year licensed its food allergy therapy ozureprubart to Rapt Therapeutics, a biotech later acquired by GSK for $2.2 billion. JeYou has gone on to establish Chinese manufacturing bases in Hangzhou and Wuxi.\n“The successful completion of our series B financing reflects the confidence of both new and existing investors,” JeYou President Ting Li said in Thursday's release. “We will deepen our focus on priority therapeutic areas, accelerate our core programs and continue to strengthen our innovation and commercialization capabilities.”\nJeYou is part of a thriving Chinese biopharma infrastructure that shows no sign of letting up. In its release, the company specifically name-checked the Chinese government's target—unveiled in July—to raise average life expectancy to 80 years by 2030.\n“Since its founding, JeYou Pharma has focused on unmet clinical needs and built capabilities spanning drug discovery and development, manufacturing and commercialization,” the company added in its Nov. 3 release.\nChina\nT-cell engagers\nantibody-drug conjugates\nOncology\nBiotech\nVenture Capital\nConnect\nThe Team\nAdvertise\nMarketing Kit\nLet's Talk\nJoin Us\nNewsletters\nResources\nRSS Feeds\nOur Brands\nFierce Pharma\nFierce Biotech\nFierce Healthcare\nOur Events\nLife Sciences Events\n©2026 Forge All rights reserved.\nTerms of use\nPrivacy Policy\nPrivacy Settings",
+      "text_status": "ok"
+    },
+    {
+      "id": "255859675c11",
+      "title": "China’s JeYou closes $255M series B—its second megaround of the year",
+      "publisher": "BioSpace",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmN6eUFXV0UydjRMaDAxLTIxQ2ZscWM4VzVNVWxyZVI2MHRyM2t2clRXLXpuN1h6dVZKdGVwQUw5amhRU2haSlhrS3I0elN1ZzRraWlCdUhnbG5vYlp1UEJQcV9YZ2V0RktpOHFua3JSYndqZzIzMmhacXhuNENydkJqdGtlamRadnFCcGx5dnJLeHVUZEVUVUJoNTVISDN0cVE?oc=5",
+      "published_at": "2026-12-04T15:21:13.000Z",
+      "publisher_url": "https://www.biospace.com",
+      "snippet": "China’s JeYou closes $255M series B—its second megaround of the year BioSpace",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 255000000,
+        "currency": "USD",
+        "raw": "$255M"
+      },
+      "company_guess": "China’s JeYou",
+      "group_key": "chinas jeyou",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "0cb55e990057",
+      "title": "JeYou Pharmaceutical Technology Raises $255 Million in Series B Funding",
+      "publisher": "GeneOnline",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkNwT1Zpem8zSmNsTmxfZ1lmcDJsdk9XYnpRUDZJY3NJWmFWMmJNTXpfWHlyNUdRTmZla0pzanZFQXg5eGU0N1l2M1NmYXFtbThXZlVMRGdSYU1hUy1OUlRGMi1ZT1c4MW5OVXFpMGg2OE8xYjNmcDd2Sl8zVlAxcFJ4bS1ZLTRjQVBCUHREemt4Q2JlaUNkTmxvaDhadG8?oc=5",
+      "published_at": "2026-12-04T15:33:41.000Z",
+      "publisher_url": "https://www.geneonline.com",
+      "snippet": "JeYou Pharmaceutical Technology Raises $255 Million in Series B Funding GeneOnline",
+      "source_feed": "gnews-g2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 255000000,
+        "currency": "USD",
+        "raw": "$255 Million"
+      },
+      "company_guess": "JeYou Pharmaceutical Technology",
+      "group_key": "jeyou pharmaceutical",
+      "group_rank": 0,
+      "resolved_url": "https://www.geneonline.com/jeyou-pharmaceutical-technology-raises-255-million-in-series-b-funding/?utm_source=rss&utm_medium=rss&utm_campaign=jeyou-pharmaceutical-technology-raises-255-million-in-series-b-funding",
+      "text": "Skip to content\nAdvertise Inquiries | About Us | | Events Subscribe\nIntelligence Menu Toggle\nBiopharma Daily News Highlight\nMarkets & Deals\nPolicy & Regulation\nRanking & Reports\nFounders’ Circle\nDevelopment to Market\nDiscovery Menu Toggle\nR&D Frontiers\nTrials & Approvals\nCDMO & CRO Activity\nPublic Health\nOncology Insights\nInfection, Immunity & Vaccination\nNexus Menu Toggle\nAI, Tech & Digital Innovation\nAdvanced Biologics & Biosimilars\nExosomes & Delivery\nPrecision Medicines\nCell, Gene & Regen Therapies\nNeuroscience & Mental Health\nRegional Menu Toggle\nAPAC\nNorth America\nEurope\nEmerging Markets\nColumns Menu Toggle\nInnovation & Entrepreneurship\nPerspectives Menu Toggle\nEditors’ Picks\nIn-depth\nMonthly Focus Menu Toggle\n2026 Infection, Immunity and Vaccination\nCDMO & Market Entry\n2026 AI in Healthcare\nGene, Cell and Regenerative Therapies\nLongevity Science\nESG & Sustainability in Healthcare\nNeurodegenerative Diseases\nClinical Evidence-Led Oncology\nOncology Trends\nCardiometabolic Health & GLP-1\nOrphan Drugs & Rare Diseases\nInvestment Trends & Forecasts\nInterviews\nSummits Menu Toggle\nConference\n2026 Event Reports Menu Toggle\nHealthcare Expo 2026\nESMO 2026\nCPHI 2026\nBioJapan 2026\nBIO Asia-Taiwan 2026\nUS BIO 2026\nASCO 2026\nASGH 2026\nAACR 2026\nMedical Korea 2026\nGTC 2026\nJPM 2026\nConference Archives Menu Toggle\n2025 Menu Toggle\nHealthcare Expo 2025\nBioJapan 2025\nBIO Asia-Taiwan 2025\nUS BIO 2025\nASGH 2025\nATC 2025\nASGCT 2025\nAACR 2025\nGTC 2025\nJPM 2025\n2024 Menu Toggle\nJPM 2024\nHealthcare Expo Taiwan 2024\nBioJapan 2024\nAusBiotech 2024\nBio Asia Pacific 2024\nESMO 2024\nASCO 2024\nASGCT 2024\nUS BIO 2024\nAACR 2024\nBIO-Asia Taiwan 2024\nESG\nHorizons\nNewsFlash\nRoadmap\nPrime\nMenu Toggle\nProfile\nCollection\nMandarin Edition Mandarin Edition\nMain Menu\nAdvertise Inquiries\nSubscribe\n▼\n×\nAbout us\nEvents\nInstagram\nFacebook\nLinkedIn\nGENE ONLINE | News &\nOpinion\nBlog\n2026-12-04 |\nJeYou Pharmaceutical Technology Raises $255 Million in Series B Funding\nby GOAI\nShare To\nChinese biopharmaceutical company JeYou Pharmaceutical Technology secured $255 million in a Series B funding round, marking the firm’s second major capital raise of 2026. This latest investment follows a $277 million Series A round that the company completed earlier this year.\nThe company finalized the Series B financing on December 4, 2026, bringing its total capital raised within the calendar year to $532 million. These two consecutive funding rounds provide the organization with significant financial resources as it continues its operations in the biopharma sector.\nNewsflash | Powered by GeneOnline AI\nSource: GO-AI-ne1\nFor any suggestion and feedback, please contact us.\nDate: December 4, 2026\n©www.geneonline.com All rights reserved. Collaborate with us: [email protected]\nAuthor\nGOAI\nRelated Post\nLATEST\nJohnson & Johnson Invests $850 Million to Expand Manufacturing in California and Puerto Rico\n2026-12-04\nFourstar Group USA Updates DailyMed Documentation for B Pure Moisturizing Hand Sanitizer\n2026-12-04\nDailyMed Updates Regulatory Filing for SOME BY MI V10 Hyal Air Fit Sunscreen\n2026-12-04\nFourstar Group USA Updates Regulatory Documentation for B Pure Lemonade Crush Hand Sanitizer\n2026-12-04\nOrganicare Nature’s Science Updates FemiClear Yeast Infection Treatment Documentation on DailyMed\n2026-12-04\nStrategic Sourcing Services Updates Docosanol Cream Usage Guidelines and Clinical Data\n2026-12-04\nCovetrus North America Updates Potassium Gluconate Gel Regulatory Documentation\n2026-12-04\nREAD MORE\nEVENT\n2026-12-04\nHealthcare+ Expo Taiwan 2026 (AI, Medtech, Hospital Systems)\nTaipei, Taiwan\nSEE MORE\nGeneOnline site use cookies and similar technologies. By using GeneOnline site, you are agreeing to our revised Privacy Policy and Terms of Service .\nI AGREE\nManage consent\nClose\nPrivacy Overview\nThis website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.\nNecessary\nNecessary\nAlways Enabled\nNecessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously.\nCookie Duration Description\ncookielawinfo-checbox-analytics 11 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Analytics\".\ncookielawinfo-checbox-functional 11 months The cookie is set by GDPR cookie consent to record the user consent for the cookies in the category \"Functional\".\ncookielawinfo-checbox-others 11 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Other.\ncookielawinfo-checkbox-necessary 11 months This cookie is set by GDPR Cookie Consent plugin. The cookies is used to store the user consent for the cookies in the category \"Necessary\".\ncookielawinfo-checkbox-performance 11 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Performance\".\nviewed_cookie_policy 11 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether or not user has consented to the use of cookies. It does not store any personal data.\nSAVE & ACCEPT\nSign in to your account\nYour Email *\nYour Password *\nForget your password?\nCreate an account\nOr you can sign in with\nAbout You\nYour Email\nFirst Name\nLast Name\nIndustry\nAcademia\nAdvertising/ Marketing Advocacy\nBiotech\nConsultancy/ Firm Consumer Health Financial Services Government\nHealthcare Payer Healthcare Provider Med",
+      "text_status": "ok"
+    },
+    {
+      "id": "3e435fe5a24b",
+      "title": "Five ANZ startups that raised $232.7 million this week",
+      "publisher": "SmartCompany",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWEtvLV9wckxXR2Fyb0R6SnowV2RVNmV1NzYzNHhhZ1RhTC1EbVk1SWl3QjdqUFJtZEUxR0o4U1pUbU5KUHBMVm5jZXBZUzhTSlMzMm53ZE5EbXlSblZTSm5yQVZZUWIzRXBUUW52ZTZ6TEZXeHBKTkZLRW1oU0tFZmtybVZUNndlbnR6d28tUm9qSnBzeWdtS193?oc=5",
+      "published_at": "2026-12-04T00:18:51.000Z",
+      "publisher_url": "https://www.smartcompany.com.au",
+      "snippet": "Five ANZ startups that raised $232.7 million this week SmartCompany",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 232700000,
+        "currency": "USD",
+        "raw": "$232.7 million"
+      },
+      "company_guess": "Five ANZ startups that",
+      "group_key": "five anz startups that",
+      "group_rank": 0,
+      "resolved_url": "https://www.smartcompany.com.au/startupsmart/five-anz-startups-raised-232-7-million-this-week/",
+      "text": "Share this article\nIf you like this article, share it with your friends.\nFacebook\nX\nLinkedIn\nBluesky\nCopy to Clipboard\nCopy\nStartups\nFive ANZ startups that raised $232.7 million this week\nRe-Leased, Pay.com.au, Wield, Measurem and Derive are among the five ANZ startups that have raised 232.7 million in funding this week.\nEloise Keating\nSimon Thomsen\nDavid Adams\nDec 4, 2026\n5 min read\nShare\n0\nPrefer SmartCompany\n(L-R) Wield founders Dave Burson, Emily MacDonald and Jonathan Ross. Source: Supplied.\nWe may be inching closer to the end of the calendar year, but the number of startup funding deals is showing no signs of slowing down. While there are fewer investments in this week’s round-up, the total dollar value is much higher than last week’s , thanks to one massive deal.\nKeep reading to learn more about Re-Leased, Pay.com.au, Wield, Measurem and Derive.\nRe-Leased: $183 million\nRe-Leased founder and CEO Tom Wallace. Image: Supplied\nNew Zealand proptech Re-Leased has raised $183 million (US$120 million) in a Series C round to take paperwork off a commercial property manager’s desk with AI.\nRelated Article Block Placeholder\nArticle ID: 349799\nFrom QR codes to global scale: OpenTable to acquire Me&u for $450 million\nSimon Thompson",
+      "text_status": "ok"
+    },
+    {
+      "id": "2381fd52e875",
+      "title": "Heygaz Biomethane raises debt financing package to more than €225 million",
+      "publisher": "energynews.pro",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWdubUJkeDZtNkxpVXI2TjVjekl0S0NqRUF6TUdva25MWUhZSDJIaloyd0FPbE9IQklzcHkxM1RSZFdlUGhJRmk3UmpfSEx0YlFqeGwzLUZvaGdjNXpyWGxXaW1SNlZlZGRDU1J4Vi14S2ZKRGYwd1NwTWVnMW5DdG9kTWlXeEdFVFZib2lQZW96ZS1KWE9ON3lqaWhzN3M?oc=5",
+      "published_at": "2026-12-04T07:04:36.000Z",
+      "publisher_url": "https://energynews.pro",
+      "snippet": "Heygaz Biomethane raises debt financing package to more than €225 million energynews.pro",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 225000000,
+        "currency": "EUR",
+        "raw": "€225 million"
+      },
+      "company_guess": "Heygaz Biomethane",
+      "group_key": "heygaz biomethane",
+      "group_rank": 0,
+      "resolved_url": "https://energynews.pro/en/heygaz-biomethane-raises-debt-financing-package-to-more-than-225-million",
+      "text": "Security Check\nYour browser is being verified\nConsulting the crowd...\nPowered by\nCrowdSec\nWhy am I seeing this?\nWhy am I seeing this?\nClose\nThis page runs a brief security check to confirm you are not a bot.\nThe verification is automatic and typically completes within a few seconds. No action is required on your part.\nCookies must be enabled for this site: the result of the check is stored in one.\nThis check is powered by CrowdSec , a collaborative cybersecurity platform.",
+      "text_status": "ok"
+    },
+    {
+      "id": "8d8650f88a3f",
+      "title": "CatalYm's $153m Series E fuels late-stage push for cancer antibody",
+      "publisher": "BioXconomy",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWGxHX3c4a2lCQWk4V3VKV09FZFNodGgwLW9PZno3VzNkd1k5ams4dlBmdDQ2by1ZM0x0R255cS04c19vcWJGYWtUTS1wVVpIdF9GbS1fOXZNS3JfdUg1elZ4U1pYWklpVDJzejdhSmQyNHJkM3J0S25JNEYtRE11ZUdjQ2tCMTRHQU5UeTAydi1MbjZzczh5TnF6Und0SjgxdFBtT3Nn?oc=5",
+      "published_at": "2026-12-03T13:14:06.000Z",
+      "publisher_url": "https://www.bioxconomy.com",
+      "snippet": "CatalYm's $153m Series E fuels late-stage push for cancer antibody BioXconomy",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 153000000,
+        "currency": "USD",
+        "raw": "$153m"
+      },
+      "company_guess": "CatalYm's $153m Series E",
+      "group_key": "catalyms 153m series e",
+      "group_rank": 0,
+      "resolved_url": "https://www.bioxconomy.com/investment/catalym-s-153m-series-e-fuels-late-stage-push-for-cancer-antibody",
+      "text": "Log In / Create Account\nAbout Events Advertise\nmenu Menu search Search search Search\nmenu\nSubscribe\nSubscribe search\nclose\nmenu\nPartnering keyboard_arrow_down\nRelated Topics\nLicensing\nM&A\nGrowth Strategy\nRecent in Partnering\nSee All chevron_right\nPartnering\nGilead goes back to the start with $1.3bn Genesis Molecular AI partnership Gilead goes back to the start with $1.3bn Genesis Molecular AI partnership\nby Nnenna Ohaka\nDec 4, 2026\n2 Min Read\nPartnering\nChina’s biotech industry looks to Europe, but there is no easy escape from geopolitics China’s biotech industry looks to Europe, but there is no easy escape from geopolitics\nby Matt Marlowe\nDec 4, 2026\n6 Min Read\nInvestment keyboard_arrow_down\nRelated Topics\nVC/PE\nSeed Funding\nIPOs\nRecent in Investment\nSee All chevron_right\nInvestment\n$140m boost fuels Alterome's bid to crack the code on KRAS-mutant cancers $140m boost fuels Alterome's bid to crack the code on KRAS-mutant cancers\nby Millie Nelson\nDec 3, 2026\n2 Min Read\nInvestment\nCatalYm's $153m Series E fuels late-stage push for cancer antibody CatalYm's $153m Series E fuels late-stage push for cancer antibody\nby Nnenna Ohaka\nDec 3, 2026\n3 Min Read\nModalities keyboard_arrow_down\nRelated Topics\nNucleic Acids\nAntibodies and Peptides\nAdvanced Therapies\nRecent in Modalities\nSee All chevron_right\nCompliance, Regulatory and Legal\nHHS says certain peptides can be compounded . . . for now; Kentucky says not so fast HHS says certain peptides can be compounded . . . for now; Kentucky says not so fast\nby Andrew Namkung , Sara Klock\nDec 4, 2026\n5 Min Read\nModalities\nThe colonel’s orders stand: Kentucky rebuffs RFK, Jr. as peptide ban remains The colonel’s orders stand: Kentucky rebuffs RFK, Jr. as peptide ban remains\nby Millie Hoe\nDec 3, 2026\n3 Min Read\nBusiness Strategy keyboard_arrow_down\nRelated Topics\nCompliance, Regulatory and Legal\nAccess and Channel\nFinance and Accounting\nClinical Trials\nPricing and Contracting\nRecent in Business Strategy\nSee All chevron_right\nCompliance, Regulatory and Legal\nHHS says certain peptides can be compounded . . . for now; Kentucky says not so fast HHS says certain peptides can be compounded . . . for now; Kentucky says not so fast\nby Andrew Namkung , Sara Klock\nDec 4, 2026\n5 Min Read\nClinical Trials\nLawmakers push to limit FDA’s reliance on China-based trial data Lawmakers push to limit FDA’s reliance on China-based trial data\nby Gareth Macdonald\nDec 3, 2026\n3 Min Read\nInnovation Showcase\nsearch\nclose\nInvestment\nSeed Funding\nNews\nCatalYm's $153m Series E fuels late-stage push for cancer antibody\nCatalYm has raised €140.8 million ($153 million) in a Series E financing to advance its lead antibody visugromab through a broad late-stage clinical program.\nNnenna Ohaka , Reporter, Partnering and Investment\nDecember 3, 2026\nschedule 3 Min Read\nexpand_content\nDepositPhotos/domoskanosos\nlink\nNew investor Pacific Bridge NY, a fund focused on clinical-stage biotech, led the round, with existing backers Forbion and Gilde Healthcare acting as co-leads.\nThe financing will be used to fund four ongoing studies: first-line and second-line metastatic non-squamous non-small cell lung cancer, second-line hepatocellular carcinoma, and cancer-associated cachexia.\nThe raise comes almost two and a half years after CatalYm's $150 million Series D , which Canaan Partners and Bioqube Ventures led in July 2024 off the back of early clinical data. Before that, the company had brought in about €100 million across its Series B in 2020 and Series C in 2022.\nVisugromab is an investigational antibody designed to neutralise GDF-15, a target CatalYm believes can tackle both resistance to immunotherapy and cancer-associated cachexia, the muscle and weight loss that affects many patients with advanced disease.\nRelated: $140m boost fuels Alterome's bid to crack the code on KRAS-mutant cancers\n“CatalYm has translated the biology of GDF-15 into a differentiated late-stage clinical development program with multiple near-term readouts,” Marc Appel, founder and managing partner of Pacific Bridge NY, said in a statement .\n“What makes visugromab particularly compelling is its targeted approach to addressing both tumor immune resistance and cancer-associated cachexia, two major challenges that remain insufficiently addressed by current treatments. With a growing body of clinical evidence and multiple late-stage studies underway, we believe CatalYm is poised to lead the clinical adoption of GDF-15 neutralization. We look forward to supporting the team as it executes on visugromab’s next clinical milestones.”\nThe company is currently conducting a Phase I/IIa study ( NCT04725474 ), investigating visugromab as a treatment for relapsed and checkpoint-refractory metastatic solid tumour patients.\nAs part of the deal, Appel and Stefan Luzi of Gilde Healthcare have joined CatalYm's board, while Nico Vandervelpen has stepped down as a director, though Bioqube Ventures remains an investor.\n“Marc and Stefan’s experience and perspectives will be invaluable as we execute our clinical strategy and position CatalYm for continued growth,” Christian Schade, chairman of the board of directors at CatalYm, said.\nTypically, late-stage funding, for example Series E, is viewed as an indication of a company’s desire to file for an initial public offering (IPO).\n\"While earlier financing rounds focused on establishing the scientific and clinical foundation for visugromab, this round reflects our evolution into a late-stage clinical development company,\" Scott Clarke, CEO at CatalYm, told BioXconomy . \"Our goal in this financing round was to add investors that believe in our vision, understand the clear differentiation of visugromab, have a strategic, long-term view in their investment approach and an international perspective. The Series E was as much about building the right investor syndicate for the future as it was about raising capital. The new investors together with our existing investors bring together a depth of experience and ",
+      "text_status": "ok"
+    },
+    {
+      "id": "44f07e1b2a24",
+      "title": "Indian Renewable Energy Development Agency secures USD 100 million ECB facility from SBI",
+      "publisher": "Business Upturn",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMDl4cG52Yk9vcHlUVVFSR3o1cWM4WnhWRHVHcjFSMWtNOWxLWTZMc18yS3h0ajJaTFFjV0Z2NGZDQjZMM0FHZ1FJVVlKVjdzV0JENmdpb1cwUVVoQkg0Q3cxUVlXOExMT2ljR0w5YVJ2b1FCZGNGSjQ1WUVpa3VSc3Q0MWdiVzctaWpCWm85MG5ZSEhtRm40aUtkeUtQb2VBWHB4X1d4YW1BYmxwYnB0U1U1MEVKbUtZaFB5aV93NkxPSkk?oc=5",
+      "published_at": "2026-12-03T16:34:56.000Z",
+      "publisher_url": "https://businessupturn.com",
+      "snippet": "Indian Renewable Energy Development Agency secures USD 100 million ECB facility from SBI Business Upturn",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "USD 100 million"
+      },
+      "company_guess": "Indian Renewable Energy Development",
+      "group_key": "indian renewable energy development",
+      "group_rank": 0,
+      "resolved_url": "https://businessupturn.com/business/indian-renewable-energy-development-agency-secures-usd-100-million-ecb-facility-from-sbi/",
+      "text": "Business\nIndian Renewable Energy Development Agency secures USD 100 million ECB facility from SBI\nBy Business Desk\n4 min read · Published on Dec 3, 2026 · 9:55 PM IST\n-Advertisement-\nIn a significant financial development, the Indian Renewable Energy Development Agency Limited (IREDA) has announced the securing of a USD 100 million External Commercial Borrowing (ECB) facility. The agreement was signed on 3rd December 2026 with the State Bank of India (SBI), IFSC Banking Unit, at GIFT City.\nThe objective of this agreement is to augment IREDA's financial resources through the raising of ECBs. Notably, this financial arrangement, crafted in partnership with SBI, does not entail any shareholding relationship between the two entities involved.\nAccording to the Facility Agreement, the sanctioned loan is an unsecured ECB loan with a term of five years. The funds are expected to bolster IREDA's efforts in funding renewable energy projects, which aligns with its mission to enhance energy efficiency and the promotion of clean energy in India.\nThis financial facility is crucial for IREDA as it enables the agency to access international funding markets, providing a broadened financial base and potentially more competitive loan terms compared to domestic borrowing options.\nThe disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 has not indicated any related party transactions or any participation of directors on either entity's board as a result of this financial arrangement. Furthermore, no conflicts of interest or amendments to the facility have been reported.\nAs a pivotal organ in the renewable energy sector, IREDA’s successful acquisition of this ECB facility exemplifies its commitment to tapping into diverse financial resources to further India’s sustainable development goals.\nDisclaimer: This article is based on a regulatory filing submitted to the National Stock Exchange of India (NSE).\n-Advertisement-",
+      "text_status": "ok"
+    },
+    {
+      "id": "6c8dc226d84a",
+      "title": "Barings And CounterpointeSRE Provide $84.2 Million To Finance Cascada Bend Wellness Resort",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/barings-and-counterpointesre-provide-84-2-million-to-finance-cascada-bend-wellness-resort/",
+      "published_at": "2026-12-04T11:30:04.000Z",
+      "publisher_url": null,
+      "snippet": "Barings and Counterpointe Sustainable Real Estate have provided $84.2 million in construction financing for Cascada Bend, a wellness resort under development in Bend, Oregon. The SolTerra project will include a 68-room hotel, a 42,000-square-foot thermal spa and several dining venues. The lenders announced the financing on December 2, 2026. The resort is expected to open in 2028.\nThe post Barings And CounterpointeSRE Provide $84.2 Million To Finance Cascada Bend Wellness Resort appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 84200000,
+        "currency": "USD",
+        "raw": "$84.2 Million"
+      },
+      "company_guess": "Barings And CounterpointeSRE Provide",
+      "group_key": "barings and counterpointesre provide",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/barings-and-counterpointesre-provide-84-2-million-to-finance-cascada-bend-wellness-resort/",
+      "text": "Barings And CounterpointeSRE Provide $84.2 Million To Finance Cascada Bend Wellness Resort\nBy Amit Chowdhry\nToday at 6:30 AM\nBarings And CounterpointeSRE Provide $84.2 Million To Finance Cascada Bend Wellness Resort\nBarings and Counterpointe Sustainable Real Estate have provided $84.2 million in construction financing for Cascada Bend, a wellness resort under development in Bend, Oregon. The SolTerra project will include a 68-room hotel, a 42,000-square-foot thermal spa and several dining venues. The lenders announced the financing on December 2, 2026. The resort is expected to open in 2028.\nBarings provided a $42.1 million first mortgage construction loan, and CounterpointeSRE provided an equal amount through Commercial Property Assessed Clean Energy financing, known as C-PACE. CounterpointeSRE said its long-term financing will support the resort’s energy and water systems. JLL Capital Markets represented SolTerra in securing the package.\nThe resort at 7 NW Bond Street will have three spa areas named the Sanctuary, the Conservatory and the Mountainview Deck. Plans call for warm and cold pools, saunas, steam rooms, salt therapy, treatment rooms and fitness facilities. An open-air rooftop area will have pools and saunas with views of Mount Bachelor and the Cascade Range. The development will also include approximately 7,700 square feet of food and beverage space, including a ground-floor restaurant and café.\nThe property is within walking distance of downtown Bend and nearby riverfront dining, shops and entertainment. It is approximately 20 minutes from Roberts Field Airport. Barings cited Bend’s year-round leisure demand and SolTerra’s experience developing the Cascada concept as reasons for backing the project.\nBarings reported $500 billion in assets under management as of September 30, 2026. The firm is a subsidiary of MassMutual, with a minority investment from MS&AD. CounterpointeSRE, a MassMutual portfolio company, provides mortgages and energy-related financing to commercial property owners and operators. The Cascada Bend package pairs Barings’ construction loan with dedicated financing for the infrastructure that will support the resort’s hotel and spa operations.\nKEY QUOTES\n“Cascada Bend stood out to us as a compelling opportunity to back an innovative and creative sponsorship team as it expands its differentiated wellness and hospitality concept to a new market with strong fundamentals and year-round leisure demand. SolTerra has demonstrated its ability to execute the Cascada concept, and we are excited to work alongside Counterpointe to advance this project with a comprehensive financing solution.”\nJustin Preftakes, Head Of Construction Lending At Barings\n“SolTerra has put considerable thought into creating a hospitality destination where wellness, design and sustainability come together. With a property so focused on the guest experience, the underlying energy and water infrastructure is especially important. We’re pleased to provide long-term C-PACE financing for these critical systems and to work alongside SolTerra and our partners at Barings to help bring this unique destination to Bend.”\nEric Alini, CEO Of CounterpointeSRE\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "366ca3387963",
+      "title": "China's Beiyi raises $60M Series C to chase AI-server packaging",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYkhmSi1HbW9BS0FRMkt3dVl2cFp1T0lrcDVOX1FZWTVpLU9CSGZQb0ZsbUx4dUNfMUVfVkVLbmdBZlhpODBMRWw1NnlWaXM5a3Y0dUpmQ01HaTg5bzFNak4xa2t0eTkwZUI4QjNMdDZCOHp0ZmdNZWxqZ3h0UGdHcEh6d2N5NnhCYnRFWWZOYy1zLU9SSGM5dW5CMHo?oc=5",
+      "published_at": "2026-12-04T11:24:55.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "China's Beiyi raises $60M Series C to chase AI-server packaging Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 60000000,
+        "currency": "USD",
+        "raw": "$60M"
+      },
+      "company_guess": "China's Beiyi",
+      "group_key": "chinas beiyi",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/china-s-beiyi-raises-60m-series-c-to-chase-ai-server-packaging",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "35682ec831dd",
+      "title": "New Lantern Raises $55M Series B Led by Bessemer Venture Partners to Expand AI-Powered Radiology Platform",
+      "publisher": "citybiz",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVzFER3J1UjdYUHFkTm1TNDZMX2t1UlhrcGg0Uzk5dmdSLXB6dTVvMFNPODF6RmM3Rk02M2VDNE90MzhWYXplaU5kRTlYTnpMQXM0NThJczJNdDdWOXV6c2NsYUFZR2Fmc1FIR1dqbFFCU1gzQUZYRGh0YmV0YU9vS3VnMEk0UkMyZW9BZ3pfbVZtMWFnXzZfWEhUcWttZnNUNnBGdkxfVHE5RGVRUVFuQ1hUc2VEay0xUUlTNXN4enFId19QMjJFUjVMQVJRX2lEUUhiMGlVRVdYajA?oc=5",
+      "published_at": "2026-12-04T10:51:50.000Z",
+      "publisher_url": "https://www.citybiz.co",
+      "snippet": "New Lantern Raises $55M Series B Led by Bessemer Venture Partners to Expand AI-Powered Radiology Platform citybiz",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 55000000,
+        "currency": "USD",
+        "raw": "$55M"
+      },
+      "company_guess": "New Lantern",
+      "group_key": "new lantern",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/942009/new-lantern-raises-55m-series-b-led-by-bessemer-venture-partners-to-expand-ai-powered-radiology-platform/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "66cc8b77f220",
+      "title": "This Founder Raised $47 Million To Keep AI Data Centers Cool",
+      "publisher": "Bundle",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMHE1cDNnblo1eHB2dGhfUTc5cDdvSV8ycGlMckZlTTdIc0FJRWhMMENiSmRNOEtpVTBlRW8xNWtQMlpuVE40a2RMcmF2RzNuRUV6UXVqRGUyWExZTzRrZkFzYlRPQ3Brc3FFZzJMLTlRb284NXpUeFA1Ny05d09Zb2tiRkdNdHVwTmZfUWlVUkZvSkZWNWQ1LVJEYjJzbHVBVjdMdU1zVjN1dDNjMHVPdDhMYUdReGJMZWVRSTM2VkxaV0FlcXNtTQ?oc=5",
+      "published_at": "2026-12-04T12:14:34.000Z",
+      "publisher_url": "https://www.bundle.app",
+      "snippet": "This Founder Raised $47 Million To Keep AI Data Centers Cool Bundle",
+      "source_feed": "gnews-7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 47000000,
+        "currency": "USD",
+        "raw": "$47 Million"
+      },
+      "company_guess": "This Founder",
+      "group_key": "this founder",
+      "group_rank": 0,
+      "resolved_url": "https://www.bundle.app/en/finans/this-founder-raised-47-million-to-keep-ai-data-centers-cool-e5bcfa22-4d20-5b6a-a5f6-006c9b400c67",
+      "text": "Back\nFinance\nThis Founder Raised $47 Million To Keep AI Data Centers Cool\nSummary of the News\nRead More: www.forbes.com",
+      "text_status": "thin"
+    },
+    {
+      "id": "11be2350e963",
+      "title": "Baba Raises $40 Million Series A | Sunlight AI Launches With $17.4M in Funding | Siggy Raises $6M",
+      "publisher": "Healthcare IT Today",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ0dKQ0t2elhqT05DZHNUYnFWV1FNbm1tcWtWRlZiRVZEeDlpcHRrNDA5MGluUldMS0xjXy1iY2lmV1pLTFBxdllyRmhhV0pWM0NsLVF6STJERzlLLWV5YVM4eHRNbTV2ak5GSWpSQlNYYmJxNTQ5MG54N3RwektLUE1zYlBCbFpJMldxelowT1kxNW45UG5YVDFsZjh4NDg3LVJwZmpOam4tMlQwU09BbDJzWmgwTC10RVZ2UHF6Z2VPUGE0MVVIMVJ5eDlSQUdseGc?oc=5",
+      "published_at": "2026-12-04T15:23:24.000Z",
+      "publisher_url": "https://www.healthcareittoday.com",
+      "snippet": "Baba Raises $40 Million Series A | Sunlight AI Launches With $17.4M in Funding | Siggy Raises $6M Healthcare IT Today",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 40000000,
+        "currency": "USD",
+        "raw": "$40 Million"
+      },
+      "company_guess": "Baba",
+      "group_key": "baba",
+      "group_rank": 0,
+      "resolved_url": "https://www.healthcareittoday.com/2026/12/04/baba-raises-40-million-series-a-sunlight-ai-launches-with-17-4m-in-funding-siggy-raises-6m/",
+      "text": "Baba Raises $40 Million Series A | Sunlight AI Launches With $17.4M in Funding | Siggy Raises $6M\nDecember 4, 2026\nHealthcare IT News\n3 Min Read\nHealthcare IT News\nShare This!\nFacebook X Pinterest LinkedIn\nCheck out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings .\nApplied AI Company Baba Raises $40 Million Series A to Improve the Medicare Experience\nRound Led by FirstMark Capital, with CVS Health Ventures and Valtruis Joining Returning Investors General Catalyst, Genius Ventures and Ground Up Ventures\nFunding Will Expand Baba’s Clinical Care Teams, Advance Its AI Research, and Grow Partnerships with Health Plans\nBaba , an applied AI company modernizing the Medicare and Medicaid experience, today announced a $40 million Series A led by FirstMark Capital, with participation from CVS Health Ventures and Valtruis and returning investors General Catalyst, Genius Ventures, and Ground Up Ventures. Baba will use the funding to advance its AI research, serve more health plans and accelerate its value-based arrangements.\nFor nearly 70 million Americans with Medicare, getting healthcare means juggling doctors, hospitals, pharmacies and benefits, and it’s getting harder: the number of specialists the average Medicare patient sees each year rose more than 40% over two decades . Often a family member holds it all together, with more than 63 million Americans serving as family caregivers, up 20 million over the past 10 years…\nFull release here , originally announced October 20th, 2026.\nSunlight AI Launches With $17.4M in Funding and Acquisition of Bradford Medical Associates\nSunlight AI has announced $17.4 million in funding alongside its acquisition of Bradford Medical Associates, launching a business focused on helping independent physicians manage the financial and administrative demands of running medical practices.\nThe New York- and Miami-based company is building an operating platform that combines artificial intelligence, practice-management services and human expertise to help independent medical practices improve collections, manage administrative costs and preserve physician ownership.\nThe funding was led by Lan Xuexhao, founder of Basis Set Ventures, with participation from Sofeon Ventures, Social Leverage, Actions Capital, Overlook Ventures, and Early Light Ventures, alongside other healthcare investors, family offices and technology founders. Financial terms of the Bradford Medical Associates acquisition were not disclosed…\nFull release here , originally announced October 26th, 2026.\nNurx And Journey Clinical Co-Founders Raise $6M For Mental Health Startup Siggy\nSiggy has raised $6 million in pre-seed funding to build a mental health service that uses AI to collect patients’ histories and track progress between appointments with licensed clinicians, the startup told Crunchbase News exclusively.\nThe company brings together two founders who previously built businesses that help patients get treatment outside a traditional doctor’s office. Jonathan Sabbagh co-founded Journey Clinical , which supports practices offering ketamine-assisted psychotherapy, and Edvard Engesæth co-founded Nurx , which provides birth control and other healthcare services online.\nVillage Global led the financing for New York-based Siggy. Notably, several investors in the round previously backed one or both founders. They include Albert Wenger ( Union Square Ventures ), Mercury Co-Founder Immad Akhund, and Cityblock Health Co-Founder Toyin Ajayi, through Coalition Operators . Other participants include PsyMed Ventures , Mystic Ventures , and Gokul Rajaram…\nFull release here , originally announced November 5th, 2026.\nGet Fresh Healthcare & IT Stories Delivered Daily\nJoin thousands of your healthcare & HealthIT peers who subscribe to our daily newsletter.\nWe respect your privacy and will never sell or give out your contact information\nYou may also like\nRole of Zero-Trust Architectures, Identity Management, and Access Controls in Modern Healthcare Security Strategies",
+      "text_status": "ok"
+    },
+    {
+      "id": "beac28790241",
+      "title": "Ex DeepMind Researchers Raise $40 Million For An AI Discovery Engine",
+      "publisher": "Forbes",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZTYtdlVxUUk3S1c0eXNUTEtPYUxyMFluSTlhZnVMUUpBbVZSLTV6azdjVzhYVW85Sm1Ia1hULUw1RXZWRk5kQ1BxNU1zR1lnNWp4NlBjSHZyQkw1ZWxZRkpsYThIZTF2YjYxT29vN2l2V2dDX2hPSDdBZEZvVVVJZkVYdTRCOFpHUWtxN0lYeWtmUnZJWXdJdzVQRk90cWFDcjZYUnJCV05OVDd4YVV1UU4ycEZKc2NP?oc=5",
+      "published_at": "2026-12-03T12:00:00.000Z",
+      "publisher_url": "https://www.forbes.com",
+      "snippet": "Ex DeepMind Researchers Raise $40 Million For An AI Discovery Engine Forbes",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 40000000,
+        "currency": "USD",
+        "raw": "$40 Million"
+      },
+      "company_guess": "Ex DeepMind Researchers",
+      "group_key": "ex deepmind researchers",
+      "group_rank": 0,
+      "resolved_url": "https://www.forbes.com/sites/timkeary/2026/12/03/ex-deepmind-researchers-raise-40-million-for-an-ai-discovery-engine/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "fae9820ac635",
+      "title": "Metal recycler Sun Metalon lands $39M as it eyes tripling output and a push into steel",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNblZiUTZ1QUlSRTd2c0RINFNlX1ZqSzlwejB1WDNSYlM0MGJuNEdBVnJiRlQyTHVoWUZZXzZWQ1BBeEtyR1Q1a3NzTDh6NENSLWE1S180a2cwU211UWs3alB6V09MMW1hR0tEdzN2V1kzeE04RkNLNS1tRDI5bm04LXFZbk41MTFNOTRNT1Q2YmxqZnloaGxrWEpZQQ?oc=5",
+      "published_at": "2026-12-04T12:00:00.000Z",
+      "publisher_url": "https://www.bizjournals.com",
+      "snippet": "Metal recycler Sun Metalon lands $39M as it eyes tripling output and a push into steel The Business Journals",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 39000000,
+        "currency": "USD",
+        "raw": "$39M"
+      },
+      "company_guess": "Metal recycler Sun Metalon",
+      "group_key": "metal recycler sun metalon",
+      "group_rank": 0,
+      "resolved_url": "https://www.bizjournals.com/chicago/news/2026/12/04/sun-metalon-metal-recycling-39-million.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "f35ba20aa828",
+      "title": "Sun Metalon Secures $39M in Financing and Government Support to Expand Metal Regeneration Network",
+      "publisher": "Paul Bluemner",
+      "link": "https://www.citybiz.co/article/942171/sun-metalon-secures-39m-in-financing-and-government-support-to-expand-metal-regeneration-network/",
+      "published_at": "2026-12-04T16:14:20.000Z",
+      "publisher_url": null,
+      "snippet": "Sun Metalon, a Chicago-headquartered industrial technology company specializing in converting contaminated manufacturing scrap into reusable metal feedstock, has secured $39... Read More\nThe post Sun Metalon Secures $39M in Financing and Government Support to Expand Metal Regeneration Network appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 39000000,
+        "currency": "USD",
+        "raw": "$39M"
+      },
+      "company_guess": "Sun Metalon",
+      "group_key": "metal recycler sun metalon",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c8062c436902",
+      "title": "Commercial Finance Partners Closes $36.5MM Across Five Transactions in November",
+      "publisher": "ABF Journal",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXhMTUJqekhyd25oc3h2VEw1XzhIU05LdUg3UGhxbEFlQXRUclFZLU5EV2ZaYi0zcXBaQlQtc085WTg0VTItOWs0bF9FRi1OWWpkZDNreEJDOFlxTjJUakRDN3Z0VWVRbFVCZGRkZVBQR3d1WFN4aFJHSWo5LXpSRERFMmdoekpuZkIyeDd1dFBFSU5GaTlHSDNJbU80NnJsSEU1d01BZ2x6dw?oc=5",
+      "published_at": "2026-12-03T08:12:48.000Z",
+      "publisher_url": "https://www.abfjournal.com",
+      "snippet": "Commercial Finance Partners Closes $36.5MM Across Five Transactions in November ABF Journal",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 36500000,
+        "currency": "USD",
+        "raw": "$36.5MM"
+      },
+      "company_guess": "Commercial Finance",
+      "group_key": "commercial finance",
+      "group_rank": 0,
+      "resolved_url": "https://www.abfjournal.com/commercial-finance-partners-closes-36-5mm-across-five-transactions-in-november/",
+      "text": "News\nThird Coast Bank Taps Jay Baldwin to Lead Asset-Based Lending\nDecember 4, 2026",
+      "text_status": "thin"
+    },
+    {
+      "id": "f08ebcaa15fd",
+      "title": "Norrsken VC Co-Leads $34M Biotech Series A",
+      "publisher": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNWVXTzlJV2dRcF9ZclZKM3dQbXB4WjZxaWVDcjdETlQzY0M0UGkzdER3blRmUVd5eHdNTzhseXI5VENCQnJIX3ZiOXZES09wTDVJa0oxeWc1eFRLWklKalVPMGc1d1B3ZHN2UWxBQ25GbjQxMnF0a0l3b3BtMEg0S0FFNWdoZUdCM05ZTA?oc=5",
+      "published_at": "2026-12-04T11:20:05.000Z",
+      "publisher_url": "https://wisevoter.com",
+      "snippet": "Norrsken VC Co-Leads $34M Biotech Series A Wisevoter",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 34000000,
+        "currency": "USD",
+        "raw": "$34M"
+      },
+      "company_guess": "Norrsken VC Co-Leads $34M",
+      "group_key": "norrsken vc leads 34m",
+      "group_rank": 0,
+      "resolved_url": "https://wisevoter.com/world/2026/12/04/ai-cancer-biotech-spinout-raises-34m-series-a",
+      "text": "Home\n› World\n› Business\n› Startups\nNorrsken VC Co-Leads $34M Biotech Series A\nA Paris-area biotechnology spin-out raised $34 million in a Series A round co-led by Norrsken VC and Singular.\nUpdated on Dec. 4, 2026 in Startups by Wisevoter Business Desk\nSwedish venture capital fund Norrsken VC and Singular co-led a $34 million Series A funding round for a Paris-area biotechnology spin-out of Gustave Roussy. New investors include InfraVia Capital Partners, Serena, Bpifrance's Patient Autonome fund, teampact.ventures and Plug and Play, alongside existing investors Verve Ventures, Speedinvest and HCVC.\nWhy it matters\nThe round signals continued investor interest in companies combining artificial intelligence with biological data to forecast how cancer patients will respond to treatment. The company plans to use the capital to expand its platform and its AI research teams.\nThe $34 million Series A is the round's headline figure, drawn from a financing announcement with no prior-round comparator provided. The round's valuation and the share of each investor's stake were not disclosed.\nThe players\nNorrsken VC\nA Swedish venture capital fund that co-led the round and invests in early-stage technology companies across Europe.\nSingular\nAn investment firm that co-led the $34 million Series A round alongside Norrsken VC.\nGustave Roussy\nA major French cancer research and treatment center that is the origin of the biotechnology spin-out.\nThe details\nThe round was co-led by Norrsken VC and Singular, with Bird & Bird advising Norrsken VC on corporate aspects of the transaction. The company develops technologies that predict cancer treatment responses by combining artificial intelligence with biological data, and originated as a spin-out of the cancer center Gustave Roussy.\nTimeline\nBird & Bird published its article announcing the Series A advisory work on 4 December 2026.\nStartup Pipeline\nThe funding follows the model of academic cancer research being spun out of Gustave Roussy into venture-backed companies, a route that has attracted European investors to AI-driven oncology tools. The round places this spin-out within that broader pipeline from French public research to private capital.\nFor patients, the immediate effect is limited to funding for research tools that are still in development and not yet available as treatments. For investors and founders, the round shows that Series A capital is flowing to AI-driven oncology companies with academic origins.\nThe takeaway\nCompanies that pair artificial intelligence with biological data are attracting venture capital at the Series A stage, and academic spin-outs from major cancer centers remain a source of such ventures. Readers tracking biotech funding can watch whether such rounds progress to later clinical milestones.\nFurther reading\nFor more on how young companies raise capital at this stage, see the Startups section.\nSource note: This article includes information reported by Bird & Bird.\nWE Participate i\nUpload story photo ↗\nUpdate this story ↗\nSubmit a new story ↗\nToday's stories\nStartups 1\nAltair Industries Closes $650M Debut Fund\nBusiness 2\nFederal Government Funds Northern Ontario Angels\nStartups 3\nNew York Emerging Managers Outpace Bay Area Funds\nStartups 4\nCaptura Closes Oversubscribed $20M Series B Round\nBusiness 5\nBioCT Names Bexorg Co-Founder 2026 Entrepreneur\nStartups 6\nExtraordinary Publishes Free O-1A Visa Guide for Founders\nTrending polls\nInternational Relations\nShould the U.S. increase its security measures in response to closer North Korea-China ties?\n▲ Yes ▼ No\nCybersecurity\nDo you trust tech companies to keep your personal data secure?\n▲ Yes ▼ No\nElections\nDo you trust big tech companies to keep their China dealings in check?\n▲ Yes ▼ No\nLaw\nShould the government be allowed to ban semiautomatic rifles like the AR-15?\n▲ Yes ▼ No",
+      "text_status": "ok"
+    },
+    {
+      "id": "c3589bfaa653",
+      "title": "CYREBRO AI Secures $25 Million to Become the Agentic SOC OS for MSPs and MSSPs",
+      "publisher": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWTItUDNqTHA1X2czOXNVMnJwRXV0YXJCMkVteEZvUHIxbUFJNDdlMUZXeWxVTENFZkVjMWxqZS1nYkRuT0p0ejhOckdSU2ZycGJhUmY3cTRRR3gwV2Ixai10ZTNnYU1zY0ZkVEFGMlNabmhQcmp6cnFxNzJjejhReTFDNTlCMVFreG8yV0VxR0VONGdyMk1RZA?oc=5",
+      "published_at": "2026-12-03T13:00:00.000Z",
+      "publisher_url": "https://finance.yahoo.com",
+      "snippet": "CYREBRO AI Secures $25 Million to Become the Agentic SOC OS for MSPs and MSSPs Yahoo Finance",
+      "source_feed": "gnews-5",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 Million"
+      },
+      "company_guess": "CYREBRO AI",
+      "group_key": "cyrebro",
+      "group_rank": 0,
+      "resolved_url": "https://finance.yahoo.com/technology/ai/articles/cyrebro-ai-secures-25-million-130000868.html",
+      "text_status": "error:fetch failed"
+    },
+    {
+      "id": "53ff7b557494",
+      "title": "CYREBRO AI Secures $25 Million To Expand Its Security Operations Platform",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/cyrebro-ai-secures-25-million-to-expand-its-security-operations-platform/",
+      "published_at": "2026-12-04T12:34:11.000Z",
+      "publisher_url": null,
+      "snippet": "CYREBRO AI has secured a $25 million strategic investment from Cipher Ridge Capital to expand its AI-powered security operations platform for managed service providers. The investment brings CYREBRO’s total funding to $86 million. Cipher Ridge was the sole investor in the round, and CYREBRO did not disclose its valuation.\nThe post CYREBRO AI Secures $25 Million To Expand Its Security Operations Platform appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 Million"
+      },
+      "company_guess": "CYREBRO AI",
+      "group_key": "cyrebro",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "f463ece0c8ec",
+      "title": "This startup raised $25 million to build robots for underground warfare. The catch? It admits it has 'abso",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPTEpoRDVGd0NlaHE3VkZpRlN0N3kyTGY4Q0xRV21QLWxISFBSMmZxS3YyX2F0WDBJM00tSVhlUFc4cnVfYU9xTEdfYTdvZGhVMTZES0RWbFpEdjNxSUFEYk81dzQzeUNNdThoRkdpVGdWOVkxdWZkM1dxQnA1bVhNOXZOU2N0YXlxU3RFU01tMnVBVW85RC01RXV2X0JyTTFhaHBMTlhobldLMlNJT0ZMS2NDeWkzVmlIS0F2aF9XTy1FcEJDakxreG5LVFBkU095OE1hbVptcXdsdnJyYmtmLS1zUXk1N1B2S3ZWY3p2dktaUWZaMC1GNFlfU2RlNnJKR083cy1naHktRGZ1amo0MzdEZGZEeEpDUWpNWnZTMHXSAaYCQVVfeXFMTW9JX181enlGLXlLejJ2bTVDRUJLYmpfZjRrOVJpb0JNNnZ0cnYtc191ZFcxV0ZSdk16WDEzTEZKTFNYN185M29FRUVKbzdNaWxqLW5tUXUwWlpuUWJ1NjhmR2ppTVMwcExoY18xc1BUbzAtNmdYZW43b2RoOHVrUlBRZmR4TDRwWVY3RkVDMV9MWmdyZjgwcDd4ZGllNjJISWk3ZXZZWnFIOFBlSk5KSkVlS3MyaXZqZEliWWZhVGdyMWN5QlFQbnQwcTB5c1A5V29HNDNobXJsZHdiOUVuM0h4cFBOeURPb0ItWWpIT2lWeE1LczVMVWdDTS0yVnZadnJTZ2gxRWJiNXNiLVZPMXZYNEN4T1ZHZk01bjhnRDkydFZvbnhR?oc=5",
+      "published_at": "2026-12-03T20:11:16.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "This startup raised $25 million to build robots for underground warfare. The catch? It admits it has 'abso The Economic Times",
+      "source_feed": "gnews-g5",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 million"
+      },
+      "company_guess": "This startup",
+      "group_key": "this startup",
+      "group_rank": 0,
+      "resolved_url": "https://m.economictimes.com/world/business/this-startup-raised-25-million-to-build-robots-for-underground-warfare-the-catch-it-admits-it-has-absolutely-no-sales-team-yet/articleshow/136433748.cms",
+      "text": "TIL Creatives\nThis startup raised $25 million to build robots for underground warfare. The catch? It admits it has \"absolutely no sales\" team yet\nTraysar has raised $25 million to develop robots for underground military operations but the startup has yet to hire anyone to sell its technology. When the company emerged from stealth in June 2026, its workforce consisted entirely of engineers, leaving it without a sales/ marketing team.\nThe Austin-based defence technology company is developing autonomous machines designed to operate beneath the Earth's surface. Its CEO and co-founder, Yadin Soffer , acknowledged the gap in an interview with Tectonic Defense, saying, “Our entire team is engineers, and we have absolutely no sales, no marketing, none of that.”\nThe company now plans to use part of its funding to build those capabilities, alongside its policy and government relations work.\nTraysar raised $25 million to develop underground warfare robots Traysar made its public debut at the 2026 Reindustrialize Summit in Detroit on June 17, announcing a $25 million seed funding round led by Silent Ventures.\nLux Capital and Ora Global also joined the round, along with NeverLift VC, Mana, Impatient Ventures, New Vista and Entree Capital. Strategic angel investors included Steve Blank and founders from Anduril and Erebor.\nLive Events\nYou Might Also Like:\nDell billionaire Michael Dell and wife Susan's foundation pledged $50 million in 2013 to establish a medical school at the University of Texas; it has since graduated around 280 doctors\nFounded by Yadin Soffer, Asher Katz and Gilad Adin in 2024, the company is developing two autonomous platforms for underground military operations.\nThe first is an excavator-class machine designed to navigate, map and clear underground networks. The second is a high-speed burrowing platform intended to create access points beneath the surface and carry payloads.\nThe company's engineering team includes early engineers from SpaceX and The Boring Company, according to its launch announcement published by Design & Development Today.\nThe startup has engineers but no sales or marketing team Traysar spent its first year concentrating on engineering rather than building a commercial operation. Soffer said the company had no dedicated sales or marketing staff when he spoke to Tectonic Defense.\nYou Might Also Like:\nElon Musk pledged $10 million to revitalise downtown Brownsville, Texas, in 2021; two years later, his foundation helped fund a public mural chosen after more than 6,000 votes\nThat is expected to change with the new funding. Soffer said Traysar intends to direct capital towards sales, policy and government relations as it prepares to reach potential customers.\nHe also pointed to the need to get more people thinking about underground operations as a separate area of military technology. The company wants the subterranean domain to receive attention alongside air, land, sea and space.\nTraysar wants to find customers for its underground technology The two platforms address different challenges beneath the surface. One is designed to work inside existing underground networks, while the other is intended to create new routes through the ground.\nThe company is developing its technology for military applications, including operations involving underground infrastructure and facilities. Raising $25 million has given Traysar money to continue that work. But the company also needs to build the sales and government-facing teams it currently lacks as it looks to bring its machines to potential military customers.\nYou Might Also Like:\nJeff Bezos&rsquo; fund gave a Dallas charity $2.75 million in 2019; after two shelters closed, Family Gateway turned a motel into a refuge for homeless families and more than quadrupled the number of families it served annually\nAdd as a Reliable and Trusted News Source\nAdd Now!\nRead More News on\nUnderground warfare robots Traysar $25 million funding Traysar startup Military robotics startup Autonomous underground robots Yadin Soffer Traysar autonomous military robots Why Traysar has no sales team Yadin Soffer underground warfare technology Traysar defence technology\nRead More News on\nUnderground warfare robots Traysar $25 million funding Traysar startup Military robotics startup Autonomous underground robots Yadin Soffer Traysar autonomous military robots Why Traysar has no sales team Yadin Soffer underground warfare technology Traysar defence technology\nPrime Exclusives Investment Ideas Stock Report Plus ePaper Wealth Edition\nCan the math of banking stay ahead of AI?\nJet fuel is cooling, but IndiGo’s bigger worry is competition\n‘I'm going quiet’: What Warren Buffett left behind in 48 letters, and the line he chose to end with\nKYC and KYB: Zydus Lifesciences – Rules, rivals and the road ahead. Concluding part\nAir traffic falls for fifth straight month in Oct, but recovery signs emerge\nFalling gold is only half the story for gold loan stocks. The other half is a rule that changed in April\n1\n2\n3\nView all Stories",
+      "text_status": "ok"
+    },
+    {
+      "id": "36cac3449cb4",
+      "title": "Narrative Raises $25M to Close the Gap Between Fast Product Launches and Slow Compliance Reviews",
+      "publisher": "AlleyWatch",
+      "link": "https://www.alleywatch.com/2026/12/narrative-ai-risk-bank-compliance-automaton-fintech-platform-jeff-silver/",
+      "published_at": "2026-12-04T14:27:12.000Z",
+      "publisher_url": null,
+      "snippet": "A product idea that could have cut insurance rates in half died in a compliance review, and nobody even objected. That silent no is the problem Narrative cofounder Jeff Silver spent years inside at PayPal and LendingClub, and now he builds the fix. Find out why most AI can read a regulation but still cannot apply it the way a bank would, and why one customer win keeps leading to the next. Narrative just raised $25M, bringing total funding to $30M.",
+      "source_feed": "alleywatch",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25M"
+      },
+      "company_guess": "Narrative",
+      "group_key": "narrative",
+      "group_rank": 0,
+      "resolved_url": "https://www.alleywatch.com/2026/12/narrative-ai-risk-bank-compliance-automaton-fintech-platform-jeff-silver/",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "1050ce9ba165",
+      "title": "US-Israeli startup raises $22 million to unlock geothermal energy with laser drilling",
+      "publisher": "Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fQ3ZWUlRBdGwxbFpYejBXVWRlUC1TQzlCblRnODR0WVJ2S0UyV3JNSVF1SjNiMkNjdTRmNEwyVmM1OHJ1NGVlUENRN1RPdmdDS0RFV01iZTRUeWhSVGlqTzZ3?oc=5",
+      "published_at": "2026-12-04T08:12:42.000Z",
+      "publisher_url": "https://www.ynetnews.com",
+      "snippet": "US-Israeli startup raises $22 million to unlock geothermal energy with laser drilling Ynetnews",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 22000000,
+        "currency": "USD",
+        "raw": "$22 million"
+      },
+      "company_guess": "US-Israeli startup",
+      "group_key": "us israeli startup",
+      "group_rank": 0,
+      "resolved_url": "https://www.ynetnews.com/business/article/by7uhxexqx",
+      "text": "TerraWave Energy, a U.S.-Israeli startup developing laser drilling technology to make deep geothermal energy more accessible and affordable, emerged from stealth mode Thursday after raising $22 million in an oversubscribed seed funding round.",
+      "text_status": "thin"
+    },
+    {
+      "id": "4193a93947a3",
+      "title": "Israeli Startup Raises $22 Million For Laser Drilling To Unlock Deep Geothermal Power",
+      "publisher": "VINnews",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMkFiNk5JRkJ3MjZ0R0xLU29UNUt5V2FpMGhFbi1VbmFjamp1dWx1S1M1SEtmY2RieHluRGl4VVdRbS0xekxyZFpJenZnM1A4NHA1Z19BbzN3MnJta05xNjlvemotQ240ZmszeFBuZ05uSkJLQlhJQzZSQUV5Snlra2xxLW5JMFJEdW5tbVhTQkc0QkE2dE41eHBLZ011NEJpMFZTdEE3clRVdmxPQ0VhelpRN1lFNEU?oc=5",
+      "published_at": "2026-12-04T01:36:20.000Z",
+      "publisher_url": "https://vinnews.com",
+      "snippet": "Israeli Startup Raises $22 Million For Laser Drilling To Unlock Deep Geothermal Power VINnews",
+      "source_feed": "gnews-g5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 22000000,
+        "currency": "USD",
+        "raw": "$22 Million"
+      },
+      "company_guess": "Israeli Startup",
+      "group_key": "us israeli startup",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "72efb5da3cee",
+      "title": "TerraWave Raises $22 Million for Laser Geothermal Drilling",
+      "publisher": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMHd3MmdDdDhTOEljNnI3VmI4QTlmWDBoYzZsUjZ3enprRHg5VTllOG9QOU9La0pBUTB4MGFLbTdQTm14YUVadENVei1NX3g4RjJxS29iLVhwbnl5aGJMS01RT2V0Nmx3S1A2UUNWNEZtWVZXellLTWd3YlViWTRvMWJ3SDJ4dFVlLUp5TWM2N0NJV3dXbVN3?oc=5",
+      "published_at": "2026-12-04T13:30:47.000Z",
+      "publisher_url": "https://wisevoter.com",
+      "snippet": "TerraWave Raises $22 Million for Laser Geothermal Drilling Wisevoter",
+      "source_feed": "gnews-g5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 22000000,
+        "currency": "USD",
+        "raw": "$22 Million"
+      },
+      "company_guess": "TerraWave",
+      "group_key": "terrawave",
+      "group_rank": 0,
+      "resolved_url": "https://wisevoter.com/world/2026/12/04/terrawave-raises-22-million-laser-geothermal-drilling",
+      "text": "Home\n› World\n› Science\n› Energy\nTerraWave Raises $22 Million for Laser Geothermal Drilling\nThe US-Israeli energy startup closed its round led by Square One Labs after drilling a one-meter bore through basalt with laser energy.\nUpdated on Dec. 4, 2026 in Energy by Wisevoter Science Desk\nTerraWave, a US-Israeli energy startup, raised $22 million led by Square One Labs to pursue laser-based drilling into superhot geothermal rock 5 to 10 kilometers deep. AI Illustration. Upload story photo >\nLive Poll\nDo you expect your electricity bills to get cheaper in the next decade?\n▲ Yes ▼ No\nTerraWave, a US-Israeli energy startup, completed a $22 million fundraising round led by venture firm Square One Labs, with participation from Ormat Technologies' venture branch, Trust Ventures, UP Partners, and Doral Energy-Tech Ventures. The company's laser-based drilling approach is aimed at superhot geothermal resources.\nWhy it matters\nThe company is targeting superhot geothermal resources at depths of 5 to 10 kilometers, where temperatures could reach 450 degrees Celsius, a resource category that could expand geothermal power beyond regions where conventional resources concentrate. Most US geothermal resources lie west of the Rocky Mountains, making deeper access a potential path to broader geographic reach.\nTerraWave's laser drill completed a one-meter basalt bore ahead of schedule, with separate tests indicating speeds of about 47.5 meters per hour. The company projects electricity at two cents per kilowatt-hour, but these cost and output figures are company projections that have not been independently verified, and field performance in 2027 is still unknown.\nThe players\nTerraWave\nTerraWave is a US-Israeli energy startup developing laser-based drilling technology aimed at accessing superhot geothermal resources.\nSquare One Labs\nSquare One Labs is a venture firm that led the $22 million fundraising round for TerraWave.\nLawrence Livermore National Laboratory\nLawrence Livermore National Laboratory is a US Department of Energy research facility running a SUPERHOT geothermal program that received $5.5 million in December.\nThe details\nTerraWave drilled a one-meter vertical bore through solid basalt using laser energy without mechanical components, finishing ahead of schedule. The company plans a closed-loop demonstration system at 0.5 to 1 kilometer depth before pursuing deeper superhot targets. Lawrence Livermore National Laboratory's separate SUPERHOT program, which received $5.5 million in December, adapts hydrofracturing from oil and gas operations.\nTimeline\nSeptember 2026: TerraWave completed the one-meter laser-drilled bore through basalt.\nDecember 2026: Lawrence Livermore National Laboratory received $5.5 million to advance its SUPERHOT program.\n2027: Field testing of the technology is scheduled.\nThe Big Picture\nTerraWave's effort runs parallel to Lawrence Livermore National Laboratory's SUPERHOT program, which also targets superhot geothermal resources but relies on hydrofracturing adapted from oil and gas operations rather than laser energy. Both efforts seek to reach resources at depths where conventional drilling has not been economical, and the $99 million Department of Energy award for 21 next-generation geothermal projects indicates federal interest in this line of work.\nIf laser drilling reaches the projected cost and output levels, geothermal electricity could become available in more regions over time. Readers should note that these outcomes depend on field results still expected in 2027, and no near-term change to electricity prices is established by this news.\nThe takeaway\nGeothermal energy's reach may depend less on where the heat is shallow and more on whether drilling can get deeper cheaply, a question that field testing in 2027 will begin to answer.\nWhat happens next\nField testing of TerraWave's technology is scheduled for 2027, which will show whether the laser drilling performance and cost projections hold outside the lab.\nFurther reading\nFor more on the broader technologies behind this story, explore Energy coverage on Wisevoter.\nSource note: This article includes information reported by RocketNews.\nLive Poll\nDo you expect your electricity bills to get cheaper in the next decade?\n▲ Yes ▼ No\nWE Participate i\nUpload story photo ↗\nUpdate this story ↗\nSubmit a new story ↗\nToday's stories\nScience 1\nAmeren Missouri Seeks Approval for Six Energy Projects\nEnergy 2\nEurope's Grid Faces Blackout Risk as Emissions Fall\nEnergy 3\nMadison Energy Passes 1 GW Operating Solar Milestone\nEnergy 4\nEU Opens €5.2 Billion Innovation Fund Calls\nEnergy 5\nSaipem Acquires Global Bioenergies Technology Portfolio\nScience 6\nOttawa Commits Nearly $9M to Ontario Grid Upgrades\nTrending polls\nInternational Relations\nShould the U.S. increase its security measures in response to closer North Korea-China ties?\n▲ Yes ▼ No\nCybersecurity\nDo you trust tech companies to keep your personal data secure?\n▲ Yes ▼ No\nElections\nDo you trust big tech companies to keep their China dealings in check?\n▲ Yes ▼ No\nLaw\nShould the government be allowed to ban semiautomatic rifles like the AR-15?\n▲ Yes ▼ No",
+      "text_status": "ok"
+    },
+    {
+      "id": "92f73b28b0f4",
+      "title": "Simone Development Acquires 65,000 SF South Florida Property, Secures Full-Building Lease with Baptist Health",
+      "publisher": "Kevin Parker",
+      "link": "https://www.citybiz.co/article/942184/simone-development-acquires-65000-sf-south-florida-property-secures-full-building-lease-with-baptist-health/",
+      "published_at": "2026-12-04T16:43:45.000Z",
+      "publisher_url": null,
+      "snippet": "Simone Development Companies has acquired an approximately 65,000-square-foot office property in Sunrise, Florida, for $21.1 million and secured a lease... Read More\nThe post Simone Development Acquires 65,000 SF South Florida Property, Secures Full-Building Lease with Baptist Health appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 21100000,
+        "currency": "USD",
+        "raw": "$21.1 million"
+      },
+      "company_guess": "Simone Development",
+      "group_key": "simone development",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/942184/simone-development-acquires-65000-sf-south-florida-property-secures-full-building-lease-with-baptist-health/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "37e0d28b7765",
+      "title": "Mysa secures $21 million after surpassing one million smart thermostats sold",
+      "publisher": "BetaKit",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaEdSbzNadDZRWlJGLVlIU25nVnFRbVJUU1YyekhhNmt2MXRjZWxJSlV3TVNlWTByMXltVGZxMS1iSldsUXNuekNHcnZGbHB6S3k2M20tN3VMSVhKN2dDMkRReFl5alZiTlBBZXhIZ3hiLVZUOEE5LVBaWUxIVGRJMGtKWWFRWEtQdkd4ZngtUzdaUVZLR0FIamxsQ2c?oc=5",
+      "published_at": "2026-12-04T16:27:03.000Z",
+      "publisher_url": "https://betakit.com",
+      "snippet": "Mysa secures $21 million after surpassing one million smart thermostats sold BetaKit",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 21000000,
+        "currency": "USD",
+        "raw": "$21 million"
+      },
+      "company_guess": "Mysa",
+      "group_key": "mysa",
+      "group_rank": 0,
+      "resolved_url": "https://betakit.com/mysa-secures-21-million-after-surpassing-one-million-smart-thermostats-sold/",
+      "text": "St. John’s-based smart energy tech company Mysa has closed $21 million in growth equity funding to support the rollout of its water heater controller and utility software platform.\nThe news: Mysa announced the financing on Wednesday. St. John’s-based Killick Capital, Ontario’s Klister Credit Corp., and Montréal-based Cycle Capital co-led the November round, which brings its total funding to $50 million. Fellow existing investors, Crown corporations BDC and Export Development Canada, and Toronto’s Climate Innovation Capital and Round13 Capital also participated.\nMysa, which has made a name for itself building and selling smart thermostats to residential clients, has been expanding its product suite. It plans to put this capital toward business development in the United States and the launch of two new offerings: its Water Heater Controller hardware and Harmoni utility software, which manages fleets of Mysa devices for “virtual power plants.”\nFrom the source: “We used to be a smart thermostat company that also provided grid services,” Mysa CEO Josh Green told BetaKit over email. “Now we’re a grid services company that delivers through our smart energy devices, including thermostats, water heater controllers, and more to come.”\nThe context: Brothers Josh and Zachary Green (COO) launched Mysa a decade ago, beginning with a smart thermostat for electric baseboard heating. Since then, Mysa has expanded to cover all major residential heating and cooling systems and sold more than one million thermostats, which can now be found in over 250,000 homes across North America. Mysa becoming “a market leader in smart thermostats for hard-to-serve heating systems like electric baseboard heating, in-floor heating and mini-split heat pumps,” Josh Green said, has been “the springboard for success in utility demand response programs where these forms of heating are common.”\nToday, Mysa is working with two of the continent’s largest utilities, BC Hydro and Hydro-Québec. The 70-person company’s second-largest hub is located in Québec. At the moment, Mysa’s devices help manage over 1 gigawatt (GW) of connected load. The firm is targeting 2 GW by the end of 2027.\nFinal thought: While Mysa’s product suite is evolving, the company says its focus has remained the same: putting smart thermostats and other home devices “to work to better manage the grid.” As utilities face down surging electricity demand thanks to heat pumps, electric vehicles, and AI data centres, Mysa aims to give them another way to manage the strain that is faster and cheaper than adding new capacity, while also saving the end users of that power some money.\nFeature image courtesy Mysa.",
+      "text_status": "ok"
+    },
+    {
+      "id": "cd28d0ad03af",
+      "title": "SICA Invest Secures $20.6M for African Audiovisual Production",
+      "publisher": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGFJeHF2VTM4ZEg2M2ctZGw4emVPTDBIMkt1TU9qbW9GV3VzS1NGR1lDMTJ6NE1YUThPQ0thVkVMWThQeWhqeDhMbXVkMnI3Z1NOY25zNGNVenUyeGxHc1VDUmNDZHZvX3VuS1hyTVNILWpkS1l6R0F5VXBfbGVWVW1wNmk2ZmZFRXBieEtxaw?oc=5",
+      "published_at": "2026-12-04T08:00:46.000Z",
+      "publisher_url": "https://wisevoter.com",
+      "snippet": "SICA Invest Secures $20.6M for African Audiovisual Production Wisevoter",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 20600000,
+        "currency": "USD",
+        "raw": "$20.6M"
+      },
+      "company_guess": "SICA Invest",
+      "group_key": "sica invest",
+      "group_rank": 0,
+      "resolved_url": "https://wisevoter.com/world/2026/12/04/sica-invest-20-6m-african-audiovisual-financing",
+      "text": "Home\n› World\n› Entertainment\n› Film\n› Film — General\nSICA Invest Secures $20.6M for African Audiovisual Production\nThe financing mechanism, launched at a Abidjan audiovisual event, brings together broadcasters, public institutions and NSIA Banque.\nUpdated on Dec. 4, 2026 in Film — General by Wisevoter Entertainment Desk\nLive Poll\nWould you watch more locally produced African films or TV if more were made?\n▲ Yes ▼ No\nThe Salon International du Contenu Audiovisuel in Abidjan, held 26 to 28 November 2026, saw SICA launch SICA Invest, which secures approximately US$20.6 million in commitments for African audiovisual production. In a related move, Canada's Natyf Média launched Natyf Impact, a private financing initiative with an initial pilot allocation of CAD5 million.\nWhy it matters\nThe initiative aims to improve access to funding for audiovisual productions across the continent by bringing together public bodies, financial institutions and media companies. It could also open more opportunities for local commissioning, co-production and commercially viable African content.\nSICA Invest commits roughly US$20.6 million across three contributor groups, with NSIA Banque's US$10 million the largest single share. How quickly these commitments convert into funded productions has not been specified.\nThe players\nNSIA Banque\nA financial institution that committed US$10 million to the SICA Invest financing mechanism.\nNatyf Média\nA Canadian media company that launched Natyf Impact to support Afro-francophone creators and producers.\nThe details\nSICA Invest brings together broadcasters including RTI, NCI, Life TV, A+ Ivoire and 7info with public institutions such as FONSIC, Agence Emploi Jeunes and the Agence de soutien et de développement des médias (ASDM). SICA also signed nine partnership agreements covering industry development, training, technology, production collaboration and content distribution.\nTimeline\n26 to 28 November 2026: Salon International du Contenu Audiovisuel held in Abidjan, where SICA Invest was launched.\n4 December 2026: Report on the SICA Invest launch published.\nIndustry Dynamics\nSICA Invest runs alongside Canada's Natyf Impact, a private pilot fund with an initial CAD5 million allocation for Afro-francophone creators. Together the two initiatives show public, broadcast and private capital being pooled to finance francophone audiovisual production.\nViewers may see more African-produced series and films as local broadcasters and co-producers draw on the new commitments. The extraction does not say when specific titles will reach screens or which platforms will carry them.\nThe takeaway\nPooled funding from broadcasters, public bodies and banks offers a model for financing African productions. Whether it translates into finished, widely distributed content will depend on how the commitments are deployed.\nFurther reading\nFor more on how film and television financing is evolving, browse our Film — General coverage.\nSource note: This article includes information reported by Broadcast Media Africa.\nLive Poll\nWould you watch more locally produced African films or TV if more were made?\n▲ Yes ▼ No\nWE Participate i\nUpload story photo ↗\nUpdate this story ↗\nSubmit a new story ↗\nToday's stories\nFilm — General 1\nViolent Night 2 Earns $950K in Thursday Previews\nFilm — General 2\nJosh Finan Joins Wes Anderson's Next Film\nFilm — General 3\nViolinist Wins Top Honors at Asian Academy Awards\nFilm — General 4\nAzerbaijan to Debut Pavilion at London Film Market\nFilm — General 5\nZoë Kravitz to Direct The Void Wife\nFilm — General 6\nFire in the Sky Gets 4K Collector's Edition\nTrending polls\nInternational Relations\nShould the U.S. increase its security measures in response to closer North Korea-China ties?\n▲ Yes ▼ No\nCybersecurity\nDo you trust tech companies to keep your personal data secure?\n▲ Yes ▼ No\nElections\nDo you trust big tech companies to keep their China dealings in check?\n▲ Yes ▼ No\nLaw\nShould the government be allowed to ban semiautomatic rifles like the AR-15?\n▲ Yes ▼ No",
+      "text_status": "ok"
+    },
+    {
+      "id": "5684753a0f21",
+      "title": "Amplify Energy Raises Credit Commitments to $20 Million, Reaffirms $25 Million Borrowing Base",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTHYwNlYyd1RkYzNLMTVSSlFRdDUzVHR2eENiQlNpOVlZTncyWG91SlFpV01UVUpMQlVFdlVwaDJILUJzU3pyX2otazVxUEFCNzQyNkpuVllyWGlJUDhZSEpRb0JGdUZYNFUxN1g3YkhvNWRpaXFyTk4tMS1MaDZ4SnQybHBFdERFanZzaGxMTDE0d1diNEFPdWIzTFZOc1hGUTVpcm9ES01wV3c4cnJETFZOYnZqcXd3cmgybkhOODNZSWJTcGcta2tKVTczZVk5QktFeko1djRLTFR6NDZMeXhOdE14ZlE?oc=5",
+      "published_at": "2026-12-04T11:13:00.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Amplify Energy Raises Credit Commitments to $20 Million, Reaffirms $25 Million Borrowing Base TradingView",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 20000000,
+        "currency": "USD",
+        "raw": "$20 Million"
+      },
+      "company_guess": "Amplify Energy",
+      "group_key": "amplify energy",
+      "group_rank": 0,
+      "resolved_url": "https://www.tradingview.com/news/tradingview:4945227d9b4e8:0-amplify-energy-raises-credit-commitments-to-20-million-reaffirms-25-million-borrowing-base/",
+      "text": "News\n/ TradingView\n/ Amplify Energy Raises Credit Commitments to $20 Million, Reaffirms $25 Million Borrowing Base\nAmplify Energy Raises Credit Commitments to $20 Million, Reaffirms $25 Million Borrowing Base\nLess than 1 min read\nAMPY\nAmplify Energy entered into an amendment to its credit agreement that reaffirms the borrowing base at $25 million and increases aggregate lender commitments from $15 million to $20 million. The expanded commitments provide the company with additional borrowing capacity under the facility. The amendment was entered into by its operating subsidiary, Amplify Energy Operating, with Citizens Bank as administrative agent and the participating lenders.\nAgreement details:\nAgreement type : Amendment to a credit agreement with a borrowing base redetermination and commitment increase\nCounterparty : Citizens Bank and participating lenders\nSigned / Effective : Dec 03 2026 / same\nDuration / Termination : Not specified\nReason : Increase available credit commitments and maintain borrowing base\nOriginal SEC Filing: Amplify Energy Corp. [ AMPY ] - 8-K - Dec. 04, 2026\nDisclaimer\nThis is an AI-powered summary. It may contain inaccuracies. Consider verifying important information with the source. Please note this summary is solely based on documents filed with the SEC.\nStrategy, business, and products TradingView US stocks\nAMPY chart\nAnalyze on Supercharts\nLatest news\nMore news from TradingView",
+      "text_status": "ok"
+    },
+    {
+      "id": "cc5fed99326c",
+      "title": "Beyond GLP-1s: Oxford Medical Products raises €17.13 million to advance drug-free weight management - EU-Startups",
+      "publisher": "EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazlZYkxPREt1a0F2QTQzWWduc19rZ3dkZTJHX0FKTzBWTTVMd3FkbUxoSElyTzVZTWJHWkdGcVdkQ3BDaXVPU1oxZEJ1UkNZU2lpblo4emtudnNVdzg0eVY2R1puVE5HeW5DUUhnbGZwMUdfWXNlVWwwWm5CLW9kVTltbnh0OVczTXA2Q3hOb2pLSnA5M21YYUROVkpha2lfUkxwVmJLZDFndUd3Z0dLSXpYOVp3V05wLWFiTHNFRlBsRm85V0NWSDlraUlHVG1r?oc=5",
+      "published_at": "2026-12-04T11:50:19.000Z",
+      "publisher_url": "https://www.eu-startups.com",
+      "snippet": "Beyond GLP-1s: Oxford Medical Products raises €17.13 million to advance drug-free weight management EU-Startups",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 17130000,
+        "currency": "EUR",
+        "raw": "€17.13 million"
+      },
+      "company_guess": "Beyond GLP-1s: Oxford Medical",
+      "group_key": "beyond glp 1s oxford medical",
+      "group_rank": 0,
+      "resolved_url": "https://www.eu-startups.com/2026/12/beyond-glp-1s-oxford-medical-products-raises-e17-13-million-to-advance-drug-free-weight-management/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "3bebb814334c",
+      "title": "Ottawa delivery startup Trexity raises $15 million to fuel North American expansion",
+      "publisher": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQjZZWm9nQmFDVGRxWmpMT3JnS0ZrWUtKeUtLMkI2dU5MUE1KaGNHSVlza1dnMmZCSDllakhaSFBfZ2g4MG9fb2I3VmdkSEtMb05qOW5BTlFvWkMwd2ZYVHZaUTZxY1ZyVHQzXzFCcGZrN3k2X1dLdEllai0yZzBIaW9faktfdUY4T0ZHalFldHg?oc=5",
+      "published_at": "2026-12-04T19:50:04.000Z",
+      "publisher_url": "https://ca.finance.yahoo.com",
+      "snippet": "Ottawa delivery startup Trexity raises $15 million to fuel North American expansion Yahoo! Finance Canada",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15 million"
+      },
+      "company_guess": "Trexity",
+      "group_key": "trexity",
+      "group_rank": 0,
+      "resolved_url": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004716.html",
+      "text_status": "error:fetch failed"
+    },
+    {
+      "id": "f0d1c86f70af",
+      "title": "Ottawa delivery startup Trexity raises $15 million to fuel North American expansion",
+      "publisher": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUlBESGdlRFZ3emZtVnNWelJGZTVDMGNveTNTWmNaYVpQMkVkdWtGN3NvRnBOTWpZQlc2UWc5azlNRzBWdWh1RDViaVZxbFU2SkJOZlRIUTg3S3hkdUc5RUZjaTdGMW94dlo4TWRxeVpZeHlmanFTbF92ZHF1emNLX2pHQkFQcGNFaE5WVVl4ay0?oc=5",
+      "published_at": "2026-12-04T19:50:04.000Z",
+      "publisher_url": "https://ca.finance.yahoo.com",
+      "snippet": "Ottawa delivery startup Trexity raises $15 million to fuel North American expansion Yahoo! Finance Canada",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15 million"
+      },
+      "company_guess": "Trexity",
+      "group_key": "trexity",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "fa996e742006",
+      "title": "Ottawa delivery startup Trexity raises $15 million to fuel North American expansion",
+      "publisher": "Financial Post",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYUJCNTYyakJSQmZSM2JJWXdTUnMzOG1iRzhDUE5Nc2M3bGxJUDJwdEVkeTZXa0hCeXNkeHRqZDhJdUdta2VYRjlVZnBqbGhkY0xCYko5dWdpNlA2Q2xOZDgtYkh0elp2aXpOcllGWmFPV05abWItR294Uk8xUERiLUk0MUJMZFNxaW1DelFYOUU?oc=5",
+      "published_at": "2026-12-04T19:52:35.000Z",
+      "publisher_url": "https://financialpost.com",
+      "snippet": "Ottawa delivery startup Trexity raises $15 million to fuel North American expansion Financial Post",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15 million"
+      },
+      "company_guess": "Trexity",
+      "group_key": "trexity",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "e29f49978709",
+      "title": "Brazil's InDocs raises $110K seed to scale legal AI",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSWtPOTZWMHZIYjMzbUlLazlfN2N2TE9Kbm1nNFdwZ2hTaHZ3TUtOSUdKQ0xaamFERVlSM0hXT1FUa1hrUHY1TEJkWGhPTnFpT1JXRUY3ZHlRQzV5aFFYbWRZaHI4b25BRVgzR2JaOTJBRjJkTVhYd0wxQVdoamQxLUhXOHYteWdkVmlLYg?oc=5",
+      "published_at": "2026-12-04T11:46:57.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Brazil's InDocs raises $110K seed to scale legal AI Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Brazil's InDocs",
+      "group_key": "brazils indocs",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/brazil-s-indocs-raises-110k-seed-to-scale-legal-ai",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "4b65d2e52a5b",
+      "title": "AI reception and customer booking platform raises funds in pre-seed round",
+      "publisher": "Insider Media Ltd",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV3NYekFEdVhlOEhBMHpmd0VpZk9SdVpCVGlYVGFMS0U0TXhKSUFNWmFFcjAxQUdjR3JteVJuSEU4TkdIV3Blcm5pZEk3dDVaWnhWRFZLV1hTY3hjQVo2TzBidFZhbmQ2ajBFN2Q1OHZ4d0gwaWRwa0FZajJDalVFM3c4ZUs0Y25ZaE11bWRMMkhwSXcwV3Rtd0QwdXAzTVhjUzE5V1FELTFncWlLeVQ0YWtBOXFvZms?oc=5",
+      "published_at": "2026-12-04T06:00:40.000Z",
+      "publisher_url": "https://www.insidermedia.com",
+      "snippet": "AI reception and customer booking platform raises funds in pre-seed round Insider Media Ltd",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "AI",
+      "group_key": "4b65d2e52a5b",
+      "group_rank": 0,
+      "resolved_url": "https://www.insidermedia.com/news/midlands/ai-reception-and-customer-booking-platform-raises-funds-in-pre-seed-round",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "c434ff16e0f5",
+      "title": "PCG Power raises several hundred million yuan with OCTAVE Capital",
+      "publisher": "energynews.pro",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZENjOWphcWV2Tkp2WkxQUW9iLVNPNWtJaVg2VXlfdXZaSXFLcWl4UmhvRE5ZVUZkRkRiQzczVzJ2NElaQm4tYkZGSWpQd2RLQkdJZ0FJQW5jZGNSRW41YVFjOFZpenJkZ2QyU00wLUJmcDZ5enYxS1lNMGhJbVhYVnk5RE1adUhGcUZ0cDNoZlVFMEtpc1E?oc=5",
+      "published_at": "2026-12-03T06:49:50.000Z",
+      "publisher_url": "https://energynews.pro",
+      "snippet": "PCG Power raises several hundred million yuan with OCTAVE Capital energynews.pro",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "PCG Power",
+      "group_key": "pcg power",
+      "group_rank": 0,
+      "resolved_url": "https://energynews.pro/en/pcg-power-raises-several-hundred-million-yuan-with-octave-capital",
+      "text": "Security Check\nYour browser is being verified\nConsulting the crowd...\nPowered by\nCrowdSec\nWhy am I seeing this?\nWhy am I seeing this?\nClose\nThis page runs a brief security check to confirm you are not a bot.\nThe verification is automatic and typically completes within a few seconds. No action is required on your part.\nCookies must be enabled for this site: the result of the check is stored in one.\nThis check is powered by CrowdSec , a collaborative cybersecurity platform.",
+      "text_status": "ok"
+    },
+    {
+      "id": "f21bc4a1b839",
+      "title": "Another Robotics Startup Collapsed: Raised 500 Million Yuan in Financing But Only Sold 50 Units",
+      "publisher": "36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aaWtKVnlCY1dTM042bzZlQ1o5VDJRUUFaWXB5enlJRzl1VHBHa1RWN25pNkpwZG1XY0ZEMlNRTF9nOVh2RHNNbXV6dmxPUzhWRENJ?oc=5",
+      "published_at": "2026-12-04T08:34:03.000Z",
+      "publisher_url": "https://eu.36kr.com",
+      "snippet": "Another Robotics Startup Collapsed: Raised 500 Million Yuan in Financing But Only Sold 50 Units 36Kr",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Another Robotics",
+      "group_key": "another robotics",
+      "group_rank": 0,
+      "resolved_url": "https://eu.36kr.com/en/p/4097576589050885",
+      "text": "English\n中文\nDeutsch\nHome\nArticle\nAnother robotics company has collapsed: it raised 500 million yuan in financing but only sold 50 units.\n铅笔道 2026-12-04 16:12\nKids love it, but customers are reluctant to buy it in large quantities.\nImage ｜ Enchanted Tools official website\nAnother star robotics company has collapsed.\nOn December 2, French robotics firm Enchanted Tools announced that it has entered judicial liquidation proceedings and is urgently seeking a buyer.\nOver the past 5 years, the company has raised a total of approximately 60 million euros (nearly 500 million RMB), but only sold 50 robots. In 2025, the company recorded revenue of 1.69 million euros, with an operating loss of 15.37 million euros, a loss exceeding 100 million RMB.\nFounder Jérôme Monceaux is a veteran in the robotics industry who participated in the R&D of Pepper, the globally popular commercial humanoid robot.\nIt is quite lamentable that another robotics company he co-founded back then also went bankrupt last year.\nThe man who built Pepper has created another robotic fox\nIn 2014, Japan's SoftBank launched Pepper, a conversational humanoid robot. Standing at about 1.2 meters tall, it is equipped with a tablet computer on its chest, capable of talking to people and expressing emotions through body movements.\nPepper quickly entered banks, shopping malls and restaurants, becoming one of the most high-profile commercial robots in the world at that time.\nHowever, after the novelty wore off, customers found that apart from greeting people and chatting, Pepper could hardly take on much practical work. In 2021, SoftBank stopped the production of Pepper.\nMonceaux, who participated in the R&D of Pepper, decided to start a new business again.\nMonceaux has 20 years of working experience in the robotics industry. In 2005, he co-founded the French robotics company Aldebaran, later participated in the R&D of Nao and Pepper, and also served as a senior executive of SoftBank's robotics business.\nIn 2021, he co-founded Enchanted Tools with Samuel Benveniste. This time, he changed his mindset: instead of making robots imitate humans, it would be better to turn them into likable animated characters.\nIn 2022, the company launched the robot Miroki. Standing at 123 centimeters tall with a pair of big ears on top of its head and changeable expressions on its face, it looks like a little fox that walked out of an animated film.\nDifferent from Tesla Optimus, Miroki has no legs, but stands on a rolling ball to move flexibly indoors. It also has two robotic arms, with a single hand capable of grabbing items of about 1.5 kilograms, which can carry pallets and deliver goods.\nCapital was once very optimistic about this company. In 2022, Enchanted Tools secured a 15 million euro seed round of financing, and then formed an R&D team of about 50 people.\nMonceaux ambitiously proposed to produce 100,000 robots in the next 10 years and bring them into hospitals, nursing homes, hotels and airports.\nLater, Miroki did step out of the laboratory.\nChildren love it, but customers are reluctant to buy it in large quantities\nJulien Welmant, a pediatric radiotherapy doctor at the Montpellier Cancer Center in France, encountered an interesting thing when traveling in Japan.\nIt was raining outside at that time, he took shelter in a store, and a robot came over to hand him a towel and showed a smile.\nIt occurred to him that whether robots could be used to accompany children receiving radiotherapy?\nIn the cancer center, some children need to receive radiotherapy for several consecutive weeks. Due to safety requirements, doctors and parents usually cannot stay in the treatment room during radiation exposure. The children not only have to face unfamiliar medical equipment alone, but also have to keep their bodies still.\nLater, the hospital launched cooperation with Enchanted Tools. In mid-2025, Miroki began to accompany children in the waiting area. In October of the same year, it began to enter the radiotherapy room in compliance with medical procedures.\nA case released by Microsoft in March this year recorded a girl named Georgia. Before each treatment, she would chat, tell stories and play guessing games with Miroki. Another child forgot to bring the comfort toy he usually relies on, so he hugged Miroki and took it as a temporary doll.\nIn addition to hospitals, Miroki has also entered French nursing homes to remind the elderly to drink water and chat with them; at Lyon Airport, it provides passengers with way-finding and reception services; this year, it has also entered senior care communities in the United States.\nFrom hospitals to airports, Monceaux has found many application scenarios, but has not yet found a profitable business.\nA realistic problem is that Miroki cannot yet work fully autonomously.\nAccording to information disclosed on Enchanted Tools' official website, in 2026, for safety reasons, staff still need to stay nearby to supervise the robot when it is working. The company originally planned to achieve full autonomous operation in the first quarter of 2027.\nIn other words, when a nursing home buys a robot to take care of the elderly, it still needs someone to take care of the robot.\nIn the actual use process, Miroki may also encounter problems such as speech recognition errors, network abnormalities, and motor failures, which require staff intervention.\nFor commercial customers such as hospitals, nursing homes and hotels, one of the motivations for purchasing robots is to improve efficiency and reduce labor costs. However, if the robot cannot independently take over the work, customers will hardly have the incentive to make large-scale purchases.\nEstablished for 5 years, Enchanted Tools has only sold a total of 50 robots, far from Monceaux's target of 100,000 units.\nTwo star robotics companies went bankrupt one after another\nIn July last year, Aldebaran, which Monceaux co-founded back then, went to the judicial auction block.\nThis robotics company, wh",
+      "text_status": "ok"
+    },
+    {
+      "id": "88cf0e7cef9c",
+      "title": "Kookmin University startup secures $1.9 mil. investment for humanoid robot development",
+      "publisher": "The Korea Times",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLTh4bmpEMEZkM2FxMHk3R3MxYzVHZld3N0pRQVhEM3dEcy1ibWp0MXltd1BrRWJyQXlhcWo1ZFVsQkg1TnRSOEtTTFM5QUNTZS0zQmdyZnhzUnNEa0NCVXNRTzUzQ3BDekhpMU5lYlpWWWFZSS1vM0JxMGRsekI4TzI4WnluRF9PNmdSVDI2RTdERzFQSnZmdHptQ0VETkEwbURadlRRVkFWQTRFQnJ6T05oOUpRZEJtaEZydjlB0gHfAUFVX3lxTE9BaTZ4S09MMl9jWk5wMWdQYkpVRDNGQlVUQUFiOXhybEtSMUlnZlJpNTJJLXdBcEo4UzF2cjdMRU1lQmJZd0ZtZGRabUVKUEZqcm42QTF6dVowa0t0RzVkYzN3MU8wUUtrdkVXNmFoVzBHdzB1eTFjdjFjd0RWc3Yxa2tkLTJ5VVhVNmRmeEEzNElRclVSZ3YycXQ3VFRSeVNSZjBmRG1NeXFhZm81TlBnUDFHNVlGQjR0LV90Wks0WVU1dGRvMmxrRFpXVTQ1VnlnMEttalJvOVp1czVhLTA?oc=5",
+      "published_at": "2026-12-03T02:24:03.000Z",
+      "publisher_url": "https://www.koreatimes.co.kr",
+      "snippet": "Kookmin University startup secures $1.9 mil. investment for humanoid robot development The Korea Times",
+      "source_feed": "gnews-g6",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Kookmin University startup",
+      "group_key": "kookmin university startup",
+      "group_rank": 0,
+      "resolved_url": "https://www.koreatimes.co.kr/20261203/kookmin-university-startup-secures-19-mil-investment-for-humanoid-robot-development",
+      "text": "South Korea\nEducation\nKookmin University startup secures $1.9 mil. investment for humanoid robot development\nListen Listen\nText Size Print\nSummary Close summary\nSwan Robotics secured 2.5 billion won ($1.9 million) to advance humanoid robot development and commercialization. The Kookmin University startup will combine its robot design and control technologies with Shinsung Delta Tech’s manufacturing and production capabilities. The partnership will develop and test technologies in industrial environments and pursue product commercialization.\nKey Facts\nThe investment includes 500 million won from a consortium led by KMU Holdings and 2 billion won from Kosdaq-listed Shinsung Delta Tech.\nSwan Robotics was founded by Cho Baek-kyu, a Kookmin University mechanical engineering professor, and his graduate students.\nThe company’s differential control technology coordinates multiple actuators and joints to support precise robot movements.\nShinsung Delta Tech supplies LG Electronics and has expanded into robotics with Lemmy, an AI-powered senior care robot that won an Innovation Award at CES 2025.\nThe investment signing ceremony took place at Kookmin University’s Seoul campus on Nov. 25. By Park Yoon-bae\nPublished Dec 3, 2026 11:24 am KST\nUpdated Dec 3, 2026 11:42 am KST\nSwan Robotics partners with Shinsung Delta Tech for commercialization\nCho Baek-kyu, center, CEO of Swan Robotics, a subsidiary of Kookmin University’s KMU Holdings, poses with Sohn Jin-sik, left, the university’s vice president for planning, and Park Ki-wan, executive managing director of Shinsung Delta Tech, during an investment signing ceremony at the university’s Seoul campus on Nov. 25. Courtesy of Kookmin University\nSwan Robotics, a subsidiary of KMU Holdings, Kookmin University’s technology holding company, has secured 2.5 billion won ($1.9 million) in investment to accelerate the commercialization of humanoid robots and expand into the global physical artificial intelligence (AI) market.\nThe investment comprises 500 million won from a consortium led by KMU Holdings and 2 billion won from Kosdaq-listed Shinsung Delta Tech, which participated as a strategic investor, the university’s Industry-Academic Cooperation Foundation said Monday.\nThe funding is expected to accelerate the development of humanoid robots by combining robotics technologies developed at the university with the manufacturing expertise and production capabilities of an industrial partner.\nSwan Robotics is a lab-based deep-tech startup founded by Cho Baek-kyu, a professor at Kookmin University’s School of Mechanical Engineering, and his graduate students.\nBased at Seoul Campus Town, a startup hub operated by the Seoul Metropolitan Government, the company develops robotics design and control technologies for industrial applications.\nIts key technology is differential control, which enables precise coordination of multiple actuators and joints — essential for humanoid robots to perform complex movements and tasks reliably.\nThe company is focusing on improving drive efficiency, motion precision and operational stability while developing robots that meet the performance and cost requirements of industrial workplaces.\nThe investment comes amid growing interest in physical AI, which enables AI systems to perceive their surroundings, make decisions and perform actions in the real world.\nHumanoid robots are attracting attention as potential solutions to labor shortages and productivity challenges in manufacturing and logistics.\nShinsung Delta Tech has extensive manufacturing experience in home appliance components and secondary battery parts and is a major supplier to LG Electronics.\nThe company has also expanded into robotics, unveiling Lemmy, an AI-powered senior care robot that won an Innovation Award at the Consumer Electronics Show (CES) 2025.\nUnder the partnership, Swan Robotics and Shinsung Delta Tech will combine their respective strengths in robot design and control, manufacturing and production. Their cooperation will cover the development and testing of technologies in industrial environments, as well as product development and commercialization.\n“Humanoid robots have great potential to transform production methods and working environments in the manufacturing industry of the future,” said Park Ki-wan, executive managing director of Shinsung Delta Tech.\n“We decided to make a strategic investment after recognizing the value of Swan Robotics’ differential control technology, the expertise of its R&D team and the potential to apply its technology in industrial settings.”\nSwan Robotics CEO Cho said the company would build on its laboratory’s research capabilities to develop robots capable of addressing practical challenges in industrial workplaces.\nAn investment signing ceremony was held at Kookmin University’s Seoul campus on Nov. 25, attended by Park Ki-wan of Shinsung Delta Tech; Sohn Jin-sik, the university’s vice president for planning; Cho of Swan Robotics; and Seo Jun-kyung, director of the investment division at KMU Holdings.\nParticipants discussed plans for humanoid robot development and commercialization, as well as ways to expand their collaboration.\nExplore More\nQ. How will Swan Robotics and Shinsung Delta Tech work together on humanoid robots?\nQ. What is Swan Robotics’ differential control technology, and what does it do?\nQ. Why is Shinsung Delta Tech investing in Swan Robotics?",
+      "text_status": "ok"
+    },
+    {
+      "id": "fbaefca6fb24",
+      "title": "Sales’Up Announces $27,000 in Year-End Discounts on Creatio Marketplace Solutions",
+      "publisher": "Sobeida Dilone",
+      "link": "https://www.citybiz.co/article/942157/salesup-announces-27000-in-year-end-discounts-on-creatio-marketplace-solutions/",
+      "published_at": "2026-12-04T15:18:14.000Z",
+      "publisher_url": null,
+      "snippet": "Creatio, an AI-powered CRM and workflow automation platform, has announced a special year-end promotional offer from its partner, Sales’Up, featuring... Read More\nThe post Sales’Up Announces $27,000 in Year-End Discounts on Creatio Marketplace Solutions appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Sales’Up",
+      "group_key": "salesup",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/942157/salesup-announces-27000-in-year-end-discounts-on-creatio-marketplace-solutions/",
+      "text_status": "blocked:403"
+    }
+  ]
+}
