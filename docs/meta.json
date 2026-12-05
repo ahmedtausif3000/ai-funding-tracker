@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T23:08:37.529Z",
-  "last_run": "2026-12-04-2045",
-  "total_rounds": 1603,
-  "in_view": 290,
+  "generated_at": "2026-12-05T14:07:58.872Z",
+  "last_run": "2026-12-05",
+  "total_rounds": 1614,
+  "in_view": 291,
   "week": {
-    "count": 23,
-    "total_usd": 9673500000,
+    "count": 24,
+    "total_usd": 9720500000,
     "largest": {
       "company": "Baseten",
       "amount_usd": 3000000000
@@ -4205,6 +4205,171 @@
         "candidates": 55,
         "articles_fetched": 30,
         "google_rate_limited": true
+      }
+    },
+    {
+      "run_date": "2026-12-05",
+      "inserted": 11,
+      "merged": 11,
+      "excluded_on_insert": 10,
+      "corrected": 15,
+      "total_rounds": 1614,
+      "in_view": 291,
+      "fetch": {
+        "feeds": [
+          {
+            "id": "gnews-1",
+            "status": 200,
+            "items": 63
+          },
+          {
+            "id": "gnews-2",
+            "status": 200,
+            "items": 53
+          },
+          {
+            "id": "gnews-3",
+            "status": 200,
+            "items": 52
+          },
+          {
+            "id": "gnews-4",
+            "status": 200,
+            "items": 64
+          },
+          {
+            "id": "gnews-5",
+            "status": 200,
+            "items": 53
+          },
+          {
+            "id": "gnews-6",
+            "status": 200,
+            "items": 57
+          },
+          {
+            "id": "gnews-7",
+            "status": 200,
+            "items": 59
+          },
+          {
+            "id": "gnews-8",
+            "status": 200,
+            "items": 9
+          },
+          {
+            "id": "gnews-g1",
+            "status": 200,
+            "items": 39
+          },
+          {
+            "id": "gnews-g2",
+            "status": 200,
+            "items": 39
+          },
+          {
+            "id": "gnews-g3",
+            "status": 200,
+            "items": 27
+          },
+          {
+            "id": "gnews-g4",
+            "status": 200,
+            "items": 33
+          },
+          {
+            "id": "gnews-g5",
+            "status": 200,
+            "items": 49
+          },
+          {
+            "id": "gnews-g6",
+            "status": 200,
+            "items": 62
+          },
+          {
+            "id": "gnews-g7",
+            "status": 200,
+            "items": 48
+          },
+          {
+            "id": "gnews-g8",
+            "status": 200,
+            "items": 43
+          },
+          {
+            "id": "gnews-g9",
+            "status": 200,
+            "items": 58
+          },
+          {
+            "id": "prnewswire-vc",
+            "status": 200,
+            "items": 20
+          },
+          {
+            "id": "alleywatch",
+            "status": 200,
+            "items": 10
+          },
+          {
+            "id": "pulse2",
+            "status": 200,
+            "items": 120
+          },
+          {
+            "id": "citybiz",
+            "status": 200,
+            "items": 60
+          },
+          {
+            "id": "techcrunch-venture",
+            "status": 200,
+            "items": 20
+          },
+          {
+            "id": "techcrunch-funding",
+            "status": 200,
+            "items": 20
+          },
+          {
+            "id": "techcrunch-ai",
+            "status": 200,
+            "items": 20
+          },
+          {
+            "id": "techfundingnews",
+            "status": 403,
+            "items": 0
+          },
+          {
+            "id": "crunchbase-news",
+            "status": 200,
+            "items": 10
+          },
+          {
+            "id": "crunchbase-news-ai",
+            "status": 200,
+            "items": 10
+          }
+        ],
+        "raw_items": 1033,
+        "prefiltered": 172,
+        "dropped": {
+          "not_funding": 312,
+          "no_ai_hint": 95,
+          "below_min": 106,
+          "fund_close": 22,
+          "seen": 158,
+          "duplicate_link": 162,
+          "known_round": 141,
+          "noise": 6
+        },
+        "groups": 87,
+        "selected_groups": 30,
+        "candidates": 31,
+        "articles_fetched": 22,
+        "google_rate_limited": false
       }
     }
   ]
