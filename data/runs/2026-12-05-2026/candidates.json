@@ -1,0 +1,747 @@
+{
+  "run_date": "2026-12-05-2026",
+  "generated_at": "2026-12-05T20:27:10.819Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 50
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 52
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 63
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 47
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 25
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 25
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 17
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 26
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 50
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 54
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 52
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 32
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 64
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 970,
+    "prefiltered": 125,
+    "dropped": {
+      "not_funding": 345,
+      "no_ai_hint": 91,
+      "below_min": 112,
+      "fund_close": 11,
+      "seen": 156,
+      "duplicate_link": 125,
+      "known_round": 105,
+      "noise": 5
+    },
+    "groups": 70,
+    "selected_groups": 19,
+    "candidates": 20,
+    "articles_fetched": 16,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "79155aa490b8",
+      "company_guess": "AI",
+      "amount_hint_usd": 78000000000,
+      "candidate_ids": [
+        "79155aa490b8"
+      ]
+    },
+    {
+      "key": "micro1 hits 4 1 billion",
+      "company_guess": "Micro1 Hits $4.1 Billion",
+      "amount_hint_usd": 4100000000,
+      "candidate_ids": [
+        "f687c3e357b0"
+      ]
+    },
+    {
+      "key": "adia backs 4b cyber",
+      "company_guess": "ADIA backs $4B cyber",
+      "amount_hint_usd": 4000000000,
+      "candidate_ids": [
+        "361feb9e2434"
+      ]
+    },
+    {
+      "key": "block",
+      "company_guess": "Block",
+      "amount_hint_usd": 3000000000,
+      "candidate_ids": [
+        "1896c251f939"
+      ]
+    },
+    {
+      "key": "coopercompanies",
+      "company_guess": "CooperCompanies",
+      "amount_hint_usd": 2500000000,
+      "candidate_ids": [
+        "004074a4e8d9"
+      ]
+    },
+    {
+      "key": "palantir to lead 1",
+      "company_guess": "Palantir To Lead $1",
+      "amount_hint_usd": 1000000000,
+      "candidate_ids": [
+        "0c75991caf04"
+      ]
+    },
+    {
+      "key": "ionq posts 336 revenue",
+      "company_guess": "IonQ posts 336% revenue",
+      "amount_hint_usd": 505000000,
+      "candidate_ids": [
+        "b741c0d4ecaa"
+      ]
+    },
+    {
+      "key": "clifford chance",
+      "company_guess": "Clifford Chance",
+      "amount_hint_usd": 370000000,
+      "candidate_ids": [
+        "e38054dc0097"
+      ]
+    },
+    {
+      "key": "native",
+      "company_guess": "AI-Native",
+      "amount_hint_usd": 200000000,
+      "candidate_ids": [
+        "c158e53a3567"
+      ]
+    },
+    {
+      "key": "occi ofs credit",
+      "company_guess": "OCCI: OFS Credit",
+      "amount_hint_usd": 200000000,
+      "candidate_ids": [
+        "41b010c31f82"
+      ]
+    },
+    {
+      "key": "florida city",
+      "company_guess": "Florida city",
+      "amount_hint_usd": 185000000,
+      "candidate_ids": [
+        "8672d9f29271"
+      ]
+    },
+    {
+      "key": "valternative",
+      "company_guess": "Valternative",
+      "amount_hint_usd": 42000000,
+      "candidate_ids": [
+        "fd4c3e14d66f",
+        "c940ea0d0bc7"
+      ]
+    },
+    {
+      "key": "untethered ventures",
+      "company_guess": "Untethered Ventures",
+      "amount_hint_usd": 40000000,
+      "candidate_ids": [
+        "e656280aef4c"
+      ]
+    },
+    {
+      "key": "circus se",
+      "company_guess": "Circus SE",
+      "amount_hint_usd": 30000000,
+      "candidate_ids": [
+        "fceaeb23798a"
+      ]
+    },
+    {
+      "key": "ohsu foundation",
+      "company_guess": "OHSU Foundation",
+      "amount_hint_usd": 30000000,
+      "candidate_ids": [
+        "4e75c68108ed"
+      ]
+    },
+    {
+      "key": "ormat stock joins",
+      "company_guess": "Ormat Technologies stock joins",
+      "amount_hint_usd": 22000000,
+      "candidate_ids": [
+        "76b4e9020ae4"
+      ]
+    },
+    {
+      "key": "elevate service group",
+      "company_guess": "Elevate Service Group",
+      "amount_hint_usd": 18000000,
+      "candidate_ids": [
+        "bba20ef99cf6"
+      ]
+    },
+    {
+      "key": "rbi guv flags driven",
+      "company_guess": "RBI Guv flags AI-driven",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "80f3c22e0a92"
+      ]
+    },
+    {
+      "key": "visa africa fintech accelerator",
+      "company_guess": "Visa Africa Fintech Accelerator",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "280d32d3d685"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "79155aa490b8",
+      "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNSFVrMWVLTVh0aGJJRVRrR3oxdWxzdmgzWlpVN1JpNXl3dFBTUF9hX1VnNmRBb0VUdldZMzhWMTNlQkFDdmJJM2k4ZU5oUHZvMVVnTk5WMndYTlNrR3hudXJicjN5emlabEJQV1BMa2Y3SWtaTUhHdTJrVmVob2RDenM2anhGZkNlQTZaSU5BdkRBOWprSUNDX1lyNmpQZlYxd0pnMXJfTFdYTmRrWVRPb2tEZkJmMWIwbFlPQjBJSGpySlVrMUhCR2hEX191RUdCcEduTzdhQnB5R2owZjNyd3RvMjR0b1c5eTExTVp2c0dDQ1BXZ2pEbE1YUkdQNkF0MGxJdVJVN2d5d1RFcjFjUE5HZ2xmd1d1NXFKc3BRQ1poNTBTTGkxUVVfbF9CbUo5c3lEenE4R1JRZnYyZjdjZy1YOTJuTU8xNVR6NUdwZ9IB6wFBVV95cUxQNmhWYWhOZzkzcXhCOXE5VlA4dkdoblJDS291TzZ3czlWc3ZpM2hXOGgxYk9WUFViU0tNdGJNVnNEd2pHcVFxY1c3N082dUk3WGZoQWkwTFhBeE5kYzF5OG5BTzM5WDMzc2xOYmZKTF9kUWhJWlgwb3RjRElEamNNclB6dlZOV2VTbDh4X3d3emRXTks2R2ItZy1uWll5YVRXSVQzQ3Z6Mi1pUUJXMGpTT1N4Vk9YU0lfbERlYmFjWmRlMDVHWDRDN3JKQnZrbUFmWjZIVzJJS2l6YVVabDE2a0Q4N3otREQxcTdv?oc=5",
+      "published_at": "2026-12-04T03:01:14.000Z",
+      "publisher_url": "https://economictimes.indiatimes.com",
+      "snippet": "AI startup Cognition valued at $78 billion in $3 billion funding round The Economic Times",
+      "source_feed": "gnews-g6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 78000000000,
+        "currency": "USD",
+        "raw": "$78 billion"
+      },
+      "company_guess": "AI",
+      "group_key": "79155aa490b8",
+      "group_rank": 0,
+      "resolved_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/articleshow/136438642.cms?UTM_Source=Google_Newsstand&UTM_Campaign=RSS_Feed&UTM_Medium=Referral",
+      "text": "Synopsis\nAI startup Cognition said on Thursday it has raised more than $3 billion at a $78 billion valuation, more than 60% higher than the $48 billion valuation it secured in September.\nListen to this article in summarized format Listen\nReuters The words 'AI Artificial Intelligence' and a keyboard are shown in this illustration created on October 19, 2026.\nAI startup Cognition said on Thursday it has raised more than $3 billion at a $78 billion valuation, more than 60% higher than the $48 billion valuation it secured in September.\nThe round was led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir\nThe developer of autonomous software-engineering agents said it will use the funding to build AI agents that work as teams of coworkers and help locate software vulnerabilities\nIts agent Devin can plan, write, test and deploy code with limited human intervention\nCognition said in a blog post its revenue run-rate has grown from nearly $900 million to over $1.4 billion since its last funding round\nThe company said it will focus on AI bots that can stay on top of an entire area of a company's software, and on securing software as AI models get better at finding vulnerabilities\nCognition's customers include Nvidia, Goldman Sachs, and Mercedes-Benz, the company said.\nAdd as a Reliable and Trusted News Source\nAdd Now!\nRead more news on\nCognition AI startup $3 billion funding $78 billion valuation autonomous software-engineering agents\n(Catch all the Technology News News , and Latest News Updates on The Economic Times .)\n...more\nAdd Comment",
+      "text_status": "ok"
+    },
+    {
+      "id": "f687c3e357b0",
+      "title": "Micro1 Hits $4.1 Billion Valuation in Series B",
+      "publisher": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZHVrQW5kbGF0dG5fNnp0M1V0QmZMc2dmQk9VemtQUlZ3X3hndTZKejM5ek96ZGxibEgzZzB2TDdWTmNkbk96S29IMllMNlVYc1EtVUJNQmQtMXJ1R0xPVjliektNTUI3NGZmTGJBWHNmX1RzZm1wcHNOeXdmYjgwSmllVXQ3UQ?oc=5",
+      "published_at": "2026-12-05T14:15:00.000Z",
+      "publisher_url": "https://wisevoter.com",
+      "snippet": "Micro1 Hits $4.1 Billion Valuation in Series B Wisevoter",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 4100000000,
+        "currency": "USD",
+        "raw": "$4.1 Billion"
+      },
+      "company_guess": "Micro1 Hits $4.1 Billion",
+      "group_key": "micro1 hits 4 1 billion",
+      "group_rank": 0,
+      "resolved_url": "https://wisevoter.com/world/us/2026/12/05/micro1-4-1-billion-valuation-series-b",
+      "text": "Home\n› World\n› U.S.\n› Business\n› Startups\nMicro1 Hits $4.1 Billion Valuation in Series B\nThe AI company raised $100 million, with founder Ali Ansari holding an approximately 38% stake.\nBy Wisevoter Business Desk · Published Dec. 5, 2026, 9:15 a.m. ET\nMicro1, an AI company founded by Ali Ansari, reached a $4.1 billion valuation after raising $100 million in a Series B round. AI Illustration. Upload story photo >\nLive Poll\nDo you support AI companies hiring doctors and lawyers to train AI systems?\n▲ Yes ▼ No\nMicro1, an artificial intelligence company, reached a $4.1 billion valuation following a $100 million Series B funding round. Founder Ali Ansari owns approximately 38% of the company, a stake worth roughly $1.6 billion on paper.\nWhy it matters\nThe valuation reflects growing investor interest in companies that hire skilled professionals to improve AI models through specialized tasks and feedback. Micro1 evolved from an AI-powered interviewing tool built to recruit skilled engineers.\nMicro1's valuation rose from $500 million in September 2025 to $4.1 billion, with the company generating $86 million in revenue and $11 million in net profit by September 2026. The source does not detail how revenue concentration has changed since the loss of its former largest customer, which represented 60% of revenue in early 2024.\nThe players\nAli Ansari\nAnsari is the founder of Micro1 and the cover star of the 2027 Forbes 30 Under 30 list, whose family moved to the United States from Iran through the green card lottery. He sold textbooks and his father's loafers as a teenager before studying computer science at the University of California, Berkeley.\nMicro1\nMicro1 is an artificial intelligence company that began as an AI-powered recruiting tool and now uses skilled professionals to refine AI models.\nThe details\nMicro1 began as an AI-powered interviewing tool developed by Ali Ansari to recruit skilled engineers. The company now hires doctors, lawyers and engineers to improve AI models through specialized tasks, evaluations and feedback.\nTimeline\n2022: The interviewing tool became Micro1, an AI startup.\nEarly 2024: The company's biggest customer, which accounted for 60% of revenue, terminated its contract.\nSeptember 2025: Micro1's valuation was $500 million.\nSeptember 2026: Micro1 generated $86 million in revenue and $11 million in net profit.\nDecember 3, 2026: Forbes reported Micro1's $4.1 billion valuation.\nMarket Landscape\nMicro1's shift from recruiting software to hiring credentialed professionals for AI training places it within a growing segment of the AI industry focused on expert human feedback. Its valuation signals investor appetite for firms competing to supply that specialized labor to AI developers.\nFor U.S. readers tracking the startup market, Micro1's valuation illustrates how AI firms are now building businesses around paid expert work rather than software alone. The report does not indicate any change in consumer pricing or product availability tied to the funding round.\nThe takeaway\nMicro1's path from an interviewing tool to a $4.1 billion company shows that businesses built around expert human input to AI systems can attract substantial investment. Readers interested in startup funding trends can follow how such models develop over the coming year.\nFurther reading\nFor more on emerging companies, explore the Startups section.\nSource note: This article includes information reported by Hindustan Times.\nLive Poll\nDo you support AI companies hiring doctors and lawyers to train AI systems?\n▲ Yes ▼ No\nWE Participate i\nUpload story photo ↗\nUpdate this story ↗\nSubmit a new story ↗\nToday's stories\nLaw Enforcement 1\nKnoxville Man Arrested After BB Gun Incident\nCar Culture 2\nFord GT Sells for $1.25 Million on Bring a Trailer\nFashion 3\nGrant Cohn Promotes Kristin Juszczyk's Athleisure Line\nAccidents 4\nFirefighters Rescue Two From West Hartford Balcony\nLaw Enforcement 5\nSilver Alert Issued for Missing Hazlehurst Woman\nCOVID-19 6\nLouisiana Illness Reports Rise as Perijove Spreads\nTrending polls\nInternational Relations\nShould the U.S. increase its security measures in response to closer North Korea-China ties?\n▲ Yes ▼ No\nCybersecurity\nDo you trust tech companies to keep your personal data secure?\n▲ Yes ▼ No\nPeople\nDo you trust federal officials to handle sensitive government communications responsibly?\n▲ Yes ▼ No\nPolitical Parties\nDo you trust big tech companies to keep their China dealings in check?\n▲ Yes ▼ No",
+      "text_status": "ok"
+    },
+    {
+      "id": "361feb9e2434",
+      "title": "ADIA backs $4B cyber startup Aikido in new funding round",
+      "publisher": "The Circuit",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbEJCMF9kajhKV0tuN2Fqcm1oYm5ZdnRqS3pzQUYtT3p2a1pXMU5XVzlrSnF5TnpOTnlTOXpxelZUa1M4Znlqa3d6M09OenRaMG5OVE92TjBQaXFIODBFeG1uakt3d3pNWTUzdjlfcGphdW41RXRjb0lRUHFSdjFnZkZ0WFJSWlBlM29seDR5WmNGZw?oc=5",
+      "published_at": "2026-12-04T12:16:42.000Z",
+      "publisher_url": "https://circuit.news",
+      "snippet": "ADIA backs $4B cyber startup Aikido in new funding round The Circuit",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 4000000000,
+        "currency": "USD",
+        "raw": "$4B"
+      },
+      "company_guess": "ADIA backs $4B cyber",
+      "group_key": "adia backs 4b cyber",
+      "group_rank": 0,
+      "resolved_url": "https://circuit.news/2026/12/04/adia-backs-4b-cyber-startup-aikido-in-new-funding-round/",
+      "text": "PURPLE GOLD\nSaudi Arabia to issue purple gold coin to mark 300th anniversary",
+      "text_status": "thin"
+    },
+    {
+      "id": "1896c251f939",
+      "title": "Block Raises $3 Billion Through Senior and Convertible Note Offerings",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNko1WjA2S2hNWWhnbkJmeDN0NnY4ajFEdFlhazRmYk5JbWZ4VWJRREdQR3F5RVlvWS13UHkxaGVFVGRmaS01VzRTNzRDSnVBUkdGdmRoYVllZDVJak5WbWxucDJHcDB5anZfRTk0MmRUMVB1MFhmUFpXb003V1dDWjl0cDVGbGtFUEt0SWotWkh5YTlVMzBGTVdpWTg5S0s0dEdHWW1EQTlzVTBxeDJ4dzY3ZF9lbUZtT1doNlhBOTllQV9NZ2FkSUZ3?oc=5",
+      "published_at": "2026-12-04T21:13:00.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Block Raises $3 Billion Through Senior and Convertible Note Offerings TradingView",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 3000000000,
+        "currency": "USD",
+        "raw": "$3 Billion"
+      },
+      "company_guess": "Block",
+      "group_key": "block",
+      "group_rank": 0,
+      "resolved_url": "https://www.tradingview.com/news/tradingview:d01dc30458d25:0-block-raises-3-billion-through-senior-and-convertible-note-offerings/",
+      "text": "News\n/ TradingView\n/ Block Raises $3 Billion Through Senior and Convertible Note Offerings\nBlock Raises $3 Billion Through Senior and Convertible Note Offerings\n2 min read\nXYZ\nBlock arranged $2.0 billion of senior notes and $1.0 billion of 0% convertible senior notes due 2029, with related indentures governing both offerings. It also entered into convertible note hedge transactions for approximately $195.8 million and sold warrants for approximately $104.2 million. The note proceeds are intended for general corporate purposes, while the hedges are expected to offset potential dilution or reduce cash conversion payments; the warrants could dilute shareholders if Block's stock price exceeds their strike price.\nAgreement 1: Block Raises $2 Billion Through 6.625% 2031 and 7.000% 2034 Senior Notes\nAgreement type : Senior note purchase agreement for $2.0 billion of senior notes\nCounterparty : Goldman Sachs and J.P. Morgan, as representatives of the initial purchasers\nSigned / Effective : Nov 30 2026 / same\nDuration / Termination : Notes mature Dec 01 2031 and Dec 01 2034\nReason : Fund general corporate purposes, including potential debt repayment, acquisitions and investments\nAgreement 2: Block Establishes Indenture for $1 Billion of 6.625% Senior Notes Due 2031\nAgreement type : Indenture for 6.625% senior notes due 2031\nCounterparty : The Bank of New York Mellon Trust Company\nSigned / Effective : Dec 02 2026 / same\nDuration / Termination : Notes mature Dec 01 2031\nReason : Issue and govern senior notes for general corporate purposes\nAgreement 3: Block Establishes Indenture for $1 Billion of 7.000% Senior Notes Due 2034\nAgreement type : Indenture for 7.000% senior notes due 2034\nCounterparty : The Bank of New York Mellon Trust Company\nSigned / Effective : Dec 02 2026 / same\nDuration / Termination : Notes mature Dec 01 2034\nReason : Issue and govern senior notes for general corporate purposes\nAgreement 4: Block Prices $1 Billion of 0% Convertible Senior Notes Due 2029\nAgreement type : Convertible note purchase agreement for $1.0 billion of 0% convertible senior notes\nCounterparty : Goldman Sachs and J.P. Morgan, as representatives of the initial purchasers\nSigned / Effective : Nov 30 2026 / same\nDuration / Termination : Notes mature Dec 15 2029\nReason : Raise financing through convertible notes\nAgreement 5: Block Issues $1 Billion of 0% Convertible Notes Due 2029 Under Indenture\nAgreement type : Indenture for 0% convertible senior notes due 2029\nCounterparty : The Bank of New York Mellon Trust Company\nSigned / Effective : Dec 02 2026 / same\nDuration / Termination : Notes mature Dec 15 2029\nReason : Issue and govern convertible financing\nAgreement 6: Block Pays $195.8 Million for Convertible Note Hedges Covering 9.8 Million Shares\nAgreement type : Convertible note hedge transactions\nCounterparty : Bank of Montreal, Goldman Sachs, Jefferies, Morgan Stanley, Royal Bank of Canada, Toronto-Dominion Bank and Wells Fargo\nSigned / Effective : Nov 30 2026 / Dec 02 2026\nDuration / Termination : Exercisable upon conversion of the convertible notes\nReason : Offset potential dilution and reduce conversion-related cash payments\nAgreement 7: Block Sells Warrants for $104.2 Million With $154.08 Per-Share Strike\nAgreement type : Warrant transactions\nCounterparty : Bank of Montreal, Goldman Sachs, Jefferies, Morgan Stanley, Royal Bank of Canada, Toronto-Dominion Bank and Wells Fargo\nSigned / Effective : Nov 30 2026 / Dec 02 2026\nDuration / Termination : Warrants cover approximately 9.8 million shares, subject to customary adjustments\nReason : Generate proceeds alongside convertible note financing\nOriginal SEC Filing: Block, Inc. [ XYZ ] - 8-K - Dec. 04, 2026\nDisclaimer\nThis is an AI-powered summary. It may contain inaccuracies. Consider verifying important information with the source. Please note this summary is solely based on documents filed with the SEC.\nStrategy, business, and products TradingView US stocks\nXYZ chart\nAnalyze on Supercharts\nLatest news\nMore news from TradingView",
+      "text_status": "ok"
+    },
+    {
+      "id": "004074a4e8d9",
+      "title": "CooperCompanies Raises 3-Year Free Cash Flow Target to $2.5B Amid CEO Search",
+      "publisher": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT1F1Y3FBR0lLTUx3cVFleFlzS0YyRHNzSkcyaWZLSzljRUtJU0hwTjVIQW55VzBQQk9vTVFBZVBDYmtiT25zZmpvYTA2Q3U3bkNmRHlwa3dNa2plR193T3h2RVZ5Rmk2Y3ppVWxUM2Y4N2JpdXFiV2xJVkRfdTdVWmNuZTFHZGQzSUlBdHpiOTZvaEdHRko2Qklmbw?oc=5",
+      "published_at": "2026-12-04T02:26:25.000Z",
+      "publisher_url": "https://mlq.ai",
+      "snippet": "CooperCompanies Raises 3-Year Free Cash Flow Target to $2.5B Amid CEO Search MLQ.ai",
+      "source_feed": "gnews-g9",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 2500000000,
+        "currency": "USD",
+        "raw": "$2.5B"
+      },
+      "company_guess": "CooperCompanies",
+      "group_key": "coopercompanies",
+      "group_rank": 0,
+      "resolved_url": "https://mlq.ai/news/coopercompanies-raises-3-year-free-cash-flow-target-to-25b-amid-ceo-search/",
+      "text": "EARNINGS\nCOO\nHEALTHCARE\nMEDICAL DEVICES\nSEC FILING\nCooperCompanies Raises 3-Year Free Cash Flow Target to $2.5B Amid CEO Search\nDec 4, 2026\n·\n1:56 AM\n·\nBy MLQ.ai Newsroom · Edited by Peter Foy\n·\n5 min read\nKey points\nCooperCompanies posted Q4 fiscal 2026 revenue of $1.075 billion (+1% reported, +2% organic) and full-year revenue of $4.246 billion (+4% reported, +3% organic).\nFull-year free cash flow jumped 64% to $709.5 million, prompting management to raise its FY2027 through FY2029 cumulative free cash flow objective to approximately $2.5 billion.\nExecutive Chair Walt Rosebrough said hiring the right CEO is the board's top priority as the company guided Q1 FY2027 revenue to $1.027B-$1.037B and non-GAAP EPS to $1.00-$1.04.\n[CooperCompanies](/companies/cooper-companies-inc/) (NASDAQ: COO) reported fourth-quarter fiscal 2026 revenue of $1.075 billion (+1% reported, +2% organic) on December 3 and raised its three-year cumulative free cash flow target to approximately $2.5 billion for fiscal 2027 through 2029 [1] . Full-year free cash flow surged 64% to $709.5 million as the medical device maker repurchased $610.5 million of stock during fiscal 2026 while searching for its next permanent chief executive [1] .\nCooperSurgical Outpaces CooperVision in Q4\nQuarterly GAAP diluted earnings per share rose 37% to $0.58 while non-GAAP diluted EPS declined 6% to $1.08 as CooperCompanies stepped up commercial and product-innovation investments [1] . Non-GAAP gross margin improved 60 basis points to 67%, though non-GAAP operating margin narrowed to 24% from 27% a year earlier [1] .\nBy division, CooperSurgical (CSI) led quarterly growth with revenue up 4% reported (+5% organic) to $369.9 million, powered by 6% organic growth in office and surgical products ($228.1 million) and 4% organic growth in fertility ($141.8 million) [1] . CooperVision (CVI) revenue slipped 1% reported (flat organic) to $704.7 million as 5% organic EMEA growth and 3% toric and multifocal gains were offset by a 9% organic decline in Asia Pacific [1] .\nCooperCompanies Fiscal 2026 Revenue by Division Chart data\nFY2026 Revenue ($B)\nCooperVision (CVI) $2.84B\nCooperSurgical (CSI) $1.41B\nBuybacks, CEO Search, and Q1 FY2027 Outlook\nExecutive Chair Walt Rosebrough stated that bringing on the right CEO remains the board's number-one priority alongside operational efficiency [1] . During Q4, CooperCompanies repurchased $165.9 million of stock (roughly 2.9 million shares at an average price of $56.38), bringing full-year buybacks to 9.1 million shares and leaving approximately $1.4 billion available under its $3.0 billion authorization [1] .\nFor the full year ended October 31, 2026, CooperCompanies generated approximately $1.036 billion in operating cash flow excluding $265.8 million in litigation settlement payments, against $326.2 million in capital expenditures [1] . Interest expense in the fourth quarter edged up to $26.1 million from $24.4 million a year earlier on higher average debt balances [1] .\nFor Q1 fiscal 2027, management forecast total revenue of $1.027 billion to $1.037 billion (3% to 4% organic growth across both CVI and CSI) and non-GAAP diluted EPS of $1.00 to $1.04 [1] .\nMetric Q4 FY2026 FY2026 Total YoY Change\nTotal revenue $1.075B $4.246B +1% Q4 / +4% FY\nCooperVision (CVI) $704.7M $2.840B -1% Q4 / +4% FY\nCooperSurgical (CSI) $369.9M $1.406B +4% Q4 / +4% FY\nGAAP diluted EPS $0.58 $3.08 +37% Q4 / +65% FY\nNon-GAAP diluted EPS $1.08 $4.54 -6% Q4 / +10% FY\nFree cash flow $181.4M $709.5M +21% Q4 / +64% FY\nCompanies mentioned\nCOOPER COMPANIES, INC.\nCOO\nPull COO SEC statements, segments & 13F data programmatically\nTry COO in MLQ API & MCP →\nFurther sources\n[1]\nCooperCompanies Announces Fourth Quarter and Full Year 2026 Results (Form 8-K E…\n↗\nThis article was produced by MLQ.ai's AI newsroom and checked against primary sources such as company filings, official releases and court documents. Reports from a single outlet are attributed. Editor: Peter Foy . How we work · Spotted an error? Tell us .\nMore like this\nIDT Q1 Adjusted EBITDA Jumps 20% to $45.4M as BOSS Money Grows\nIDT · Dec 4\nZumiez Q3 Profit Halves to $0.27 EPS as Early Holiday Comps Slide 10.6%\nZUMZ · Dec 4\nTorrid Misses Q3 Guidance on $220M Sales as Store Count Shrinks by 107\nCURV · Dec 4\nChargePoint Logs First Quarterly Adjusted EBITDA Profit of $1.3M\nCHPT · Dec 4\nServiceTitan Q3 Revenue Climbs 19% to $296M as Max AI Reaches 500 Sites\nTTAN · Dec 4\nMLQ Newsletter\nAt the intersection of AI, tech, and markets.\nThe stories that matter, in one email. Free, unsubscribe anytime.\nSubscribe\nYou're subscribed!",
+      "text_status": "ok"
+    },
+    {
+      "id": "0c75991caf04",
+      "title": "Palantir To Lead $1 Billion Round For Mykhailo Fedorov’s New Defense Startup",
+      "publisher": "Bundle",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR3pJS1UxS2FVQmVDaVkwejJKMEpacGFLcThPV2FYbVdqVDZwbFEtbEN1S09CVDlIdGV1SlI0ek5BMVFxcWFoZVBlaW1haFJWYkp6dmF5QW9ibGd1R2FLM096WHNWODdUOVpyLTRGNHFGUGRyUkpWRmFIdlVJMVlUakxpVXEtbm51SUR3dWxFbnZOOWJlV3RwaVB2SFh2LUZYcy1td3ZpRTRBSWJIZHUzWDdmdTF0SVp0Z1BKUHJFUzdYbmQwWnJnalpKSmRfdFZVUG9rakEzNV9qZTZI?oc=5",
+      "published_at": "2026-12-05T01:24:53.000Z",
+      "publisher_url": "https://www.bundle.app",
+      "snippet": "Palantir To Lead $1 Billion Round For Mykhailo Fedorov’s New Defense Startup Bundle",
+      "source_feed": "gnews-g5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1000000000,
+        "currency": "USD",
+        "raw": "$1 Billion"
+      },
+      "company_guess": "Palantir To Lead $1",
+      "group_key": "palantir to lead 1",
+      "group_rank": 0,
+      "resolved_url": "https://www.bundle.app/en/finans/palantir-to-lead-1-billion-round-for-mykhailo-fedorovs-new-defense-startup-358484fb-5cf0-5652-a6e7-5c52d723e0e8",
+      "text": "Back\nFinance\nPalantir To Lead $1 Billion Round For Mykhailo Fedorov’s New Defense Startup\nSummary of the News\nRead More: www.forbes.com",
+      "text_status": "thin"
+    },
+    {
+      "id": "b741c0d4ecaa",
+      "title": "IonQ posts 336% revenue growth, raises 2026 sales outlook to $505M–$515M",
+      "publisher": "Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1QUs0aWc0MkJoQ3dIZkc3MlJLWHdTY00wT2Z5QVBoUWFsRGhzbDdpVXZDVExIcVhQd2lUQWpLd2Z4VlQzT1ZSczhtRXRnWDF4NTNKNl96bDllc2pCQkd6M2VhVDhVLVBMTjFlX0hXc2JfV3I4R3c?oc=5",
+      "published_at": "2026-12-05T00:07:30.000Z",
+      "publisher_url": "https://cryptobriefing.com",
+      "snippet": "IonQ posts 336% revenue growth, raises 2026 sales outlook to $505M–$515M Crypto Briefing",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 505000000,
+        "currency": "USD",
+        "raw": "$505M"
+      },
+      "company_guess": "IonQ posts 336% revenue",
+      "group_key": "ionq posts 336 revenue",
+      "group_rank": 0,
+      "resolved_url": "https://cryptobriefing.com/ionq-revenue-growth-raises-2026-outlook/",
+      "text": "IonQ posts 336% revenue growth, raises 2026 sales outlook to $505M–$515M\nPhoto: Tima Miroshnichenko / Pexels\nThe quantum computing company's third-quarter revenue hit $173.8 million, helped by its new SkyWater foundry and a backlog that more than doubled\nby\nVivian Nguyen\nFri 4 Dec 2026 · 19:07 EST\n&middot;\n3 min read\nIn Stocks\nShare\nthis.removeAttribute('data-copied'), 2000);\"\nclass=\"w-7 h-7 border border-foreground/30 text-foreground rounded-full flex items-center justify-center hover:bg-muted transition-colors\"\naria-label=\"Copy link\"\n>\nFollow on Google\nIonQ just reported a growth number big enough to look like a spreadsheet error. The quantum computing company booked $173.8 million in GAAP revenue for the third quarter of 2026, up 336% from the same period a year earlier.\nIt also raised its full-year 2026 revenue guidance to between $505 million and $515 million.\nThe quarter was IonQ’s sixth consecutive quarter of record revenue. The NYSE-listed company, which trades under the ticker IONQ, builds and sells quantum computers along with networking, sensing, and security products.\nWhere the money came from\nThe headline growth figure has two sources, and it helps to look at them separately. The IonQ Platform segment, which covers the company’s core quantum business, generated $90.3 million, up 127% year over year.\nThe other source is SkyWater Technology, the chip foundry IonQ finished acquiring on July 31, 2026. SkyWater contributed $83.5 million in revenue during the quarter.\nThe updated full-year guidance of $505 million to $515 million replaces a prior forecast of $450 million to $460 million. IonQ said it expects quantum computing revenue specifically to grow 110% year over year for 2026.\nAdvertisement\nCrypto Briefing Pro Follow the news about what you own. Add your holdings to find related stories in Pro. Create a free account\nBacklog, cash, and a sold-out machine\nIonQ’s remaining performance obligations more than doubled to $1.2 billion by quarter’s end.\nDemand for IonQ’s higher-capacity systems appears strong. Capacity for the Superion 256 system is reportedly sold out for 2027.\nThe news moving money, markets, and the world, before your day starts.\nDaily. Free. Join 34,000+ readers across crypto, finance, and policy.\nEmail address\nSubscribe free\nWe respect your privacy. Unsubscribe anytime.\nIonQ held $1.7 billion in cash as of September 30, 2026.\nIt then completed a $2 billion equity offering in October 2026, lifting its pro forma cash position to $3.7 billion.\nWhy the SkyWater deal matters beyond the revenue line\nOwning a foundry changes IonQ’s position in ways the income statement only partly shows. SkyWater gives the company direct manufacturing revenue and the ability to provide fabrication support to other quantum computing companies.\nThere is a catch. Competitors may hesitate to hand sensitive designs to a foundry owned by a direct rival, so it is worth watching how much outside business SkyWater actually wins.\nThe context: volatility and the encryption debate\nIonQ shares have been volatile around government discussion of encryption risks, a topic that draws attention to quantum computing for reasons unrelated to its commercial results.\nIonQ’s business remains centered on quantum hardware, networking, sensing, and security applications.\nWhat this means\nFor investors, the first question is how much of the growth is organic. The platform segment’s 127% rise is the cleaner read on underlying demand, while the 336% figure reflects the SkyWater acquisition landing in the comparison period.\nOnce the deal anniversary passes, next year’s comparisons will include SkyWater on both sides. Growth will then depend more on the quantum business itself, which makes the guided 110% growth in quantum computing revenue the number to track.\nThe $2 billion equity raise gives management a large war chest for research, manufacturing, and possibly more deals, but the new shares dilute existing holders.\nAdvertisement\nCrypto Briefing Pro Follow the news about what you own. Add your holdings to find related stories in Pro. Create a free account\nDisclosure: This article was edited by Vivian Nguyen. For more information on how we create and review content, see our Editorial Policy .\nNext in Stocks\nAlphabet’s SpaceX stake shrinks as Tesla merger talks loom\nCrypto Briefing Pro Follow the news about what you own. Add your holdings to find related stories in Pro. Create a free account",
+      "text_status": "ok"
+    },
+    {
+      "id": "e38054dc0097",
+      "title": "Clifford Chance advises Aikido Security on US$370 million Series C fundraising",
+      "publisher": "Legal Desire",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY2xxVGZ1aUdkWVp5aTNaM19ZLTVneGhmM2JZMTRZXzREeHFSMmlfNksxRTFIY3JLdm5uZmROaGJZT0NmdEdkZmtoT296QjBIRGNDNThFa2dBSGlUQkN5OWFJQlg3YkxySC1lSHFScU9qM0hTY0JDQ20zTzB5QXpDcVlvQ3VBS1NYX2RPbE44S296RUtWdzk1NS1MNldLVllCTW9CMQ?oc=5",
+      "published_at": "2026-12-04T09:01:40.000Z",
+      "publisher_url": "https://legaldesire.com",
+      "snippet": "Clifford Chance advises Aikido Security on US$370 million Series C fundraising Legal Desire",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 370000000,
+        "currency": "USD",
+        "raw": "US$370 million"
+      },
+      "company_guess": "Clifford Chance",
+      "group_key": "clifford chance",
+      "group_rank": 0,
+      "resolved_url": "https://legaldesire.com/clifford-chance-advises-aikido-security-on-us370-million-series-c-fundraising/",
+      "text": "Global law firm Clifford Chance has advised Aikido Security, a cybersecurity platform that secures software from code to cloud to runtime, on its US$370 million Series C fundraising round, valuing the company at US$4 billion.\nThe funding round was led by PSG Equity, with participation from Ontario Teachers’ Pension Plan (OTPP), Abu Dhabi Investment Authority (ADIA) and Macquarie. Read more about the transaction here .\nClifford Chance has supported Aikido Security throughout its growth, having previously advised the company on its Seed, Series A and Series B fundraising rounds , as well as its acquisitions of Root , Cyberly and Outkept.\nThe Clifford Chance team was led by partner Gillis Waelkens, supported by associates Gauthier Peemans, Maxime Vander Motten and Celine Lievens.\nDealDatabase\nSee every deal this firm has advised on\nDealDatabase tracks 11,000+ law firm deal announcements with the full deal teams, clients and values. Search it free. Search DealDatabase\nLEGAL DESIRE NEWSLETTER\nWhere the legal industry reads first.\nEnjoyed this article? Get the biggest legal industry updates, deals, appointments, insights and expert interviews in your inbox, free.\nSubscribe Free\nNo spam. Unsubscribe anytime.\nFrom Legal Desire\nIs your firm the one being cited, or the one being skipped?\nWe ran the test. On several everyday legal questions, software companies are answering and law firms are not. We help firms fix that, and we build the technology behind the practice.\nLaw firm marketing and SEO\nLegal tech and automation\nPublish with us\nFrom the Legal Desire team Want to be the lawyer who gets asked to speak?\nParalegal.click finds speaking slots, awards and rankings that fit your practice, with the pitch already drafted. From $49 a month.\nStart free trial\nLawyers and firms: get featured on Legal Desire\nShare your deals, lateral moves, firm news and insights with 1M+ monthly readers: founders, law firm partners, general counsel and practising lawyers across the US, UK, EU and GCC. Get featured Submit a press release\nSee the full deal record on DealDatabase\nThe advising firms, the named deal team, the value and the parties, with every other announced deal by the same firms and lawyers. Open the deal record",
+      "text_status": "ok"
+    },
+    {
+      "id": "c158e53a3567",
+      "title": "AI-Native Health Insurer Antidote Health Raises $200M Series B at $1.2B Valuation",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HMW5qRmJnY05JZ1V2dVFnX2JGcDJpVWhTMG9BUWVFOV9uWldiMnk1anV1T0M1bGFNaFp6R05FRkhpMGhEZ0Q3LWh3WElhWkt4Q1Vv?oc=5",
+      "published_at": "2026-12-05T18:52:59.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "AI-Native Health Insurer Antidote Health Raises $200M Series B at $1.2B Valuation Wowtale",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 200000000,
+        "currency": "USD",
+        "raw": "$200M"
+      },
+      "company_guess": "AI-Native",
+      "group_key": "native",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2026/12/06/236299/?utm_source=rss&utm_medium=rss&utm_campaign=ai-native-health-insurer-antidote-health-raises-200m-series-b-at-1-2b-valuation",
+      "text": "Health insurance in the U.S. keeps getting more expensive, and having a plan does not always mean people can afford to use it. According to Antidote Health, benchmark plans on the ACA marketplace are expected to cost 42% more in 2027 than in 2025, and nearly half of working-age Americans are underinsured. Antidote Health , a U.S. health insurer that bundles coverage with virtual primary care, has raised a $200 million Series B at a $1.2 billion equity valuation.\nHealth insurance that comes with a primary care doctor\nFounded in 2020, Antidote Health is a health insurer, not a clinic. In the U.S., the plan you choose largely decides which doctors you can see and what you pay, so Antidote built its insurance product around a virtual primary care doctor.\nMembers see an Antidote primary care provider by video or phone, and on nearly all plans those virtual visits are free and unlimited. Routine needs such as colds, skin problems and ongoing condition checks can be handled from home. When more care is needed, a care team points members to specialists and tests, and members who follow those referrals get discounted visits and tests. The idea is to steer people to the right care early and keep costs down. AI supports behind-the-scenes work such as administrative workflows and care coordination, and the company says it built its platform around AI from the start.\nThere are three main products. Individual and family plans are sold on the ACA marketplace. Small group plans let small employers cover their staff. CHOICE Arrangements, an ICHRA product, let employers of any size give employees a tax-free monthly allowance that they use to pick their own coverage.\nAntidote sells individual and family plans in Arizona and Ohio, plus small group plans in Arizona. For plan year 2027 it is expanding to Georgia and Texas, with on-exchange individual and family plans in both and small group coverage for Texas employers with 2 to 50 employees.\nCofounder and CEO Avihai Sodri previously headed insurance and business development at Israel’s Leumit Health Services and ran claims-processing firm Vectis Claims Services before cofounding Antidote in 2020.\nEquity plus credit facilities, led by Flint Capital\nFlint Capital led the round. The company described the $200 million as Series B equity investment and credit facilities, meaning part of it is borrowing capacity rather than investor money. It did not disclose the split, so the full amount should not be read as equity. The $1.2 billion equity valuation is more than double the valuation at the Series A, completed at the beginning of 2026 and led by BRM and TAU Capital .\nThe money will fund continued growth in Ohio and Arizona and the expansion into Texas and Georgia.\n“People shouldn’t have to choose between seeing a doctor and paying their bills,” Sodri said. “Sustainable healthcare is built on two things: superior efficiency and better health outcomes.”\n“The $1.5 trillion U.S. health insurance market is very complex and deeply inefficient,” said Sergey Gribov, a partner at Flint Capital. “Its AI-native model delivers better service to members at a lower cost.”\nThe company reports more than 400% growth in new memberships in 2025 and 8x revenue growth in 2026. It did not disclose membership or revenue figures. Gribov said the company has stayed cash-flow positive while growing.\nCompetitive landscape\nCompetition among tech-driven U.S. health insurers is already crowded. The biggest rival is publicly traded Oscar Health , which has grown in the ACA individual market to about 2.7 million members at the end of the third quarter, up 27% from a year earlier, and posted $167.3 million in net income for the quarter. Antidote is far smaller, but it is betting that virtual primary care as a default benefit for every member will set it apart.\nIn small group coverage, Angle Health announced a $600 million raise in September at a $2.7 billion valuation, made up of a $200 million Series C and a $400 million tender offer. Antidote also sells small group plans in Arizona and Texas, so the two compete for the same customers.\nCurative targets employers as well. It raised a $150 million Series B in December 2025 at a valuation of about $1.275 billion , putting it in the same valuation range as Antidote. Across the category, newer insurers are converging on the same playbook: use AI to cut operating costs and virtual care to reduce unnecessary visits. With Oscar posting profits, the question for challengers is how they will add members while keeping costs under control.",
+      "text_status": "ok"
+    },
+    {
+      "id": "41b010c31f82",
+      "title": "OCCI: OFS Credit raises ATM cap to $200M, issues $14.55M preferred",
+      "publisher": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQThfSGFOaElTZ3VpWTJPZF9oaTVDZ2g5aE9mZW03RUdldk03ZF9qOWo2SDMxMEhHN0xWbXh3OXFOVzZGc1BERXh6UVBId2JkbGFEc2hTRFIyTWl0WkdQV0V1TDNfNXdsenlqQV9HUktpVTBWNUE0bEp1dWpNOUVNUjJjMmY5QUk3QjBaRUJ3UTRJa0E?oc=5",
+      "published_at": "2026-12-04T21:04:27.000Z",
+      "publisher_url": "https://www.quantisnow.com",
+      "snippet": "OCCI: OFS Credit raises ATM cap to $200M, issues $14.55M preferred Quantisnow",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 200000000,
+        "currency": "USD",
+        "raw": "$200M"
+      },
+      "company_guess": "OCCI: OFS Credit",
+      "group_key": "occi ofs credit",
+      "group_rank": 0,
+      "resolved_url": "https://www.quantisnow.com/insight/sec-form-424b3-filed-by-ofs-credit-company-inc-6817201",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "8672d9f29271",
+      "title": "Florida city raised utility rates to fund $185 million sewer expansion after state ultimatum",
+      "publisher": "Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa0JEanc2Mm90UXRXdTJMNl9oZUhENnI2VWg2UWxwRFVHaV8xNUhudTd5UmktRmFkQV9Xd3pRYm5IWi1RbFN3N3FqX3loMnhqUS13RFY2ZU1SY3BvR21WazZQUG5qMC1jM2RldEY4dkhGTDMzUnBaeWhaQWl4NHl4eXg4ekZ2NEVROEE0NVpKSkU?oc=5",
+      "published_at": "2026-12-04T12:54:00.000Z",
+      "publisher_url": "https://www.yahoo.com",
+      "snippet": "Florida city raised utility rates to fund $185 million sewer expansion after state ultimatum Yahoo",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 185000000,
+        "currency": "USD",
+        "raw": "$185 million"
+      },
+      "company_guess": "Florida city",
+      "group_key": "florida city",
+      "group_rank": 0,
+      "resolved_url": "https://www.yahoo.com/news/us/articles/florida-city-raised-utility-rates-125400463.html",
+      "text": "Follow\nFlorida city raised utility rates to fund $185 million sewer expansion after state ultimatum\nLeo Collis\nFri, December 4, 2026 at 12:54 PM UTC\n3 min read\nAdd Yahoo as a preferred source to see more of our stories on Google.\nPhoto Credit: iStock\nA state order to address the aging sewer system in Palm Coast, Florida, has prompted plans for the largest public works project in the city's history.\nHere's what to know\nAccording to FlaglerLive , the $185 million expansion of the area's oldest and largest wastewater treatment plant follows utility rate increases approved to help fund improvements.\nPalm Coast would add 4 million gallons of daily treatment capacity at Wastewater Treatment Plant 1, a 59% increase over its current capacity of 6.8 million gallons per day.\nAdvertisement\nAdvertisement\nAdvertisement\nAdvertisement\nAs part of the expansion, 100,000 square feet of structures will be added to the 34-acre facility in the Woodlands neighborhood, FlaglerLive noted.\nDuring Hurricane Milton in October 2024, flow into the facility reached 19 million gallons per day. The plant's vulnerability to stormwater surges along with its age led the Florida Department of Environmental Protection to require additional capacity through a consent order.\nPalm Coast has until 2028 to comply with the order. Failure to meet its requirements could result in fines and other enforcement consequences.\nMore background\nThe facility could process 300,000 gallons a day when it was built in 1971, according to FlaglerLive. After several ownership changes, Palm Coast acquired the utility system in 2003 from Florida Water.\nAdvertisement\nAdvertisement\nThe City Council responded to the state order by approving higher rates and authorizing borrowing to support almost $600 million in planned spending on the expansion and other improvements to the aging system. The council had previously resisted setting rates high enough to finance utility infrastructure upgrades.\nResidents will have the same opportunity to review the city's construction plans as they would a private developer's proposal when the application goes before the Planning and Land Development Regulation Board, per FlaglerLive.\nWhat's being done?\nContractors would install an equalization tank to hold wastewater surges during heavy rain, helping prevent the plant from becoming overwhelmed.\nNew anoxic tanks would use bacteria to convert nitrates into nitrogen, while re-aeration tanks would help remove remaining pollutants. Additional clarifiers would allow solids to settle out of the water, FlaglerLive reported.\nAdvertisement\nAdvertisement\nSludge digesters would reduce odors, and a reclaimed-water storage tank would hold treated water typically used for lawn irrigation. The plans also include support buildings and improvements to vehicle circulation within the site. City planning staff recommended approval after reviewing the proposal.\nAccording to FlaglerLive, the city was not required to hold a neighborhood meeting for this application category. It also did not have to publish a newspaper notice or post signs alerting residents to the hearing.\nThe application lists 99,418 square feet of construction space, keeping the proposal below the size at which council review becomes mandatory: 100,000 square feet. As a result, the site-plan decision rests with the planning board.\nWhere can I learn more?\nPalm Coast is one of many communities working out how to pay for water and wastewater upgrades.\nAdvertisement\nAdvertisement\n• Florida's Charlotte County faced sewer connection fees reaching $17,596 amid efforts to reduce nitrogen pollution.\n• Punta Gorda tapped water bills and sales tax for a $56 million water plant expansion.\n• Bloomington, Minnesota, approved four utility rate hikes, led by a 9% wastewater increase .\n• Homeowners in Florida's Leon County were offered up to $7,500 for septic upgrades to protect springs.\n• High water rates pushed Solvang, California, to gauge interest in a private utility takeover .\nGet TCD's free newsletters for easy tips, smart advice, and a chance to earn $5,000 toward home upgrades. To see more stories like this one, change your Google preferences here .\nView comments\nAdvertisement\nAbout Our Ads\nAbout Our Ads",
+      "text_status": "ok"
+    },
+    {
+      "id": "fd4c3e14d66f",
+      "title": "Valternative raises $42m to deploy 6,000 electric vehicles in South Africa",
+      "publisher": "Techpoint Africa",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BbmRwZ1NGS1RKb04tTG4zbU9fYncxbUlsT202cmV6N3lXdGRSX29VVWM1LUh2cDRUZUxXLWVXemF2UGFrZTNGNk5qMHhIT3pJUTNvSDhLU21Uci1Ed3RwZkhqM0gwQQ?oc=5",
+      "published_at": "2026-12-04T07:00:00.000Z",
+      "publisher_url": "https://techpoint.africa",
+      "snippet": "Valternative raises $42m to deploy 6,000 electric vehicles in South Africa Techpoint Africa",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 42000000,
+        "currency": "USD",
+        "raw": "$42m"
+      },
+      "company_guess": "Valternative",
+      "group_key": "valternative",
+      "group_rank": 0,
+      "resolved_url": "https://techpoint.africa/insight/techpoint-digest-1490/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "c940ea0d0bc7",
+      "title": "South Africa’s Valternative raises $42 million to expand electric vehicle fleet",
+      "publisher": "BioEnergy Times",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZGNjNmU0OGdtOHYyRF84TEFQUXExVXh2Z3BLVHVlYlhMdTNTdmtJanVYTzhYTE16T1pETEZhX2cyTFpvdGJXWEw4Q3ljT2VfWUdaMVI0aWZuSlVYYVd1U3BtbFV4VTkyQ3c1cmlleno5Q2pfOHBrd1Vhdm1ieEJRbEwyYUxKaFpQQ3loSGQxTFN4MnZSWXpEaElSSVN6OTQ0dldtVXY5U2M?oc=5",
+      "published_at": "2026-12-04T09:34:43.000Z",
+      "publisher_url": "https://bioenergytimes.com",
+      "snippet": "South Africa’s Valternative raises $42 million to expand electric vehicle fleet BioEnergy Times",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 42000000,
+        "currency": "USD",
+        "raw": "$42 million"
+      },
+      "company_guess": "South Africa’s Valternative",
+      "group_key": "valternative",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "e656280aef4c",
+      "title": "Untethered Ventures Closes €40 Million Debut Fund For Healthcare And Life Sciences Startups",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/untethered-ventures-closes-e40-million-debut-fund-for-healthcare-and-life-sciences-startups/",
+      "published_at": "2026-12-05T19:11:13.000Z",
+      "publisher_url": null,
+      "snippet": "Untethered Ventures has closed its inaugural fund at €40 million to invest in early-stage startups applying AI and other emerging technologies to healthcare and life sciences. The European Investment Fund anchored the fund through EquiFund II. Other backers include family offices, angel syndicates such as Sand Hill, and individual investors.\nThe post Untethered Ventures Closes €40 Million Debut Fund For Healthcare And Life Sciences Startups appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 40000000,
+        "currency": "EUR",
+        "raw": "€40 Million"
+      },
+      "company_guess": "Untethered Ventures",
+      "group_key": "untethered ventures",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/untethered-ventures-closes-e40-million-debut-fund-for-healthcare-and-life-sciences-startups/",
+      "text": "Untethered Ventures Closes €40 Million Debut Fund For Healthcare And Life Sciences Startups\nBy Amit Chowdhry\nToday at 2:11 PM\nUntethered Ventures Closes €40 Million Debut Fund For Healthcare And Life Sciences Startups\nUntethered Ventures has closed its inaugural fund at €40 million to invest in early-stage startups applying AI and other emerging technologies to healthcare and life sciences. The European Investment Fund anchored the fund through EquiFund II. Other backers include family offices, angel syndicates such as Sand Hill, and individual investors.\nThe firm plans to back more than 20 companies from pre-seed through Series A, with initial investments ranging from €500,000 to €2.5 million. Its focus areas include health data, diagnostics, digital health, medical technology and AI tools for drug discovery and research.\nOperating from Athens and San Francisco, Untethered plans to help startups find partners and enter markets on both sides of the Atlantic. The firm will connect portfolio companies with practicing clinicians, pharmaceutical companies and diagnostics partners for product feedback and pilot programs.\nThe fund is led by three general partners with backgrounds in technology investing, clinical care and life sciences. Kristina Serafim invested in AI and deep tech at Verizon Ventures and Intellectual Ventures and founded two companies that were acquired by Fortune 500 businesses. Dr. Greg Horner is an orthopedic surgeon who has invested in and operated surgical facilities. Ioanna Mylonaki co-founded life sciences companies Experoment and Sixfold Bioscience and has experience negotiating partnerships with major pharmaceutical companies.\nKEY QUOTES\n“State-of-the-art technology companies keep failing to break into healthcare, and it’s rarely because the technology falls short. They aren’t built to understand the market: how hospitals buy, how regulators approve, how pharma chooses its partners. That understanding is the perspective we give our founders.”\nKristina Serafim, General Partner At Untethered Ventures\n“Our job is to put those founders in front of international pharma and healthcare partners from day one, so a seed-stage platform has a commercial path.”\nIoanna Mylonaki, General Partner At Untethered Ventures\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "fceaeb23798a",
+      "title": "Circus SE: Up to EUR 30 Million Working Capital Financing to Fund Growth",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOelphOHN3Q3ViWlJUVW1VR0dfeWVtaVNIZlRGS096SXlpSzlEVVY2WEphMWg2ZklyY1JucEVkVWpvZ0VQRnZYQk9WMGVKVjkwUENIMnIyZEl4N01meEE4NFhFSE1BYzNSTzhHY3VWeVJpOXo1Tkl3dGMzb3Fjb3Z1VE9ZRjJyMTRoczF1RVgwSThOYVVqLWFCS0xjaU5rbTI4VEZHalBYbzJnU0pqSUxmVHFYQ2dRLWJRa19jX2xqcjh2dzA?oc=5",
+      "published_at": "2026-12-04T13:21:43.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Circus SE: Up to EUR 30 Million Working Capital Financing to Fund Growth TradingView",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "EUR",
+        "raw": "EUR 30 Million"
+      },
+      "company_guess": "Circus SE",
+      "group_key": "circus se",
+      "group_rank": 0,
+      "resolved_url": "https://www.tradingview.com/news/eqs:218312e2a094b:0-circus-se-up-to-eur-30-million-working-capital-financing-to-fund-growth/",
+      "text": "News\n/ EQS\n/ Circus SE: Up to EUR 30 Million Working Capital Financing to Fund Growth\nCircus SE: Up to EUR 30 Million Working Capital Financing to Fund Growth\n3 min read\nCA1\nCircus SE / Key word(s): Capital measures / Capital increase/Capital measures / Other\nCircus SE: Up to EUR 30 Million Working Capital Financing to Fund Growth\n04-Dec-2026 / 14:21 CET/CEST\nDisclosure of an inside information acc. to Article 17 MAR of the Regulation (EU) No 596/2014, transmitted by EQS News - a service of EQS Group .\nThe issuer is solely responsible for the content of this announcement.\nNOT FOR RELEASE, PUBLICATION OR DISTRIBUTION IN OR INTO THE UNITED STATES, AUSTRALIA, CANADA, JAPAN, SOUTH AFRICA OR ANY OTHER JURISDICTION WHERE SUCH PUBLICATION COULD BE UNLAWFUL.\nCircus SE: Up to EUR 30 Million Working Capital Financing to Fund Growth\nMunich, December 4, 2026 – Circus SE (WKN: A2YN35 / ISIN: DE000A2YN355 / XETRA: CA1) announces that it has agreed terms with two financing partners for a financing package of up to EUR 30 million. The package comprises an offer for a non-dilutive asset financing facility of up to EUR 15 million to finance the hardware-as-a-service business model and production of Circus' AI robotics and a term sheet for a standby equity facility of up to EUR 15 million, under which the company may, at its discretion, issue new shares to the investor in tranches over a period of three years, which the company intends to use only when needed for growth and timed to market conditions.\nThe Company expects to enter into definitive agreements with the respective financing partners for both the asset financing facility and the standby equity facility in the coming weeks, subject to final due diligence. The asset financing facility is conditional upon an additional capital raise.\nAgainst this background, Circus is exploring a potential capital increase of up to 20% of its share capital, using its existing authorized capital approved by the Annual General Meeting on 20 August 2026. It could be implemented in the coming weeks, subject to market conditions and the requisite corporate approvals.\nTogether with the capital raise, the package is intended to finance Circus towards group profitability, targeted for 2028.\nIR CONTACT\nElena Coles\nHead of Investor Relations\nCircus SE\nEmail: ir@circus-group.com\nWebsite: www.circus-group.com\nIMPORTANT INFORMATION\nThis announcement may not be released, published or distributed, directly or indirectly, in the United States of America (including its territories and possessions), Australia, Canada, Japan, South Africa or any other jurisdiction where such publication could be unlawful. The distribution of this announcement may be restricted by law in certain jurisdictions and persons who are in possession of this announcement or other information referred to herein should inform themselves about and observe any such restrictions. Any failure to comply with these restrictions may constitute a violation of the securities laws of any such jurisdiction.\nThis announcement does not constitute an offer of, or a solicitation of an offer to purchase, securities of Circus SE or of any of its subsidiaries in the United States of America, Germany or any other jurisdiction. Neither this announcement nor anything contained herein shall form the basis of, or be relied upon in connection with, an offer in any jurisdiction. The securities offered are not and have not been registered under the U.S. Securities Act of 1933, as amended (the “ Securities Act”) and may not be offered or sold in the United States absent registration or an applicable exemption from the registration requirements under the Securities Act. No public offering of securities is being made in the United States. End of Inside Information\n04-Dec-2026 CET/CEST The EQS Distribution Services include Regulatory Announcements, Financial/Corporate News and Press Releases.\nLanguage: English\nCompany: Circus SE\nTaunusstraße 21\n80807 München\nGermany\nE-mail: ir@circus-group.com\nInternet: https://www.circus-group.com/for-investors\nISIN: DE000A2YN355\nWKN: A2YN35\nListed: Regulated Unofficial Market in Dusseldorf, Frankfurt, Hamburg, Munich (m:access), Stuttgart, Tradegate BSX\nLEI Code: 98450020CA9F13FUED64\nEQS News ID: 2447576\nEnd of Announcement EQS News Service\n2447576 04-Dec-2026 CET/CEST\nDisclaimer\nSaving the news in databases or any forwarding of the news to third parties in a commercial context or for commercial purposes is only permitted with the prior written consent of EQS Group AG.\nEQS German stocks Strategy, business, and products\nRead more from EQS\nCA1 chart\nAnalyze on Supercharts\nLatest news\nMore news from EQS",
+      "text_status": "ok"
+    },
+    {
+      "id": "4e75c68108ed",
+      "title": "OHSU Foundation raises $30 million in philanthropy to expand NICU access, family-centered care",
+      "publisher": "OHSU News",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUUU5V1pTVG14QzNhN1JyVllUZTl4MEl4bnNPQW5nTVpkYlBRQW9lV0V3NXZ6T0VvQlg2RVN6SkNPMHpmemVWMHpTRWpuTlYtN3FVdzJCWUhXT3hQbThaZm9wYWRpNUV5RnRTWVhYV2doUHVEZnU1eWlxN2czYWFvM3BHd2d5OGs0a1RXalNZS1h5Ukd5ajl1ellhQ1VjRnZMRlVYajhJM2FZSG51UDBMSGxJZ2RYSGMxd1ZQMGYxaEo3eDQ?oc=5",
+      "published_at": "2026-12-04T16:21:31.000Z",
+      "publisher_url": "https://news.ohsu.edu",
+      "snippet": "OHSU Foundation raises $30 million in philanthropy to expand NICU access, family-centered care OHSU News",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30 million"
+      },
+      "company_guess": "OHSU Foundation",
+      "group_key": "ohsu foundation",
+      "group_rank": 0,
+      "resolved_url": "https://news.ohsu.edu/2026/12/04/ohsu-foundation-raises-30-million-in-philanthropy-to-expand-nicu-access-family-centered-care",
+      "text": "By\nNicole Rideout\nDecember 04, 2026\nPortland, Oregon\nOHSU Doernbecher Children&rsquo;s Hospital in August celebrated 100 years of serving Oregon families. Now OHSU is working to raise philanthropic, state bond and institutional funds for a $525 million addition to serve the growing need for complex care. (OHSU/Christine Torres Hicks)\nDuring the upcoming state legislative session, Oregon Health & Science University will ask state lawmakers for their support to expand the neonatal intensive care and perinatal unit at OHSU Doernbecher Children&rsquo;s Hospital .\nThe OHSU Foundation has a goal of raising $150 million in philanthropy &mdash; with $30 million in philanthropic commitments to date &mdash; and OHSU has committed to reserving $175 million in institutional funds for the project. To round out the $525 million total cost of the addition, OHSU is seeking $200 million in state-backed bond funding.\nOHSU Foundation: Support the OHSU Doernbecher Children&rsquo;s Hospital Addition\nAs Oregon&rsquo;s only academic health center, OHSU has previously secured $200 million in state bonds: in 2014 to meet the $1 billion Knight Cancer Challenge, and in 2001 to develop the waterfront, now home to the Centers for Health and Healing, Knight Cancer Institute, the Portland Aerial Tram and more.\nThe OHSU Doernbecher Children&rsquo;s Hospital Addition is a top priority for OHSU as it works to meet the growing demand for complex, family-centered care across the region.\nShereef Elnahal, M.D., M.B.A. (OHSU)\n&ldquo;OHSU&rsquo;s NICU is an essential statewide resource, offering the most advanced care for the most vulnerable patients &mdash; even as we face the capacity constraints from our state&rsquo;s growing need for neonatal care,&rdquo; said OHSU President Shereef Elnahal, M.D., M.B.A. &ldquo;We need a larger, more modernized space so we can continue to be a lifesaving resource for babies and their families.&rdquo;\nElnahal emphasized that as construction costs have gone up, a single source of funding won&rsquo;t be sufficient to cover the full project; a mix of institutional funds, philanthropy and state support is needed to make it a reality.\n&ldquo;OHSU only comes to the state when we have a critical public health need, and that&rsquo;s the position we&rsquo;re in now,&rdquo; Elnahal said. &ldquo;The funding is a significant obstacle, but one I am confident we can solve together for the sake of Oregon&rsquo;s children. We look forward to working with our state representatives, philanthropic partners and community members to make this a reality for the patients who need us.&rdquo;\nA growing regional need\nOHSU Doernbecher, which marked 100 years in August , is one of only two Level 4 NICUs in Oregon, which means it provides the highest level of intensive care for newborn babies. OHSU also has available the most complex specialty care in the region; it&rsquo;s the only hospital outside of Seattle or San Francisco to perform some complex, multidisciplinary procedures.\nThe new hospital addition is imperative to meet the growing regional need for advanced neonatal and perinatal support in Oregon.\nIn Oregon, 1 of every 11 babies is born prematurely. Complex pregnancies are also becoming more common, in step with rising rates of later-in-life pregnancies, multiple births and better management of chronic health conditions such as diabetes. At the same time, advances in neonatology are making it possible to care for many more vulnerable infants than in the past.\nAs patient volumes grow and standards of care evolve, the physical environment of Doernbecher&rsquo;s NICU is no longer sufficient to meet the region&rsquo;s future needs.\nDana Braner, M.D., FAAP, FCCM (OHSU)\n&ldquo;Despite the constraints of the current NICU, our incredible staff continue to work miracles every day. The patients we see experience incredible outcomes &mdash; results I couldn&rsquo;t even imagine 30 years ago when I began my career in pediatrics,&rdquo; said Dana Braner, M.D., FAAP, FCCM , chair of pediatrics in the OHSU School of Medicine and physician-in-chief of OHSU Doernbecher Children&rsquo;s Hospital.\n&ldquo;As we look toward the future and consider the changes and advancements to come, it&rsquo;s crucial we prioritize a modern, state-of-the-art, and purpose-built facility designed around the needs of patients, families and care teams.&rdquo;\nA vision for Oregon families\nLearn more: OHSU Doernbecher Children&rsquo;s Hospital Addition\nOHSU has the necessary approvals and permits to start work on a 181,500-square-foot, 7-story addition. The addition will bring together the Mother-Baby Unit , Fetal Surgery Program and a new NICU , increasing patient capacity by up to 40% and creating a continuum of care that begins before birth and supports families through a baby&rsquo;s earliest and most critical moments.\nBraner notes that modernized facilities will not only create better staff and patient experiences, but also will improve health outcomes.\n&ldquo;We know that private rooms and other family-centered improvements lead to shorter stays and improved outcomes for babies and families,&rdquo; Braner said. &ldquo;When families have the space they need to heal and privacy to maintain their spirit and dignity, it benefits everyone.&rdquo;\nIn one cohesive space, the addition will provide family-centric, modernized obstetric care, including:\n64 NICU beds, including 48 private rooms\n12 labor, delivery and triage rooms, including rooms with larger footprints to allow for neonatal stabilization and resuscitation to occur in one location\n32 rooms for antepartum and postpartum care\n4 operating rooms for C-section deliveries, fetal and neonatal procedures\nThe new space will be designed to elevate the patient experience for mothers, babies and families, and enhance working conditions for staff. It will include ample natural light, spacious and welcoming lobbies, waiting areas and family lounges, and designated workspaces and respite rooms.\n&ldquo;Thi",
+      "text_status": "ok"
+    },
+    {
+      "id": "76b4e9020ae4",
+      "title": "Ormat Technologies stock joins USD 22 million TerraWave round",
+      "publisher": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWXJTQVRVSk5wMjViVWZGcXctZ2p6VmVvanA4ZGxCZVpPMllLVE1MZzk3VXVxRERKX1ZFel9CMkpGSFg1TjlfdGF4T3RxTlEtYXpPWUwwTW01VmxZVVpsSjZhVXpISDQ1WElaNjV5cmNSRGMtcVRXQTI3Ymt6eFE0QkttOGFuNDk5WU9mY2NBYXZHclFDbTg4TGxMd092S1pOanlySERubko3OXd2N2JoZ1hIZHY5QmlWQWhjeGkyUGFUQQ?oc=5",
+      "published_at": "2026-12-04T10:45:56.000Z",
+      "publisher_url": "https://www.ad-hoc-news.de",
+      "snippet": "Ormat Technologies stock joins USD 22 million TerraWave round AD HOC NEWS",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 22000000,
+        "currency": "USD",
+        "raw": "USD 22 million"
+      },
+      "company_guess": "Ormat Technologies stock joins",
+      "group_key": "ormat stock joins",
+      "group_rank": 0,
+      "resolved_url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/ormat-technologies-stock-joins-usd-22-million-terrawave-round/70632782",
+      "text_status": "error:fetch failed"
+    },
+    {
+      "id": "bba20ef99cf6",
+      "title": "Elevate Service Group Announces Upsize of Bought Deal LIFE Offering to $18 Million",
+      "publisher": "TMX Newsfile",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS29iLWJvc2JOSEl3TUtCOEFhY25YS3d3bDd5Rnk1VzhZak9IUk5TVUNzWFhFOWFKMDdGS25seld1SzNEM19MQlpwQ2p0cVg3al9VOVVrT0IxUUdBYVRyVS1YdlRlanN3YmdqSHRmX0RkUEdTLXNydW5abmsycG00NmtwVTVBV0VuaUcyOWo3NHdNdjhoWXdDdGY4RGdtUTJGUkhBaWFLLXUweG9fZjZiQXZ4b21fdDU1QjJsLTIxa1VOdWNXLUl3bVRidUh1QQ?oc=5",
+      "published_at": "2026-12-04T14:04:00.000Z",
+      "publisher_url": "https://www.newsfilecorp.com",
+      "snippet": "Elevate Service Group Announces Upsize of Bought Deal LIFE Offering to $18 Million TMX Newsfile",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 18000000,
+        "currency": "USD",
+        "raw": "$18 Million"
+      },
+      "company_guess": "Elevate Service Group",
+      "group_key": "elevate service group",
+      "group_rank": 0,
+      "resolved_url": "https://www.newsfilecorp.com/release/327300/Elevate-Service-Group-Announces-Upsize-of-Bought-Deal-LIFE-Offering-to-18-Million?lang=fr",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "80f3c22e0a92",
+      "title": "RBI Guv flags AI-driven cybersecurity risks as global market volatility raises financial stability concerns",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYjk1aDI2X2VmdmxHQ2VZV0lQbi1pQ2RMbXV0NlNJMFcycHYyME9ERVgzSVV5TWpadUxrYVdoR3pMM0xnQzhMNEdZWTZBQ3VRTU9XLVBZeV9fa0Y5STlXQlRZaEVKalFuMGtPN1dBOUl5UlRMbmhOMEhVaXhjQUpLSUtIV1g2bUNNdjVrZ3hXWmhfYndaZTFWRENuRXJIMjBtdzZKNUlOVXQydGdpRnJFM21vanhXT3otLXdRWjFvN3JPZVp6ekFoTFNuZUI4X3Q5Y0N4R2dwWTBJaDJ1aEVVVnl6eFRYMlh2OFlDYmpGUHRRMzFKckVjWHpaZ0ZKOXc?oc=5",
+      "published_at": "2026-12-04T10:51:58.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "RBI Guv flags AI-driven cybersecurity risks as global market volatility raises financial stability concerns TradingView",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "RBI Guv flags AI-driven",
+      "group_key": "rbi guv flags driven",
+      "group_rank": 0,
+      "resolved_url": "https://www.tradingview.com/news/moneycontrol:89f583bee094b:0-rbi-guv-flags-ai-driven-cybersecurity-risks-as-global-market-volatility-raises-financial-stability-concerns/",
+      "text": "News\n/ Moneycontrol\n/ RBI Guv flags AI-driven cybersecurity risks as global market volatility raises financial stability concerns\nRBI Guv flags AI-driven cybersecurity risks as global market volatility raises financial stability concerns\n1 min read\nThe Reserve Bank of India (RBI) has flagged rising cybersecurity risks from the growing use of artificial intelligence (AI) in financial systems, with Governor Sanjay Malhotra warning that the technology is adding a new layer of vulnerabilities to an increasingly interconnected global banking network.\nResponding to a question on the risks arising from AI during the press conference on December 4, Malhotra said cybersecurity was among the most significant concerns for central banks.\nThe interconnected nature of financial systems, which increasingly rely on information technology and operate across national boundaries, makes them particularly vulnerable to emerging cyber threats, he said.\n\"All these risks are material. I think, for us as central bankers, the most significant of these is cyber risks,\" Malhotra said.\nHe added that AI was introducing another dimension to existing cybersecurity challenges, requiring regulators and financial institutions to remain vigilant.\nRBI strengthening safeguards\nThe RBI is taking steps through its regulatory and supervisory departments to identify and address these vulnerabilities, Malhotra said.\n\"We are already taking a number of measures through our regulation and supervision departments, and we are fortifying our systems so that we are able to mitigate and prevent cyber risks from emerging,\" he said.\nThe concerns come amid the increasing adoption of AI across banking and financial services, including the use of automated systems for customer services, fraud detection, risk assessment and other operations.\nGlobal market volatility adds to concerns\nThe RBI's also flagged risks arising from volatile global financial markets, geopolitical tensions and uncertainty surrounding investments in artificial intelligence.\nThe central bank noted that concerns over stretched valuations of AI-related stocks and questions over returns from large capital expenditure commitments had triggered sharp corrections in equity markets in November.\nIt also highlighted geopolitical tensions, elevated sovereign bond yields, trade policy uncertainty and persistent inflation as factors weighing on the global economic outlook.\nRead the full article\nGet unlimited access to articles from Moneycontrol and every other news source on TradingView.\nKeep reading\nCompare charts\nAnalyze on Supercharts\nLatest news",
+      "text_status": "ok"
+    },
+    {
+      "id": "280d32d3d685",
+      "title": "Visa Africa Fintech Accelerator Completes Sixth Cohort as Startups Raise Over 150 Million Dollars",
+      "publisher": "The Daily Scrum News",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTzZzX015bTh3cF9WM2ZjckVWbjhqaHhQR21HcUQtQkMwNWZuV292eENXR3NMLUhBbjBKaTB2U0NCWXFEeVpmZzhESFBPRXdmTzVBRUZIXzd4WXNwN01rckhiTk4xZEpGOEduWnYtZzRmZ19vSXVBSEJZMk01d1FGangzTFpVamNiWkZsZ1dVbXM5UzUzY0RrVXVtcGNtVmtveGlGblNUaDlOWnJ1QjBERnd0cTRQSUlMZEs2Zk9QYUVGSEF0azFlZjJDTzk?oc=5",
+      "published_at": "2026-12-04T06:27:43.000Z",
+      "publisher_url": "https://www.thedailyscrumnews.com",
+      "snippet": "Visa Africa Fintech Accelerator Completes Sixth Cohort as Startups Raise Over 150 Million Dollars The Daily Scrum News",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Visa Africa Fintech Accelerator",
+      "group_key": "visa africa fintech accelerator",
+      "group_rank": 0,
+      "resolved_url": "https://www.thedailyscrumnews.com/visa-africa-fintech-accelerator-completes-sixth-cohort-as-startups-raise-over-150-million-dollars/",
+      "text": "Skip to content\nThe Daily Scrum News\nYour Daily Source For News, Politics And More\nCanadian News\nUS News\nWorld news\nSports\nAbout\nJobs\nI Am Electable?\nSign in\nMore\nQuick Convert\nBlack History 365\nDating App. Advice For Women\nRealtors\nOnline Gaming Reviews\nIndigenous\nRamadan\nBusiness\nCartoons\nEntertainment\nTechnology\nTravel\nFood\nFashion\nBreaking News\nThe Moon Landing Hoax Claim and the Evidence for the Apollo Landings\nFirst Phase of New Terminal 6 Opens at JFK Airport in New York\nCloudflare Moves Full Post Quantum Cryptography Deadline to 2027\nEuropa Clipper Completes Final Earth Gravity Assist on Journey to Jupiter\nSei Whale and Arabian Oryx Improve in Status in New IUCN Red List Update\nSaturday, 2026, December 05\nSearch\nSearch for:\nSign in\nHome\nAfrica\nVisa Africa Fintech Accelerator Completes Sixth Cohort as Startups Raise Over 150 Million Dollars\nVisa Africa Fintech Accelerator Completes Sixth Cohort as Startups Raise Over 150 Million Dollars\nKwame Mensah\nAfrica\nDecember 4, 2026\nVisa has completed the sixth cohort of the Visa Africa Fintech Accelerator, bringing together founders, investors and ecosystem partners in Cape Town to showcase a new generation of financial technology companies from across Africa. The company announced that startups that have taken part in the programme since its launch in 2023 have raised more than 150 million dollars since participating, and have reached a combined portfolio value of more than 1.5 billion dollars.\nThe sixth cohort includes 21 startups from nine countries, with operations in 24 markets across the continent. The countries represented are Egypt, Kenya, Niger, Nigeria, Rwanda, Seychelles, South Africa, Togo and Zambia. The companies work in areas including digital banking, embedded finance, merchant payments, money movement, lending and financial infrastructure. The cohort presented its work at a demo day in Cape Town on November 30 2026, marking the end of an intensive three month programme.\nNigeria accounts for seven of the startups in the cohort. They are Clinify, Growwr, Ivorypay, Khaime AI, Rigo, RUN and Trashcoin. Kenya is represented by four companies, namely Cloud9 Money, Pretium, Triply and Zeraki Inc. Egypt is represented by three companies, namely Fincart, Parlex AI and Remi. The remaining places are held by Eshagi of Zambia, Sako of Niger, Orchestrate Global of Rwanda, Fusepay of Seychelles and Borderless of Togo, along with two companies from South Africa.\nSince its launch in 2023, the accelerator has supported 125 fintech companies from across 44 African markets. Visa said the sixth cohort reflects both the geographic reach and the diversity of the fintech ecosystem in Africa. Women hold leadership positions in 76 percent of the companies in the sixth cohort, and across all six cohorts 73 percent of the startups feature at least one woman in a leadership role.\nThe partner network of the programme has also grown. Nvidia and British International Investment have newly joined as partners, alongside longstanding partners Amazon Web Services, EY and Onafriq. Plug and Play, an investment platform and accelerator, has invested in 14 companies that took part in the programme following their graduation. The partners provide the startups with access to expertise, technology and connections with investors and potential commercial partners.\nThe accelerator is open to startups from seed stage to Series A stage that have at least a minimum viable product or a market ready solution and an established presence in Africa. During the three month programme, participating companies work to strengthen their businesses, build their products and prepare to present themselves to investors and partners at the closing demo day.\nVisa said the accelerator has been evolving from a programme for individual startups into a broader fintech ecosystem that connects founders with one another as well as with investors and technology companies. Company officials said the programme plays a role in building an enabling environment for fintech companies to grow in their home countries and across the continent.\nThe completion of the sixth cohort adds 21 more companies to a network that now spans most of the continent. With more than 150 million dollars raised by participating companies since joining and a portfolio value above 1.5 billion dollars, the programme has become one of the larger platforms connecting early stage African financial technology companies with global partners. Applications and selection for future cohorts will determine which founders join the network next as it continues to expand across African markets.\nShare News\nShare on Facebook\nTweet on twitter\nPin to pinterest\nAbout The Author\nKwame Mensah\nI cover Africa for The Daily Scrum News, from Accra to Addis Ababa, reporting on a continent in motion. As a digital journalist, I aim to tell Africa's stories with the depth and respect they deserve.\nAdvertisement\nSummary\nAdvertisement\nEmployers bid for YOU. Set your own poach bounty. Free for workers — always. Create your free profile\nMISSING\nRelated Content\nUnion Buildings in Pretoria Receive UNESCO World Heritage Plaque\nAfrica\nFormer African Leaders Gather in Accra for Dialogue on the Future of the Continent\nAfrica\nAfrican Development Bank Approves Up to 250 Million Dollars for Green Mobility Investments Across Six African Markets\nAfrica\nAccess Bank Plc Named Bank of the Year in Africa Cameroon and Mozambique at The Banker 2026 Awards\nAfrica\nRecommended For You\nEuropean Union and European Investment Bank Commit 433 Million Euros to Expand Telecoms Networks Across Five African Countries\nAfrica\nKenya Begins Commercial Crude Oil Production in Turkana Nearly Fifteen Years After Discovery\nAfrica\nFormer African Leaders Gather in Accra for Dialogue on the Future of the Continent\nAfrica\nAfreximbank Signs 1.45 Billion Dollar Financing for Angola First Large Scale Fertiliser Plant\nAfrica\nAdvertisement\nExplore TDS News\nMy Account\nProfile\nTerms Of Use\nPrivacy Policy",
+      "text_status": "ok"
+    }
+  ]
+}
