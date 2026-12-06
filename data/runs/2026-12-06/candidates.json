@@ -1,0 +1,814 @@
+{
+  "run_date": "2026-12-06",
+  "generated_at": "2026-12-06T13:30:18.488Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 46
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 52
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 49
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 45
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 41
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 36
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 55
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 16
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 14
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 15
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 41
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 48
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 19
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 59
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 808,
+    "prefiltered": 94,
+    "dropped": {
+      "not_funding": 319,
+      "no_ai_hint": 88,
+      "below_min": 74,
+      "fund_close": 7,
+      "seen": 96,
+      "duplicate_link": 124,
+      "known_round": 71,
+      "noise": 6
+    },
+    "groups": 68,
+    "selected_groups": 21,
+    "candidates": 23,
+    "articles_fetched": 16,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "wowtale global weekly 7",
+      "company_guess": "[WOWTALE Global Weekly #7]",
+      "amount_hint_usd": 78000000000,
+      "candidate_ids": [
+        "39d83c382506"
+      ]
+    },
+    {
+      "key": "cognition",
+      "company_guess": "Cognition AI",
+      "amount_hint_usd": 78000000000,
+      "candidate_ids": [
+        "2f597785cb78"
+      ]
+    },
+    {
+      "key": "f5 to",
+      "company_guess": "F5 To",
+      "amount_hint_usd": 700000000,
+      "candidate_ids": [
+        "a14628c463c4"
+      ]
+    },
+    {
+      "key": "quadrant pe weighs 600m plus",
+      "company_guess": "Quadrant PE weighs $600m-plus",
+      "amount_hint_usd": 600000000,
+      "candidate_ids": [
+        "d9c0fcd64b12"
+      ]
+    },
+    {
+      "key": "covenants 500m",
+      "company_guess": "Covenant's $500M",
+      "amount_hint_usd": 500000000,
+      "candidate_ids": [
+        "fa3fbdff6ea8"
+      ]
+    },
+    {
+      "key": "avatar capital",
+      "company_guess": "Avatar Capital",
+      "amount_hint_usd": 350000000,
+      "candidate_ids": [
+        "a83cbb6f4a40"
+      ]
+    },
+    {
+      "key": "finance",
+      "company_guess": "Finance AI",
+      "amount_hint_usd": 250000000,
+      "candidate_ids": [
+        "1403e389390e"
+      ]
+    },
+    {
+      "key": "transformative american resources",
+      "company_guess": "Transformative American Resources",
+      "amount_hint_usd": 135500000,
+      "candidate_ids": [
+        "e24048cb1f6d"
+      ]
+    },
+    {
+      "key": "founder group",
+      "company_guess": "Founder Group Limited",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "0c7a7d90a77a"
+      ]
+    },
+    {
+      "key": "mind",
+      "company_guess": "MIND",
+      "amount_hint_usd": 72000000,
+      "candidate_ids": [
+        "7ffda433c7c3"
+      ]
+    },
+    {
+      "key": "with 200 in his",
+      "company_guess": "With $200 In His",
+      "amount_hint_usd": 66000000,
+      "candidate_ids": [
+        "c9559b7c9e6a",
+        "5cc1169d6d0a"
+      ]
+    },
+    {
+      "key": "vivid",
+      "company_guess": "VIVID",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "6153b7bfd467"
+      ]
+    },
+    {
+      "key": "sherritt international",
+      "company_guess": "Sherritt International Corporation",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "6f5b2e7b387b"
+      ]
+    },
+    {
+      "key": "chemomab therapeutics shareholders approve",
+      "company_guess": "Chemomab Therapeutics Shareholders Approve",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "ea75024a6f80"
+      ]
+    },
+    {
+      "key": "irs",
+      "company_guess": "IRS",
+      "amount_hint_usd": 15480000,
+      "candidate_ids": [
+        "7b24f31cb90c"
+      ]
+    },
+    {
+      "key": "chinas zeroth maker",
+      "company_guess": "China's Zeroth maker",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "ccaa47844b23"
+      ]
+    },
+    {
+      "key": "reveng",
+      "company_guess": "RevEng.AI",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "2bd348b98e95"
+      ]
+    },
+    {
+      "key": "blur india cosmetics",
+      "company_guess": "Blur India Cosmetics",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "af8e7fc519d3",
+        "39da7ab99a2e"
+      ]
+    },
+    {
+      "key": "blunetic",
+      "company_guess": "Blunetic",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "8a4e6b53f2d4"
+      ]
+    },
+    {
+      "key": "heavy cargo drones",
+      "company_guess": "Heavy-Cargo Drones",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "168e2d331db4"
+      ]
+    },
+    {
+      "key": "vivox",
+      "company_guess": "Vivox AI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "a8dc29b74ad0"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "39d83c382506",
+      "title": "[WOWTALE Global Weekly #7] Cognition Hits $78B, Baseten Raises $3B, and a $1.2B Seed Bets on Automated Research",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pRmtNMjRQUmVEUUtKMVBKb1hoNFAwVGVidzBzU1NqYkNIbXh4TFR3YUZ4QmpDZHBiWnBycjZ6OW5ocFdacFpaeU5RYmN4dS1fTDN3?oc=5",
+      "published_at": "2026-12-06T04:47:43.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "[WOWTALE Global Weekly #7] Cognition Hits $78B, Baseten Raises $3B, and a $1.2B Seed Bets on Automated Research Wowtale",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 78000000000,
+        "currency": "USD",
+        "raw": "$78B"
+      },
+      "company_guess": "[WOWTALE Global Weekly #7]",
+      "group_key": "wowtale global weekly 7",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2026/12/06/236306/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-7-cognition-hits-78b-baseten-raises-3b-and-a-1-2b-seed-bets-on-automated-research",
+      "text": "WOWTALE Global Weekly Global startup and technology signals, curated weekly\nby WOW TALE · Nov 29 – Dec 5, 2026\nCognition raised more than $3 billion at a $78 billion valuation, up from $48 billion in September, while Baseten raised $3 billion at $30 billion and Jeff Dean’s Discovery Loop closed a $1.2 billion seed. Agent infrastructure, AI research automation, inference, space and energy infrastructure, and physical AI and defense each drew large rounds in the same week.\nDaily global coverage at WOWTALE English → | 한국어로 보기: Wowtale.net →\nLEAD STORY\nCognition’s Valuation Jumps More Than 60% in Three Months, and Agent Infrastructure Follows\nCognition, the company behind the Devin coding agent, raised more than $3 billion at a $78 billion valuation in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. The valuation was $48 billion in September. Meta acquired Conductor , the app that runs AI coding agents in parallel, last month.\nThe tools agents work with drew money too. Eon, which builds a data foundation for AI agents starting from backup, raised $250 million at a $7 billion valuation led by Georgian, and says ARR has grown more than 10x over the past year. KERNEL, which runs cloud browsers for AI agents, raised a $60 million Series B led by Lightspeed at a $600 million valuation and says more than 4,000 customers use it. Ora emerged from stealth with $75 million across seed and Series A led by Sequoia, Index Ventures and Bessemer to build the agentic web. Logistics AI company Augment raised a $100 million Series B led by Generation Investment Management and says revenue has grown 20x this year.\nA coding agent, a data layer, a browser and a web protocol sit at different levels of the same stack, and each raised at scale in one week.\nAI Research Automation Draws a $1.2 Billion Seed\nJeff Dean’s Discovery Loop raised a $1.2 billion seed led by Radical Ventures and Khosla Ventures to automate AI and science research. Molecule.one used Google’s Gemini 4 and its Maria robotic lab to find a new one-pot reaction for drug scaffolds in 31 days . Cambridge, UK-based Hiverge raised $40 million led by Plural with NVIDIA participating for AI research agents that discover company-specific algorithms. Epochal, founded by xAI co-founders, launched Time Portal , an API that sends AI agents to a past date with that day’s web, and launched with $100 million.\nGoogle released CellGemma and MedGemma 2 , open models built on Gemma 4. CellGemma predicts how cells respond to drugs, and MedGemma 2 is a clinical model that calls tools and runs offline.\nA billion-dollar seed, a robotic-lab result, an algorithm-discovery lab and open biology models all point at the same question: whether the hypothesis-experiment-evaluation loop itself can run automatically.\nInference, Space and Energy Infrastructure\nBaseten raised a $3 billion Series G led by Sands Capital and Altimeter Capital at a $30 billion valuation for a unified platform to train, serve and improve open models. Toronto’s Kepler raised a $430 million Series D led by Georgian for a laser-linked optical relay constellation, onboard compute and ISR sensors. Panthalassa raised a $250 million Series B Plus to run AI nodes on wave power.\nData center CPU startup Nuvacore is finalizing a $200 million+ Series A led by Coatue, with a planned strategic investment from Arm, at a valuation above $2.2 billion once it closes. Quantum error correction specialist Riverlane raised a $140 million Series D led by Planet First Partners with Nvidia and AMD Ventures. Indian rocket startup Astrobase raised a $75 million Series A led by Peak XV Partners and targets a first orbital launch in early 2029.\nServing platforms, orbital data links, wave-powered compute and rocket engines are separate bottlenecks, but each found its own large round this week.\nPhysical AI, Defense and Security\nAustin-based TerraFirma raised a $290 million Series B led by Felicis at a $2.9 billion valuation and expects more than $90 million in earned revenue in 2026. Slovenia’s Sunrise Robotics raised a $40 million Series A led by Atomico to scale dual-arm robot cells for high-mix, low-volume factories.\nCovenant, the U.S. defense startup behind the Anthem long-range precision strike system, raised a $500 million Series C led by Andreessen Horowitz at a $4 billion valuation. Cyber platform Method Security raised a $140 million Series B at a $1.4 billion valuation.\nConstruction machines, factory robot cells, strike systems and cyber operations sit at different points on the physical-AI map, and each raised nine-figure rounds.\nAlso This Week\nAries Global Secures $500M From General Catalyst to Buy B2B Tech Companies and Rebuild Them With AI · Enterprise AI\nTacit Raises $93.5M From Samsung NEXT, Arm and Qualcomm for Silent-Speech Headphones · Hardware\nAI Customer Interview Platform Outset Raises $80M Series C · Enterprise AI\nAI Detection Startup Pangram Raises $50M Series A Led by a16z · AI\nFinancial AI Agent Platform AlphaSense Secures $700M Credit Line · Fintech\nSecurity AI Agent Startup Rival Security Raises $10M Seed, Charges Only for Successful Runs · Security\nAI Fundraising Platform Metal Says Paying Customers Have Raised $1B · Fintech\nGoogle Unveils Gemini 4 Live, Cutting Time to First Audio to 0.39 Seconds · AI\nAWS Quick Gets Docs, Sheets and Slides Built for People and Agents to Work Together · Enterprise AI\nWhat We’re Seeing\nCognition’s jump from $48B to $78B in three months, plus rounds for Eon, KERNEL, Ora and Augment, show money moving from coding agents to the data, browser and web layers underneath them.\nDiscovery Loop’s $1.2B seed, Molecule.one’s 31-day reaction and Hiverge’s algorithm-discovery agents show AI research automation drawing both capital and lab results.\nBaseten, Kepler, Panthalassa, Nuvacore, Riverlane and Astrobase show separate large rounds forming around serving, orbital links, energy, CPUs, quantum error correction and launch.\nTerraFirma, Sunrise Ro",
+      "text_status": "ok"
+    },
+    {
+      "id": "2f597785cb78",
+      "title": "Cognition AI Valued at $78 Billion in Latest Funding Round",
+      "publisher": "RS Web Solutions",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLTIwOExDZ21fOEp3UldpVTZ6QVVCdy1WV3BVT2dyZTdXdjBDQ3VyQ0N5eTJVTDNrUVlyUzNQY0YwYW0wY0hvUUhMemJ3UEpYVURtamN6QXlQLW9WSndTd1JEN0R1Nk44czR6c3hZLWlyNVhhdlJDUDBLdDNrNGlhX0Nja3ZUUXJpbGpmLVNNN1M1NWc1OHhrX2FHMTUwbEJDcnhlaVZ2S1YzcWFQcUlrVl9CLURYSHdD?oc=5",
+      "published_at": "2026-12-06T02:00:00.000Z",
+      "publisher_url": "https://www.rswebsols.com",
+      "snippet": "Cognition AI Valued at $78 Billion in Latest Funding Round RS Web Solutions",
+      "source_feed": "gnews-5",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 78000000000,
+        "currency": "USD",
+        "raw": "$78 Billion"
+      },
+      "company_guess": "Cognition AI",
+      "group_key": "cognition",
+      "group_rank": 0,
+      "resolved_url": "https://www.rswebsols.com/news/ai-programming-company-cognition-reaches-78-billion-valuation-in-latest-funding-round/",
+      "text": "Table of Contents\nToggle\nCognition AI Inc. Secures Over $3 Billion, Achieving $78 Billion Valuation\nInvestor Insights on AI Coding Market\nCognition AI Inc. Secures Over $3 Billion, Achieving $78 Billion Valuation\n(Bloomberg) — Cognition AI Inc. has successfully garnered over $3 billion in funding, thereby elevating its valuation to an impressive $78 billion and securing its position among the elite echelon of the most valuable startups in the artificial intelligence realm.\nThe funding round is set to be officially announced on Thursday and was spearheaded by notable investment firms including Avenir, Founders Fund, General Catalyst, Khosla Ventures, and Lightspeed Venture Partners.\nThis valuation notably encompasses the capital raised. Previous reports by Bloomberg highlighted insights into the funding negotiations.\nLocated in San Francisco, Cognition is emblematic of a burgeoning wave of AI enterprises that are catering to the burgeoning demand for services aimed at enhancing the efficiency of code writing and debugging.\nInvestor enthusiasm for Cognition notably surged earlier this year following the revelation that Elon Musk’s SpaceX was contemplating the acquisition of rival Cursor for a staggering $60 billion, a deal reported to have culminated in August. SpaceX had previously approached Cognition regarding potential acquisition opportunities.\nThis year alone, Cognition has completed three funding rounds, effectively tripling its valuation from $26 billion as recorded in May.\nThe startup has announced a substantial uptick in its revenue run rate, which has ascended from $900 million as of September to an impressive $1.4 billion this month.\nA range of prominent companies, including Nvidia Corp., Citigroup Inc., and Gap Inc., have begun leveraging Cognition’s Devin AI programming software for a multitude of applications.\nFor example, Gap has recently disclosed that it utilizes Devin to assist software engineers and other personnel in identifying and rectifying issues on its digital platforms.\nThe retailer estimated that the software has been instrumental in recovering “millions in sales that could have otherwise been lost to downtime.”\nInvestor Insights on AI Coding Market\nAndrew Sugrue, founding partner at Avenir, articulated, “We consider this to be the largest market segment within AI,” emphasizing the surging popularity of AI for coding .\nHe further expounded, “It is the fastest-growing sector, and we are confident it is the best-equipped team to capitalize on this opportunity.”\nAvenir has allocated approximately $1 billion to Cognition thus far, as disclosed by a source familiar with the situation who requested anonymity due to the confidential nature of the information. A spokesperson for Avenir opted not to comment on the matter.\nRecently, Cognition introduced Devin Bots, which empower users to deploy a cadre of AI agents to accomplish specified tasks.\nMoreover, the company is witnessing a growing penchant among its clientele to utilize its software for security-related applications, as noted by Emily Cohen, Cognition&rsquo;s senior vice president of operations and people.\nSugrue anticipates that clients will increasingly utilize Devin, alongside AI coding aides from entities such as OpenAI and Anthropic, to revise website code to enhance resilience against cyberattacks, particularly those orchestrated by AI-driven models.\nSource link: Livemint.com .\nTopics: Programming / Artificial Intelligence / AI Programming Company / Cognition Valuation / $78 Billion Funding / AI Tech Innovation / Latest Funding Round\n&laquo; Previous Article\nNext Article &raquo;\nDisclosure: This article is for general information only and is based on publicly available sources. We aim for accuracy but can't guarantee it. The views expressed are the author's and may not reflect those of the publication. Some content was created with help from AI and reviewed by a human for clarity and accuracy. We value transparency and encourage readers to verify important details. This article may include affiliate links. If you buy something through them, we may earn a small commission — at no extra cost to you. All information is carefully selected and reviewed to ensure it's helpful and trustworthy.\nReported By\nSouvik Banerjee\nI’m Souvik Banerjee from Kolkata, India. As a Marketing Manager at RS Web Solutions (RSWEBSOLS), I specialize in digital marketing, SEO, programming, web development, and eCommerce strategies. I also write tutorials and tech articles that help professionals better understand web technologies.\nShare the Love\nRelated News Worth Reading\nMicrosoft Introduces Copilot Code to Windows Insiders, Enabling App Development Without Coding Skills\nMeta is exploring the development of a smartphone-style device featuring the Muse AI assistant as its main hardware component.\nHackers Take Advantage of WP Rocket Vulnerability to Execute Malicious Code on WordPress Sites Without Authentication\nMajor Tech Raises Concerns Over Encryption as AI Sparks Worries About Crypto Security\nAn iPhone equipped with 12 GB of RAM managed an AI task involving 69.5 GB of data\nMeta Considers Launching a Smartphone as Zuckerberg Broadens AI Device Initiatives",
+      "text_status": "ok"
+    },
+    {
+      "id": "a14628c463c4",
+      "title": "F5 To Acquire AI Agent Security Company Zenity For About $700 Million",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/f5-to-acquire-ai-agent-security-company-zenity-for-about-700-million/",
+      "published_at": "2026-12-06T04:01:10.000Z",
+      "publisher_url": null,
+      "snippet": "F5 plans to acquire Zenity for approximately $700 million on a cash-free, debt-free basis, subject to customary adjustments. The deal also includes additional equity to retain employees. F5 expects to fund the purchase with cash on hand and proceeds from a new senior unsecured term loan facility of up to $500 million. The acquisition is expected to close in F5’s fiscal second quarter of 2027, subject to regulatory approvals and customary closing conditions.\nThe post F5 To Acquire AI Agent Security Company Zenity For About $700 Million appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 700000000,
+        "currency": "USD",
+        "raw": "$700 Million"
+      },
+      "company_guess": "F5 To",
+      "group_key": "f5 to",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/f5-to-acquire-ai-agent-security-company-zenity-for-about-700-million/",
+      "text": "F5 To Acquire AI Agent Security Company Zenity For About $700 Million\nBy Amit Chowdhry\nYesterday at 11:01 PM\nF5 To Acquire AI Agent Security Company Zenity For About $700 Million\nF5 plans to acquire Zenity for approximately $700 million on a cash-free, debt-free basis, subject to customary adjustments. The deal also includes additional equity to retain employees. F5 expects to fund the purchase with cash on hand and proceeds from a new senior unsecured term loan facility of up to $500 million. The acquisition is expected to close in F5’s fiscal second quarter of 2027, subject to regulatory approvals and customary closing conditions.\nF5 plans to integrate Zenity into its AI Security Platform. Zenity helps companies identify which AI agents they use, what systems those agents can access and whether their actions align with their assigned tasks. F5 plans to use that information to enforce policies at the applications, APIs and models the agents interact with. The combined tools are intended to cover agents running in software-as-a-service applications, on employee devices, in public clouds and in company data centers.\nF5 raised its fiscal 2027 revenue growth outlook to 9% to 10% from 8% to 9%. The updated guidance includes approximately $20 million in expected revenue from Zenity and reflects greater visibility into F5’s existing business. F5 expects Zenity to contribute at least one percentage point of incremental revenue growth in each of fiscal 2028 and 2029.\nF5 expects investment in the combined security products to reduce its fiscal 2027 non-GAAP operating margin by approximately one percentage point, bringing it to the low end of its previous 33% to 35% guidance range. The company revised its fiscal 2027 non-GAAP earnings outlook to $17.25 to $17.55 per share. It expects operating margins to remain in line with fiscal 2027 in fiscal 2028 and resume expanding in fiscal 2029.\nKEY QUOTES\n“AI only delivers on its promise when enterprises stay in control. Agents now act with an employee’s authority, but having permission is not the same as having the right intent. As enterprises put more agents to work, the risk grows that agents will take allowed actions for the wrong reasons. Zenity knows what every agent is meant to do, and F5 already secures the apps, APIs, and models that agent workflows depend on. Together, we can stop the wrong actions without slowing the right ones.”\nFrançois Locoh-Donou, Chairman, President And CEO Of F5\n“Zenity enables organizations to say yes to AI adoption, responsibly and with control. Agents represent where the AI revolution is meeting every enterprise, so we built our platform around agents to secure them wherever they live. With agents, understanding intent and deciding when to react is critical, because we don’t want to lose the huge productivity gains that they can bring. Together with F5, we are combining forces to protect agent actions from the user’s request, through the model, to the result.”\nBen Kliger, Co-Founder And CEO Of Zenity\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "d9c0fcd64b12",
+      "title": "Quadrant PE weighs $600m-plus raising for new strategic equity fund",
+      "publisher": "AFR",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYUxPVFhSUzZyU3RzMHFmc0FRcUhGdWRxc0YzQnM3RVpnblFPZ3hxZW5MQUZNS0xSS2s2WWs2b3RrcmlyNTVSWmowYmNEbEl5V3B5UWNpT1lIbktNTk9lM0QtSVljTGRrM3Bxa3RrMW5LSWdpM250SEtKU0YtMGtJSGxSeVI1bnIydjMtYzVsTEN3SGd5aXlxY3Izam9CZG5JSUZNNmFTcnhtN1MyVGhoVQ?oc=5",
+      "published_at": "2026-12-06T05:21:00.000Z",
+      "publisher_url": "https://www.afr.com",
+      "snippet": "Quadrant PE weighs $600m-plus raising for new strategic equity fund AFR",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 600000000,
+        "currency": "USD",
+        "raw": "$600m"
+      },
+      "company_guess": "Quadrant PE weighs $600m-plus",
+      "group_key": "quadrant pe weighs 600m plus",
+      "group_rank": 0,
+      "resolved_url": "https://www.afr.com/street-talk/quadrant-weighs-600m-plus-raising-for-new-strategic-equity-fund-20261206-p61k64",
+      "text": "Companies\nStreet Talk Print article\nStreet Talk\nQuadrant PE weighs $600m-plus raising for new strategic equity fund\nAn investor charm offensive in 2027 would come nearly three years after it raised $660 million for its third growth product.\nSarah Thompson , Kanika Sood and Angira Bharadwaj\nUpdated Dec 6, 2026 – 4.21pm , first published at 3.54pm\nThe 2027 private equity fundraising slate has a new entrant.\nChris Hadley’s Quadrant Private Equity has told limited partners it will raise a successor to its $600 million strategic equity fund next year, doubling down on a tried-and-tested playbook of buying minority stakes in promising companies such as graphics design software unicorn Canva and blank T-shirt maker AS Colour.\nLoading...\nSarah Thompson has co-edited Street Talk since 2009, specialising in private equity, investment banking, M&A and equity capital markets stories. Prior to that, she spent 10 years in London as a markets and M&A reporter at Bloomberg and Dow Jones. Email Sarah at sarah.thompson@afr.com\nKanika Sood is a journalist based in Sydney who writes for the Street Talk column. Email Kanika at kanika.sood@afr.com.au\nAngira Bharadwaj is a co-editor of Street Talk. She covers IPOs, capital raises, mergers and acquisitions and other breaking news in Australia’s capital markets. Previously, she covered financial services, state, and federal politics. Send tips to @angirab.60 on encrypted messaging platform Signal. Email Angira at angira.bharadwaj@nine.com.au\nSave\nLog in or Subscribe to save article\nShare\nCopy link\nCopied Email LinkedIn Twitter Facebook\nCopy link\nCopied Share via...\nGift this article\nSubscribe to gift this article\nGift articles to anyone you choose each month when you subscribe. Subscribe now\nAlready a subscriber? Login\nLicense article\nRead More\nStreet Talk\nPrivate equity\nManaged funds\nCapital raising\nLatest Street Talk\nSee all Street Talk",
+      "text_status": "ok"
+    },
+    {
+      "id": "fa3fbdff6ea8",
+      "title": "Covenant's $500M Raise Scales up Its Anthem Cruise Missile",
+      "publisher": "Briefs Finance",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOclJnTC1SUWt6M3g1VW5UdWxmRUJTbTVfbTNGQTZCVXFHWUJuaWswQUJOOVEwTFVrYWU0X2ZfLWU1czNKN2tTRWNXY1I3T3Z4dE9qOXN2QVRJblM3eVprd1d5LUNpZ05BREFzazYtVUM5MktLRnUxOFYybFdYMG1xSUIwSFpJcU5PNV9XYmFn?oc=5",
+      "published_at": "2026-12-06T03:28:00.000Z",
+      "publisher_url": "https://www.briefs.co",
+      "snippet": "Covenant's $500M Raise Scales up Its Anthem Cruise Missile Briefs Finance",
+      "source_feed": "gnews-g5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 500000000,
+        "currency": "USD",
+        "raw": "$500M"
+      },
+      "company_guess": "Covenant's $500M",
+      "group_key": "covenants 500m",
+      "group_rank": 0,
+      "resolved_url": "https://www.briefs.co/news/covenant-s-500m-raise-scales-up-its-anthem-cruise-missile/",
+      "text": "Briefs\nFinance\nStock Market\nCrypto\nTech\nEconomy\nGlobal\nReal Estate\nDeep Briefs\nInvesting\nPersonal Finance\nWealth\nRetirement\nProducts\nMarket Briefs\nBriefs Money\nBriefs Investor\nBriefs Pro\nLog In\nFree Newsletter Pro Login\nSubmenu\nStock\nCrypto\nTechnology\nEconomy\nGlobal Scoop\nReal Estate\nDeep Briefs\nProducts\nMarket Briefs\nBriefs Money\nBriefs Investor\nBriefs Pro\nLog In\nClose Menu ✕\n✕\nStock Market\nCrypto\nTech\nEconomy\nGlobal\nReal Estate\nDeep Briefs\n▸\nInvesting\nPersonal Finance\nRetirement\nWealth\nProducts\n▸\nMarket Briefs Briefs Money Briefs Investor Briefs Pro\nLogin\nFree Newsletter\nBlack Friday Sale\n55% Off\nEnds Mon Nov 30\nBriefs Pro +\nZero to Pro\n$2,998 $1,349 /year\nGo Pro\nEnds in --:--:--\n&times;\n&times;\nFree investor livestream &mdash; Nov 17\nHow To Use ChatGPT & Claude To Research Stocks Like A Pro\n01\nThe prompt we use to break down any stock\n02\nHow to fact-check what AI tells you\n03\nHow to compare two stocks in minutes\nSave my seat &rarr;\nNEWS / Technology\nCovenant's $500M Raise Scales up Its Anthem Cruise Missile\nAndre Savage\nPublished Dec 5, 2026\nShare:\nSummary:\nCovenant closed a $500 million funding round three months after coming out of stealth in September, following quiet expansion that began in 2024.\nThe round was led by Andreessen Horowitz, with returning investors 8VC and Altimeter Capital Management and new backers D1 Capital Partners and Washington Harbour Partners, valuing the company at $4 billion and bringing total funding to $750 million.\nCovenant says the funds will be directed toward expanding Anthem production - the heavy-payload, long-range cruise missile - at facilities in the US, Germany and Israel.\nThe round and the math\nCovenant announced a $500 million financing that pushes its total capital raised to $750 million and sets the startup's valuation at $4 billion. Andreessen Horowitz led the deal, joined by previous investors 8VC and Altimeter Capital Management and new participants D1 Capital Partners and Washington Harbour Partners. The timing is notable: the company only stepped out of stealth in September after quietly expanding since 2024.\nGet the market news in 5 minutes every morning\nMarket Briefs is our daily email on the economy, stocks, real estate and crypto, written in plain English. Send me Market Briefs\nAnthem and production plans\nWhen Covenant revealed itself in September, it introduced Anthem, a heavy-payload, long-range cruise missile that the company says costs less and can be produced faster than comparable systems. Covenant says the new cash will be directed to expand Anthem manufacturing at its facilities in the US, Germany and Israel.\nWhy capital is flowing into defense tech\nVenture funding for US defense tech firms surged in 2026: PitchBook found startups in the sector raised more in the first half of 2026 than they did in all of 2025, and it reported third quarter 2026 funding at $37.9 billion, more than double the prior quarter.\nWhen developments in technology and defense are shaping the conversation, sign up for the free Market Briefs newsletter to stay informed quickly\nCustomers and the CEO view\nCovenant counts the US Army, the US Navy, the Danish Ministry of Defense and the German Armed Forces Procurement Agency among its customers. Covenant's co-founder and chief executive officer, Michael Kaufman, said, \"Our adversaries are calculating whether the West can produce strategic capabilities fast enough and at a cost it can sustain.\"\nIf you want a clear daily read on markets and economic trends, get our free Market Briefs for five minutes of context\nDisclosure\nTrending Briefs\nCovenant's $500M Raise Scales up Its Anthem Cruise Missile\nDec 5, 2026\nGarlinghouse: \"2028 Is No Longer Soon Enough\" - Ripple Puts Quantum Safety at Top of 2027 Agenda\nDec 5, 2026\nOmega Flex Declares $0.34 Quarterly Dividend\nDec 5, 2026\nBlackstone Keeps 5% Cap on BCRED Redemptions for Third Straight Quarter\nDec 5, 2026\nTrump Media's $200 Million Bitcoin Loan Could Be at Risk After Crypto Slide\nDec 5, 2026\nAtmos Energy Adds Matthew R. Gibson to Its Board\nDec 5, 2026\nBitcoin Falls Below $41,000 as Encryption Fears Trigger Sell-Off\nDec 5, 2026\nCanada November Jobs Surge Boosts Odds of Bank of Canada Rate Hike Next Week\nDec 5, 2026\nWEC Energy Lifts Dividend Plan, Tightens 2026 EPS Range and Lays Out Growth Targets\nDec 5, 2026\nAmazon Plans $13.0 Billion Convertible Note Sale, Plus a $2.0 Billion Option\nDec 5, 2026\nGet Market Briefs every morning for free!\nNo fluff. No noise. No politics. Just finance news in 5 minutes. Subscribe Free\nRecent News\nCrypto\nDecember 5, 2026\nGarlinghouse: \"2028 Is No Longer Soon Enough\" - Ripple Puts Quantum Safety at Top of 2027 Agenda Read more\nStock\nDecember 5, 2026\nOmega Flex Declares $0.34 Quarterly Dividend Read more\nStock\nDecember 5, 2026\nBlackstone Keeps 5% Cap on BCRED Redemptions for Third Straight Quarter Read more\nCrypto\nDecember 5, 2026\nTrump Media's $200 Million Bitcoin Loan Could Be at Risk After Crypto Slide Read more\nStock\nDecember 5, 2026\nAtmos Energy Adds Matthew R. Gibson to Its Board Read more\nCrypto\nDecember 5, 2026\nBitcoin Falls Below $41,000 as Encryption Fears Trigger Sell-Off Read more\nEconomy\nDecember 5, 2026\nCanada November Jobs Surge Boosts Odds of Bank of Canada Rate Hike Next Week Read more\nStock\nDecember 5, 2026\nWEC Energy Lifts Dividend Plan, Tightens 2026 EPS Range and Lays Out Growth Targets Read more\nStock\nDecember 5, 2026\nAmazon Plans $13.0 Billion Convertible Note Sale, Plus a $2.0 Billion Option Read more\nCrypto\nDecember 5, 2026\nARK Invest Bought $36.8 Million of Crypto Bets While Trimming Some Tech and Security Positions Read more\nCrypto\nDecember 5, 2026\nFinCEN Delays When Its MEXC Global Restrictions Kick in to January 9, 2027 Read more\nTechnology\nDecember 5, 2026\nQuantinuum Wins UK Contract to Build Quantum Development Platform Read more\nStock\nDecember 5, 2026\nNvidia's Capitol Hill Spotlight, a Delayed 10-Q and a Cybersecurity Surge Read more\nEconomy\nDecember 5, 2026\nBOE CFO Survey Flags Knock-on Inflation Risk",
+      "text_status": "ok"
+    },
+    {
+      "id": "a83cbb6f4a40",
+      "title": "Avatar Capital Partners Acquires 1,300-Unit Japan Multifamily Portfolio With ¥55 Billion (US$350 Million) Financing",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/avatar-capital-partners-acquires-1300-unit-japan-multifamily-portfolio-with-%c2%a555-billion-us350-million-financing/",
+      "published_at": "2026-12-06T02:14:46.000Z",
+      "publisher_url": null,
+      "snippet": "Avatar Capital Partners has completed the acquisition of 24 multifamily properties with approximately 1,300 rental units across Greater Tokyo and Osaka. Mizuho Bank served as lead lender on a ¥55 billion (US$350 million) financing facility, and Tokyu Land Capital Management will manage the portfolio.\nThe post Avatar Capital Partners Acquires 1,300-Unit Japan Multifamily Portfolio With ¥55 Billion (US$350 Million) Financing appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 350000000,
+        "currency": "USD",
+        "raw": "US$350 Million"
+      },
+      "company_guess": "Avatar Capital",
+      "group_key": "avatar capital",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/avatar-capital-partners-acquires-1300-unit-japan-multifamily-portfolio-with-%c2%a555-billion-us350-million-financing/",
+      "text": "Avatar Capital Partners Acquires 1,300-Unit Japan Multifamily Portfolio With ¥55 Billion (US$350 Million) Financing\nBy Amit Chowdhry\nYesterday at 9:14 PM\nAvatar Capital Partners Acquires 1,300-Unit Japan Multifamily Portfolio With ¥55 Billion (US$350 Million) Financing\nAvatar Capital Partners has acquired 24 multifamily properties with approximately 1,300 rental units across Greater Tokyo and Osaka. Mizuho Bank served as lead lender on a ¥55 billion (US$350 million) financing facility, and Tokyu Land Capital Management will manage the portfolio.\nAvatar bought the properties from a Japanese developer it did not name. The company disclosed the size of the financing facility and kept the purchase price private. The deal follows the US$156 million first close of Avatar’s Fund II and expands the Asia-focused investment firm’s residential holdings in Japan.\nThe newly built properties are approximately one year old on average. They are located in neighborhoods with convenient access to major business districts in Greater Tokyo and Osaka. Avatar expects continued urbanization, rising household incomes and demand for quality rental housing to support the portfolio over the long term.\nKEY QUOTES\n“The ¥55 billion facility provided by Mizuho reflects the quality of the portfolio, the strength of Japan’s multifamily sector, and the confidence placed in Avatar’s investment platform.”\nRonald Chiu, Founding Partner At Avatar Capital Partners\n“Avatar’s approach to high-quality residential asset management is highly compatible with the TLCM management style. We look forward to further growing Avatar’s portfolio and strengthening our partnerships together.”\nJunichi Tsuchida, Managing Executive Officer Of Tokyu Land Capital Management\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "1403e389390e",
+      "title": "Finance AI startup Model ML says it raised $250M at a $1.5B valuation",
+      "publisher": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1YRzU4dkNfQzNXd0pEYWI0UFJjTVdsNkZzMElmbGs3a09Cd1hHZXRTc3RVejIxeElBem94emZvaElXQQ?oc=5",
+      "published_at": "2026-12-05T19:31:04.000Z",
+      "publisher_url": "https://digg.com",
+      "snippet": "Finance AI startup Model ML says it raised $250M at a $1.5B valuation Digg",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 250000000,
+        "currency": "USD",
+        "raw": "$250M"
+      },
+      "company_guess": "Finance AI",
+      "group_key": "finance",
+      "group_rank": 0,
+      "resolved_url": "https://digg.com/ai/0kkz1wnh",
+      "text": "AI\nReport\nFinance AI startup Model ML says it raised $250M at a $1.5B valuation\nTech.eu reports General Atlantic and QED Investors co-led the round, bringing total funding to $350 million.\ndigg it 35 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9\nYC\nAA 3 Sources , ,\nTLDR\nModel ML says its $250 million raise will expand research and engineering teams in London and New York and support wider deployments. Its pitch is an AI agent for bankers, consultants and investors that doesn’t wait around for a prompt. Tech.eu reports the agents are designed to assess company news and prepare analysis in a firm’s preferred format.\nCombined views\n50.3K\n3 Sources , first seen 18d ago\nCombined views\n50.3K\n3 Sources , first seen 18d ago\n258 likes",
+      "text_status": "ok"
+    },
+    {
+      "id": "e24048cb1f6d",
+      "title": "Transformative American Resources Raises $135.5 Million In Equity Financing",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQclJhbE83cUM1NmQxTUphNTlWSU9xTUZDV19mMzBVU2JqaUl4WDRqVklRdnpjelUtRTEtYTdwWG5TcVBNTlpfMXVZNmJFaVpPNFUwWW9wTVZ1Vy1qVHNnODctc3hHOVZsTVlNZFZsZDFlQlBKYzF6QXo4RzU4VWsxZmxXOEozQ2M3WnJhZUw2bkJLa3V0ZUtnTGMxbnZDNy1RSzdsbk85aHNNSHdZZXYwMVMwQ0tKczdqSy1nVDJpVzhLckhDTTVUTEpoNGhER3pQcy1rT0lqVUFNMEJ1?oc=5",
+      "published_at": "2026-12-04T15:08:13.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Transformative American Resources Raises $135.5 Million In Equity Financing TradingView",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 135500000,
+        "currency": "USD",
+        "raw": "$135.5 Million"
+      },
+      "company_guess": "Transformative American Resources",
+      "group_key": "transformative american resources",
+      "group_rank": 0,
+      "resolved_url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F1V3:0-transformative-american-resources-raises-135-5-million-in-equity-financing/",
+      "text": "News\n/ Reuters\n/ Transformative American Resources Raises $135.5 Million In Equity Financing\nTransformative American Resources Raises $135.5 Million In Equity Financing\nRead the full article\nGet unlimited access to articles from Reuters and every other news source on TradingView.\nKeep reading",
+      "text_status": "thin"
+    },
+    {
+      "id": "0c7a7d90a77a",
+      "title": "Founder Group Limited Announces Up to US$100 Million Investment Program to Expand Solar Asset Ownership in Malaysia",
+      "publisher": "Quiver Quantitative",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdHpkVDFyR1BBQzRWOXl5UTNJYUJneFBpX0Nqa3I2UGRaLU83azYyaXlOVEh6N3psVS11alFyLUpmZ0pKLXlKYnYxMlhPelBRSDBLRWRIWk1MTktZWk5peTcwRzFBTm1WMEsyS0JTeGhfWmtDUUtYSXU2REVFTzJFSndFd001M1VJYWFBMDZSUWlONGhwWTI1TjgyQVItbm9OZ1NEbUc2SGJZdmVyMXA5ZDd5UEVyYVQ1R3Fyd3ExRVF5dGxqaUctTE03R0hqdG1FOEVxZ3RlNVo5bWM4RjJ3RnIycnk?oc=5",
+      "published_at": "2026-12-04T20:40:00.000Z",
+      "publisher_url": "https://www.quiverquant.com",
+      "snippet": "Founder Group Limited Announces Up to US$100 Million Investment Program to Expand Solar Asset Ownership in Malaysia Quiver Quantitative",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "US$100 Million"
+      },
+      "company_guess": "Founder Group Limited",
+      "group_key": "founder group",
+      "group_rank": 0,
+      "resolved_url": "https://www.quiverquant.com/news/Founder+Group+Limited+Announces+Up+to+US%24100+Million+Investment+Program+to+Expand+Solar+Asset+Ownership+in+Malaysia",
+      "text": "-->\nBack to News\nFounder Group Limited Announces Up to US$100 Million Investment Program to Expand Solar Asset Ownership in Malaysia\nPosted: 1 day, 16 hours ago / Dec. 4, 2026 8:40 p.m. UTC\nFGL\nFounder Group Limited plans to invest up to $100 million in solar projects over three years to expand its asset ownership.\nQuiver AI Summary\nFounder Group Limited, a Malaysia-based solar EPCC solutions provider, announced a new investment strategy to enhance its solar asset ownership by investing up to $100 million over the next three years. This initiative aims to acquire and develop solar farms backed by long-term power purchase agreements (PPAs), which will help meet rising electricity costs faced by Malaysian commercial and industrial users. The company's Zero-Capex PPA model allows customers to benefit from solar energy without upfront costs, promoting demand for renewable energy amid increasing electricity price volatility. With the Malaysian government's support for renewable energy expansion and new requirements for data centers to utilize renewable resources, Founder Group seeks to align its growth strategy with these developments, aiming for long-term operational and financial sustainability while addressing barriers to solar adoption.\nPotential Positives\nFounder Group plans to invest up to US$100 million over the next three years to accelerate its solar asset ownership strategy, aiming to acquire and develop solar farms and project companies backed by long-term power purchase agreements (PPAs).\nThe company is addressing the rising electricity cost pressures faced by Malaysian commercial and industrial users with a Zero-Capex PPA structure, allowing customers to benefit from solar energy without upfront capital expenditure.\nThe proposed investment program and focus on recurring electricity sales revenue are expected to enhance Founder Group's cash flow generation and position the company as a significant player in the Malaysian renewable energy market.\nThe alignment of Founder Group’s strategy with the Malaysian government's renewable energy targets and the growing demand for sustainable energy sources, particularly from the data center industry, provides a favorable market environment for growth.\nPotential Negatives\nThe announcement of a proposed investment program of up to US$100 million may raise concerns regarding the company's ability to secure necessary funding and execute projects as intended, given that the investment is not guaranteed and relies on various external factors.\nThe reliance on a Zero-Capex PPA model may indicate difficulties in attracting traditional investments, suggesting investors are wary of the upfront capital required for solar adoption.\nForward-looking statements regarding potential project outcomes and financial performance contain inherent uncertainties and risks, which could lead to significant discrepancies between projections and actual results.\nFAQ\nWhat is Founder Group's new investment program about?\nFounder Group is launching a $100 million program to acquire solar farms backed by long-term power purchase agreements in Malaysia.\nHow does the Zero-Capex PPA work?\nCustomers pay only for the electricity generated, with no upfront costs, while Founder Group funds and owns the solar system.\nWhy are solar PPAs becoming popular in Malaysia?\nMalaysian businesses face rising electricity costs; Zero-Capex solar PPAs help them reduce energy expenses without initial investments.\nWhat are the key goals of Founder Group's solar strategy?\nThe strategy aims to increase recurring revenue from electricity sales and expand ownership of solar assets across the value chain.\nHow does Malaysia's energy policy influence solar investment?\nSupportive policies, like mandatory renewable energy use for data centers, drive demand for solar investments in Malaysia's growing power sector.\nDisclaimer: This is an AI-generated summary of a press release distributed by GlobeNewswire. The model used to summarize this release may make mistakes. See the full release here .\nQuiver Alerts\nReceive FGL Data Alerts\nGet market-moving data, filings, and signals for FGL in real time.\nSign Up\n$FGL Insider Trading Activity\n$FGL insiders have traded $FGL stock on the open market 12 times in the past 6 months. Of those trades, 7 have been purchases and 5 have been sales .\nHere’s a breakdown of recent trading of $FGL stock by insiders over the last 6 months:\nFINANCIAL LP HRT has made 7 purchases buying 609,989 shares for an estimated $145,043 and 5 sales selling 661,689 shares for an estimated $143,917 .\nTo track insider transactions, check out Quiver Quantitative's insider trading dashboard. You can access data on insider stock transactions through the Quiver Quantitative API insider transaction endpoint.\n$FGL Hedge Fund Activity\nWe have seen 2 institutional investors add shares of $FGL stock to their portfolio, and 3 decrease their positions in their most recent quarter.\nHere are some of the largest recent moves:\nMAREX GROUP LTD added 20,775 shares (+3818.9%) to their portfolio in Q3 2026, for an estimated $87,670\nUBS GROUP AG added 2,371 shares (+inf%) to their portfolio in Q3 2026, for an estimated $10,005\nVIRTU FINANCIAL LLC removed 171 shares (-100.0%) from their portfolio in Q3 2026, for an estimated $721\nSTONEX GROUP INC. removed 108 shares (-100.0%) from their portfolio in Q3 2026, for an estimated $455\nMORGAN STANLEY removed 1 shares (-100.0%) from their portfolio in Q2 2026, for an estimated $140\nCAITONG INTERNATIONAL ASSET MANAGEMENT CO., LTD added 0 shares (+nan%) to their portfolio in Q2 2026, for an estimated $0\nTo track hedge funds' stock portfolios, check out Quiver Quantitative's institutional holdings dashboard. You can access data on hedge funds moves and 13F filings through the Quiver Quantitative API 13F endpoint.\nFull Release\nSELANGOR, Malaysia, Dec. 04, 2026 (GLOBE NEWSWIRE) -- Founder Group Limited (“Founder Group” or the “Company”) (NASDAQ: FGL), a Malaysia-based solar enginee",
+      "text_status": "ok"
+    },
+    {
+      "id": "7ffda433c7c3",
+      "title": "MIND Raises $72M Series B Funding to Bring Complete DLP to the AI Era",
+      "publisher": "HPCwire",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdGsxMW4wdk9ub0lqMTVEVVJlc3F4QjFTdWxaWDAyOS1zYmlPS3laeEtDLU9EajlNWndIUHNkdXFIdFNiMzk2NWNBWk00elFIa0FuVVZxREI4dF9ubzFWbFJNaWxHRzZFTDBEajczMU5semNmVUNFcXpjOWNQM3lpRzNJbDZULWpmSDh2c0ZIUzU4RnVGUGZvM2FUMWpTZ3NKVkljZE5YcHJfUTE0elpsWjNYTlliNzBJR1E?oc=5",
+      "published_at": "2026-12-05T08:33:49.000Z",
+      "publisher_url": "https://www.hpcwire.com",
+      "snippet": "MIND Raises $72M Series B Funding to Bring Complete DLP to the AI Era HPCwire",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 72000000,
+        "currency": "USD",
+        "raw": "$72M"
+      },
+      "company_guess": "MIND",
+      "group_key": "mind",
+      "group_rank": 0,
+      "resolved_url": "https://www.hpcwire.com/bigdatawire/this-just-in/mind-raises-72m-series-b-funding-to-bring-complete-dlp-to-the-ai-era/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "c9559b7c9e6a",
+      "title": "With $200 In His Pocket, IIT Delhi Pass Out Moved To US and Now Has Raised $66 Million In Startup Funding",
+      "publisher": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVNLRDRaT1BNQVhKdWo5Q1JoNWdPNWdBeV9md1F3WVF0MjFkajlTekVKenZkMGg3UW5oV0NyZXN3WWhHaUt6TFp0M3hvWFRRNnV4Ynp1WVZkakxTek9oaWJwMVlwOEg5QUUtVG1ZaWlPNGV4Q3YzTXo0eDNLQjE1ejY0YXhMOUprMGhXOF9sVnROLUdzSTczemZ5U2VtbHplUWd1cllfbTl2T3RUdmJmNVNTZ1pRM3dXU203SjdUZUVJM1ZXZ0tOQkVEa0VvNzFXMDFEVlpRSm5XbW03TUttdEJ3?oc=5",
+      "published_at": "2026-12-06T10:20:14.000Z",
+      "publisher_url": "https://www.ndtvprofit.com",
+      "snippet": "With $200 In His Pocket, IIT Delhi Pass Out Moved To US and Now Has Raised $66 Million In Startup Funding NDTV Profit",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 66000000,
+        "currency": "USD",
+        "raw": "$66 Million"
+      },
+      "company_guess": "With $200 In His",
+      "group_key": "with 200 in his",
+      "group_rank": 0,
+      "resolved_url": "https://www.ndtvprofit.com/education/with-200-in-his-pocket-iit-delhi-pass-out-moved-to-us-and-now-has-raised-66-million-in-startup-funding-12424996",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "5cc1169d6d0a",
+      "title": "With $200 In His Pocket, IIT Delhi Pass Out Moved To US and Now Has Raised $66 Million In Startup Funding",
+      "publisher": "شبكة تواصل الإخبارية",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RZG16eXl1cGg2c0pfYmFya3JJeDlDZkgtT3NiaG1jd21xZjgzUG1Vc1YtYjRKNDZDdE45c3pkNlZsN2FHTE5OS1JFTG4tWVhHU0Jr?oc=5",
+      "published_at": "2026-12-06T10:28:55.000Z",
+      "publisher_url": "https://twaslnews1.twaslnews.com",
+      "snippet": "With $200 In His Pocket, IIT Delhi Pass Out Moved To US and Now Has Raised $66 Million In Startup Funding شبكة تواصل الإخبارية",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 66000000,
+        "currency": "USD",
+        "raw": "$66 Million"
+      },
+      "company_guess": "With $200 In His",
+      "group_key": "with 200 in his",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "6153b7bfd467",
+      "title": "VIVID secures £50m funding to deliver more affordable homes",
+      "publisher": "Yahoo News UK",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhUS05ZFRQSk5ZWks2NGFzYXZKRUlha3VKbV9MTTU0SWZaOTFTYnpYQVdDU2xpd1JmU0FUU180cG1qNkVxTHNvMGZEcmlzUldZWWtHQ1ZITld4RTBLWm5hdnNnTjVFeUZXWjlaVWNZM1pqY2N4NHh2VXBtb3J2cVE?oc=5",
+      "published_at": "2026-12-05T03:30:00.000Z",
+      "publisher_url": "https://uk.news.yahoo.com",
+      "snippet": "VIVID secures £50m funding to deliver more affordable homes Yahoo News UK",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "GBP",
+        "raw": "£50m"
+      },
+      "company_guess": "VIVID",
+      "group_key": "vivid",
+      "group_rank": 0,
+      "resolved_url": "https://uk.news.yahoo.com/vivid-secures-50m-funding-deliver-033000056.html",
+      "text": "VIVID secures £50m funding to deliver more affordable homes\nWilliam Dalgleish\nSat, 5 December 2026 at 3:30 am UTC\n1 min read\nAdd Yahoo as a preferred source to see more of our stories on Google.\nVIVID has secured £50 million in funding from The Co-operative Bank (Image: Nisha Haq)\nA housing association has secured £50 million in funding to support new affordable homes.\nVIVID, which manages around 40,000 properties across the south of England, received the funding from The Co-operative Bank to support its wider investment strategy.\nThe funding will be used to improve existing homes, deliver new affordable housing, and invest in energy efficiency, building safety, and customer support services.\nAdvertisement\nAdvertisement\nAdvertisement\nAdvertisement\nREAD MORE: Foot Anstey appoints new corporate real estate head\nDavid Ball, chief financial officer at VIVID, said: \"This funding provides long-term certainty that enables us to keep investing in existing homes while continuing to deliver the affordable housing our communities need.\n\"It gives us the confidence to keep improving our customers' homes, supporting the services they rely on and delivering new homes for people who need them.\"\nThe investment supports VIVID's commitment to creating warmer, safer, and more sustainable homes while helping to reduce energy costs for customers.\nThe organisation has delivered 10,000 new homes since it was established in 2017.\nAdvertisement\nAbout our ads",
+      "text_status": "ok"
+    },
+    {
+      "id": "6f5b2e7b387b",
+      "title": "Sherritt International Corporation Announces Interim Debt Financing of USD 50 Million with Ad Hoc Group of Noteholders and Settlement with Kyma Capital",
+      "publisher": "www.marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNkVkYzVFQXdXMXA4bEZOSkl1cjlSNTFBN3hyTUR5VkVWZGZ1TDFXNHc5bThWNWFBUzJDMmxFUkJseFA3eDhjZEZub1FJR1NCSHpEbnNwbUYyVUZTY2QtSFVpV2FSZ0xRZmhiRE9xeG1KanFXbmNmZ3dMeGw5NHFLeHNlR3J4aFRVaUVvWF9DSXY0V2lOVjZLUzE0UWo5dUhOTDV0ZDQzOVlyS0dFMUZWVV9hY0o4UWVBdWdYVlQ4LTFlQ1hDdW8xUlFjRG1vWmRBc0EydTBtRVU4WDJ5cHZja0hvYk4xNkt0?oc=5",
+      "published_at": "2026-12-04T20:01:00.000Z",
+      "publisher_url": "https://www.marketscreener.com",
+      "snippet": "Sherritt International Corporation Announces Interim Debt Financing of USD 50 Million with Ad Hoc Group of Noteholders and Settlement with Kyma Capital www.marketscreener.com",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "USD 50 Million"
+      },
+      "company_guess": "Sherritt International Corporation",
+      "group_key": "sherritt international",
+      "group_rank": 0,
+      "resolved_url": "https://www.marketscreener.com/news/sherritt-international-corporation-announces-interim-debt-financing-of-usd-50-million-with-ad-hoc-gr-ce7851d2de8ff324",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "ea75024a6f80",
+      "title": "Chemomab Therapeutics Shareholders Approve Scipher Medicine Merger And Up To $50 Million In Financing",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/chemomab-therapeutics-shareholders-approve-scipher-medicine-merger-and-up-to-50-million-in-financing/",
+      "published_at": "2026-12-06T04:56:53.000Z",
+      "publisher_url": null,
+      "snippet": "Chemomab Therapeutics shareholders approved the proposals needed to proceed with the company’s merger with Scipher Medicine at a December 4, 2026, special meeting. The companies expect the merger to close in the first quarter of 2027, subject to Nasdaq listing approval, customary closing conditions and a waiting period under Israeli law of at least 30 days after shareholder approval.\nThe post Chemomab Therapeutics Shareholders Approve Scipher Medicine Merger And Up To $50 Million In Financing appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "$50 Million"
+      },
+      "company_guess": "Chemomab Therapeutics Shareholders Approve",
+      "group_key": "chemomab therapeutics shareholders approve",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/chemomab-therapeutics-shareholders-approve-scipher-medicine-merger-and-up-to-50-million-in-financing/",
+      "text": "Chemomab Therapeutics Shareholders Approve Scipher Medicine Merger And Up To $50 Million In Financing\nBy Amit Chowdhry\nYesterday at 11:56 PM\nChemomab Therapeutics Shareholders Approve Scipher Medicine Merger And Up To $50 Million In Financing\nChemomab Therapeutics shareholders approved the proposals needed to proceed with the company’s merger with Scipher Medicine at a December 4, 2026, special meeting. The companies expect the merger to close in the first quarter of 2027, subject to Nasdaq listing approval, customary closing conditions and a waiting period under Israeli law of at least 30 days after shareholder approval.\nShareholders approved Chemomab’s change of legal domicile from Israel to Delaware and the issuance of shares and warrants in a concurrent private placement expected to raise $30 million to $50 million in gross proceeds. They also elected a board for the combined company that will take office at closing and includes Chemomab CEO Adi Mor and Scipher CEO Reginald Seeto. The combined company is expected to trade on the Nasdaq Capital Market as Scipher Medicine Corporation under the ticker SCIP.\nBefore the private placement, pre-merger Chemomab equity holders are expected to own approximately 32% of the combined company, and pre-merger Scipher securityholders are expected to own approximately 68%, on a fully diluted and as-converted basis, subject to adjustments. Eligible Chemomab shareholders and vested equity holders are expected to receive contingent value rights tied to milestones for nebokitug, Chemomab’s investigational antibody.\nThe merger brings nebokitug together with Scipher’s SPECTRA platform and its tests designed to predict treatment response in rheumatoid arthritis. The combined company plans to start a Phase 2 trial of nebokitug in patients with rheumatoid arthritis in the first half of 2027, subject to the merger closing and FDA clearance to proceed.\nKEY QUOTES\n“We are very pleased that Chemomab’s shareholders have approved the proposed merger with Scipher, which is expected to create an immunology precision medicine company with plans to initiate a Phase 2 clinical trial of our novel anti-CCL24 antibody nebokitug in patients with rheumatoid arthritis (RA) in the first half of 2027, assuming that the proposed merger closes in the first quarter of 2027. RA represents a world market opportunity estimated at approximately $24 billion annually, where the majority of patients do not achieve a state of low disease activity or remission with current therapies. After the closing, I look forward to working with my fellow combined company board members to advance our programs designed to bring the potential benefits of precision medicine to the millions of patients with immunology-related diseases.”\nAdi Mor, PhD, Co-Founder And CEO Of Chemomab Therapeutics\n“We view these approvals and the expected closing of our merger in the first quarter of 2027 as a major milestone toward our goal of transforming the treatment of autoimmune diseases. We are proud to be at the forefront of bringing the potential benefits of precision medicine to immunology. With our SPECTRA™ platform, our growing portfolio of RA treatment response tests and a nebokitug precision medicine Phase 2 trial in RA patients planned to begin in the first half of 2027, subject to closing and FDA clearance of an IND, we believe we are well-positioned for potential leadership in this promising new field with potential clinical and commercial opportunities.”\nDr. Reginald Seeto, CEO Of Scipher Medicine\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "7b24f31cb90c",
+      "title": "IRS Raises Estate Tax Exclusion to $15.48 Million",
+      "publisher": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV3lOaWJtdnFpTjViYy10a002aXZDYjBiVFNkQ0ZQX0dtdjlnTlhwem9oU1cxNGNvRTVwREN1cGhSampMMkVTUnRUUkVlYTZaSzBFTlBxWHAtMG5nRWpuaS1rd3M5bEE2U2JRdHhjNjRaN01NNFhjQk9CcWphc0FBbG9Ia3dncDZDZjZINUFsdVVhVE0?oc=5",
+      "published_at": "2026-12-05T11:23:00.000Z",
+      "publisher_url": "https://wisevoter.com",
+      "snippet": "IRS Raises Estate Tax Exclusion to $15.48 Million Wisevoter",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15480000,
+        "currency": "USD",
+        "raw": "$15.48 Million"
+      },
+      "company_guess": "IRS",
+      "group_key": "irs",
+      "group_rank": 0,
+      "resolved_url": "https://wisevoter.com/world/us/fl/orlando/2026/12/05/irs-raises-estate-tax-exclusion-2027",
+      "text": "IRS Raises Estate Tax Exclusion to $15.48 Million\nFederal estate and gift tax thresholds rise for 2027, prompting Orlando-area firms and families to review asset protection plans.\nBy Wisevoter Finance Desk · Published Dec. 5, 2026, 6:23 a.m. ET\nThe IRS will raise the federal estate tax exclusion to $15.48 million for 2027, while the annual gift tax exclusion rises to $20,000 per recipient. AI Illustration. Upload story photo >\nThe IRS announced that the federal estate tax exclusion will increase from $15 million in 2026 to $15.48 million in 2027, and the annual gift tax exclusion will rise from $19,000 to $20,000 per recipient. Weissman | Paul Attorneys at Law encouraged Orlando-area residents and entrepreneurs to review asset protection strategies before 2027.\nWhy it matters\nThe firm states that the federal tax adjustments and ongoing economic uncertainty create a timely opportunity for evaluation before 2027. Higher exclusions may open additional estate and gift planning options for certain individuals.\nThe IRS set the federal estate tax exclusion at $15.48 million for 2027, up from $15 million in 2026, and the gift tax exclusion at $20,000 per recipient, up from $19,000. The extraction does not indicate how many taxpayers will be affected by the changes.\nThe players\nInternal Revenue Service (IRS)\nThe IRS is the federal agency responsible for administering and collecting U.S. federal taxes, including the estate and gift tax.\nWeissman | Paul Attorneys at Law\nA Florida-based law firm serving Orlando, Altamonte Springs and the greater Central Florida region with estate and asset protection planning services.\nNational Federation of Independent Business (NFIB)\nNFIB is a national small-business advocacy organization that conducts research on issues affecting small-business owners.\nThe details\nWeissman | Paul Attorneys at Law published a press release on December 4, 2026, distributed by ABNewswire.com, listing asset protection considerations such as business entity selection, homestead protections, trust structures and personal guarantees. The firm also noted that Florida law restricts transfers intended to hinder, delay or defraud creditors.\nTimeline\nNovember 2026: The IRS announced the increased estate and gift tax exclusions for 2027.\nNovember 2026: The National Federation of Independent Business released national small-business research citing taxes, inflation and workforce challenges.\nDecember 4, 2026: Weissman | Paul issued its asset protection press release.\n2027: The estate tax exclusion rises to $15.48 million.\nMarket Dynamics\nThe 2027 increase to $15.48 million updates the $15 million exclusion set for 2026 under the federal estate tax schedule administered by the IRS. The change comes amid economic uncertainty that the Orlando Economic Partnership reports as the most commonly cited challenge among surveyed regional businesses.\nIndividuals with sizable estates may find that the higher 2027 exclusion changes how they approach estate and gift planning decisions. Business owners and families in the Orlando area can use this window to review entity structures, homestead protections and trust arrangements before the new thresholds take effect.\nThe takeaway\nReviewing estate and asset protection arrangements ahead of the 2027 tax changes can help identify gaps and support long-term financial planning.\nFurther reading\nExplore more on Financial Planning for context on estate and gift tax strategies.\nSource note: This article includes information reported by Davis Enterprise.\nWE Participate i\nUpload story photo ↗\nUpdate this story ↗\nSubmit a new story ↗\nToday's stories\nEnergy 1\nOrlando Puts Floating Solar Array on Conway Road Pond\nUtilities 2\nEnergy Department Extends Orlando Coal Plant\nHockey 3\nSolar Bears Rally Past Gladiators 4-3\nFootball 4\nAntione Jackson Enters Transfer Portal After UCF Honors\nPublic Companies 5\nNYSE Issues Abacus Global Late-Filing Notice\nSoccer 6\nOrlando City Sets Contract Statuses After 2026 Season\nTrending polls\nInternational Relations\nShould the U.S. increase its security measures in response to closer North Korea-China ties?\n▲ Yes ▼ No\nPeople\nDo you trust federal officials to handle sensitive government communications responsibly?\n▲ Yes ▼ No\nCybersecurity\nDo you trust tech companies to keep your personal data secure?\n▲ Yes ▼ No\nPolitical Parties\nDo you trust big tech companies to keep their China dealings in check?\n▲ Yes ▼ No",
+      "text_status": "ok"
+    },
+    {
+      "id": "ccaa47844b23",
+      "title": "China's Zeroth maker raises $15M seed for consumer robots",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU0IzNk4zTkljVG5Nai1sdXk0VGw5Zi10WU91aEFBMHAtVVBsdWhwRXRVYVdqYmVtQWZFMERGZDFXQ2tBTEtsc2JmODdRcUxfeG5nNjdtckZoYzRYRnk3NXduY0I5c0xhY2lyR0VPQXZTaFJxazdlV3FUMEJZV25Bd0w3RmdxUEIydGVfQlRlVnVXR0py?oc=5",
+      "published_at": "2026-12-05T00:18:45.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "China's Zeroth maker raises $15M seed for consumer robots Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "China's Zeroth maker",
+      "group_key": "chinas zeroth maker",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/china-s-zeroth-maker-raises-15m-seed-for-consumer-robots",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "2bd348b98e95",
+      "title": "RevEng.AI: Interview With Founder And CEO Dr. James Patrick-Evans About AI-Powered Reverse Engineering And Software Supply Chain Security",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/reveng-ai-profile-dr-james-patrick-evans-interview/",
+      "published_at": "2026-12-06T05:52:29.000Z",
+      "publisher_url": null,
+      "snippet": "RevEng.AI is a cybersecurity company developing foundational AI models that analyze binary software to detect malware, identify vulnerabilities, and verify software supply chain integrity without requiring access to source code. Pulse 2.0 interviewed RevEng.AI Founder and CEO Dr. James Patrick-Evans to learn more about his background, the company's origins, automated reverse engineering technology, cybersecurity applications, $15 million Series A funding, and plans to expand into the U.S. market.\nThe post RevEng.AI: Interview With Founder And CEO Dr. James Patrick-Evans About AI-Powered Revers",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15 million"
+      },
+      "company_guess": "RevEng.AI",
+      "group_key": "reveng",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/reveng-ai-profile-dr-james-patrick-evans-interview/",
+      "text": "RevEng.AI: Interview With Founder And CEO Dr. James Patrick-Evans About AI-Powered Reverse Engineering And Software Supply Chain Security\nBy Amit Chowdhry\nToday at 12:52 AM\nRevEng.AI: Interview With Founder And CEO Dr. James Patrick-Evans About AI-Powered Reverse Engineering And Software Supply Chain Security\nRevEng.AI is a cybersecurity company developing foundational AI models that analyze binary software to detect malware, identify vulnerabilities, and verify software supply chain integrity without requiring access to source code. Pulse 2.0 interviewed RevEng.AI Founder and CEO Dr. James Patrick-Evans to learn more about his background, the company’s origins, automated reverse engineering technology, cybersecurity applications, $15 million Series A funding, and plans to expand into the U.S. market.\nDr. James Patrick-Evans’ Background\nWhen asked about his background and experience in cybersecurity, Patrick-Evans shared:\nI’m the CEO and founder of RevEng.AI, a cybersecurity company that’s on a mission to secure the world’s software from cyberattacks. We’re doing this by building the binary-native verification layer for software supply chain integrity. Powered by our foundational AI models, the RevEng.AI platform can analyze released software to identify novel malicious code or security threats before they are released into production environments.\nPrior to starting the company, I completed my PhD in machine learning models for automated program analysis at Royal Holloway and King’s College London. My PhD thesis studied the application of novel machine learning and AI methods for analyzing security properties of binary software, during which I found notable zero-day vulnerabilities in open-source projects such as the Linux kernel.\nFrom there, I went on to extend the research into building artificial intelligence for automated reverse engineering at the Bundeswehr University Munich.\nIn addition to my academic background, I’ve previously worked as a security researcher and malware analyst for both MWR Information Security and Mozilla Firefox. Throughout my career, I’ve been deeply involved in the open-source software community and have built extensive expertise in software security, vulnerability research, and malware analysis, which is what led me to create RevEng.AI.\nHow The Idea For RevEng.AI Came Together\nWhen asked how the idea for RevEng.AI originated, Patrick-Evans recalled:\nThe idea originated from my time developing machine learning algorithms to accelerate security research.\nReverse Engineering has traditionally been a long and complex process of understanding how code and data interact with each other and thus reserved for the most advanced cyber defenders. The industry was struggling to deal with attacks and state-of-the-art defenses were falling behind.\nI felt compelled to build a solution that could change how companies currently defend against cyberattacks given my academic and professional experience in AI for reverse engineering and security research.\nFrom that foundation, RevEng.AI was established in 2023, and we’ve been empowering enterprise and defense organizations to better understand and secure their software ever since.\nAddressing Software Supply Chain Security Challenges\nWhen asked why software supply chain integrity remains one of cybersecurity’s largest unsolved problems and how RevEng.AI is addressing it, Patrick-Evans emphasized:\nIt remains one of cybersecurity’s largest unsolved challenges because modern software is built on layers of complex dependencies, third-party code, and open-source components that organizations often have little to no visibility into.\nThe SolarWinds attack against the U.S. government in 2020 brought the issue into sharp focus, but software supply chain attacks have been a growing threat for years. Now, with the advancement of AI coding agents that autonomously generate, modify, and deploy increasingly large amounts of software, these attacks are becoming even more predominant.\nThe fundamental challenge is that once code has been compiled into a binary, understanding exactly what is inside the software becomes extremely difficult.\nSecurity teams are forced to trust software artifacts without being able to independently verify what they contain, where they originated, or whether they have been tampered with. That lack of visibility creates opportunities for attackers to hide malicious code deep within the supply chain.\nAt RevEng.AI, we’re tackling this problem by helping companies analyze software that actually runs in production environments and determine what is inside executables, firmware, and third-party software without requiring access to source code.\nOur technology automates binary software analysis at scale, enabling organizations to identify malicious components, uncover vulnerabilities, detect suspicious behavior, and validate the integrity of the software they depend on.\nWe’re giving defenders unprecedented visibility into production software, enabling organizations to strengthen trust and resilience across their software supply chains.\nFavorite Memory Working At RevEng.AI\nReflecting on his favorite memory working at the company, Patrick-Evans highlighted the team’s progress in developing its AI technology:\nWe’ve got a fantastic team with world-class leaders in this space who are working relentlessly to solve some of the hardest problems in cybersecurity. We’ve had some great breakthroughs with our AI models, and it’s gotten the whole team fired up!\nCore Products And Features\nDiscussing RevEng.AI’s core products and capabilities, Patrick-Evans described its Reverser platform:\nRevEng.AI Reverse is suitable for both defensive and offensive cyber teams, as well as IT and developer teams who carry a security focus and want to audit or protect production software. It enables defensive teams to automatically detect malicious code and novel malware in a few minutes, and remediate against previous infections in under 25 minutes.\nReve",
+      "text_status": "ok"
+    },
+    {
+      "id": "af8e7fc519d3",
+      "title": "Blur India Cosmetics Raises Funds in a Seed Round led by The Chennai Angels",
+      "publisher": "The Week",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQWVYWURDZ1VocTJ1Q1hrbHltUWlyUWZJdHJLb19IRGpvT29iNzVPS01PbUhnTlI1Y1IwalpybFRvZEVVbWJuQXRYUTlaYmRCOEc1bzNHbUNkUHRuSHQybDY1OTcxVUtZNEVBbzlnWTJtWHVZNTU3SmdCQkNiZ0JKT0s4V2RoWE5uekhHbFdnSTdlQWhLUXQ5R3hiWWhIel9LMHV1LWx1YWhxV3ppOFNEVlZmNUs4UzVFWUdvcFJWR0Y2ejBMd3N4LUZ4MzNka1AzOTVCUXlJUdIB1wFBVV95cUxNQWVYWURDZ1VocTJ1Q1hrbHltUWlyUWZJdHJLb19IRGpvT29iNzVPS01PbUhnTlI1Y1IwalpybFRvZEVVbWJuQXRYUTlaYmRCOEc1bzNHbUNkUHRuSHQybDY1OTcxVUtZNEVBbzlnWTJtWHVZNTU3SmdCQkNiZ0JKT0s4V2RoWE5uekhHbFdnSTdlQWhLUXQ5R3hiWWhIel9LMHV1LWx1YWhxV3ppOFNEVlZmNUs4UzVFWUdvcFJWR0Y2ejBMd3N4LUZ4MzNka1AzOTVCUXlJUQ?oc=5",
+      "published_at": "2026-12-05T06:13:00.000Z",
+      "publisher_url": "https://www.theweek.in",
+      "snippet": "Blur India Cosmetics Raises Funds in a Seed Round led by The Chennai Angels The Week",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Blur India Cosmetics",
+      "group_key": "blur india cosmetics",
+      "group_rank": 0,
+      "resolved_url": "https://www.theweek.in/wire-updates/business/2026/12/05/blur-india-cosmetics-raises-funds-in-a-seed-round-led-by-the-chennai-angels.amp.html",
+      "text": "Access Denied\nYou don't have permission to access \"http://www.theweek.in/wire-updates/business/2026/12/05/blur-india-cosmetics-raises-funds-in-a-seed-round-led-by-the-chennai-angels.amp.html\" on this server.\nReference #18.1b643717.1796563815.8d6e7f07\nhttps://errors.edgesuite.net/18.1b643717.1796563815.8d6e7f07",
+      "text_status": "thin"
+    },
+    {
+      "id": "39da7ab99a2e",
+      "title": "Blur India Cosmetics Raises Funds in a Seed Round led by The Chennai Angels",
+      "publisher": "The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGE2SkNnMUEyVVVjaUJJMVBTVVNvMHZpT3hFaEVBQWpzekwyTE8xY0JGQTRRR2tZcGlnclJzeEY5d0ZzSWJhS2UtYmVITVRUMVhNbGpxQzVHUnJxSUg0ekg2cGRfbVkxVWZ2UWlpa2VSOHJJNVh1Tm40aUtVdXY1SGdGdVczVk5YbU1kZ2dIdUREVmM4VmtNdE53UTdZVW5GSTR2dmNXcnU0V3E3RnF2T1pOM1FkRGtGUkMwYlRqWdIBvwFBVV95cUxOSGE2SkNnMUEyVVVjaUJJMVBTVVNvMHZpT3hFaEVBQWpzekwyTE8xY0JGQTRRR2tZcGlnclJzeEY5d0ZzSWJhS2UtYmVITVRUMVhNbGpxQzVHUnJxSUg0ekg2cGRfbVkxVWZ2UWlpa2VSOHJJNVh1Tm40aUtVdXY1SGdGdVczVk5YbU1kZ2dIdUREVmM4VmtNdE53UTdZVW5GSTR2dmNXcnU0V3E3RnF2T1pOM1FkRGtGUkMwYlRqWQ?oc=5",
+      "published_at": "2026-12-05T06:10:51.000Z",
+      "publisher_url": "https://www.tribuneindia.com",
+      "snippet": "Blur India Cosmetics Raises Funds in a Seed Round led by The Chennai Angels The Tribune",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Blur India Cosmetics",
+      "group_key": "blur india cosmetics",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "8a4e6b53f2d4",
+      "title": "Blunetic Raises £585k from Haatch to Give Every UK Small Business its Own AI Team",
+      "publisher": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcEFGbkpRYTlQOUhqei0xdTBpc3lsbzhTTldKRXVia0NFRG1QNmpuUE5JR0wtVFp5NU5VeVo2WjVnMnpiQmNsU3FhNXE5c2xRLWt0SEpVSHBHM2VYSWxXemcxTm5POUEwMUpGaE5halNvUnJFbmV5YmkxSjBzZ3h5OFA2YlM2c3JMOTJKTXRWbjNEaXJiaXVLczZPdWg4V2c?oc=5",
+      "published_at": "2026-12-04T16:45:00.000Z",
+      "publisher_url": "https://finance.yahoo.com",
+      "snippet": "Blunetic Raises £585k from Haatch to Give Every UK Small Business its Own AI Team Yahoo Finance",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Blunetic",
+      "group_key": "blunetic",
+      "group_rank": 0,
+      "resolved_url": "https://finance.yahoo.com/small-business/articles/blunetic-raises-585k-haatch-every-164500286.html",
+      "text_status": "error:fetch failed"
+    },
+    {
+      "id": "168e2d331db4",
+      "title": "Heavy-Cargo Drones Attract New Investment as Elroy Air Goes Public",
+      "publisher": "Dronelife",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaDJ2QnNfRUFRZDBaNEROYUJudjhRMDNFcmdqTHpoLXZ4UkliQVBiWElHV2RFZlpHYVVtME9TXzEwN2s1NFNNa0Q5eUZPcGJ2eldnemdQV0hHMWNkLTNyYXp2akFsNlIyNVZnUktLYkJsNlRfMWhnVUpZX3htdEVvQmt4dGNiR1k?oc=5",
+      "published_at": "2026-12-04T16:38:51.000Z",
+      "publisher_url": "https://dronelife.com",
+      "snippet": "Heavy-Cargo Drones Attract New Investment as Elroy Air Goes Public Dronelife",
+      "source_feed": "gnews-g7",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Heavy-Cargo Drones",
+      "group_key": "heavy cargo drones",
+      "group_rank": 0,
+      "resolved_url": "https://dronelife.com/2026/12/04/heavy-cargo-drones-elroy-air-public-investment/",
+      "text": "Heavy-Cargo Drones Attract New Investment as Elroy Air Goes Public\nDecember 4, 2026 by Miriam McNabb Leave a Comment\n$175 million in financing highlights opportunities in autonomous cargo transport and the growing overlap between defense and commercial drone manufacturing\nThe market for autonomous cargo aircraft is attracting significant new investment as drone manufacturers prepare for larger-scale production.\nOn December 2, Elroy Air announced the completion of its business combination with Inflection Point Acquisition Corp. VII , a special purpose acquisition company (SPAC).\nThe transaction raised approximately $175 million through private investment in public equity (PIPE). Investors provided $75 million before closing and another $100 million at closing. The deal valued Elroy Air at $800 million before the new investment.\nThe company scheduled its Nasdaq trading debut for December 3 under the ticker symbol ELRY.\nThe financing will support production of Chaparral, Elroy Air’s autonomous hybrid-electric vertical takeoff and landing (VTOL) cargo aircraft.\nBeyond Last-Mile Drone Delivery\nWhile much of the commercial drone delivery industry focuses on small packages, heavy-cargo aircraft address a different logistics challenge.\nElroy Air designed Chaparral to transport more than 500 pounds of cargo over distances of up to 450 miles. The aircraft does not require runways or dedicated charging infrastructure.\nThese capabilities could open opportunities in middle-mile logistics, connecting distribution centers, remote communities and industrial facilities. Potential applications also include disaster response and emergency supply transport.\nRather than competing directly with small delivery drones, heavy-cargo aircraft could serve another part of the same supply chain. They could also provide an alternative to conventional aircraft or ground transportation in areas with limited infrastructure.\nDefense Investment Could Benefit Commercial Manufacturing\nElroy Air’s manufacturing strategy illustrates the growing connection between military and commercial drone markets.\nIn September 2025, Kratos Defense & Security Solutions announced a five-year strategic manufacturing agreement with Elroy Air. Kratos will manufacture Chaparral at its expanding Sacramento, California, facility.\nThe companies plan to begin production in late 2026, targeting an initial capacity of one aircraft per week in 2027.\nElroy Air also announced a U.S. Army contract in August worth up to $46.1 million, including options. In November, the company announced a purchase agreement with Abu Dhabi-based Barq Group worth up to $70 million. That agreement includes five firm aircraft orders and 15 deposit-backed production reservations, according to documents filed with the SEC .\nServing both markets could help manufacturers spread development and production costs across a broader customer base. Established defense manufacturers may also offer commercial drone developers access to experienced workforces and mature supply chains.\nAn Opportunity for the Wider Drone Industry\nElroy Air’s entry into the public markets highlights a potential shift in drone industry investment. As aircraft developers move beyond prototypes and demonstrations, their capital requirements increasingly center on manufacturing, certification and customer support.\nHeavy-cargo aircraft could create new business opportunities for suppliers of propulsion systems, navigation technology, detect-and-avoid systems and fleet management software. Maintenance and ground handling services could also represent significant markets.\nHowever, access to capital does not guarantee commercial success. Elroy Air’s transaction announcement acknowledges that much of its reported customer demand consists of non-binding commitments. Regulatory approvals, production costs and the conversion of reservations into firm orders remain important challenges.\nThe next measure of progress for this emerging sector will be its ability to deliver aircraft and demonstrate economically viable cargo operations.\nRead more:\nDOT and FAA Launch eVTOL Integration Pilot Program\nNavy DRPM RAS Seeks Cargo Drones for Marine Corps\nØrsted and Skyports Trial Heavy Cargo Drones for Turbine Maintenance at Hornsea 2\nMiriam McNabb\nMiriam McNabb is the Editor-in-Chief of DRONELIFE and CEO of JobForDrones, a professional drone services marketplace, and a fascinated observer of the emerging drone industry and the regulatory environment for drones. Miriam has penned over 3,000 articles focused on the commercial drone space and is an international speaker and recognized figure in the industry. Miriam has a degree from the University of Chicago and over 20 years of experience in high tech sales and marketing for new technologies.\nFor drone industry consulting or writing, Email Miriam .\nTWITTER: @spaldingbarker\nSubscribe to DroneLife here .\nFiled Under: Applications , Delivery , Delivery , Drone Manufacturing , Drone News , Drone News Feeds , Dual Use , News Tagged With: Autonomous Aviation , autonomous cargo aircraft , chaparral , Drone Delivery , drone industry investment , Drone Manufacturing , Dual Use technology , elroy air , heavy-cargo drones , Kratos , Middle-Mile Logistics , NASDAQ , SPAC , VTOL",
+      "text_status": "ok"
+    },
+    {
+      "id": "a8dc29b74ad0",
+      "title": "Vivox AI Names Former UBS Chairman And Bundesbank President Axel Weber As Advisory Board Chair",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/vivox-ai-names-former-ubs-chairman-and-bundesbank-president-axel-weber-as-advisory-board-chair/",
+      "published_at": "2026-12-06T06:05:00.000Z",
+      "publisher_url": null,
+      "snippet": "Vivox AI has appointed Axel A. Weber as chair of its advisory board. Weber, who is also an investor in the London-based company, will advise its leadership on strategy, governance and international expansion as it brings its financial crime compliance software to more banks and payment institutions.\nThe post Vivox AI Names Former UBS Chairman And Bundesbank President Axel Weber As Advisory Board Chair appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Vivox AI",
+      "group_key": "vivox",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/vivox-ai-names-former-ubs-chairman-and-bundesbank-president-axel-weber-as-advisory-board-chair/",
+      "text": "Vivox AI Names Former UBS Chairman And Bundesbank President Axel Weber As Advisory Board Chair\nBy Amit Chowdhry\nToday at 1:05 AM\nVivox AI Names Former UBS Chairman And Bundesbank President Axel Weber As Advisory Board Chair\nVivox AI has appointed Axel A. Weber as chair of its advisory board. Weber, who is also an investor in the London-based company, will advise its leadership on strategy, governance and international expansion as it brings its financial crime compliance software to more banks and payment institutions.\nWeber chaired UBS Group from 2012 to 2022 and served as president of Germany’s Bundesbank from 2004 to 2011. He was also a member of the European Central Bank’s Governing Council and advises companies including Model ML and Raisin SE.\nFounded in 2024, Vivox AI builds agents that help compliance teams review customers and businesses, identify beneficial owners, screen for sanctions and politically exposed persons, and investigate adverse media. The software records source evidence and reasoning for each finding so staff can review the work and make the final decision.\nVivox AI says its software is in production at TransferMate Global Payments, Ecommpay and COLIBRIX ONE. According to the company, TransferMate cut business due diligence reviews from 60 to 15 minutes per case and reduced screening alerts by 86%.\nThe appointment comes as regulators clarify their expectations for AI oversight. The UK Financial Conduct Authority has highlighted senior management accountability, human intervention and traceable decisions. The European Union’s new Anti-Money Laundering Regulation is set to apply from July 2027.\nKEY QUOTES\n“AI has the potential to fundamentally change how financial institutions manage financial crime risk, but its adoption must be built on trust, accountability and effective governance. Having seen this challenge from both central banking and the leadership of a global financial institution, I believe the firms that succeed will be those that understand from the outset what good governance looks like to regulators. That is the approach Vivox AI has taken.”\nAxel A. Weber, Advisory Board Chair At Vivox AI\n“Financial crime teams need AI that can take on complex investigative work while making every finding explainable and defensible. We built Vivox AI to solve that problem, and customers such as TransferMate have already cut review times by three-quarters.\n“Axel brings an exceptional combination of central banking, global banking and governance experience. As we expand internationally, his perspective will help us bring AI agents into more regulated institutions without compromising the accountability and control they require.”\nTim Khamzin, Founder And CEO Of Vivox AI\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    }
+  ]
+}
