@@ -1,0 +1,328 @@
+{
+ "run_date": "2026-12-08-1529",
+ "part": 4,
+ "groups": [
+  {
+   "group_key": "inco",
+   "company_guess": "Inco AI",
+   "amount_hint_usd": 45000000,
+   "articles": [
+    {
+     "id": "d225005933e1",
+     "group_key": "inco",
+     "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+     "publisher": "Ram Iyer",
+     "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+     "published_at": "2026-12-08T11:00:00.000Z",
+     "amount_hint": "$45 million",
+     "snippet": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+     "text_status": "ok",
+     "text": "Optimization is often likened to a rabbit hole for good reason: there’s a wide variety of levers to push and pull to make any given system run faster and cheaper. For AI agent workloads, though, there’s one lever that outweighs the rest: cutting the computing power each task takes.\nUnfortunately for all the companies implementing AI agents, that’s not easily done. Optimizing inference, or running an AI model to generate answers, isn’t one-size-fits-all. Efficiency depends on everything from the model’s design and the chips it runs on to how much memory is available to store the results.\nThat’s why a new crop of startups now promises to squeeze as much performance out of AI chips as possible by tailoring how models run to what each specific task demands. And they’re using agents to do it, of course.\nOne possible fix, according to these startups, is a technique called “speculative decoding,” which speeds up the model’s own “thinking.” AI models typically generate responses one small chunk of text at a time, known as a token, which is slow and gets slower and costlier still when an agent feeds the model long streams of data. Speculative decoding speeds this up by having a smaller, faster model guess the next few tokens in a sequence and letting the bigger model verify those guesses in one go.\nPalo Alto-based Inco AI , which runs customers’ AI workloads on its own servers and optimizes them as a service, has attracted a slew of investors to back its take on this process, raising $45 million in a seed funding round led by B Capital, E14 and Tectonic.\nInco, founded about six months ago by MIT alumni Lucas Liebenwein and Zhijian Liu, builds its platform on research from Liu’s lab at UC San Diego: a free, open-source framework called DFlash that speeds up speculative decoding even further. Inco says it has since improved on DFlash, and uses that base for its AI agents, which tune how Inco serves models to customers in real time.\n“Our agents are essentially constantly analyzing the workload. They’re breaking it down to understand on which layer […] between the chip and the actual tokens that the customers see, where the bottleneck is,” Liebenwein, Inco’s CEO, told TechCrunch, explaining that the optimizations touch everything from the kernel and the chips to the memory and models being run.\nFor one robotics customer, Inco says its optimization efforts helped push video-processing throughput from a couple hundred hours of video a week to more than a thousand hours a day.\nInco, in fewer words, sells customers compute that’s tailored to their needs. The startup charges smaller customers by the token, offers discounts to those willing to commit to buying large volumes of tokens, and sells its biggest customers dedicated inference capacity.\nThe startup claims it currently serves about 4 trillion tokens a day. Liebenwein said the company’s revenue run rate has nearly doubled every month since August, though he didn’t disclose revenue or how many customers it has. Enterprises and AI-native companies account for 70% to 80% of the startup’s token volume.\nInco’s not alone in exploiting this niche: Canada’s AutoInference came out of stealth just last week with similar ambitions; Asari AI also uses agents to optimize inference for customers; and Fireworks AI and AWS offer automated optimization tools, too.\nGiven that much of Inco’s underlying research is freely available, Liebenwein reckons his moat will lie in the engineering expertise the startup accumula"
+    },
+    {
+     "id": "90af06dfc0e3",
+     "group_key": "inco",
+     "title": "Inco AI raises $45M seed round to automate AI inference optimization at scale",
+     "publisher": "SiliconANGLE",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSVNlUTZvUUlUemdZQWZabVJrQXI4cUdiVnZCWm5UZ2JNUG12ZWhmUC1yU3BPaHZNT000MXAzTVc4QWRTdzFVbl9jSWZQdnBrb2ZIMmdGMVFCZjFmcEFEd0p3bFpHc09uVTROa3E0N0YyYlRVbkk5d3lSWWVkeXJlM2J6Vk5VNDBncHRxd3VaWVJXYTQ1MmVpU2tPMVVrZTRHWU5XNw?oc=5",
+     "published_at": "2026-12-08T14:00:00.000Z",
+     "amount_hint": "$45M",
+     "snippet": "Inco AI raises $45M seed round to automate AI inference optimization at scale SiliconANGLE",
+     "text_status": "skipped",
+     "text": null
+    },
+    {
+     "id": "a32aaad58456",
+     "group_key": "inco",
+     "title": "Inco AI Raises $45 Million in Seed Round",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaDVrdDNjdGhGNGQxWExpOUI1TjFSNDFvTWNSTWtxOXB2akFNZlNDaVlzVTgyYmhiUmlBNklYeFEzQjZEdDZkNDJMYzNOcDVvSVdNeHRDQkhYZG9kd01iM0l5ZVA2MFI3RXd3ckhwSUhLTmZ5UlBsc2ZlanNVVU5YSko0OUpxWTBWYWxHZE43Ylk3Q0xPLTYycW5fbVAzT0JGaWxsbA?oc=5",
+     "published_at": "2026-12-08T12:46:12.000Z",
+     "amount_hint": "$45 Million",
+     "snippet": "Inco AI Raises $45 Million in Seed Round TradingView",
+     "text_status": "skipped",
+     "text": null
+    },
+    {
+     "id": "ed1dfc561f05",
+     "group_key": "inco",
+     "title": "Inco AI Raises $45M Seed to Expand Compute and Engineering Hiring",
+     "publisher": "Unite.AI",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVm56LWN6QW1vY1FKeXE0Z0pKWG5UdllqVW1jcDRMTW9DaTZaTnUtRm1kSGRhOXJOM3Z1elZyT3pvVThsdktXdTdiMnRnQ29NQWhYSjhDWWJrQk1fNUtQLUZXaHBFMTVteWRPaDZfUVRoMHNYVkJDVy1vcm9UdnVqZDItQU1aa2xYUU9JNlJVZw?oc=5",
+     "published_at": "2026-12-08T13:54:05.000Z",
+     "amount_hint": "$45M",
+     "snippet": "Inco AI Raises $45M Seed to Expand Compute and Engineering Hiring Unite.AI",
+     "text_status": "skipped",
+     "text": null
+    },
+    {
+     "id": "559b9f4b52a1",
+     "group_key": "inco",
+     "title": "Inco AI Raises $45 Million in Seed Round",
+     "publisher": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95Zjg5M0ZOQ3FmR0MtSDdzLWxKajFFV0ZBQ0RTQkR4LXJINHh5VWgxcFdPSzNOU3c5OXZ4YWFWM0ZydnhORWo1OFN0c3MxU0lScEt4RkNrTXJOX1VMelZXYTg1NFE1WjJFcFpNNVdDbVVsQm5MZkRUVUE3cXo?oc=5",
+     "published_at": "2026-12-08T11:16:00.000Z",
+     "amount_hint": "$45 Million",
+     "snippet": "Inco AI Raises $45 Million in Seed Round Wisevoter",
+     "text_status": "skipped",
+     "text": null
+    },
+    {
+     "id": "cd5dd352966e",
+     "group_key": "inco",
+     "title": "Inco AI raises $45 million to speed machine learning tasks",
+     "publisher": "NewsBytes",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcF9GYXd3UDR2enRRS2ltQUMxMWJrSEdsU0lNSGp1dU9LU3VyUEZlVVZ3RWxIVnB2Nkk3eV9zU0JpLUZ0WC1DN041Z3Q1Q0g3V1MtRnZIaXFCUVhjVDNQZy1aTGNYcmkwMm8ycnozMGpKREdEVWJTYmFyZll0OVpPSVItQmtUaTBnS1dRaTB3YXpscXlwT0xZTnZrdVFpWVFGRkVPb1k2OA?oc=5",
+     "published_at": "2026-12-08T11:34:00.000Z",
+     "amount_hint": "$45 million",
+     "snippet": "Inco AI raises $45 million to speed machine learning tasks NewsBytes",
+     "text_status": "skipped",
+     "text": null
+    },
+    {
+     "id": "a29642544cc5",
+     "group_key": "inco",
+     "title": "Inco AI Emerges From Stealth With $45 Million Seed Round to Help Solve the Agentic AI Inference Bottleneck",
+     "publisher": "Yahoo Finance Australia",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOWxuTDNyV0hsNHZybzQyQ1VZYl9kWU5ScG5TX21mZ3lkMGNBYzlTTmh4WlY4ZGxRaVBvZ0d4cVpmVlhLY0xqNTk1ZThPTWRVdk1nWGt1cktrR1Jtdk5CeGlBdFFQLTRCNklKdDZyLUZWRFI4R2RaMS1rS2RTY0FiTw?oc=5",
+     "published_at": "2026-12-08T14:00:00.000Z",
+     "amount_hint": "$45 Million",
+     "snippet": "Inco AI Emerges From Stealth With $45 Million Seed Round to Help Solve the Agentic AI Inference Bottleneck Yahoo Finance Australia",
+     "text_status": "skipped",
+     "text": null
+    },
+    {
+     "id": "d8ff886e128c",
+     "group_key": "inco",
+     "title": "Inco AI Emerges From Stealth With $45 Million Seed Round to Help Solve the Agentic AI Inference Bottleneck",
+     "publisher": "The Joplin Globe",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVGtQXzlCR1pVYzFtQkhHUjlqTWRFZkJiVGhMdHpfNFBHUFdtdU5vQmRsYmlzYVlBa0FwREJPMUxCdHpBZ0Q1LVJVSnJYTk5CNi04ejVHN181QnlaRTN3SzZTTzNVaE83R1dTZVRSaVhqRzRhSWxHdm5zRXVncWc5NzhJcDlPOVFBUWV0dDY4aG1yRmRMU0dOeVVkOUxGNFpjMk9OampGcHBNNTduaFlTdktNM3REeUlqQTdPTmFQYmpPRzFLTnBBSlFKd1R4aW4zVllEcWhYa1FPTjZwOEpaYkd5QWVZM2dCcGk3aXFscWRiaExFRkJkWUltbEQyZ1RhOGU2OXp6cHotWlV4TmpQS2pB?oc=5",
+     "published_at": "2026-12-08T14:04:16.000Z",
+     "amount_hint": "$45 Million",
+     "snippet": "Inco AI Emerges From Stealth With $45 Million Seed Round to Help Solve the Agentic AI Inference Bottleneck The Joplin Globe",
+     "text_status": "skipped",
+     "text": null
+    }
+   ]
+  },
+  {
+   "group_key": "pinkdx",
+   "company_guess": "PinkDx",
+   "amount_hint_usd": 45000000,
+   "articles": [
+    {
+     "id": "d86b44508be7",
+     "group_key": "pinkdx",
+     "title": "PinkDx Raises $45 Million in Series B Financing",
+     "publisher": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/pinkdx-raises-45-million-in-series-b-financing-302960670.html",
+     "published_at": "2026-12-08T14:26:00.000Z",
+     "amount_hint": "$45 Million",
+     "snippet": "PinkDx Raises $45 Million in Series B Financing PR Newswire",
+     "text_status": "ok",
+     "text": "PinkDx Raises $45 Million in Series B Financing\nNews provided by\nPinkDx\nDec 08, 2026, 09:26 ET\nShare this article\nShare this article\nHologic, Mountain Group Partners and Catalio Capital Management co-lead financing, underpinning mission to advance women's health and support the market launch of PinkDx's first endometrial cancer test\nMore than 500 women invested personally in the round, reflecting growing passion for innovation and improvements in women's health\nSAN FRANCISCO , Dec. 8, 2026 /PRNewswire/ -- PinkDx — The Gyne Cancer Company™ — today announced the close of a $45 million Series B financing co-led by Mountain Group Partners, Catalio Capital Management, and a significant strategic investment by Hologic, Inc., a global leader in women's health. The financing will support the launch of PinkDx's endometrial cancer test by mid-2027. The non-invasive vaginal swab test is designed to help rule out endometrial cancer in women experiencing abnormal or postmenopausal bleeding.\nWith this funding, PinkDx will expand its operations and advance evidence development to support payer coverage and make the test widely accessible to women.\nEndometrial cancer is the most common gynecologic cancer in the United States, and its incidence and mortality are rising. It is projected to surpass colorectal cancer as the third most common cancer among women by 2030. More than 90% of women diagnosed with endometrial cancer present with abnormal or postmenopausal bleeding, prompting approximately 1.7 million women to undergo invasive diagnostic procedures each year — even though only about 5% are ultimately found to have the disease.\n\"For far too long, women navigating the gynecologic cancer diagnostic journey have faced unnecessary pain, delays, and uncertainty,\" said Bonnie Anderson, co-founder, chair and chief executive officer of PinkDx. \"With this funding and the backing of Hologic, a global leader in women's health, we are positioned to give women and their physicians the clarity they need to determine next steps — without needless suffering or lost time.\"\n\"At Hologic, we are committed to advancing innovation that addresses unmet needs in women's health,\" said Vitor Rocha, CEO of Diagnostic Solutions at Hologic. \"PinkDx's novel approach to endometrial cancer testing has the potential to improve the diagnostic experience for physicians but most importantly for women. Our investment in PinkDx, coupled with Hologic's Gynecological Surgical Solutions portfolio brings greater clarity, speed to diagnosis and improved outcomes for patients.\"\nSeries B Investors\nLeading medtech and healthtech investors Intuitive Ventures and Portfolia Women's Health Fund IV and Portfolia Opportunity Fund also participated in the round along with existing investors, Sandbox Clinical Ventures, Blue Venture Fund, The Production Board, BEVC and Byers Capital/Brook Byers. A second closing to allow for Mayo Clinic's investment is scheduled for early 2027.\nThe round also drew personal investments from more than 500 women, who together contributed approximately $5 million, alongside participation through women-focused investment funds. Their support reflects growing investor conviction in the opportunity to improve women's health.\nClinical Validation Results Expected Early 2027\nPinkDx's first test builds on peer-reviewed research published in April 2026 in the International Journal of Gynecological Cancer . The research showed that molecular signals associated with endometrial cance"
+    },
+    {
+     "id": "d211a16d6c0b",
+     "group_key": "pinkdx",
+     "title": "PinkDx Raises $45 Million in Series B Financing",
+     "publisher": "",
+     "url": "https://www.prnewswire.com/news-releases/pinkdx-raises-45-million-in-series-b-financing-302960670.html",
+     "published_at": "2026-12-08T14:26:00.000Z",
+     "amount_hint": "$45 Million",
+     "snippet": "Hologic, Mountain Group Partners and Catalio Capital Management co-lead financing, underpinning mission to advance women's health and support the market launch of PinkDx's first endometrial cancer test More than 500 women invested personally in the round, reflecting growing passion for...",
+     "text_status": "skipped",
+     "text": null
+    }
+   ]
+  },
+  {
+   "group_key": "saudi silq",
+   "company_guess": "Saudi SILQ",
+   "amount_hint_usd": 43000000,
+   "articles": [
+    {
+     "id": "a3f16a5a377c",
+     "group_key": "saudi silq",
+     "title": "Saudi SILQ Raises $43 Million with Participation from Aramco’s Investment Arm",
+     "publisher": "entARABI",
+     "url": "https://entarabi.com/en/2026/12/saudi-silq-raises-43-million-with-participation-from-aramco-investment-arm/",
+     "published_at": "2026-12-08T12:03:09.000Z",
+     "amount_hint": "$43 Million",
+     "snippet": "Saudi SILQ Raises $43 Million with Participation from Aramco’s Investment Arm entARABI",
+     "text_status": "ok",
+     "text": "Saudi SILQ Raises $43 Million with Participation from Aramco’s Investment Arm\nDecember 8, 2026\nSILQ\nSaudi company SILQ has raised funding and investment commitments worth SAR 162 million, equivalent to $43 million, with participation from Wa'ed Ventures, Fasanara Capital, and Growth Catalyst Investment.\nSaudi company SILQ, specialized in embedded finance solutions and business-to-business (B2B) commerce, announced that it has secured funding and investment commitments worth SAR 162 million, equivalent to approximately $43 million, with the participation of a group of regional and international investors, including Wa’ed Ventures, the venture capital investment arm of Saudi Aramco.\nThe list of investors participating in the funding included Fasanara Capital, Growth Catalyst Investment, and Wa’ed Ventures, in an investment that combines global institutional capital and regional strategic investors to support the company’s expansion plans and enhance its presence in the corporate finance sector.\n$43 Million in New Funding for Saudi SILQ\nThe new funding reflects growing investor interest in the financial technology sector in Saudi Arabia, especially solutions aimed at developing corporate-focused financial services and facilitating access to financing sources to support their commercial and operational activities.\nSILQ works on developing embedded finance and B2B commerce solutions, amid increasing demand for digital financial tools that help institutions manage their financing needs and expand their business scale.\nEmbedded Finance Supports Growth of Companies and Local Industries\nThrough the new funding and investment commitments, the company aims to expand access to finance, empower local industries, and support companies in their growth and expansion stages by developing integrated financial solutions tailored to their commercial and operational needs.\nThis comes in tandem with the economic transformations witnessed in the Gulf region and the increasing demand for innovative financing solutions that contribute to supporting private sector growth and enhancing the efficiency of commercial activities.\nGrowing Investment Interest in Financial Technology in Saudi Arabia\nThe participation of international and regional investors in funding SILQ reflects the attractiveness of the Saudi financial technology sector, particularly companies developing solutions that connect financial services with commercial activities and target corporate financing needs.\nFurthermore, the participation of Wa’ed Ventures highlights an investment direction toward supporting startups and technologies that can contribute to developing the business ecosystem and financial services in the Kingdom.\nRead the article in\nArabic\n#Fasanara Capital\nin Follow us on LinkedIn 𝕏 Follow us on X\nShare\nCopy link\nReport an issue\nإنت عربي\nابقَ على اطلاع دائم 🚀\nاشترك في نشرتنا البريدية لتصلك أهم الأخبار والتحليلات الخاصة بالشركات الناشئة في بريدك مباشرة.\nاشترك الآن"
+    },
+    {
+     "id": "5ffb220dcc53",
+     "group_key": "saudi silq",
+     "title": "SILQ Raises $43 Million to Expand Integrated Financing Solutions for Businesses",
+     "publisher": "WEEX",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX3lBa3dtSHA5WGFfMWxEVzNfYzZXYzczWnI2dThZZWFCdVhWRkp1MG15SlA0MWFZV3BMLUItbm0xRXd6NE5IZ211VVJzX0EySU1wMGhPdmNYSUYwQzVLaHc2UG9kTjA3U19MQkN4TDlLc0FENkVQbl8ySmV6M0VnWHUwV0kxMzQ3aGFTcTFoNWRrZnBUOG5BVzdtblkwNEliSXN3b3VJYVNEb2NpaVJDN2NYbGlzN0c3Y3hNUGpPZmh1ZnA2b2s4SWIyV0tEeXpIN0E?oc=5",
+     "published_at": "2026-12-08T10:39:53.000Z",
+     "amount_hint": "$43 Million",
+     "snippet": "SILQ Raises $43 Million to Expand Integrated Financing Solutions for Businesses WEEX",
+     "text_status": "skipped",
+     "text": null
+    }
+   ]
+  },
+  {
+   "group_key": "hiccup",
+   "company_guess": "HiCCUP",
+   "amount_hint_usd": 42000000,
+   "articles": [
+    {
+     "id": "b9523d7ed748",
+     "group_key": "hiccup",
+     "title": "HiCCUP Raises $42 Million in Early-Stage Funding",
+     "publisher": "Wisevoter",
+     "url": "https://wisevoter.com/world/2026/12/08/hiccup-raises-42-million-early-stage-funding",
+     "published_at": "2026-12-08T09:28:00.000Z",
+     "amount_hint": "$42 Million",
+     "snippet": "HiCCUP Raises $42 Million in Early-Stage Funding Wisevoter",
+     "text_status": "ok",
+     "text": "HiCCUP Raises $42 Million in Early-Stage Funding\nBalderton and Bek Ventures led the round as the AI-driven commerce company reached $100 million in annualised gross merchandise value.\nBy Wisevoter Business Desk · Published Dec. 8, 2026, 4:28 a.m. ET\nA long fulfilment aisle lined with stacked cardboard cartons on steel racking. AI Illustration. Upload story photo >\nLive Poll\nDo you think AI is making it easier to buy from overseas brands?\n▲ Yes ▼ No\nHiCCUP raised $42 million in early-stage funding, led by Balderton and Bek Ventures, the company announced.\nThe players\nŞükrü Dağdelen\nCo-founder and CEO of HiCCUP, who participated in the funding round and described the company's AI-driven expansion model.\nRob Moffat\nPartner at Balderton, who said HiCCUP's growth had been possible only by building everything AI-first.\nMehmet Atıcı\nManaging Partner at Bek Ventures, whose firm first backed Dağdelen and the team at pre-seed.\nThe details\nParticipation came from Atlantic Labs, G Squared and HiCCUP co-founder and CEO Şükrü Dağdelen. The funding will support expansion across markets and product categories, including investment in local inventory and AI development.\nHiCCUP gives brands access to marketplaces, retailers and social commerce channels in more than 30 countries through a single integration. The company adapts product information and images to each marketplace's requirements, manages listings and pricing, and handles warehousing, customs, shipping, customer service and returns. It said AI is embedded across its operations, including preparing product data and images, setting prices, planning reorders and coordinating routine logistics and customs communications.\nDagdelen said the company's team of 30 supports operations across more than 30 countries. HiCCUP said it can make an existing catalogue compliant in around two weeks, while tailoring an assortment to local tastes takes longer.\nTimeline\nSeptember 2025: HiCCUP opened its infrastructure to other brands and manufacturers.\nNovember 2026: HiCCUP reached $100 million in annualised gross merchandise value.\nBackground\nHiCCUP was founded in 2023 by Şükrü Dağdelen, Christopher Chaaya and Ronny Shibley, who met at rapid grocery delivery company Gorillas. The company began as a fashion label in Istanbul. Its GMV has grown 30-fold since the beginning of 2025.\nFurther reading\nRead more in Startups coverage on Wisevoter.com.\nSource note: This article includes information reported by Tech.\nLive Poll\nDo you think AI is making it easier to buy from overseas brands?\n▲ Yes ▼ No\nWE Participate i\nUpload story photo ↗\nUpdate this story ↗\nSubmit a new story ↗\nToday's stories\nStartups 1\nKoelliker Family Lands $150,000 Shark Tank Deal\nStartups 2\nOpmed Raises $30M Series B to Expand Hospital AI\nStartups 3\nWeb Summit Qatar Startup Programme Reaches Capacity\nStartups 4\nradEmploy Raises $2 Million in Early Funding\nStartups 5\nCrystil Raises $6 Million to Expand Go-to-Market Team\nStartups 6\nBurro Raises $30 Million to Build Robots in Pennsylvania\nTrending polls\nPolitical Parties\nDo you think long-serving senators should step aside for new leaders?\n▲ Yes ▼ No\nPeople\nDo you trust federal officials to handle sensitive government communications responsibly?\n▲ Yes ▼ No\nCybersecurity\nDo you trust tech companies to keep your personal data secure?\n▲ Yes ▼ No\nGovernment\nShould a government shutdown lead to cuts in US foreign aid and troop deployments?\n▲ Yes ▼ No"
+    }
+   ]
+  },
+  {
+   "group_key": "tencent stock joins",
+   "company_guess": "Tencent Holdings stock joins",
+   "amount_hint_usd": 40000000,
+   "articles": [
+    {
+     "id": "ec6f9f3ebdff",
+     "group_key": "tencent stock joins",
+     "title": "Tencent Holdings stock joins Sarwa's USD 40 million funding round - ad-hoc-news.de",
+     "publisher": "ad-hoc-news.de",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/tencent-holdings-stock-joins-sarwa-s-usd-40-million-funding-round/70656655",
+     "published_at": "2026-12-08T08:25:58.000Z",
+     "amount_hint": "USD 40 million",
+     "snippet": "Tencent Holdings stock joins Sarwa's USD 40 million funding round ad-hoc-news.de",
+     "text_status": "ok",
+     "text": "Tencent Holdings Ltd. , KYG875721634\nTencent Holdings stock joins Sarwa's USD 40 million funding round\nPublished on 12/08/2026 at 09:25 | Editorial responsibility: Rafael Müller, Editor-in-Chief AD HOC NEWS\nTencent Holdings stock joined Sarwa Digital Wealth's funding round led by Portage Ventures. The fintech company issued convertible preferred stock.\nTencent backs fintech funding round\nPortage Ventures led Sarwa's financing, with Tencent joining as a new investor.\nThe transaction used convertible preferred stock and lifted Sarwa's cumulative funding to about USD 65 million.\nPortage Ventures' Paul Desmarais III joined Sarwa's board.\nTencent Holdings Ltd., KYG875721634, Illustration mit AI erstellt.\nOn Monday, December 7, 2026, Sarwa Digital Wealth Limited said it raised USD 40 million in a funding round that included Tencent Holdings Limited as a new investor, according to MarketScreener . The transaction gives Tencent exposure to the expansion of a digital wealth platform in the Middle East and wider emerging markets.\nTencent enters Sarwa financing\nPortage Ventures led the round, while Inovia Capital also joined as a new investor. Mubadala Investment Company and Financial Technology Partners participated as returning investors. Sarwa issued convertible preferred stock as part of the financing.\nThe company said the round lifted its cumulative funding to approximately USD 65 million. The financing is intended to support Sarwa's continued development as a digital wealth business, although the available announcement did not specify the amount invested by Tencent or the allocation of the proceeds.\nBoard role adds investor link\nPaul Desmarais III of Portage Ventures joined Sarwa's board after the financing. His appointment gives the lead investor a formal governance role as Sarwa develops its platform and expands its capital base.\nFor Tencent investors, the transaction represents a venture investment rather than a change to the group's core gaming, advertising, cloud or fintech operations. Its relevance lies in Tencent's continued participation in technology and financial-services businesses outside its main listed operations.\nTencent Holdings company facts\nCompany: Tencent Holdings Ltd.\nISIN: KYG875721634\nInvestment: Participation in Sarwa Digital Wealth's USD 40 million funding round\nEvent date: December 7, 2026\nInvestors can follow broader developments through Current market reports .\nMore news and analyses on Tencent Holdings stock\nDisclaimer...\nen | KYG875721634 | TENCENT HOLDINGS LTD. | boerse | 70656655 | bgmi"
+    }
+   ]
+  },
+  {
+   "group_key": "visolis",
+   "company_guess": "Visolis",
+   "amount_hint_usd": 39000000,
+   "articles": [
+    {
+     "id": "1f82a5aeb308",
+     "group_key": "visolis",
+     "title": "Visolis Receives $39 Million Award To Scale U.S. Production Of Chemicals And Fuels",
+     "publisher": "Amit Chowdhry",
+     "url": "https://pulse2.com/visolis-receives-39-million-award-to-scale-u-s-production-of-chemicals-and-fuels/",
+     "published_at": "2026-12-08T14:06:54.000Z",
+     "amount_hint": "$39 Million",
+     "snippet": "Visolis has received a $39 million award through the U.S. Department of War’s BioIndustrial Commercialization Program to scale domestic production of chemicals used in synthetic rubber, industrial solvents and aviation fuels. The funding will help the San Leandro, California-based company bring its fermentation and chemical processing operations together into an end-to-end U.S. manufacturing process.\nThe post Visolis Receives $39 Million Award To Scale U.S. Production Of Chemicals And Fuels appeared first on Pulse 2.0 .",
+     "text_status": "ok",
+     "text": "Visolis Receives $39 Million Award To Scale U.S. Production Of Chemicals And Fuels\nBy Amit Chowdhry\nToday at 9:06 AM\nVisolis Receives $39 Million Award To Scale U.S. Production Of Chemicals And Fuels\nVisolis has received a $39 million award through the U.S. Department of War’s BioIndustrial Commercialization Program to scale domestic production of chemicals used in synthetic rubber, industrial solvents and aviation fuels. The funding will help the San Leandro, California-based company bring its fermentation and chemical processing operations together into an end-to-end U.S. manufacturing process.\nVisolis has participated in the program since July 2024. During earlier phases, it demonstrated production at increasing scale, advanced engineering and manufacturing plans, and developed products for industrial and defense customers. The new award supports the next stage of scale-up, when the company plans to integrate those steps into a single production process.\nThe company aims to make several products from a common starting material produced by fermenting renewable feedstocks. These include isoprene, a building block for synthetic rubber used in tires, automotive components and adhesives. Visolis is also developing bio-based alternatives to conventional solvents used in industrial cleaning and coatings, as well as components for sustainable aviation fuel and other specialty fuels.\nVisolis plans to use U.S. feedstocks and existing manufacturing infrastructure. The company says the approach could give rubber, chemical and aviation customers more domestic sourcing options and reduce their reliance on foreign suppliers.\nKEY QUOTE\n“This award is a major step toward bringing our technology into integrated production. We have spent the past decade developing the platform and demonstrating its performance at increasing scale. This support will help us bring those capabilities together to strengthen domestic supply chains for materials used by U.S. industry and national defense.”\nDeepak Dugar, Founder And CEO Of Visolis\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter."
+    }
+   ]
+  },
+  {
+   "group_key": "qiz security",
+   "company_guess": "QIZ Security",
+   "amount_hint_usd": 36000000,
+   "articles": [
+    {
+     "id": "3e42f6342f40",
+     "group_key": "qiz security",
+     "title": "QIZ Security Raises Series A Led by Team8 to Reach $36 Million in Total Funding for Cryptographic Posture Management",
+     "publisher": "Quantum Computing Report",
+     "url": "https://quantumcomputingreport.com/qiz-security-raises-series-a-led-by-team8-to-reach-36-million-in-total-funding-for-cryptographic-posture-management/",
+     "published_at": "2026-12-08T08:37:30.000Z",
+     "amount_hint": "$36 Million",
+     "snippet": "QIZ Security Raises Series A Led by Team8 to Reach $36 Million in Total Funding for Cryptographic Posture Management Quantum Computing Report",
+     "text_status": "ok",
+     "text": "News\nQIZ Security Raises Series A Led by Team8 to Reach $36 Million in Total Funding for Cryptographic Posture Management\nDecember 7, 2026 · 1 min read\nShare\nCopy link\nTel Aviv and New York-based cryptographic security company QIZ Security has closed a Series A financing round led by Team8 , bringing its total funding to $36 million. Returning investors participating in the round include Bessemer Venture Partners , Merlin Ventures , Evolution Equity Partners , Qbeat Ventures , and Singtel Innov8 . The capital will support engineering expansion, security ecosystem integrations, and commercial deployment as enterprises and public-sector agencies inventory and replace quantum-vulnerable public-key cryptography.\nFounded in 2025, QIZ develops a Cryptographic Posture Management (CPM) platform designed to continuously discover keys, certificates, algorithms, and cryptographic libraries across network traffic, runtime environments, compiled binaries, and source code. The software generates a Cryptographic Bill of Materials (CBOM), maps discovered assets to owning applications and business processes, and tracks compliance against NIST, CNSA 2.0 , PCI DSS 4.0 , and DORA frameworks to coordinate root-cause remediation.\nQIZ currently supports more than 25 enterprise organizations across financial services, telecommunications, and industrial sectors, and holds FedRAMP Moderate authorization enabling adoption by U.S. federal agencies ahead of NIST 2030 deprecation milestones and Executive Order 14412 transition deadlines.\nRead QIZ Security’s announcement on Business Wire here , and view the company’s overview here .\nIn GQI Portal\nThe players behind the news\nThe team that writes QCR tracks every company, deal and technology in the GQI Factory, GQI's verified database of the quantum industry. Next up: every story linked to its players, coming to QCR's paid plans.\nPlayers → Companies and institutions across the quantum industry, by segment.\nScorecards → How the players compare on hardware, software, funding and more.\nNewsletter\nQCR Alerts in your inbox\nThe latest reporting and analysis from Quantum Computing Report. Free, unsubscribe any time.\nSign up for QCR Alerts\nLeave a comment Cancel reply\nAll fields are required. Your email address will not be published.\nComment\nName\nEmail\nType in the text displayed above\nΔ\nMore in News\n7 Dec 2026 Abu Dhabi Launches Government Post-Quantum Readiness Program with QuantumGate as UAE Transitions Over 15% of Critical Infrastructure\n7 Dec 2026 Florida State University Launches $2.1 Million Multi-Node Quantum Networking Testbed\n7 Dec 2026 Rosatom to Launch National Cloud Platform for Quantum Computing and Training in 2027\n7 Dec 2026 IonQ and Notch Compute Sign Three-Year Agreement to Deploy 100-Qubit Tempo System, QKD Network, and Optical Clock in Utah\n7 Dec 2026 Binance Commits $10 Million to Post-Quantum Blockchain Security Program and Cold Wallet Migration\nAll news →"
+    }
+   ]
+  },
+  {
+   "group_key": "hyperscale data reports 36",
+   "company_guess": "Hyperscale Data Reports $36",
+   "amount_hint_usd": 36000000,
+   "articles": [
+    {
+     "id": "f46c075b8c26",
+     "group_key": "hyperscale data reports 36",
+     "title": "Hyperscale Data Reports $36 Million In Cash And Restricted Cash As Michigan AI Data Center Nears Energization",
+     "publisher": "Amit Chowdhry",
+     "url": "https://pulse2.com/hyperscale-data-reports-36-million-in-cash-and-restricted-cash-as-michigan-ai-data-center-nears-energization/",
+     "published_at": "2026-12-08T12:23:14.000Z",
+     "amount_hint": "$36 Million",
+     "snippet": "Hyperscale Data reported approximately $36 million in combined cash and restricted cash as of Nov. 30, 2026, and said it was close to energizing the first phase of its Michigan AI data center. The company is targeting December 2026 to bring the first 10 megawatts of AI capacity online.\nThe post Hyperscale Data Reports $36 Million In Cash And Restricted Cash As Michigan AI Data Center Nears Energization appeared first on Pulse 2.0 .",
+     "text_status": "ok",
+     "text": "Hyperscale Data Reports $36 Million In Cash And Restricted Cash As Michigan AI Data Center Nears Energization\nBy Amit Chowdhry\nToday at 7:23 AM\nHyperscale Data Reports $36 Million In Cash And Restricted Cash As Michigan AI Data Center Nears Energization\nHyperscale Data reported approximately $36 million in combined cash and restricted cash as of Nov. 30, 2026, and said it was close to energizing the first phase of its Michigan AI data center. The company is targeting December 2026 to bring the first 10 megawatts of AI capacity online.\nThe reported balance includes cash subject to limits on its use. Hyperscale Data did not specify how much of the $36 million was restricted or how much was available to fund the Michigan project.\nThe company first disclosed its December target in its third-quarter results on Nov. 19. The timing still depends on financing availability, construction progress, equipment procurement, commissioning and customer deployment requirements. CEO William B. Horne said the company’s immediate priority is completing the work needed to bring the capacity online for its customer.\nHyperscale Data owns and operates a data center through its wholly owned subsidiary Sentinum, which provides colocation and hosting services. The company also expects to divest Ault Capital Group in 2027 through a voluntary exchange of eligible preferred shares for shares in that subsidiary. After the divestiture, Hyperscale Data expects its remaining operations to center on data centers for high-performance computing. It would also retain its digital assets and its Omnipresent Robotics subsidiary.\nKEY QUOTE\n“We are very close to energizing the initial phase of our Michigan AI data center. Our focus is on completing the work necessary to bring this capacity online and delivering on our commitments to our customer. This is an important step in building our AI infrastructure business.”\nWilliam B. Horne, Co-Executive Chairman And CEO Of Hyperscale Data\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter."
+    }
+   ]
+  },
+  {
+   "group_key": "obin",
+   "company_guess": "Obin AI",
+   "amount_hint_usd": 35000000,
+   "articles": [
+    {
+     "id": "6e8df023f663",
+     "group_key": "obin",
+     "title": "Obin AI raises funding for AI agents at financial institutions",
+     "publisher": "Axios",
+     "url": "https://www.axios.com/pro/fintech-deals/2026/12/08/obin-28m-automate-financial-workflows",
+     "published_at": "2026-12-08T13:03:14.000Z",
+     "amount_hint": null,
+     "snippet": "Obin AI raises funding for AI agents at financial institutions Axios",
+     "text_status": "blocked:403",
+     "text": null
+    },
+    {
+     "id": "99be3c4bb6f8",
+     "group_key": "obin",
+     "title": "Obin Raises $35 Million to Scale Agentic Transformation Across Financial Services",
+     "publisher": "Financial IT",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWhWelM2OXI4QV9wNzFKZEpqMmMtUVpGcW5DTVRqWi1sR2tweGMyTFBNZExkZFIwc2hkX1VDWmFwUC1lZXpEYzRGRHF4MlpyRXMzdVdtSVBodGxQXzNUY2U0LUVjZ2NSUEJ3RzFBZm5sNGpNM25keW1vU2hEOXBQQzF6NWVNZkZkRFdoNF83WmpkWnItUHJfanRhc1ZsQUd2MHVuTlBfQlJ6ZTBaY1I2R0NuTkswYU96eks1enVGbTI?oc=5",
+     "published_at": "2026-12-08T14:37:30.000Z",
+     "amount_hint": "$35 Million",
+     "snippet": "Obin Raises $35 Million to Scale Agentic Transformation Across Financial Services Financial IT",
+     "text_status": "skipped",
+     "text": null
+    },
+    {
+     "id": "bcbda2bfb0e1",
+     "group_key": "obin",
+     "title": "Obin Reaches $35 Million In Funding To Deploy AI Agents Across Financial Services",
+     "publisher": "Amit Chowdhry",
+     "url": "https://pulse2.com/obin-reaches-35-million-in-funding-to-deploy-ai-agents-across-financial-services/",
+     "published_at": "2026-12-08T13:52:20.000Z",
+     "amount_hint": "$35 Million",
+     "snippet": "Obin has raised $35 million across its Series A and earlier financing. Peak XV Partners led the Series A, with investment from New York Life and participation from existing investor Motive Partners. Obin did not disclose the size of the Series A separately.\nThe post Obin Reaches $35 Million In Funding To Deploy AI Agents Across Financial Services appeared first on Pulse 2.0 .",
+     "text_status": "skipped",
+     "text": null
+    }
+   ]
+  },
+  {
+   "group_key": "coframe",
+   "company_guess": "Coframe",
+   "amount_hint_usd": 35000000,
+   "articles": [
+    {
+     "id": "eced597d0ab1",
+     "group_key": "coframe",
+     "title": "Coframe raises $35M for its 'living internet': how its AI testing agents work and what to check first",
+     "publisher": "OpenTools",
+     "url": "https://opentools.ai/news/coframe-35m-funding-ai-cro-agents-what-to-know",
+     "published_at": "2026-12-08T11:57:15.000Z",
+     "amount_hint": "$35M",
+     "snippet": "Coframe raises $35M for its 'living internet': how its AI testing agents work and what to check first OpenTools",
+     "text_status": "thin",
+     "text": "Share this article\nPost Share Copy Link"
+    }
+   ]
+  }
+ ]
+}
