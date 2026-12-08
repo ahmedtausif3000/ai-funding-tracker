@@ -1,0 +1,14 @@
+# Run 2026-12-08-1529
+- Feed health: 27 feeds fetched, 26 returned HTTP 200, 1 failed (see candidates.json stats); 135 candidates in 58 groups, 6 parts.
+- Counts: 135 candidates, 58 rows extracted, 43 inserted, 15 merged into existing rounds, 35 of the inserts out of scope; 304 rounds in view (1733 total).
+- In-scope rounds added:
+  - Overland AI: $360M Series B (incl. ~$60M venture debt), lead Benchmark
+  - Epana: $118M launch round (type unspecified), leads Dimension Capital / Perceptive Advisors / Hummingbird Ventures
+  - Ceres: $65M Series A, lead Maverick Silicon
+  - Reflexivity: $52M Series C, lead LSEG
+  - Inco AI: $45M Seed, leads B Capital / E14 / Tectonic
+  - Formal: $35M Series A, lead a16z
+  - Opmed: $30M Series B, lead Viola Growth (HQ conflict: Boston vs Israel, kept US)
+  - Obin: $28M Series A (of $35M total), lead Peak XV
+- Coframe ($25M Series A, announced 2026-11-09) re-appeared; merged into the existing round.
+- Suspicious / judgement calls: Atom Computing ($355M Series D, Boulder) marked non-AI so out of view; Edged US $1.7B is debt (Other); A24 $400M is not AI; Composio is only "in talks"; WebFetch of globenewswire was blocked (host not allowed), so Overland lead came from search results.
