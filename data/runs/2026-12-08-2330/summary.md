@@ -1,0 +1,11 @@
+# Run 2026-12-08-2330
+- Feed health: 26/27 feeds OK; techfundingnews returned 403; Google News was rate limited.
+- Counts: 39 candidates (19 groups), 19 rows extracted, 13 inserted, 6 merged, 308 in view (1746 total rounds).
+- In-scope rounds added:
+  - Mecka: $126M Series C, led by Lightspeed (New York)
+  - Formal: $35M Series A, led by a16z (San Francisco)
+  - Obin: $35M cumulative (Series A + prior), no lead stated (New York)
+  - LiteLLM: $24.7M, led by Kleiner Perkins (San Francisco)
+  - Zo: $20M Series A, lead not verified in text (Brooklyn)
+  - Concept: $18M Seed, led by a16z (San Francisco)
+- Suspicious: HQ for Mecka, Formal, Obin, Zo, Concept came from web searches, not article text. Jeyou and Slice had headline only, so HQ is unknown. Obin's $35M is cumulative, not a single round.
