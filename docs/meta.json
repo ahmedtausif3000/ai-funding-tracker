@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T14:07:47.065Z",
-  "last_run": "2026-12-08-2330",
-  "total_rounds": 1746,
-  "in_view": 308,
+  "generated_at": "2026-12-09T23:09:30.509Z",
+  "last_run": "2026-12-09",
+  "total_rounds": 1795,
+  "in_view": 318,
   "week": {
-    "count": 27,
-    "total_usd": 9948700000,
+    "count": 37,
+    "total_usd": 11137700000,
     "largest": {
       "company": "Baseten",
       "amount_usd": 3000000000
@@ -22,114 +22,6 @@
     ]
   },
   "runs": [
-    {
-      "run_date": "2026-11-09",
-      "inserted": 4,
-      "merged": 62,
-      "excluded_on_insert": 3,
-      "total_rounds": 66,
-      "in_view": 22,
-      "fetch": {
-        "feeds": [
-          {
-            "id": "gnews-1",
-            "status": 200,
-            "items": 22
-          },
-          {
-            "id": "gnews-2",
-            "status": 200,
-            "items": 29
-          },
-          {
-            "id": "gnews-3",
-            "status": 200,
-            "items": 30
-          },
-          {
-            "id": "gnews-4",
-            "status": 200,
-            "items": 32
-          },
-          {
-            "id": "gnews-5",
-            "status": 200,
-            "items": 25
-          },
-          {
-            "id": "gnews-6",
-            "status": 200,
-            "items": 27
-          },
-          {
-            "id": "gnews-7",
-            "status": 200,
-            "items": 27
-          },
-          {
-            "id": "gnews-8",
-            "status": 200,
-            "items": 10
-          },
-          {
-            "id": "prnewswire-vc",
-            "status": 200,
-            "items": 20
-          },
-          {
-            "id": "alleywatch",
-            "status": 200,
-            "items": 10
-          },
-          {
-            "id": "techcrunch-venture",
-            "status": 200,
-            "items": 20
-          },
-          {
-            "id": "techcrunch-funding",
-            "status": 200,
-            "items": 20
-          },
-          {
-            "id": "techcrunch-ai",
-            "status": 200,
-            "items": 20
-          },
-          {
-            "id": "techfundingnews",
-            "status": 200,
-            "items": 10
-          },
-          {
-            "id": "crunchbase-news",
-            "status": 200,
-            "items": 10
-          },
-          {
-            "id": "crunchbase-news-ai",
-            "status": 200,
-            "items": 10
-          }
-        ],
-        "raw_items": 236,
-        "prefiltered": 11,
-        "dropped": {
-          "not_funding": 94,
-          "no_ai_hint": 7,
-          "below_min": 32,
-          "fund_close": 2,
-          "seen": 87,
-          "duplicate_link": 3,
-          "known_round": 5
-        },
-        "groups": 10,
-        "selected_groups": 6,
-        "candidates": 6,
-        "articles_fetched": 5,
-        "google_rate_limited": false
-      }
-    },
     {
       "run_date": "2026-11-10",
       "superseded_by": "catchup-2026-11-10_2026-11-17",
@@ -4864,6 +4756,171 @@
         "selected_groups": 34,
         "candidates": 51,
         "articles_fetched": 17,
+        "google_rate_limited": true
+      }
+    },
+    {
+      "run_date": "2026-12-09",
+      "inserted": 49,
+      "merged": 12,
+      "excluded_on_insert": 39,
+      "corrected": 15,
+      "total_rounds": 1795,
+      "in_view": 318,
+      "fetch": {
+        "feeds": [
+          {
+            "id": "gnews-1",
+            "status": 200,
+            "items": 100
+          },
+          {
+            "id": "gnews-2",
+            "status": 200,
+            "items": 68
+          },
+          {
+            "id": "gnews-3",
+            "status": 200,
+            "items": 100
+          },
+          {
+            "id": "gnews-4",
+            "status": 200,
+            "items": 65
+          },
+          {
+            "id": "gnews-5",
+            "status": 200,
+            "items": 43
+          },
+          {
+            "id": "gnews-6",
+            "status": 200,
+            "items": 58
+          },
+          {
+            "id": "gnews-7",
+            "status": 200,
+            "items": 63
+          },
+          {
+            "id": "gnews-8",
+            "status": 200,
+            "items": 22
+          },
+          {
+            "id": "gnews-g1",
+            "status": 200,
+            "items": 53
+          },
+          {
+            "id": "gnews-g2",
+            "status": 200,
+            "items": 76
+          },
+          {
+            "id": "gnews-g3",
+            "status": 200,
+            "items": 45
+          },
+          {
+            "id": "gnews-g4",
+            "status": 200,
+            "items": 57
+          },
+          {
+            "id": "gnews-g5",
+            "status": 200,
+            "items": 80
+          },
+          {
+            "id": "gnews-g6",
+            "status": 200,
+            "items": 58
+          },
+          {
+            "id": "gnews-g7",
+            "status": 200,
+            "items": 41
+          },
+          {
+            "id": "gnews-g8",
+            "status": 200,
+            "items": 39
+          },
+          {
+            "id": "gnews-g9",
+            "status": 200,
+            "items": 96
+          },
+          {
+            "id": "prnewswire-vc",
+            "status": 200,
+            "items": 20
+          },
+          {
+            "id": "alleywatch",
+            "status": 200,
+            "items": 10
+          },
+          {
+            "id": "pulse2",
+            "status": 200,
+            "items": 120
+          },
+          {
+            "id": "citybiz",
+            "status": 200,
+            "items": 60
+          },
+          {
+            "id": "techcrunch-venture",
+            "status": 200,
+            "items": 20
+          },
+          {
+            "id": "techcrunch-funding",
+            "status": 200,
+            "items": 20
+          },
+          {
+            "id": "techcrunch-ai",
+            "status": 200,
+            "items": 20
+          },
+          {
+            "id": "techfundingnews",
+            "status": 403,
+            "items": 0
+          },
+          {
+            "id": "crunchbase-news",
+            "status": 200,
+            "items": 10
+          },
+          {
+            "id": "crunchbase-news-ai",
+            "status": 200,
+            "items": 10
+          }
+        ],
+        "raw_items": 1295,
+        "prefiltered": 298,
+        "dropped": {
+          "not_funding": 199,
+          "no_ai_hint": 151,
+          "below_min": 162,
+          "fund_close": 14,
+          "seen": 237,
+          "duplicate_link": 227,
+          "known_round": 188,
+          "noise": 7
+        },
+        "groups": 127,
+        "selected_groups": 65,
+        "candidates": 110,
+        "articles_fetched": 38,
         "google_rate_limited": true
       }
     }

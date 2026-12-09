@@ -1,0 +1,17 @@
+# Run 2026-12-09
+- Feed health: all gnews feeds returned 200 (see candidates.json stats); 110 candidates in 65 groups.
+- Counts: 61 rows extracted, 49 inserted, 12 merged into existing rounds, 318 in view (1795 total).
+- In-scope US AI rounds added (approx., US HQ known and AI-tagged):
+  - Exa — $500M Series D, lead Menlo Ventures
+  - Setpoint — ~$330M growth equity, Hg
+  - DatologyAI — $100M Series B, co-led Bain Capital Ventures / NEA
+  - Hercules — $41M Series A, lead General Catalyst
+  - Perimeter Compute — $41M Seed, lead Prelude Ventures
+  - Karta — $50M Series B, lead Norwest
+  - Tapstitch — $42M Series A
+  - Obin AI — $35M Series A, lead Peak XV
+  - Astrocade — $60M Series B
+  - Xage Security — $65M Series C (HQ from general knowledge)
+  - Slip Robotics — $60M (round type undisclosed)
+  - Giga Energy — $465M (title only, low confidence)
+- Suspicious: many items were title-only (blocked 403 / Google News links; citybiz host not reachable for WebFetch; web searches for Giga Energy, Kaon, Setpoint found nothing). Kaon, Valkai, Perfect, Tessera, Circuit Mind, Oolka have unknown HQ. Chaos Industries and Lightcap startup were only "in talks" and are excluded. Amca ($960M Series C, LA) has no explicit AI claim, so is not tagged AI.
