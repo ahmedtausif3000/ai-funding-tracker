@@ -1,0 +1,13 @@
+# Run 2026-12-10-1942
+- Feed health: 26 of 27 feeds returned 200; techfundingnews returned 403.
+- Candidates: 47 groups in 5 parts; 45 rows extracted; merge: 39 inserted, 6 merged; 327 rounds in view (1851 total).
+- In-scope rounds added:
+  - Rogo: $400M Series E, led by Bessemer and General Catalyst
+  - ZaiNar: $190M Series A2, co-led by Steve Jurvetson and IfMagic Ventures
+  - Auterion: $150M Series C, led by Valor Equity Partners
+  - Runlayer: $90M Series B, led by ICONIQ
+  - Hercules: $41M Series A, led by General Catalyst
+  - Zoomlogi: $28M Seed/Series A, led by Flare Capital Partners and General Catalyst
+  - Lucidean: $44M Series A, led by Socratic Partners
+  - Ascertain: $24M, co-led by Deerfield Management and Alive VC
+- Suspicious: Kaon ($265M, a16z) and Tacit Labs ($48M, Sequoia/a16z) have no HQ stated, so they are not in scope. Web lookups confirmed nothing, and I did not guess. Broccoli AI's date and HQ are uncertain. LogicOrigin and the Pfizer "AI gateway" item had no usable text. Wally Health's round dates from Oct 7.
