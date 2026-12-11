@@ -1,0 +1,675 @@
+{
+  "run_date": "2026-12-11",
+  "generated_at": "2026-12-11T05:51:00.825Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 100
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 90
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 100
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 66
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 58
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 11
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 50
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 71
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 49
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 52
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 99
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 53
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 40
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 45
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 84
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 1324,
+    "prefiltered": 235,
+    "dropped": {
+      "not_funding": 240,
+      "no_ai_hint": 123,
+      "below_min": 151,
+      "fund_close": 14,
+      "seen": 324,
+      "duplicate_link": 237,
+      "known_round": 216
+    },
+    "groups": 92,
+    "selected_groups": 15,
+    "candidates": 19,
+    "articles_fetched": 10,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "e43ba28f5d88",
+      "company_guess": "AI",
+      "amount_hint_usd": 3750000000,
+      "candidate_ids": [
+        "e43ba28f5d88"
+      ]
+    },
+    {
+      "key": "pacific steel group",
+      "company_guess": "Pacific Steel Group",
+      "amount_hint_usd": 425000000,
+      "candidate_ids": [
+        "9a02869dc58e"
+      ]
+    },
+    {
+      "key": "corsair capital",
+      "company_guess": "Corsair Capital",
+      "amount_hint_usd": 380000000,
+      "candidate_ids": [
+        "28db8f5623f4"
+      ]
+    },
+    {
+      "key": "bullhound capital",
+      "company_guess": "Bullhound Capital",
+      "amount_hint_usd": 320000000,
+      "candidate_ids": [
+        "ebf1303cddbd"
+      ]
+    },
+    {
+      "key": "european energy",
+      "company_guess": "European Energy",
+      "amount_hint_usd": 181000000,
+      "candidate_ids": [
+        "44067d60592b"
+      ]
+    },
+    {
+      "key": "poin2 takes grand",
+      "company_guess": "Poin2 Technology Takes Grand",
+      "amount_hint_usd": 142000000,
+      "candidate_ids": [
+        "1e2ed2e49733"
+      ]
+    },
+    {
+      "key": "microagi seeks over 100m",
+      "company_guess": "Microagi seeks over $100M",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "720dbb7239de"
+      ]
+    },
+    {
+      "key": "synthetic gas startup",
+      "company_guess": "Synthetic Gas Startup",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "308e0807e12a"
+      ]
+    },
+    {
+      "key": "tbx",
+      "company_guess": "TBX",
+      "amount_hint_usd": 30000000,
+      "candidate_ids": [
+        "49053eea8094",
+        "fc9f69bef3ad",
+        "6f302167b938",
+        "038ad7b3c557",
+        "48b5a2d5c278"
+      ]
+    },
+    {
+      "key": "shravin bharti mittals unbound",
+      "company_guess": "Shravin Bharti Mittal's Unbound",
+      "amount_hint_usd": 30000000,
+      "candidate_ids": [
+        "2da6305e0778"
+      ]
+    },
+    {
+      "key": "blue forest",
+      "company_guess": "Blue Forest",
+      "amount_hint_usd": 17000000,
+      "candidate_ids": [
+        "181d96c3abb6"
+      ]
+    },
+    {
+      "key": "chinas zingtech",
+      "company_guess": "China's Zingtech",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "d3260633c79b"
+      ]
+    },
+    {
+      "key": "acemicromatic mit amit",
+      "company_guess": "AceMicromatic MIT (AmiT)",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "085f9542f8d0"
+      ]
+    },
+    {
+      "key": "zfunds",
+      "company_guess": "ZFunds",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "0cd9d98e5bfd"
+      ]
+    },
+    {
+      "key": "tensormesh",
+      "company_guess": "Tensormesh",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "0e364040c3f2"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "e43ba28f5d88",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "publisher": "Julie Bort",
+      "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "published_at": "2026-12-10T21:09:57.000Z",
+      "publisher_url": null,
+      "snippet": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+      "source_feed": "techcrunch-funding",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 3750000000,
+        "currency": "USD",
+        "raw": "$3.75B"
+      },
+      "company_guess": "AI",
+      "group_key": "e43ba28f5d88",
+      "group_rank": 0,
+      "resolved_url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "text": "In Brief\nPosted:\n1:09 PM PST · December 10, 2026\nImage Credits: Getty Images\nJulie Bort\nAI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise\nRogo , which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, it says , co-led by Bessemer Venture Partners and General Catalyst.\nThis round follows the startup’s $160 million Series C announced in April that reportedly valued it at $2 billion .\nTrue, that’s not the fastest back-to-back raise , nor the biggest jump in valuation among AI startups selling to enterprises during these bullish days. But Rogo backer Keith Rabois says one major thing stands out: Its revenue trajectory is real. Rogo says that it has now surpassed $100 million in annual recurring revenue (ARR).\nRabois posted on X: “29/30 of the world’s top banks are customers. And this is real ARR:).”\nHe means that this is a measurement of actual revenue under contract, not the other, more popular ARR these days: annualized run rate. Run rate is a metric that projects how much revenue would roll in if a current period’s success (typically a month or quarter, but it has been used sometimes even for a single day ) were to continue for a year.\nRogo tells TechCrunch that ARR has grown nearly 6x since January, and it counts more than 500 firms as customers, including big names like Rothschild & Co, Jefferies, Lazard, Moelis, and Nomura.\nInvestors who participated in the round included Sapphire Ventures, Pershing Square, Hedosophia, and existing investors Sequoia, Khosla Ventures, Thrive Capital, Kleiner Perkins, J.P. Morgan Growth Equity Partners, and others.\nTopics\nFunding , Fundraising , In Brief , Startups\n2027\nSan Francisco\nGet an Early Peek at the Next TechCrunch Disrupt\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\nSign up for our waitlist\nRegister Now\nNewsletters\nSee More\nSubscribe for the industry’s biggest tech news\nTechCrunch Daily News\nEvery weekday and Sunday, you can get the best of TechCrunch’s coverage.\nTechCrunch Mobility\nTechCrunch Mobility is your destination for transportation news and insight.\nStartups Weekly\nStartups are the core of TechCrunch, so get our best coverage delivered weekly.\nStrictlyVC\nProvides movers and shakers with the info they need to start their day.\nNo newsletters selected.\nSubscribe\nBy submitting your email, you agree to our Terms and Privacy Notice .\nRelated\nStartups\nRunlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman\nJulie Bort\n7 hours ago\nTransportation\nTesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers\nKirsten Korosec\n16 hours ago\nAI\nNvidia just issued a slew of new warnings about problems with its business\nJulie Bort\n1 day ago\nLatest in Startups\nStrictlyVC Mountain View 2027\nStrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4\nTechCrunch Events\n7 hours ago\nStartups\nRunlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman\nJulie Bort\n7 hours ago\nIn Brief\nAI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise\nJulie Bort\n9 hours ago",
+      "text_status": "ok"
+    },
+    {
+      "id": "9a02869dc58e",
+      "title": "Pacific Steel Group closes $425M financing to complete California rebar mill",
+      "publisher": "https://megaproject.com/",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSnoydkFndlgwaFZzd1hiQlY5bWJ0OGxCVTIwWV9oaWNjRDZteFlqSUdRUHdOeGp2ZjZuWnFBQVlqM2M4Z0NIVDFxek1LdGpxVWhobW5lZmtDM0hvVmxOaGlabzJ5blFhajM3ZzFsRUJPYjVWczJHZFFPR3M3OEltRjMxNVBUZHVhRi1EX3ozYUdVNGNtQ1Vod1JJaU5GeC1QZ0h5ZXc0TWdpdTJvbjRN?oc=5",
+      "published_at": "2026-12-10T20:15:40.000Z",
+      "publisher_url": "https://megaproject.com",
+      "snippet": "Pacific Steel Group closes $425M financing to complete California rebar mill https://megaproject.com/",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 425000000,
+        "currency": "USD",
+        "raw": "$425M"
+      },
+      "company_guess": "Pacific Steel Group",
+      "group_key": "pacific steel group",
+      "group_rank": 0,
+      "resolved_url": "https://megaproject.com/news/steel/pacific-steel-group-closes-425m-financing-to-complete-california-rebar-mill",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "28db8f5623f4",
+      "title": "Corsair Capital Closes $380 Million Continuation Vehicle for Composition Wealth",
+      "publisher": "Win Warfield",
+      "link": "https://www.citybiz.co/article/945261/corsair-capital-closes-380-million-continuation-vehicle-for-composition-wealth/",
+      "published_at": "2026-12-10T17:44:26.000Z",
+      "publisher_url": null,
+      "snippet": "Corsair Capital, a specialist investment firm focused on financial services, has closed a single-asset continuation vehicle for Composition Wealth with... Read More\nThe post Corsair Capital Closes $380 Million Continuation Vehicle for Composition Wealth appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 380000000,
+        "currency": "USD",
+        "raw": "$380 Million"
+      },
+      "company_guess": "Corsair Capital",
+      "group_key": "corsair capital",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/945261/corsair-capital-closes-380-million-continuation-vehicle-for-composition-wealth/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "ebf1303cddbd",
+      "title": "Bullhound Capital Closes €320 Million Seventh Fund as European VC Fundraising Rises 27%",
+      "publisher": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWExCWWw2NVBpRHowdmVZS0xBeXY2d2ZFUDlFNWJlVFZuaUdqR2xBV091bkpEX01oYWloV1I2NFFpSzJBZi05VDE2T3BtS0JTamx2NXI2WnhsZlFaSlYzWFFKVnFlRXlEdURVVjB0d1hYby04X3YwY2RnS3FEbTJTanNaU1liTGpv?oc=5",
+      "published_at": "2026-12-10T13:35:00.000Z",
+      "publisher_url": "https://wisevoter.com",
+      "snippet": "Bullhound Capital Closes €320 Million Seventh Fund as European VC Fundraising Rises 27% Wisevoter",
+      "source_feed": "gnews-g4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 320000000,
+        "currency": "EUR",
+        "raw": "€320 Million"
+      },
+      "company_guess": "Bullhound Capital",
+      "group_key": "bullhound capital",
+      "group_rank": 0,
+      "resolved_url": "https://wisevoter.com/world/2026/12/10/bullhound-capital-seventh-fund-320-million",
+      "text": "Bullhound Capital Closes €320 Million Seventh Fund as European VC Fundraising Rises 27%\nPitchBook data show European VC capital raised has reached €18.2 billion this year, even as fund counts fall.\nBy Wisevoter Business Desk · Published Dec. 10, 2026, 8:35 a.m. ET\nAn illustration of a tall stack of gold-toned coins rising from a flat surface. AI Illustration. Upload story photo >\nBullhound Capital announced on Thursday, Dec. 10, that it raised €320 million for its seventh fund, the largest fundraise in the firm's history.\nThe details\nEuropean venture capital fundraising has reached €18.2 billion this year, up 27% from last year, according to PitchBook data. Fund counts stood at 153 for the year, and are projected to land around 22% below 2025's total, according to PitchBook data. The fund count and the full-year projection are PitchBook estimates.\nEmerging managers, those with three funds or fewer, have had 90 fund closes so far this year, compared with 139 in 2025. The median European VC fund size reached an all-time high of €69.7 million, up from €49.5 million in 2025. Vehicles under €50 million remain the largest category by number, but their share of fund count has dropped to 35.3%.\nVC-backed exit activity in Europe has yet to pick up, with both count and value trailing 2025 levels.\nTimeline\nDec. 10, 2026: Bullhound Capital announced the €320 million close of its seventh fund.\n2026: European VC capital raised reached €18.2 billion, up 27% from last year, according to PitchBook data.\nFurther reading\nExplore more in Startups coverage on Wisevoter.com.\nSource note: This article includes information reported by Pitchbook.\nWE Participate i\nUpload story photo ↗\nUpdate this story ↗\nSubmit a new story ↗\nToday's stories\nStartups 1\nKwaZulu-Natal Student Warren Mkhize Wins EDHE Absa Studentpreneur of the Year Title\nStartups 2\nAfrican Startups Raised an Estimated $10bn in the 2021-2022 Boom, Then Many Shut Down or Entered Administration\nStartups 3\nNew Australian Business Numbers Rise 7.3% in November 2026 Even as Company Registrations Fall 23.1%\nStartups 4\nManitoba's Early-Stage Business Activity Lags Rest of Canada, Global Report Finds\nStartups 5\nMax Dent Named on Forbes Australia 30 Under 30 List for Casa Spirits\nStartups 6\nPlaid May Pursue IPO as Early as Q1 2027 at $15 Billion Valuation, Report Says\nTrending polls\nElections\nWould you support Ocasio-Cortez moving from the House to the Senate?\n▲ Yes ▼ No\nElections\nWould you support Ocasio-Cortez moving from the House to the Senate?\n▲ Yes ▼ No\nPolitical Parties\nDo you think long-serving senators should step aside for new leaders?\n▲ Yes ▼ No\nSpace\nDo you think the U.S. should keep funding large space telescope projects like Roman?\n▲ Yes ▼ No",
+      "text_status": "ok"
+    },
+    {
+      "id": "44067d60592b",
+      "title": "European Energy Raises €181 Million for Hybrid Cluster in Denmark",
+      "publisher": "energynews.pro",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNWVZTHUzV0hyN1h1RWlaVjFkX0Z6bXR2SzhtUVR3S19rQ2tmNTdENVpKckx5Q01wenNaMnZ2Y0trWkMzU0tsVGlZaDA1U3RUYUNFUHNaTzl3SU9PdlY5V1o3U2JNZE52QnFWTHZYX0pwVE12dG9RUFB1YVRNNXJNOGhCZUhfUGpHckdPZ25hQzNsZVlR?oc=5",
+      "published_at": "2026-12-11T02:47:00.000Z",
+      "publisher_url": "https://energynews.pro",
+      "snippet": "European Energy Raises €181 Million for Hybrid Cluster in Denmark energynews.pro",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 181000000,
+        "currency": "EUR",
+        "raw": "€181 Million"
+      },
+      "company_guess": "European Energy",
+      "group_key": "european energy",
+      "group_rank": 0,
+      "resolved_url": "https://energynews.pro/en/european-energy-raises-181-million-for-hybrid-cluster-in-denmark",
+      "text": "Security Check\nYour browser is being verified\nConsulting the crowd...\nPowered by\nCrowdSec\nWhy am I seeing this?\nWhy am I seeing this?\nClose\nThis page runs a brief security check to confirm you are not a bot.\nThe verification is automatic and typically completes within a few seconds. No action is required on your part.\nCookies must be enabled for this site: the result of the check is stored in one.\nThis check is powered by CrowdSec , a collaborative cybersecurity platform.",
+      "text_status": "ok"
+    },
+    {
+      "id": "1e2ed2e49733",
+      "title": "Poin2 Technology Takes Grand Prize After Raising $142 Million",
+      "publisher": "코리아스타트업포스트",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NS2ZWaFo3aktwWGpIbk5rRWZxNnZvX2dVM2ZzTlBDdVk4QU9vdEZVVGJsbFpxdGZSdEhtMGtEbmE5WUg4bUFweFR3Y2J5VXo5YVlDcw?oc=5",
+      "published_at": "2026-12-11T01:37:00.000Z",
+      "publisher_url": "https://www.kspost.biz",
+      "snippet": "Poin2 Technology Takes Grand Prize After Raising $142 Million 코리아스타트업포스트",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 142000000,
+        "currency": "USD",
+        "raw": "$142 Million"
+      },
+      "company_guess": "Poin2 Technology Takes Grand",
+      "group_key": "poin2 takes grand",
+      "group_rank": 0,
+      "resolved_url": "https://www.kspost.biz/en-us/articles/3438",
+      "text": "Named a 2026 Core Company by the Seoul Investment Promotion Foundation; Reco, Fraser Therapeutics and Airbility also honored\nThe Seoul Investment Promotion Foundation, the Seoul Metropolitan Government’s agency dedicated to attracting overseas investment, awarded a total of 40 million won in activity grants to four innovative startups that have scored major investment wins on the global stage. The grand prize went to AI connectivity startup Poin2 Technology, which raised $142 million (about 190 billion won) in Series B funding from global giants including NVIDIA.\nAttendees at the 2026 Core Company Family Day & Networking Day, hosted by the Seoul Investment Promotion Foundation, pose for a group photo.\nThe Seoul Investment Promotion Foundation, chaired by Lee Ji-hyung, said on the 11th that it held the 2026 Core Company Family Day & Networking Day on the 10th at the Seoul International Finance Office in Yeouido. The event drew a large gathering of domestic and international investors and representatives of related organizations, and featured an awards ceremony for startups with outstanding results and a global VC networking event.\nAI connectivity innovator Poin2 Technology wins grand prize\nSelected for the grand prize following a review of this year’s global fundraising results, Poin2 Technology is a deep-tech company with proprietary e-Tube technology that addresses a key cause of performance degradation in AI data centers: bottlenecks in interconnects between GPUs. The technology transmits radio-frequency (RF) signals through plastic waveguides without lasers, dramatically reducing the transmission-distance limitations of copper cables and the substantial power and cost burdens of fiber-optic cables.\nPoin2 Technology recently demonstrated its technological prowess by raising $142 million in Series B funding from leading domestic and international investors, including NVIDIA, Arm, Maverick Silicon and LB Investment. The company plans to use the award as a springboard to accelerate investment in large-scale production and its push into the global AI data center market.\nClimate tech, biotech and defense startups break into global markets\nThe top excellence award went to Reco , a climate-tech startup that operates UpBox, an integrated management solution for commercial and industrial waste. Reco has digitized the entire waste-distribution process, including the collection and transport of more than 80 types of business waste, on-site disposal consulting and ESG report services. It has secured more than 6,500 clients and is poised to make the leap to becoming a global unicorn.\nExcellence awards went to biotech company Fraser Therapeutics and aerospace and defense startup Airbility . Fraser Therapeutics has attracted a collaboration with global pharmaceutical company Johnson & Johnson (J&J) through its targeted protein degradation (TPD) platform, bringing its cumulative investment to 99.4 billion won. Airbility, which is developing an AI-powered counter-drone interception system based on high-speed eVTOL aircraft, is pursuing export opportunities in earnest, building on a Series A investment led by Silicon Valley VC Sazze Partners.\n40 million won in reimbursements; global VCs hold reverse IR session\nThe four selected companies will receive a total of 40 million won in support: 20 million won for the grand prize winner, 10 million won for the top excellence award winner, and 5 million won for each excellence award winner. The grants will reimburse eligible expenses that startups actually incurred in overseas fundraising activities, including participation fees for overseas investor relations events and meetups, local expenses, overseas entity setup costs and proof-of-concept (PoC) costs.\nAt a seminar held after the awards ceremony, representatives from Snowflake Korea and Hyeseong Accounting Corporation discussed global AI and investment trends, respectively. The event also featured a “reverse IR” session in which global VCs, including Highlight Capital, Strong Ventures and PKSHA Capital, presented their investment strategies, sparking lively exchanges with participating companies.\n“Sharing practical strategies for winning over overseas VCs and helping Korean startups go global”\nAt the event, Kim Hyuk, CEO of machine-vision AI inspection startup Resolution, which attracted investment from Silicon Valley VC Hustle Fund, and Jung Woo-hyung, an executive at Poin2 Technology, spoke about how to secure overseas VC investment and strategies for each stage. Their presentations drew an enthusiastic response from attendees.\nLee Ji-hyung, chair of the Seoul Investment Promotion Foundation, said, “This year, promising Seoul-based companies attracted significant investment from global investors, demonstrating the outstanding technological competitiveness of Seoul startups. The foundation will continue to provide comprehensive investment networks and support to connect promising Seoul companies closely with overseas investors and help them expand into global markets.”\n#Poin2 Technology #Seoul Investment Promotion Foundation #Reco #Fraser Therapeutics #Airbility #overseas investment #Series B #startup investment\n서영준\n기자\nyjseo@kspost.biz\n연관기사\nInvest Seoul Targets Singapore’s Financial Hub, Sending 10 Fintech Startups",
+      "text_status": "ok"
+    },
+    {
+      "id": "720dbb7239de",
+      "title": "Microagi seeks over $100M funding at $1.1B valuation in latest talks",
+      "publisher": "FlipItMoney",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSTQ2OTBUQ0ZWNlZBVmVNOWhRY2xsU1N4VDhwSjZjbGo2QWZBV2hZclZjRXFJQTdlRVZUZmdvbHdYaWRYZ2VLTENqUGZwX1FYcS1rQkVTWXUwYXFPeVdtSHR1dUJOS3VISHhmUWdlTlJDbzdJeTVQZFBSc0FlMS13QTJxUmx5YldHRGpEM01LdHN3dkNVX0Nn?oc=5",
+      "published_at": "2026-12-09T12:57:08.000Z",
+      "publisher_url": "https://flipit.money",
+      "snippet": "Microagi seeks over $100M funding at $1.1B valuation in latest talks FlipItMoney",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100M"
+      },
+      "company_guess": "Microagi seeks over $100M",
+      "group_key": "microagi seeks over 100m",
+      "group_rank": 0,
+      "resolved_url": "https://flipit.money/flips/microagi-seeks-over-100m-funding-at-11b-valuation-in-latest-talks",
+      "text": "Home Flips Calculators Editorials Tutorials\nLoan In 5 Min\nAd\n9/12/2026, 6:25:02 pm\nMicroagi seeks over $100M funding at $1.1B valuation in latest talks\nEurope’s robotics sector is seeing a dramatic surge in investor interest, with Munich-based startup Microagi now in talks to raise more than $100 million at a pre-money valuation north of $1.1 billion. Less than five months after securing a record-breaking $55 million seed round in July, Microagi is seeking fresh capital as it prepares for its planned commercial deployments with European manufacturers in early 2027, according to a person familiar with the deal. The terms of the fundraising are not finalized, and could change before the round closes. Microagi has not commented on the ongoing process.\nMicroagi’s rapid momentum underscores global enthusiasm for robotics and what investors are calling “physical AI,” where artificial intelligence systems are designed to interact directly with the physical world. Founded in 2025 by a team of former Formula One engineers and AI researchers, the company specializes in training robots for factory environments in industries like automotive, logistics, and food production. Unlike some robotics firms that design their own hardware, Microagi focuses on adapting existing robots to a customer’s needs using general-purpose AI models trained from data collected from actual human workers.\nThe startup’s data collection platform, Shift, gained viral attention in the summer by offering free apartment cleanings in New York and private chef services in San Francisco in exchange for permission to gather first-person footage of human work. In October, CEO Bercan Kilic said that Shift had reached a $100 million annualized revenue run rate just six months after launching, thanks to robust demand for its data-driven training approach.\nWhen Microagi raised its $55 million seed round - reported as Germany's largest to date - the round was led by venture capital firm Hummingbird, with participation from Northzone, LocalGlobe, Village Global, and Redalpine. At the time, five companies were using Microagi’s platform to collect training data, according to an earlier interview with Business Insider.\nMicroagi operates in a fiercely competitive sector. Mecka AI, which takes a similar approach by collecting human work data to train and deploy robots, is currently valued at $1.4 billion and is backed by prominent investors including Lightspeed Venture Partners, Sequoia Capital, and Nvidia. Meanwhile, Field AI has surpassed $100 million in revenue from over 30 customers, and Skild AI recently reported more than $100 million in annual recurring revenue, serving more than 60 clients with projects ranging from assembly of Nvidia systems with Foxconn to kitchen pilots with Mitsui in Japan.\nRobotics startups worldwide have raised a record $97.3 billion in 2026, more than doubling the $47.4 billion total from all of 2025, according to Crunchbase. As factories in Europe and the US confront accelerating labor shortages, especially as experienced workers retire with insufficient replacements, Microagi’s CEO has emphasized the necessity of deploying advanced robotics to maintain competitiveness and enable reshoring of manufacturing.\n“If you run factories, the math is already on your desk,” Kilic said. “Your most experienced people retire this decade, and their replacements were never born. Reshoring only works if the robots do.”\nTechnology\nAd\nMore Flips\nAd\nGet real-time finance, business & capital market news in 50 words and get recommendations from top brokers delivered to your phone.\nLegal Privacy Policy Terms & Conditions Delete Account\nContact Info\n807–808, 8th Floor, IRIS Tech Tower\nSohna Road, Sector 48\nGurugram, Haryana – 122018\nMukesh@flipitnews.com\n+91 - 9999956840\nflipit.money\nAll Rights Reserved. Entroq Technologies Private Limited © 2022- 2026",
+      "text_status": "ok"
+    },
+    {
+      "id": "308e0807e12a",
+      "title": "Synthetic Gas Startup Raises $100 Million to Tackle Europe’s Energy Crisis",
+      "publisher": "Energy Connects",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTmZoNm13dk5ZbHZscVhjMjFzLWVKYXRPTzdrMmJOWFJaRFZBdlZCRTZJdlpFZGpYWG5RVDBwLUtFXzUwX3k4dU5nU3EwdU04Y3N2QnVmM2FtNnVCeFE1Z1U5Q1NKVmlUVzJoczQ5NFYta2dVY21DTE80TlBXMEtMNy13UzA2WmJtRHdVQkFPb21BcEhTeVpCaVlJeV8xbURVUUNVVmdKS1lueHFKejhkQU8tMDc3V2htZm5iSzBFNkRZay1qRlFnc1dtSlNmSnRh?oc=5",
+      "published_at": "2026-12-09T08:03:13.000Z",
+      "publisher_url": "https://www.energyconnects.com",
+      "snippet": "Synthetic Gas Startup Raises $100 Million to Tackle Europe’s Energy Crisis Energy Connects",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100 Million"
+      },
+      "company_guess": "Synthetic Gas Startup",
+      "group_key": "synthetic gas startup",
+      "group_rank": 0,
+      "resolved_url": "https://www.energyconnects.com/news/renewables/2026/december/synthetic-gas-startup-raises-100-million-to-tackle-europe-s-energy-crisis/",
+      "text_status": "blocked:503"
+    },
+    {
+      "id": "49053eea8094",
+      "title": "Banking infrastructure startup TBX raises $30 million led by Shravin Mittal’s Unbound",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOS1ptbllCTEdWSVUzYTEyRVhpTEtpRXllZnNPdmZVMjR0RFZJS3J4b1RSUWVKOWZ0Y0pfYnpqXzFCSW1RbU1fOTY2LWxyOGlQeF9qcWg5QlZub2VwWkRjMkNOaDBVMnBzbFR5MjdOMW14Nk1SMURkbU5QLWtWcWJtdzlHNnJNai1oY3dySmF2aE92ZWZUbDlKUzQtUnVTWGdsS0Eyd2loQVlia3YwalN4R0k0Wjd0ZFRyVTlNWTlGU082OTRmS0RSLXBUYjQ2Wk5TakpuNTlyOXF2Q2VQS2hQbkFRbW9xNVJDWE1uOG5RWTk?oc=5",
+      "published_at": "2026-12-11T00:30:00.000Z",
+      "publisher_url": "https://economictimes.indiatimes.com",
+      "snippet": "Banking infrastructure startup TBX raises $30 million led by Shravin Mittal’s Unbound The Economic Times",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30 million"
+      },
+      "company_guess": "TBX",
+      "group_key": "tbx",
+      "group_rank": 0,
+      "resolved_url": "https://economictimes.indiatimes.com/tech/funding/banking-infrastructure-startup-tbx-raises-30-million-led-by-shravin-mittals-unbound/articleshow/136631548.cms",
+      "text": "Mumbai: Corporate banking infrastructure startup TBX, formerly known as TransBnk, has raised $30 million in a funding round led by Unbound, the growth-stage technology investment firm founded by Shravin Bharti Mittal, son of Bharti Airtel chairman Sunil Bharti Mittal.Existing investors Bessemer Venture Partners, Arkam Ventures, Fundamentum Partnership and GMO Venture Partners also participated in the round, the company said on Friday.The",
+      "text_status": "ok"
+    },
+    {
+      "id": "fc9f69bef3ad",
+      "title": "TBX raises $30 million in Series C round led by Unbound",
+      "publisher": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkZYWVNkSnE4WnZsdU1RNGdOa21OWHZvTTF1ZnRQODkwVWxtc216SHg2UmpVWXpYaG95S1VqZ2w5R1BIS1FieEVER3ljX1pZSmFFd0pkTGM3ZTFtaW04dmtoX2p3aXlibnFLUDl5NGdOSHZPNXVRSVpZenRlUm1YWFhfS0tYSFJxRDF2ZTQtVmhMQ0pKZXphUU9rRWxvS0hLcF9FWEkxLW4yOWc1QjVsa00xSXlmMW52dVdv?oc=5",
+      "published_at": "2026-12-11T05:13:31.000Z",
+      "publisher_url": "https://www.moneycontrol.com",
+      "snippet": "TBX raises $30 million in Series C round led by Unbound Moneycontrol.com",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30 million"
+      },
+      "company_guess": "TBX",
+      "group_key": "tbx",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "6f302167b938",
+      "title": "Banking infrastructure startup TBX raises $30 million led by Shravin Mittal’s Unbound",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcjdQN2NndHpTZF85UjJNSkh0MTBJa2lTVkdxWlBPdnFkY2xmaVVvTFJJWWJjaThpS2FFQlRBSHZLTlFKSVZzYk1MdlVaSXh5djRxMEFydWNaYUJ4a1dFYnpwVUotTDNzSnFJNjZCSzJzU2ZyT3lvVlVMZnJsUWc1ZEhXY0k1NlZuQTZDakpleEJSSlZsY244WnFLQ1dRbjlVS3JTdkhCc1hWSTFLZmlvZ3hqcUc2WF9WM0RacmotZlhoeEgwa21JT3N5WmtOeW5oWXhCZU9aZVdzZ2lncjZlVi0yNTjSAeoBQVVfeXFMTkI5S3F0LTdyWE9uYzQzTkVYd3d3WUwtVlZpem8xd1lBWTJDU3pxVlFuUXphYkhrN2o2bWRKQkY1ZFZkWkhGMC1MSW5fU0t5d1J6aTkyZTUtQjAwajRsWFVqdC1LQ0Z6SVRFcXZhemJWNUQ0YTFDSEtyWjM5cDJYU3Qyb2ktekhaSHAyaGNFNW1uQUg1akt2SmxzcDMyNVRzLXZLT20wNndXbUFaLVQ1V3lfcW54cnhxZU5kYUplWmRVWG81NTZldnZfYUhZQmpub0wyT3lacFNYUXhCZmkzQjJIVjhRWjBzeTd3?oc=5",
+      "published_at": "2026-12-11T00:30:00.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "Banking infrastructure startup TBX raises $30 million led by Shravin Mittal’s Unbound The Economic Times",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30 million"
+      },
+      "company_guess": "TBX",
+      "group_key": "tbx",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "038ad7b3c557",
+      "title": "TBX Raises $30 Mn In Series C Round Led By Unbound",
+      "publisher": "bwdisrupt",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNemdTN2dHMEFCaUozZlp2MDRyZzRFRWtTTVhJSG9ZSGNNR2VVdkJwdElPNElrcWVTT0JPa2JKVlFTcVdrNW9DbU53Ni1yVC0tU2xmS3NkbFVROUpsUVl1anNmYTNyYWRNbzlEeGpqY290ZnlzZ29ud3FtREJ5ZWhJUWZxUk8xc29XeVNoLTV5MUdnc0l0?oc=5",
+      "published_at": "2026-12-11T04:21:55.000Z",
+      "publisher_url": "https://www.bwdisrupt.com",
+      "snippet": "TBX Raises $30 Mn In Series C Round Led By Unbound bwdisrupt",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "TBX",
+      "group_key": "tbx",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "48b5a2d5c278",
+      "title": "TBX (formerly TransBnk) raises $30 Mn in Series C round",
+      "publisher": "Entrackr",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbmM2bTB1N2NRNGxsX2ZlLTI4MUM1YzkwemVYdDAtZW5aZmVpdVpVODdDbEFmU28xbFZYWEdwRVJXMGR1MTFMSDlLcDV4anUtSkszTUpkaF96bW90d2lfS0x2d2tiNEhWdDN1alBWaHg2WWxTMzFSODFrVWltbTBYSjhOdldYSDRKb0RGcnpSNXPSAZABQVVfeXFMT25jNm0wdTdjUTRsbF9mZS0yODFDNWM5MHplWHQwLWVuWmZlaXVaVTg3Q2xBZlNvMWxWWFhHcEVSVzBkdTExTEg5S3A1eGp1LUpLM01KZGhfem1vdHdpX0tMdndrYjRIVnQzdWpQVmh4NllsUzMxUjgxa1VpbW0wWEo4TnZXWEg0Sm9ERnJ6UjVz?oc=5",
+      "published_at": "2026-12-11T05:27:05.000Z",
+      "publisher_url": "https://entrackr.com",
+      "snippet": "TBX (formerly TransBnk) raises $30 Mn in Series C round Entrackr",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "TBX (formerly TransBnk)",
+      "group_key": "tbx",
+      "group_rank": 4,
+      "text_status": "skipped"
+    },
+    {
+      "id": "2da6305e0778",
+      "title": "Shravin Bharti Mittal's Unbound leads $30 million Series C round in TBX",
+      "publisher": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWFE2bGllZUJ3SFV4amFCWmtTZ3dfQVhtV3FIa050SVdRcUJ5X1owUzBrX0pPOXZMREVCUzJsYlRQQW1EQjVqcW13ZWo4WXNTZXdWaDdoWHVqOHBSeHQwRHhVdng4SmQ1ZkJnN0ZGa1lzUkVyQ3dnLXVmLVRUV1JyMGlDaDM1bWwyV196RFJJZ19EWU5oNUJEcDE4NllmN0E3QWt2OFZEbDhvbF93T0pya3VmSGM2cVdYTFZndnBqdlk3bW1rQzFSR2hYSEtNVi02UVI3cTJPX2NkaXVH?oc=5",
+      "published_at": "2026-12-11T00:35:00.000Z",
+      "publisher_url": "https://www.business-standard.com",
+      "snippet": "Shravin Bharti Mittal's Unbound leads $30 million Series C round in TBX Business Standard",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30 million"
+      },
+      "company_guess": "Shravin Bharti Mittal's Unbound",
+      "group_key": "shravin bharti mittals unbound",
+      "group_rank": 0,
+      "resolved_url": "https://www.business-standard.com/companies/start-ups/shravin-bharti-mittal-s-unbound-leads-30-million-series-c-round-in-tbx-126121001523_1.html",
+      "text": "Home / Companies / Start Ups / Shravin Bharti Mittal's Unbound leads $30 million Series C round in TBX\nShravin Bharti Mittal's Unbound leads $30 million Series C round in TBX\nCorporate banking infrastructure startup TBX, formerly TransBnk, will use the funds to scale its trade finance and commercial cards businesses and expand into the US and Middle East\nVaibhav Tambe, founder and CEO, TBX Peerzada Abrar Bengaluru\n2 min read Last Updated : Dec 11 2026 | 6:05 AM IST\nListen to This Article\nCorporate banking infrastructure startup TBX (formerly TransBnk) has raised $30 million in a Series C round led by Unbound, the global growth fund founded by Shravin Bharti Mittal in 2017. Existing investors Arkam Ventures, Bessemer Venture Partners, Fundamentum Partnership and GMO Venture Partners also participated. TBX will use the funds to scale its trade finance and commercial cards businesses and to build AI-led cash and risk intelligence for global treasurers.\n“At TBX, we are building for the next hundred years of banking. Our partnership with Unbound fits our ambition to make TBX a truly global company as we expand beyond India into the Middle East and the US,” said Vaibhav Tambe, founder and CEO, TBX.\n“What stood out about TBX was the team's deep understanding of corporate banking, their relentless pace of execution, and, most importantly, the extraordinary appreciation and trust they have earned from corporates for the value their platform delivers,” said Vikram Dhingra, managing director, Unbound.\nFounded in 2022 by Vaibhav Tambe, Pulak Jain, Sachin Gupta and Lavin Kotian, TBX is a unified corporate banking technology platform that enables businesses and financial institutions to modernise and streamline corporate banking operations. Banking has gone through a decade of digital transformation, but corporate banking still runs on fragmented systems, disconnected bank relationships and legacy infrastructure. By bringing modern technology, automation and operational efficiency to corporate banking, TBX is addressing the longstanding limitations of fragmented processes and legacy banking infrastructure, while empowering banks to deliver more seamless, scalable and efficient corporate banking services.\nMore From This Section\nUS patent office rejects all 10 Oura patent claims challenged by Ultrahuman\nOolka raises $45 million in Series B funding to scale personal finance AI premium\nContent startups pull in funding as microdrama boom opens up new genres premium\nSAHI launches free AI assistant Kyro to promote discipline among traders\nPeak XV launches Future Founders Fellowship to support student builders\nTopics : fundings Startups\nBuzzing :\nStock Market Live Reliance Share CTET Admit Card 2026 Gold Outlook Khan Sir Freshers job Market US visa pause SpiceJet BSE trading Susupend Gold Silver prices december 10\nDon't miss the most important news and views of the day. Get them on our Telegram channel\nFirst Published: Dec 11 2026 | 6:05 AM IST",
+      "text_status": "ok"
+    },
+    {
+      "id": "181d96c3abb6",
+      "title": "Blue Forest raises $17 million to restore western landscapes.",
+      "publisher": "ImpactAlpha",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkl5YlpaWmtaZ0RrU1hsNzZsSzMtS0pCR1AtT0hOdnRwUEJnNWVYZDdyQ3BZSTljaEZLNTNNejFQalNjYzNzbm1EZk4tT21McHV5bG0zeE5XRktYSnkxY2pjSFVwdHRqNk5aVmVVbi1mOWNhM0N1NERhOW9fclh6cWlpa2xDd21FZHpQSA?oc=5",
+      "published_at": "2026-12-09T19:24:32.000Z",
+      "publisher_url": "https://impactalpha.com",
+      "snippet": "Blue Forest raises $17 million to restore western landscapes. ImpactAlpha",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 17000000,
+        "currency": "USD",
+        "raw": "$17 million"
+      },
+      "company_guess": "Blue Forest",
+      "group_key": "blue forest",
+      "group_rank": 0,
+      "resolved_url": "https://impactalpha.com/blue-forest-raises-17-million-to-restore-western-landscapes/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "d3260633c79b",
+      "title": "China's Zingtech raises $15M Series A, co-led by battery giant CATL",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORUdtQ3NfbW9TYU9yRHREVkNZN3BiTFgtZ3FDMGF6c2h4SEVFVWxJX1lvbTduZDA5eWdjRGlDdV9McHFsSlNBWFRpVTlFWmJBbmk2RjlKX3VGUVJKZDRsTm8xcUFndWxIak00Y2pGMEhtTzE4cnJKeUtxeWRhRWhCQzdqYUUxSEZHZXhHNEk5S2pKalFyRkx4RlloNHJqQ0hq?oc=5",
+      "published_at": "2026-12-09T11:54:53.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "China's Zingtech raises $15M Series A, co-led by battery giant CATL Dealroom",
+      "source_feed": "gnews-g1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "China's Zingtech",
+      "group_key": "chinas zingtech",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/china-s-zingtech-raises-15m-series-a-co-led-by-battery-giant-catl",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "085f9542f8d0",
+      "title": "AceMicromatic MIT (AmiT) raises Series A Round from Yali Capital to Accelerate Industrial AI and Smart Manufacturing Globally",
+      "publisher": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUmF3NFpaNHNxYnVsWkpuSHNXeG9ITG92MlRSZklsSW93U01waFd1bUcwc3NSS21yWHJ6WWRpZU1VRjEwbjZfVDVjOUhxRGhkcnNOTjJSYUZ0Z0VZVXg3RERvS1BCSmhTY0Jmanp0cU9tSEV4R2lJa242aDViaUgxUjZpYjZxVm1rTjA5WXpvZ3ZTUEFack1LaXVsQUhwMHR5ZUE?oc=5",
+      "published_at": "2026-12-10T08:01:00.000Z",
+      "publisher_url": "https://finance.yahoo.com",
+      "snippet": "AceMicromatic MIT (AmiT) raises Series A Round from Yali Capital to Accelerate Industrial AI and Smart Manufacturing Globally Yahoo Finance",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "AceMicromatic MIT (AmiT)",
+      "group_key": "acemicromatic mit amit",
+      "group_rank": 0,
+      "resolved_url": "https://finance.yahoo.com/technology/ai/articles/acemicromatic-mit-amit-raises-series-080100261.html",
+      "text_status": "error:fetch failed"
+    },
+    {
+      "id": "0cd9d98e5bfd",
+      "title": "ZFunds raises Rs 50 crore in round led by Elevation Capital",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeGlsNFNPLVNObGV1aFFCRTA2OW5UYVBWRVhPXzhJTENqWWxsVGIyRVpWUkU2MnF2SGxSZWwzcmxPaHd4VU94WU5vc2JaQ1NKbEs3Uzc3WTNFS2JOc1JueWFNV2xIaVRBS1l3STNob0hZdjVvclRTNHZOMGxmRDJtY0FLTUpnYTRHQlRIanQwR0x5LXQ4X3kwLWN1TVpMck1jYTl2bXVfYTBEQzV5Q2xJaldBTVpqdkw4THNXeUxjU1haMTBk0gHKAUFVX3lxTE1HWDZISy1jNDlMdkNRemlpRDE1Vk14Ni1FV19qV2hWeGlKZ1NoTFdFYTVEX28zdFZLaUVpenpHTURWbVlhOWdNRC04ZThWNXVHNVJwek9yeVgwdWU5RERuWHlfVUpaaUtUV1BPMVh5THM1bmtWZVhGaG9rUnNvUGk1Uks4RlczS0NQdHBlZ2RwOWpHUGh3VE1VSWVWbVdYRzJiZ2dyT3hrenZBVzNnZkpaX2o4eDVMVEZCaU54WXQ5RUJNWXhrSnJweWc?oc=5",
+      "published_at": "2026-12-11T00:30:00.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "ZFunds raises Rs 50 crore in round led by Elevation Capital The Economic Times",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "ZFunds",
+      "group_key": "zfunds",
+      "group_rank": 0,
+      "resolved_url": "https://m.economictimes.com/tech/funding/zfunds-raises-rs-50-crore-in-round-led-by-elevation-capital/articleshow/136631670.cms",
+      "text": "Wealth management platform ZFunds has raised Rs 50 crore in a funding round led by existing investor Elevation Capital, with participation from PB Fintech chairman and group CEO Yashish Dahiya. Founded in 2019 by Manish Kothari and Vidhi Tuteja, Gurugram-based ZFunds operates a business-to-business-to-customer platform that enables independent wealth managers and mutual fund distributors to build their businesses and manage their clients using",
+      "text_status": "ok"
+    },
+    {
+      "id": "0e364040c3f2",
+      "title": "Tensormesh Secures Samsung Catalyst Fund Investment And Expands AI Inference Platform With Red Hat, SUSE And Datadog Integrations",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/tensormesh-secures-samsung-catalyst-fund-investment-and-expands-ai-inference-platform-with-red-hat-suse-and-datadog-integrations/",
+      "published_at": "2026-12-10T20:00:55.000Z",
+      "publisher_url": null,
+      "snippet": "Tensormesh, a San Francisco-based AI infrastructure company specializing in key-value (KV) cache management and inference optimization, has secured an investment from Samsung Catalyst Fund while introducing Tensormesh Platform V1.1. The updated platform adds enhanced cache management, observability capabilities, and enterprise integrations designed to improve large language model performance and reduce GPU infrastructure costs.\nThe post Tensormesh Secures Samsung Catalyst Fund Investment And Expands AI Inference Platform With Red Hat, SUSE And Datadog Integrations appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Tensormesh",
+      "group_key": "tensormesh",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/tensormesh-secures-samsung-catalyst-fund-investment-and-expands-ai-inference-platform-with-red-hat-suse-and-datadog-integrations/",
+      "text": "Tensormesh Secures Samsung Catalyst Fund Investment And Expands AI Inference Platform With Red Hat, SUSE And Datadog Integrations\nBy Amit Chowdhry\nToday at 3:00 PM\nTensormesh Secures Samsung Catalyst Fund Investment And Expands AI Inference Platform With Red Hat, SUSE And Datadog Integrations\nTensormesh, a San Francisco-based AI infrastructure company specializing in key-value (KV) cache management and inference optimization, has secured an investment from Samsung Catalyst Fund while introducing Tensormesh Platform V1.1. The updated platform adds enhanced cache management, observability capabilities, and enterprise integrations designed to improve large language model performance and reduce GPU infrastructure costs.\nSamsung Catalyst Fund joins existing investors AMD Ventures, CoreWeave, Laude Ventures, NVentures, and Valley Capital Partners.\nThe company has raised $28.5 million in total funding. The amount of Samsung’s individual investment was not disclosed.\nTensormesh Platform V1.1 introduces certified deployment support for Red Hat OpenShift and SUSE Rancher Prime, along with an integration with Datadog.\nThe company plans to use the additional funding to expand product development, strengthen memory and storage integrations, and grow its enterprise partner ecosystem.\nImproving AI Inference Through KV Cache Reuse\nTensormesh develops infrastructure that helps enterprises improve the efficiency of AI inference workloads.\nIts technology builds on LMCache, an open-source system designed to manage and reuse KV cache generated during large language model inference.\nKV cache stores information associated with previously processed tokens, allowing AI systems to avoid repeating certain computations.\nWithout effective cache management, organizations may consume additional GPU resources processing information that has already been evaluated.\nTensormesh aims to address this inefficiency by allowing cached computation states to be stored, retrieved, and reused across suitable workloads.\nThe company believes this approach can improve inference throughput and increase the capacity available from existing hardware.\nIts technology is designed to operate across different AI models, serving frameworks, and storage environments.\nTensormesh Platform V1.1 Adds Cache Observability\nThe latest platform release introduces additional tools for monitoring KV cache performance.\nIts Optimizer user interface and command-line interface provide information about cache hit rates, reuse patterns, and storage-tier utilization.\nThese metrics can be analyzed by model and workload.\nThe functionality enables AI infrastructure teams to examine how cached information is being used and identify opportunities to improve efficiency.\nAdministrators can use the information to adjust storage-tier capacity and caching policies.\nTensormesh intends to provide enterprise customers with management capabilities comparable to those used for traditional infrastructure and data storage systems.\nEnhanced Non-Prefix Caching And Orchestration\nTensormesh Platform V1.1 expands cache management through improved orchestration and non-prefix caching.\nTraditional prefix caching primarily reuses cached information appearing at the beginning of a prompt.\nTensormesh’s enhanced capabilities enable the reuse of qualifying cached chunks appearing elsewhere within prompts.\nThis functionality builds on the company’s CacheBlend technology.\nThe platform also coordinates cache placement across different memory and storage tiers.\nAsynchronous batch offloading enables cached information to be transferred without placing those operations directly in the inference serving path.\nThese improvements are intended to help enterprises increase cache utilization while maintaining AI application responsiveness.\nExpanding Memory And Storage Infrastructure Support\nThe platform supports additional storage options for cached inference data.\nCompute Express Link (CXL) memory extends the L1 memory tier, providing additional capacity with performance characteristics approaching DRAM.\nThe L2 tier now supports S3-compatible object storage and block storage.\nCached data can be written directly to NVMe devices and storage area network volumes.\nThe platform also incorporates NVIDIA’s NIXL transfer library to move cached information over available high-performance connections.\nSupported transfer mechanisms include NVLink, remote direct memory access, and storage-based pathways.\nThese features are intended to give customers flexibility in configuring AI infrastructure across different hardware environments.\nRed Hat OpenShift And SUSE Rancher Prime Certifications\nTensormesh Platform is now certified for deployment on Red Hat OpenShift and SUSE Rancher Prime.\nThe certifications are intended to simplify adoption for enterprises already using these platforms to manage containerized applications and infrastructure.\nTensormesh has also become a Datadog integration partner.\nThe integration provides another way for enterprise teams to monitor KV cache activity alongside other infrastructure performance metrics.\nOn the inference serving side, SGLang now supports the same KV cache tiers as vLLM.\nNVIDIA Dynamo 1.7 also uses LMCache for caching, with Tensormesh providing complementary enterprise management, policy, and observability capabilities.\nThe company believes these developments will help move KV cache management from specialized deployments into broader enterprise environments.\nSamsung Catalyst Fund Supports Further Development\nSamsung Catalyst Fund’s investment adds another strategic investor to Tensormesh’s financing base.\nDede Goldschmidt, Senior Vice President, Managing Director, and Head of Samsung Catalyst Fund, highlighted the growing computational demands associated with large-scale AI inference.\nThe investment reflects interest in technologies that improve infrastructure utilization through intelligent memory and storage management.\nTensormesh plans to use the capital to accelerate",
+      "text_status": "ok"
+    }
+  ]
+}
