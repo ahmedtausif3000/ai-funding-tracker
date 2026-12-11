@@ -1,0 +1,200 @@
+{
+ "run_date": "2026-12-11-2053",
+ "extractor": "claude-code routine",
+ "notes": "Part2: skipped non-startup financings (SL Green, Barings, OceanaGold, Hausera). Karman groups merged; Epana via web lookup.",
+ "rows": [
+  {
+   "group_key": "base power",
+   "candidate_ids": [
+    "bb1bbdff6b43"
+   ],
+   "company": "Base Power",
+   "website": null,
+   "amount_usd": 500000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-09",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Home energy company; tax equity financing, no AI claim seen.",
+   "description": "Tax equity investment with Walmart for home power.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "$500 Million Tax Equity Investment With Walmart",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.businesswire.com/news/home/20261209662543/en/Base-Power-Announces-%24500-Million-Tax-Equity-Investment-With-Walmart-to-Bring-Affordable-Reliable-Power-to-More-Homes"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "karman industries",
+   "candidate_ids": [
+    "f6ec426d26c9",
+    "6e577198cdb0"
+   ],
+   "company": "Karman Industries",
+   "website": null,
+   "amount_usd": 320000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-11",
+   "lead_investors": [
+    "Interlagos",
+    "Riot Ventures"
+   ],
+   "investors": [
+    "Interlagos",
+    "Riot Ventures",
+    "Vertiv"
+   ],
+   "hq_city": "Los Angeles",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Cooling systems built for AI data centers.",
+   "description": "Develops water-free heat processing units for cooling AI data centers. Same round as groups \"data center cooling startup\" and \"spacex inspired heat pump startup\".",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "raised $320 million in a Series B round at a $1.6 billion post-money valuation",
+    "round": "Series B round",
+    "lead": "Interlagos and Riot Ventures co-led the financing",
+    "investors": "Interlagos and Riot Ventures co-led the financing, with critical-infrastructure supplier Vertiv also participating as a strategic investor"
+   },
+   "source_urls": [
+    "https://www.unite.ai/karman-industries-raises-320m-series-b-at-1-6b-valuation-to-scale-hpus/",
+    "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "niroda therapeutics",
+   "candidate_ids": [
+    "0fd742727ec9"
+   ],
+   "company": "Niroda Therapeutics",
+   "website": null,
+   "amount_usd": 195000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-11",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Non-opioid pain drug developer; no AI claim.",
+   "description": "Biotech launching with $195M financing for non-opioid pain medicines.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Niroda Therapeutics launches with $195 million financing",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.thepharmaletter.com/pharma-news/niroda-therapeutics-launches-with-195-million-financing"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "the time is now",
+   "candidate_ids": [
+    "1271f6f876f2"
+   ],
+   "company": "Epana Bio",
+   "website": null,
+   "amount_usd": 118000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-08",
+   "lead_investors": [
+    "Dimension Capital",
+    "Perceptive Advisors",
+    "Hummingbird Ventures"
+   ],
+   "investors": [
+    "Dimension Capital",
+    "Perceptive Advisors",
+    "Hummingbird Ventures"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI platform (GAIA) for autoimmune drug discovery per web lookup.",
+   "description": "Immune intelligence company developing AI-guided autoimmune medicines; backed by Lilly.",
+   "confidence": 0.75,
+   "evidence": {
+    "amount": "Startup raises $118 million to tackle autoimmune diseases",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.bizjournals.com/sanfrancisco/news/2026/12/11/chronic-autoimmune-disease-lilly-epana-bio.html",
+    "https://www.fiercebiotech.com/biotech/lilly-backed-autoimmune-biotech-epana-launches-118m",
+    "https://www.unite.ai/epana-raises-118m-to-develop-ai-guided-autoimmune-medicines/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "priothera",
+   "candidate_ids": [
+    "2776b0d905ee"
+   ],
+   "company": "Priothera",
+   "website": null,
+   "amount_usd": 90000000,
+   "amount_disclosed": true,
+   "currency_note": "EUR 83.6M per press release",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-11",
+   "lead_investors": [
+    "Bioqube Ventures",
+    "Korys"
+   ],
+   "investors": [
+    "Bioqube Ventures",
+    "Korys",
+    "4See Ventures",
+    "Vesalius Biocapital",
+    "SPRIM Global Investments"
+   ],
+   "hq_city": "Dublin",
+   "hq_state": null,
+   "hq_country": "IE",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Clinical-stage biopharma; no AI claim.",
+   "description": "Late-stage biopharma developing mocravimod for AML.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "successfully raised $90 million (€83.6 million) in an oversubscribed Series B financing",
+    "round": "Series B financing",
+    "lead": "co-led by Bioqube Ventures and Korys",
+    "investors": "co-led by Bioqube Ventures and Korys, with participation from new investors 4See Ventures, Vesalius Biocapital, SPRIM Global Investments"
+   },
+   "source_urls": [
+    "https://www.globenewswire.com/news-release/2026/12/11/3419753/0/en/priothera-raises-90-million-83-6-million-in-an-oversubscribed-series-b-financing-to-complete-global-phase-3-registrational-mo-trans-study-of-mocravimod-in-acute-myeloid-leukemia-am.html"
+   ],
+   "exclude_reason": null
+  }
+ ]
+}
