@@ -1,0 +1,200 @@
+{
+ "run_date": "2026-12-12",
+ "extractor": "parallel agents",
+ "notes": "[extracted.part-01.json] Groups 'spacex inspired heat pump startup' and 'spacex spcx stock climbs as' are the same Karman Industries round; one row emitted. Karman HQ (Los Angeles) and Rogo lead/HQ from web lookups; Rogo leads left empty as the fetched text does not name them.",
+ "rows": [
+  {
+   "group_key": "defense tech funding hits",
+   "candidate_ids": [
+    "3f9b5f89293a"
+   ],
+   "company": "Defense tech sector total",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-10",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Aggregate sector funding statistic, not a company.",
+   "description": "Article on annual defense tech startup funding totals reported by Crunchbase News.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "raised $38.6 billion in 2026",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://shattered.io/defense-tech-startup-funding-38-6-billion-triple-2025-record-crunchbase-dec-11/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "spacex inspired heat pump startup",
+   "candidate_ids": [
+    "e0a2d4f4a4b4",
+    "d53861ab4073",
+    "b6f175f13b57"
+   ],
+   "company": "Karman Industries",
+   "website": null,
+   "amount_usd": 320000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-11",
+   "lead_investors": [
+    "Interlagos",
+    "Riot Ventures"
+   ],
+   "investors": [
+    "Interlagos",
+    "Riot Ventures",
+    "Google",
+    "Microsoft",
+    "Jane Street"
+   ],
+   "hq_city": "Los Angeles",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Builds cooling equipment for AI data centers (AI infrastructure).",
+   "description": "Develops rocket-inspired heat processing units that cool AI data centers without water.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Karman Industries secured $320 million in funding",
+    "round": "Interlagos and Riot Ventures led the Series B financing round",
+    "lead": "Interlagos and Riot Ventures led the Series B financing round",
+    "investors": "Google, Microsoft and Jane Street also participated"
+   },
+   "source_urls": [
+    "https://blockonomi.com/spacex-spcx-stockclimbs-as-karman-secures-320m-for-data-centers/",
+    "https://finance.yahoo.com/technology/ai/articles/spacex-inspired-heat-pump-startup-184150702.html",
+    "https://thenextweb.com/news/karman-industries-320m-series-b-1-6b-data-centre-cooling"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "rogo hits 100m arr",
+   "candidate_ids": [
+    "ddd68f4a8fa5"
+   ],
+   "company": "Rogo",
+   "website": "rogo.com",
+   "amount_usd": 400000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series E",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-10",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI operating system for finance.",
+   "description": "AI operating system for finance used by 500+ financial institutions.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Rogo has raised $400M in Series E funding",
+    "round": "Rogo has raised $400M in Series E funding",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://ffnews.com/news/rogo-raises-400m-series-e-surpasses-100m-arr-ec3ebbe7",
+    "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "shravin bharti mittals unbound",
+   "candidate_ids": [
+    "25263b19b0bd"
+   ],
+   "company": "TBX",
+   "website": null,
+   "amount_usd": 30000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series C",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-10",
+   "lead_investors": [
+    "Unbound"
+   ],
+   "investors": [
+    "Unbound",
+    "Arkam Ventures",
+    "Bessemer Venture Partners",
+    "Fundamentum Partnership",
+    "GMO Venture Partners"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Corporate banking platform building AI-led cash and risk intelligence.",
+   "description": "Corporate banking infrastructure platform (formerly TransBnk) for trade finance and commercial cards.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "raised $30 million in a Series C round",
+    "round": "raised $30 million in a Series C round",
+    "lead": "led by Unbound",
+    "investors": "Existing investors Arkam Ventures, Bessemer Venture Partners, Fundamentum Partnership and GMO Venture Partners also participated"
+   },
+   "source_urls": [
+    "https://www.business-standard.com/companies/start-ups/shravin-bharti-mittal-s-unbound-leads-30-million-series-c-round-in-tbx-126121001523_1.html"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "whitelab genomics",
+   "candidate_ids": [
+    "dc1c18a571cf"
+   ],
+   "company": "WhiteLab Genomics",
+   "website": null,
+   "amount_usd": 26000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-10-06",
+   "lead_investors": [
+    "AVP"
+   ],
+   "investors": [
+    "AVP",
+    "Yaday Health",
+    "Blast Club"
+   ],
+   "hq_city": "Paris",
+   "hq_state": null,
+   "hq_country": "FR",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI-led platform designing gene therapy delivery vehicles.",
+   "description": "Paris-based company using AI platform ALFRED to design delivery vectors and regulatory elements for genetic medicines.",
+   "confidence": 0.75,
+   "evidence": {
+    "amount": "announced a 26 million dollar Series B led by AVP",
+    "round": "announced a 26 million dollar Series B led by AVP",
+    "lead": "26 million dollar Series B led by AVP",
+    "investors": "Yaday Health and Blast Club came in alongside Omnes Capital"
+   },
+   "source_urls": [
+    "https://www.synbiobeta.com/read/whitelab-genomics-raises-26-million-to-push-ai-designed-delivery-into-larger-animal-models"
+   ],
+   "exclude_reason": null
+  }
+ ]
+}
