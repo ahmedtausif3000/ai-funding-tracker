@@ -1,0 +1,924 @@
+{
+  "run_date": "2026-12-13",
+  "generated_at": "2026-12-13T04:23:30.802Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 57
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 52
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 67
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 34
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 61
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 26
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 30
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 17
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 36
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 46
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 52
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 48
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 25
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 953,
+    "prefiltered": 125,
+    "dropped": {
+      "not_funding": 324,
+      "no_ai_hint": 104,
+      "below_min": 53,
+      "fund_close": 13,
+      "seen": 122,
+      "duplicate_link": 205,
+      "known_round": 99,
+      "noise": 7
+    },
+    "groups": 78,
+    "selected_groups": 26,
+    "candidates": 26,
+    "articles_fetched": 19,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "ares management",
+      "company_guess": "Ares Management",
+      "amount_hint_usd": 691000000000,
+      "candidate_ids": [
+        "e14df3deb4ba"
+      ]
+    },
+    {
+      "key": "un water conference abu",
+      "company_guess": "UN Water Conference: Abu",
+      "amount_hint_usd": 43200000000,
+      "candidate_ids": [
+        "0d8bac970950"
+      ]
+    },
+    {
+      "key": "wowtale global weekly 8",
+      "company_guess": "[WOWTALE Global Weekly #8]",
+      "amount_hint_usd": 10000000000,
+      "candidate_ids": [
+        "06442c3e2898"
+      ]
+    },
+    {
+      "key": "tech this week blue",
+      "company_guess": "Tech This Week: Blue",
+      "amount_hint_usd": 10000000000,
+      "candidate_ids": [
+        "631afa206dbd"
+      ]
+    },
+    {
+      "key": "future standard plans merger",
+      "company_guess": "Future Standard Plans Merger",
+      "amount_hint_usd": 4000000000,
+      "candidate_ids": [
+        "f35a47557dfb"
+      ]
+    },
+    {
+      "key": "liberia ex pul president massaley",
+      "company_guess": "Liberia: EX-PUL President Massaley",
+      "amount_hint_usd": 3800000000,
+      "candidate_ids": [
+        "048ed0896c7a"
+      ]
+    },
+    {
+      "key": "nissan",
+      "company_guess": "Nissan",
+      "amount_hint_usd": 1400000000,
+      "candidate_ids": [
+        "a5eb16c7d732"
+      ]
+    },
+    {
+      "key": "johnson & johnson",
+      "company_guess": "Johnson & Johnson",
+      "amount_hint_usd": 850000000,
+      "candidate_ids": [
+        "a8e75a4f0f7c"
+      ]
+    },
+    {
+      "key": "clara capital surpasses 500",
+      "company_guess": "Clara Capital Surpasses $500",
+      "amount_hint_usd": 500000000,
+      "candidate_ids": [
+        "59020bd389bb"
+      ]
+    },
+    {
+      "key": "cenomi centers",
+      "company_guess": "Cenomi Centers",
+      "amount_hint_usd": 480000000,
+      "candidate_ids": [
+        "b422d3706060"
+      ]
+    },
+    {
+      "key": "jewish federation",
+      "company_guess": "Jewish Federation",
+      "amount_hint_usd": 385000000,
+      "candidate_ids": [
+        "d5020d2a7fc4"
+      ]
+    },
+    {
+      "key": "follow the money",
+      "company_guess": "Follow the Money",
+      "amount_hint_usd": 129000000,
+      "candidate_ids": [
+        "e8d15e7d39f1"
+      ]
+    },
+    {
+      "key": "weekly funding roundup dec",
+      "company_guess": "[Weekly funding roundup Dec",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "6243e77ce205"
+      ]
+    },
+    {
+      "key": "gavi",
+      "company_guess": "Gavi",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "c70b039fe9ce"
+      ]
+    },
+    {
+      "key": "44bfa560a66a",
+      "company_guess": "AI",
+      "amount_hint_usd": 70000000,
+      "candidate_ids": [
+        "44bfa560a66a"
+      ]
+    },
+    {
+      "key": "air security",
+      "company_guess": "AIR Security",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "0c4dcbc8d16a"
+      ]
+    },
+    {
+      "key": "forest hills op",
+      "company_guess": "Forest Hills Co-op",
+      "amount_hint_usd": 30000000,
+      "candidate_ids": [
+        "247595909fc0"
+      ]
+    },
+    {
+      "key": "zoomlogis 28 million pitch",
+      "company_guess": "Zoomlogi’s $28 million pitch:",
+      "amount_hint_usd": 28000000,
+      "candidate_ids": [
+        "1bd658d217f0"
+      ]
+    },
+    {
+      "key": "ampin energy",
+      "company_guess": "AMPIN Energy",
+      "amount_hint_usd": 25000000,
+      "candidate_ids": [
+        "d2b1b331a7e0"
+      ]
+    },
+    {
+      "key": "bicycle health",
+      "company_guess": "Bicycle Health",
+      "amount_hint_usd": 24000000,
+      "candidate_ids": [
+        "e19ace55e9ba"
+      ]
+    },
+    {
+      "key": "ex tesla supercharger team",
+      "company_guess": "Ex-Tesla Supercharger team",
+      "amount_hint_usd": 20000000,
+      "candidate_ids": [
+        "e64354760a22"
+      ]
+    },
+    {
+      "key": "crypto vc funding qiz",
+      "company_guess": "Crypto VC funding: QIZ",
+      "amount_hint_usd": 19000000,
+      "candidate_ids": [
+        "df2ed5751785"
+      ]
+    },
+    {
+      "key": "edgecom",
+      "company_guess": "Edgecom",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "16b1c96f3b05"
+      ]
+    },
+    {
+      "key": "amsterdams noew",
+      "company_guess": "Amsterdam’s noew",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "bee43b1f33a2"
+      ]
+    },
+    {
+      "key": "crypto startup",
+      "company_guess": "Crypto Startup",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "837e1747e2b4"
+      ]
+    },
+    {
+      "key": "weve been underfunded lynchburg",
+      "company_guess": "'We've been underfunded': Lynchburg",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "653c5b431532"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "e14df3deb4ba",
+      "title": "Ares Management Acquires 2.5% Stake In Copenhagen Infrastructure Partners From Vestas In Strategic Energy Infrastructure Partnership",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/ares-management-acquires-2-5-stake-in-copenhagen-infrastructure-partners-from-vestas-in-strategic-energy-infrastructure-partnership/",
+      "published_at": "2026-12-12T21:27:51.000Z",
+      "publisher_url": null,
+      "snippet": "Ares Management Corporation, a global alternative investment manager with approximately $691 billion in assets under management, has formed a long-term strategic partnership with Copenhagen Infrastructure Partners (CIP), a global energy infrastructure investment firm that has raised approximately €45 billion in capital commitments. As part of the agreement, Ares acquired a 2.5% equity stake in CIP from Vestas Wind Systems in an all-cash transaction, establishing a new investment partnership focused on renewable energy, power infrastructure, and innovative financing solutions.\nThe post Ares Man",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 691000000000,
+        "currency": "USD",
+        "raw": "$691 billion"
+      },
+      "company_guess": "Ares Management",
+      "group_key": "ares management",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/ares-management-acquires-2-5-stake-in-copenhagen-infrastructure-partners-from-vestas-in-strategic-energy-infrastructure-partnership/",
+      "text": "Ares Management Acquires 2.5% Stake In Copenhagen Infrastructure Partners From Vestas In Strategic Energy Infrastructure Partnership\nBy Amit Chowdhry\nToday at 4:27 PM\nAres Management Acquires 2.5% Stake In Copenhagen Infrastructure Partners From Vestas In Strategic Energy Infrastructure Partnership\nAres Management Corporation, a global alternative investment manager with approximately $691 billion in assets under management, has formed a long-term strategic partnership with Copenhagen Infrastructure Partners (CIP), a global energy infrastructure investment firm that has raised approximately €45 billion in capital commitments. As part of the agreement, Ares acquired a 2.5% equity stake in CIP from Vestas Wind Systems in an all-cash transaction, establishing a new investment partnership focused on renewable energy, power infrastructure, and innovative financing solutions.\nFinancial terms of the equity transaction were not disclosed. Ares may acquire an additional minority ownership interest in CIP in the future, subject to certain conditions.\nThe partnership will combine CIP’s expertise in developing and constructing energy infrastructure projects with Ares’ investment management, transaction structuring, and global capital distribution capabilities.\nAres Acquires 2.5% Equity Stake From Vestas\nThe transaction gives Ares a minority ownership position in Copenhagen Infrastructure Partners.\nVestas, a global wind turbine manufacturer, originally acquired a 25% minority stake in CIP in 2020.\nThrough the new agreement, Vestas sold 2.5 percentage points of its ownership in CIP to Ares while retaining a significant minority investment.\nThe transaction allows Vestas to realize value from part of its original investment while facilitating a strategic relationship between two major infrastructure investment platforms.\nCIP will continue to be led and majority-owned by its existing Senior Partners.\nTheir ownership and economic interests will remain unchanged, and the transaction does not involve changes to CIP’s existing investment strategies or operations.\nPartnership Targets Three Strategic Investment Areas\nAres and CIP plan to collaborate across three principal areas: investment product development, joint investments, and customized capital solutions.\nThe first area involves creating differentiated investment products for institutional investors, private wealth clients, and insurance companies.\nThe firms intend to combine CIP’s energy infrastructure development capabilities with Ares’ experience in investment structuring and product distribution.\nThe second area involves pursuing joint investments through their respective global platforms, particularly in renewable energy and power infrastructure.\nThe third area focuses on developing tailored financing solutions for portfolios and strategic infrastructure assets.\nThese transactions may include infrastructure secondaries, asset-backed credit, and other structured capital arrangements.\nTogether, the initiatives are intended to expand access to energy infrastructure investment opportunities while creating additional financing options for project developers and asset owners.\nExpanding Renewable Energy And Power Infrastructure Investments\nThe partnership comes as energy security, electrification, and power infrastructure investment remain important priorities across global markets.\nCIP specializes in developing and constructing complex energy infrastructure projects.\nIts investment activities include onshore and offshore wind, solar power, thermal generation, energy storage, and electricity transmission.\nThe company also invests in distribution infrastructure, advanced bioenergy, low-carbon fuels, and carbon capture.\nCIP uses an industrial approach to greenfield development and construction, targeting infrastructure assets capable of generating long-term income.\nAres will contribute its capital markets relationships and expertise across private credit, infrastructure, real estate, and other alternative investment strategies.\nThe firms believe their combined capabilities will support the development of investment opportunities across the global energy sector.\nCopenhagen Infrastructure Partners Has Raised Approximately €45 Billion\nFounded in 2012, Copenhagen Infrastructure Partners has grown into a major global investment manager specializing in energy infrastructure.\nThe firm currently manages 16 funds and has raised approximately €45 billion in capital commitments.\nIts investor base includes more than 200 institutional investors.\nCIP has projects in more than 30 countries and operates through a network of more than 2,300 professionals.\nIts investments span renewable energy generation, energy storage, transmission, distribution, and other infrastructure essential to the energy transition.\nThe partnership with Ares is expected to broaden CIP’s investor relationships and support the development of additional investment and financing products.\nAres Brings $691 Billion Global Investment Platform\nAres Management provides alternative investment solutions across credit, real estate, private equity, and infrastructure.\nAs of September 30, 2026, the firm managed approximately $691 billion in assets.\nIts operations span North America, South America, Europe, Asia-Pacific, and the Middle East.\nAres offers primary and secondary investment strategies and has experience structuring financing solutions across different asset classes.\nThrough the partnership, Ares intends to use its global platform to expand investor access to CIP’s energy infrastructure capabilities.\nThe firms also expect to evaluate joint investment opportunities that combine their complementary expertise.\nVestas Maintains Significant Ownership In CIP\nVestas played a central role in facilitating the partnership by selling a portion of its ownership interest in CIP.\nThe wind energy company remains a significant minority shareholder following the transaction.\nVestas designs, manufactures, installs, and se",
+      "text_status": "ok"
+    },
+    {
+      "id": "0d8bac970950",
+      "title": "UN Water Conference: Abu Dhabi raises $43.2 billion",
+      "publisher": "Il Sole 24 ORE",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRWE5Sks0em1Za2tJYlBwSVcxbTVRX1JuNXo4Q1kzQkd3XzFzU0w0alVJSDJnTjQ4M3dENS0tYU1HaGV4dTBabmxsRkI2M0lLUFNkUGE4R3JWcm1Ud3JLakdNdGZvX3ozNkdacXVRdk1wZm9pMEMwMG1ucDFlckdXcGJoRXZCVkg2ZUhlbnJEYTFRR0YwUlE?oc=5",
+      "published_at": "2026-12-12T14:23:14.000Z",
+      "publisher_url": "https://en.ilsole24ore.com",
+      "snippet": "UN Water Conference: Abu Dhabi raises $43.2 billion Il Sole 24 ORE",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 43200000000,
+        "currency": "USD",
+        "raw": "$43.2 billion"
+      },
+      "company_guess": "UN Water Conference: Abu",
+      "group_key": "un water conference abu",
+      "group_rank": 0,
+      "resolved_url": "https://en.ilsole24ore.com/art/un-water-conference-in-abu-dhabi-raises-432-billion-AJPcjLjC",
+      "text": "“The Emirates are working on alternative routes: ports and railway lines to Jordan”",
+      "text_status": "thin"
+    },
+    {
+      "id": "06442c3e2898",
+      "title": "[WOWTALE Global Weekly #8] Blue Origin's $10B First Outside Round Leads a Week of Nine-Figure Bets on Space, Data Centers and Agents",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qMFpHZ2pjSVlmWVJSS05IY0lzY1dyMzlpXzYxQ293UWVfR3RZSjFfOWZxb3BoRWZwXy1HdVJDXzRhTk43OWdWaGl5SzQySE42dG53?oc=5",
+      "published_at": "2026-12-13T03:38:46.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "[WOWTALE Global Weekly #8] Blue Origin's $10B First Outside Round Leads a Week of Nine-Figure Bets on Space, Data Centers and Agents Wowtale",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 10000000000,
+        "currency": "USD",
+        "raw": "$10B"
+      },
+      "company_guess": "[WOWTALE Global Weekly #8]",
+      "group_key": "wowtale global weekly 8",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2026/12/13/236404/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-8-blue-origins-10b-first-outside-round-leads-a-week-of-nine-figure-bets-on-space-data-centers-and-agents",
+      "text": "WOWTALE Global Weekly Global startup and technology signals, curated weekly\nby WOW TALE · Dec 6 – Dec 12, 2026\nBlue Origin raised more than $10 billion at a valuation above $140 billion, its first outside funding in 26 years, while Amca closed a $960 million Series C and Exa raised $500 million at a $7 billion valuation. Space, data center infrastructure, defense, AI agents and a group of research labs coming out of stealth each drew large rounds in the same week.\nDaily global coverage at WOWTALE English → | 한국어로 보기: Wowtale.net →\nLEAD STORY\nBlue Origin Takes Outside Money for the First Time, and Capital Follows the Physical Bottlenecks of AI\nJeff Bezos’s space company Blue Origin raised more than $10 billion in a Series A at a valuation above $140 billion, its first outside funding since it was founded in 2000. Coatue and Bezos co-led the round, and Accel, Fidelity, Franklin Templeton, Goldman Sachs Asset Management, J.P. Morgan’s strategic investment group and Khosla Ventures took part, along with Amazon, Nvidia and OpenAI. Reports put Bezos’s own spending on the company at $28 billion to $30 billion.\nOther physical bottlenecks drew large rounds the same week. Defense parts re-engineering startup Amca raised a $960 million Series C , $660 million of it equity led by Andreessen Horowitz and $300 million debt. Ground autonomy maker Overland AI raised a $360 million Series B led by Benchmark at a $1.5 billion valuation, including $60 million of venture debt, to build a dedicated robot factory. Giga Energy raised $465 million in new financing including a CIV-led equity round to deliver turnkey AI data centers in as fast as nine months.\nCooling and compute followed. Karman Industries raised a $320 million Series B at a $1.6 billion valuation for CO2-based data center cooling, and neutral-atom quantum computer maker Atom Computing raised a $355 million Series D at a $5.9 billion post-money valuation. Ocean Atomics emerged with a $75 million seed and a research agreement with the U.S. Navy Reactors office, which studies feasibility and is not a purchase contract.\nSpace, power, cooling, defense supply and data center construction are separate problems, but each found a nine-figure round this week.\nAI Agents Get Their Tools and Their Jobs, and Rounds Come Faster\nExa, the search engine built for AI agents, raised a $500 million Series D led by Menlo Ventures at a $7 billion valuation, up from $2.2 billion at its Series C in May. Conduct raised $100 million at a $1.35 billion valuation led by ICONIQ, less than six months after its Series A, to speed up changes to enterprise software. Viktor , the AI coworker that lives in Slack and Teams, raised a $100 million Series B at a $2 billion valuation led by DST Global, seven months after its Series A.\nVertical products are scaling quickly too. Rogo raised a $400 million Series E at a $3.75 billion valuation, with ARR above $100 million and up nearly sixfold since January. Radiology AI startup New Lantern raised a $55 million Series B led by Bessemer and says its ARR is up sevenfold since January. DatologyAI raised a $100 million Series B at a $1 billion valuation to help enterprises train models on their own data, and Hoid raised a $7.8 million seed for an agentic AI compiler.\nSearch, code change, enterprise work, finance and radiology each raised at scale, and the gaps between rounds are now six or seven months.\nResearch Labs and Physical AI Data Come Out of Stealth\nEpana emerged from stealth with $118 million led by Dimension Capital, Perceptive Advisors and Hummingbird Ventures, with Eli Lilly among the investors, to pursue remission in autoimmune disease with AI. Brain technology company Kaon emerged from stealth with $265 million led by a16z and UC Investments to decipher the neural code. World Mechanics launched with a $30 million pre-seed led by a16z to build interpretability for AI models that act in the physical world.\nLife sciences agent system Valkai raised more than $250 million in rounds led by Sequoia, Index Ventures and a16z, and says AbbVie and Bausch + Lomb use it across clinical and regulatory work. ZaiNar raised $190 million at a $3.5 billion valuation to turn existing 5G and Wi-Fi networks into 3D spatial sensors for physical AI.\nDrug development, brain signals, model interpretability and robot coordination are early-stage research fields, and each drew large rounds from the start.\nAlso This Week\nAluminum Plate Supplier Nox Metals Raises $64M Series A · Manufacturing\nAutonomous Security Startup Aikido Raises $370 Million at a $4 Billion Valuation · Security\nAI-Native Health Insurer Antidote Health Raises $200M Series B at $1.2B Valuation · Healthcare\nScale Asia Ventures Closes Oversubscribed USD 45M Fund II for Early-Stage Silicon Valley AI Startups · Venture Capital\nWhat We’re Seeing\nBlue Origin’s $10 billion first outside round, plus rounds for Amca, Overland AI and Giga Energy, show capital following space, defense supply and data center construction.\nExa, Conduct, Viktor, Rogo and New Lantern show AI agent tools and vertical products raising at six- to seven-month intervals.\nKarman and Atom Computing show cooling and quantum hardware drawing rounds of $300 million or more in the same week.\nEpana, Kaon, World Mechanics and Valkai show research labs raising large rounds at or just after launch.\nThis Week in Korea\nSamsung Electronics agreed to buy AI data center cooling firm Modexus Solutions for $14.5 billion, Atinum Investment closed a KRW 1 trillion venture fund, and Korea’s fund of funds disclosed its 20-year record, all in the week COMEUP 2026 opened at COEX. See Korean Startup Weekly News #148 for the full domestic picture.\nWOWTALE Global Weekly is a weekly roundup of international startup and tech trends.\nWOWTALE\nStartup intelligence from Korea to the world.",
+      "text_status": "ok"
+    },
+    {
+      "id": "631afa206dbd",
+      "title": "Tech This Week: Blue Origin’s $10 Bn Raise, India’s Chip Push, Motorola’s Premium Comeback",
+      "publisher": "The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVZ3dncxNHdTNnF2VkJLSTgyWEdWTjhfZi1ROWEydExRQTdna2U5dXR4YXhGS1NJTndtRlg4QTVOd1M2dmxUbVlaeXMxY2hma0lQX1ktZmVGTjlSWUw1WHE0S3ZJMWljLVo0UXQ4RXVfd3Q3b3lDeHdHdTc5WUMxRTBxVV9FenJmemp5eTBiaGxmWVpUYnkyVHVjRnZ4WTRUWGI1azFzLWpJT0N0N0MzaGdxSW9JV1FxMjVualpUOUJpa0VaMDNTVzRkZURoOTRDQUUwYlQ4b0nSAd8BQVVfeXFMT09zX2ROV25TSEtKRGFzOGZXNlg5UzdiR05JTmdxaVp5ZWhhUnYydjk3REs2dHdXTVJacm9rMXNHT01VTFNIOFhQWkVQdFFPRXUySnc2Q2MxbDdtM3BNOVFYM0lINkgzUV8tQjVXMUxUSEVWX3Rzdk95SzVYWjNKZ1I0STRCb2JTTmpXQ3JMZTZOZ29tM1BzbHZzTmVuZGlwX0RTU29vendjMTNIYVFTZ3VXSzdJNklJTlNjQ3RBWGNZSHA3T2ZVTnNNemwyZVRmRWg2NTE0bHJYQ2o1UXNoUQ?oc=5",
+      "published_at": "2026-12-12T01:30:00.000Z",
+      "publisher_url": "https://www.financialexpress.com",
+      "snippet": "Tech This Week: Blue Origin’s $10 Bn Raise, India’s Chip Push, Motorola’s Premium Comeback The Financial Express",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 10000000000,
+        "currency": "USD",
+        "raw": "$10 Bn"
+      },
+      "company_guess": "Tech This Week: Blue",
+      "group_key": "tech this week blue",
+      "group_rank": 0,
+      "resolved_url": "https://www.financialexpress.com/life/technology-tech-this-week-blue-origins-10-bn-raise-indias-chip-push-motorolas-premium-comeback-4407609/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "f35a47557dfb",
+      "title": "Future Standard Plans Merger Of Two Private Credit Funds To Create $4 Billion Investment Portfolio",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/future-standard-plans-merger-of-two-private-credit-funds-to-create-4-billion-investment-portfolio/",
+      "published_at": "2026-12-13T02:31:53.000Z",
+      "publisher_url": null,
+      "snippet": "Future Standard, a global alternative asset manager overseeing approximately $95 billion in assets, has announced a proposed merger between FS Credit Opportunities Corp. and FS Specialty Lending Fund that would create a publicly traded private credit fund with approximately $4 billion in gross assets. The combined investment portfolio would include exposure to 123 companies, primarily through senior secured debt investments.\nThe post Future Standard Plans Merger Of Two Private Credit Funds To Create $4 Billion Investment Portfolio appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 4000000000,
+        "currency": "USD",
+        "raw": "$4 Billion"
+      },
+      "company_guess": "Future Standard Plans Merger",
+      "group_key": "future standard plans merger",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/future-standard-plans-merger-of-two-private-credit-funds-to-create-4-billion-investment-portfolio/",
+      "text": "Future Standard Plans Merger Of Two Private Credit Funds To Create $4 Billion Investment Portfolio\nBy Amit Chowdhry\nToday at 9:31 PM\nFuture Standard Plans Merger Of Two Private Credit Funds To Create $4 Billion Investment Portfolio\nFuture Standard, a global alternative asset manager overseeing approximately $95 billion in assets, has announced a proposed merger between FS Credit Opportunities Corp. and FS Specialty Lending Fund that would create a publicly traded private credit fund with approximately $4 billion in gross assets. The combined investment portfolio would include exposure to 123 companies, primarily through senior secured debt investments.\nThe transaction is structured as a stock-for-stock merger in which FS Specialty Lending Fund would merge into FS Credit Opportunities Corp.\nThe proposed combination is designed to increase investment scale, improve trading liquidity, diversify the portfolio, and reduce operating expenses.\nBoth funds’ boards have unanimously approved the transaction, which remains subject to shareholder and regulatory approvals.\nCompletion is expected during the second or third quarter of 2027.\nCombined Fund Would Hold $4 Billion In Gross Assets\nThe merger would create one of the largest registered closed-end private credit funds by market capitalization under the company’s stated peer-group definition.\nOn a pro forma basis, the combined portfolio would have approximately $4 billion in gross assets invested across 123 portfolio companies.\nThe portfolio would remain concentrated in senior secured investments.\nAs of September 30, 2026, the combined holdings had a pro forma portfolio yield of approximately 10%.\nThe combined fund would also have a gross debt-to-equity leverage ratio of 0.44 times based on the reported pro forma figures.\nThese metrics reflect the funds’ portfolios as of September 30 and may change before closing.\nStock-For-Stock Merger Based On Net Asset Value\nUnder the merger agreement, shareholders of FS Specialty Lending Fund would receive shares of FS Credit Opportunities Corp.\nThe exchange ratio would be determined using the net asset value per share of each fund calculated within 48 hours before closing.\nThe transaction is intended to preserve the net asset value held by shareholders of both funds, less applicable transaction expenses.\nFollowing completion, the combined fund would continue trading on the New York Stock Exchange under the existing FS Credit Opportunities Corp. listing.\nThe merger does not involve a disclosed cash acquisition price.\nIncreasing Liquidity And Market Presence\nFuture Standard believes combining the funds could improve liquidity for shareholders.\nThe larger organization is expected to have greater market capitalization and public float than either fund independently.\nManagement believes these characteristics may support higher trading volumes and make the combined fund more accessible to institutional investors.\nThe transaction is also intended to expand the fund’s visibility within the publicly traded private credit market.\nThese potential improvements are objectives rather than guaranteed outcomes.\nCombining Complementary Private Credit Portfolios\nBoth funds pursue investment strategies involving private credit and related lending opportunities.\nFuture Standard believes the portfolios are sufficiently complementary to support integration.\nThe merger would increase diversification while maintaining exposure to middle-market credit investments.\nThe combined platform would also benefit from FS Credit Opportunities Corp.’s existing preferred equity financing arrangements.\nManagement said the larger capital base could provide additional flexibility in accessing financing markets and managing investment opportunities.\nManagement Fee Structure Following Merger\nThe combined fund would operate under the existing FS Credit Opportunities Corp. investment management agreement.\nThe structure includes a 1.35% base management fee and a 10% incentive fee, subject to a 6% hurdle rate.\nFuture Standard said this arrangement would effectively make the existing fee waiver applicable to FS Specialty Lending Fund permanent after closing.\nThe merger is also expected to eliminate certain duplicate operating expenses.\nManagement believes the savings could support net investment income over time.\nMaintaining Distributions Before Closing\nBoth funds currently intend to maintain their regular monthly distribution practices before the merger.\nThey may also make special distributions when necessary to satisfy requirements associated with their regulated investment company status.\nFuture Standard emphasized that the proposed transaction remains subject to required approvals.\nThe funds’ boards unanimously approved the merger, including their independent directors and trustees.\nThe company expects the transaction to close in the second or third quarter of 2027 if the necessary conditions are satisfied.\nFinancial And Legal Advisors\nUBS Investment Bank and Houlihan Lokey served as financial advisors to the independent directors of FS Credit Opportunities Corp.\nStradley Ronon Stevens & Young served as their legal counsel.\nMorgan Stanley and Keefe, Bruyette & Woods advised the independent trustees of FS Specialty Lending Fund.\nDuane Morris served as their legal counsel, while Skadden provided special legal counsel to the funds.\nThe combined platform would form part of Future Standard’s broader alternative investment business, which spans private equity, credit, real estate, and infrastructure.\nKEY QUOTES\n“The proposed combination of FSCO and FSSL represents an important step in continuing to build a leading publicly traded private credit fund. By combining two complementary portfolios, we believe the transaction will create a larger, more liquid and more diversified investment vehicle that is better positioned to serve shareholders over the long term. The merged fund is expected to benefit from enhanced scale, improved capital markets access, portfo",
+      "text_status": "ok"
+    },
+    {
+      "id": "048ed0896c7a",
+      "title": "Liberia: EX-PUL President Massaley Raises Serious Concerns About US$3.8 Billion Price Tag For 210 MW of Hydropower Under MIDA & More Than 30 Years for Completion of The Projects",
+      "publisher": "Front Page Africa",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOcTBOdU4wTExudnZrdXd5TGpvSFlwWGNCb3c4WlpxSVdXdERpMkxBWWx0R2R4eXpYY2dCbG9vQzl4M0hkQm9TMmdhV3QybVREZjl3REYtWi1DY3ZDUTJ2RHVyNENveDZIRWlhLVQ4WkhMVzRRQjNQdUd6RVpmTWVDdnVMWWJ6TkZzOWFtMkVhRkZ3N3JRenlTSE9jZ0RnVGNsaEZ3WXBCeXVULVBCX3I2N0p4dFVUdXUzMXN0UEVhZ2g2Vl8wX3BWeGZ2dFdTZHd5V3UySjFXeXdjd3JNRmNFcDI3ZktycTdOQnE3Rm54V3Nmb1RoeW50aC16SlFQZktYSVozd2RpQUVvNWFySWFBOF9KUFlKWEwwUmxob1pVQmlCQkhyX2JERU1CeC1OMGVIVUE?oc=5",
+      "published_at": "2026-12-11T08:14:39.000Z",
+      "publisher_url": "https://frontpageafricaonline.com",
+      "snippet": "Liberia: EX-PUL President Massaley Raises Serious Concerns About US$3.8 Billion Price Tag For 210 MW of Hydropower Under MIDA & More Than 30 Years for Completion of The Projects Front Page Africa",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 3800000000,
+        "currency": "USD",
+        "raw": "US$3.8 Billion"
+      },
+      "company_guess": "Liberia: EX-PUL President Massaley",
+      "group_key": "liberia ex pul president massaley",
+      "group_rank": 0,
+      "resolved_url": "https://frontpageafricaonline.com/liberia-ex-pul-president-massaley-raises-serious-concerns-about-us3-8-billion-price-tag-for-210-mw-of-hydropower-under-mida-more-than-30-years-for-completion-of-the-projects/",
+      "text": "Home &rsaquo; News\nNews\nLiberia: EX-PUL President Massaley Raises Serious Concerns About US$3.8 Billion Price Tag For 210 MW of Hydropower Under MIDA & More Than 30 Years for Completion of The Projects\nFPA Staff Reporter December 11, 2026\nFacebook\nX\nWhatsApp\nEmail\nFormer PUL President Mr. Abraham G. Massaley\nMONROVIA – Former President of the Press Union of Liberia(PUL), Abraham G. Massaley, says there are serious concerns about the financial justification of the proposed US$5.7 billion Master Infrastructure Development Agreement (MIDA) between the Government of Liberia and Bea Mountain Mining Corporation, particularly the approximately US$3.876 billion allocated to three hydroelectric facilities with a combined generating capacity of just 210 MW.\nAccording to Massaley, the projects could take more than 30 years for completion under Bea Mountain’s US$500 million revolving credit line, contrary to the five years stipulated in the deal.\nThe US$500 million revolving financing is simply inadequate for the scale of the infrastructure commitments. Equally important, no project is guaranteed, and there are no clear project schedules, implementation milestones and completion timelines.\nAdvertisement\nLiberia could wait decades for projects that are supposed to transform the country. There is an urgent need for greater scrutiny and accountability of this MIDA deal before ratification. The agreement must undergo rigorous independent engineering and financial review to eliminate unnecessary and inflated costs, maximize savings for Liberia and redirect the money saved towards other critical infrastructure projects across Liberia that are not covered by the agreement.\nThe question is not whether Liberia needs electricity and modern infrastructure. The question is whether Liberia should pay US$3.876 billion for 210 MW when comparable African hydroelectric developments raise serious questions about the proposed price. Guinea completed its Souapiti hydroelectric project at 450 MW capacity for 1.383 billion; Ethiopia’s hydroelectric project at 5,150 MW capacity was completed at US$5 billion and Nigeria’s Zungeru hydroelectric dam at capacity of 700 MW was completed at the price tag of US$1.3 billion.\nBut Liberia’s three hydroelectric MIDA projects to generate 210 MW is priced at US$3.876 billion.\nBy comparison, Guinea paid $US3.07 million per MW, Nigeria paid US$1.86 Million per MW, Ethiopia paid less than US$1 million per MW and Liberia will pay a whopping US$18.10 million per MW for the combined three hydroelectric projects under the proposed MIDA. Advertisement\nThe proposed cost raises fundamental questions about the economic reasonableness, engineering assumptions, financing structure, and overall value for money of the hydroelectric component.\nThere is a strong recognition for Liberia’s urgent need for electricity and modern infrastructure.\nHowever, the importance of electricity generation cannot justify accepting extraordinary project costs without independent verification. Liberia must establish that it is receiving a fair price, that the proposed financing is sustainable, and that its natural resources and future government revenues are not being committed on unfavorable terms.\nThe proposed 10 MW St. Paul-4 hydro project alone carries a price tag exceeding US$634 million. This is approximately $63.4 million per MW. Its substantial reservoir and water transfer requirements must be independently examined to establish whether the proposed engineering design and expenditure are justified.\nThe question of potential overpricing cannot be dismissed simply by pointing to the complexity of dam construction. Complexity must be demonstrated through independently verified engineering specifications, quantities, procurement prices, and construction estimates.\nBeyond the construction costs, the financing and repayment structure raises another fundamental concern. The key issue is that Liberia is not being handed a US$5.7 billion check.\nThe projects will be undertaken under a revolving credit line capped at US$500 million outstanding at any one time, and this is not a grant. As Liberia draws funds, it incurs repayment obligations and interest. Bea Mountain reportedly paid approximately US$134.1 million so far this year (2026) in taxes and royalty revenues.\nThis means that Liberia could take considerably longer than four years just to recover the first US$500 million. For US$5.7 million, it could take nearly 33 years, before interest, to pay Bea Mountain.\nThe five-year target completion for these projects is almost impossible to meet under the financing arrangement. Under Article 6.4 of the agreement, Bea Mountain is committed to financing up to US$500 million at a time. If the US$500 million is exhausted and Bea Mountain cannot recoup the principal and accumulating interest, this could potentially slow down or suspend the projects.\nBea Mountain is not obligated to finance costs exceeding the $500 million commitment if the company cannot recoup its principal and interest.\nThe MIDA deal does not guarantee completion of the projects within five years through the US$S500 million financing commitment.\nThis means that it could potentially take more than 30 years to implement the US$5.7 billion MIDA projects if the projects will primarily depend on the US$500 million revolving facility (credit line) and Bea Mountain’s eligible tax and royalty payments. Liberia could face unfinished infrastructural project(s), unrecovered financing obligations, and continuing interest accumulation if Bea Mountain declines to provide additional payments.\nThere is also a fundamental audit and accountability concern. Under the MIDA deal, the General Auditing Commission is restricted from auditing the actual expenditures incurred by Bea Mountain and its EPC contractor, MAPA, even though those costs are recoverable from Liberia through tax and royalty setoffs. Without independent audit, the country could have difficulty determining whether t",
+      "text_status": "ok"
+    },
+    {
+      "id": "a5eb16c7d732",
+      "title": "Nissan Announces $1.4 Billion U.S. Manufacturing Investment To Expand SUV, Truck And Hybrid Production",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/nissan-announces-1-4-billion-u-s-manufacturing-investment-to-expand-suv-truck-and-hybrid-production/",
+      "published_at": "2026-12-12T21:20:06.000Z",
+      "publisher_url": null,
+      "snippet": "Nissan has announced a $1.4 billion investment in its U.S. manufacturing operations to support production of next-generation SUVs, pickup trucks, and hybrid vehicles across Tennessee and Mississippi. The investment will fund manufacturing upgrades, expanded production capabilities, and workforce development at Nissan's facilities in Smyrna and Decherd, Tennessee, and Canton, Mississippi.\nThe post Nissan Announces $1.4 Billion U.S. Manufacturing Investment To Expand SUV, Truck And Hybrid Production appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1400000000,
+        "currency": "USD",
+        "raw": "$1.4 Billion"
+      },
+      "company_guess": "Nissan",
+      "group_key": "nissan",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/nissan-announces-1-4-billion-u-s-manufacturing-investment-to-expand-suv-truck-and-hybrid-production/",
+      "text": "Nissan Announces $1.4 Billion U.S. Manufacturing Investment To Expand SUV, Truck And Hybrid Production\nBy Amit Chowdhry\nToday at 4:20 PM\nNissan Announces $1.4 Billion U.S. Manufacturing Investment To Expand SUV, Truck And Hybrid Production\nNissan has announced a $1.4 billion investment in its U.S. manufacturing operations to support production of next-generation SUVs, pickup trucks, and hybrid vehicles across Tennessee and Mississippi. The investment will fund manufacturing upgrades, expanded production capabilities, and workforce development at Nissan’s facilities in Smyrna and Decherd, Tennessee, and Canton, Mississippi.\nThe automaker expects the investments to create approximately 1,500 jobs across the two states through 2030.\nNearly $700 million will be invested in Tennessee to support production of the new Nissan Rogue Hybrid, an upcoming INFINITI midsize hybrid SUV, and new hybrid powertrains. Another nearly $700 million will be directed toward the Canton facility, which will become Nissan’s manufacturing center for five future body-on-frame SUVs and trucks, including the return of the Nissan Xterra and the next-generation Frontier.\nThe announcement advances Nissan’s strategy of manufacturing more vehicles and powertrains in the United States, with the objective of increasing domestic production of vehicles sold in the U.S. by 2030.\n$700 Million Investment Expands Tennessee Manufacturing\nNissan plans to initially invest nearly $700 million across its Smyrna Vehicle Assembly Plant and Decherd Powertrain Assembly Plant in Tennessee.\nThe funding will support facility modernization, workforce training, and manufacturing preparations for new hybrid vehicles and powertrains.\nAt Smyrna, Nissan plans to begin production of the next-generation gasoline-powered Rogue in summer 2027.\nProduction of the new Rogue Hybrid featuring Nissan’s e-POWER technology is expected to begin in summer 2028, alongside continued assembly in Kyushu, Japan.\nThe Smyrna plant is also scheduled to begin producing an all-new INFINITI midsize hybrid SUV in 2028.\nThe investments will expand manufacturing flexibility and prepare employees for additional vehicle architectures and technologies.\nNissan has invested more than $12 billion in Tennessee over more than four decades and currently employs approximately 10,000 people across its operations in the state.\nDecherd Plant To Produce New Hybrid And V6 Powertrains\nNissan’s Decherd Powertrain Assembly Plant will receive upgrades supporting several upcoming vehicle programs.\nThe facility is scheduled to begin assembly of the new Rogue gasoline engine in summer 2027.\nProduction of the Rogue Hybrid e-POWER powertrain and a new INFINITI hybrid powertrain is expected to begin in 2028.\nDecherd will also manufacture new V6 engines and V6 hybrid powertrains for Nissan’s next generation of body-on-frame SUVs and trucks.\nThese investments are intended to establish a more localized manufacturing ecosystem for Nissan’s hybrid and conventional powertrain offerings.\nSince opening in 1997, the Decherd plant has manufactured more than 20 million engines and electric motors.\nThe facility currently employs approximately 1,750 people.\n$700 Million Investment Makes Mississippi A Major SUV And Truck Manufacturing Hub\nNissan will initially invest nearly $700 million at its Canton Vehicle Assembly Plant in Mississippi.\nThe investment will prepare the facility to manufacture five future Nissan and INFINITI body-on-frame vehicles.\nThe planned lineup includes the all-new Nissan Xterra, the next-generation Nissan Frontier, another Nissan body-on-frame SUV, and two new INFINITI body-on-frame SUVs.\nThe vehicles will share an underlying architecture and offer new V6 or V6 hybrid powertrain options.\nNissan expects the investments to support manufacturing upgrades, workforce training, and preparations for additional vehicle production.\nCanton will also resume INFINITI vehicle assembly for the first time since 2009.\nThe facility currently employs approximately 3,000 people and manufactures the Nissan Altima and Frontier.\nNissan has invested more than $4 billion in Mississippi since establishing its manufacturing operations in the state.\nNissan Xterra Returns In Summer 2029\nThe all-new Nissan Xterra is expected to begin production in Canton in summer 2029.\nThe vehicle will lead Nissan’s upcoming family of body-on-frame SUVs and trucks.\nThe company plans to position these vehicles across multiple market segments, ranging from adventure-oriented SUVs to premium utility vehicles.\nThe shared architecture is intended to support manufacturing efficiencies while allowing Nissan and INFINITI to offer distinct vehicle configurations.\nAlongside the Xterra, Nissan will introduce the next-generation Frontier pickup truck and additional SUVs.\nThe company also plans to offer both conventional V6 and V6 hybrid powertrains across the future vehicle family.\nNissan has released teaser imagery previewing the design direction of its upcoming body-on-frame vehicles.\nApproximately 1,500 New Manufacturing Jobs Expected\nThe investments are expected to create approximately 1,500 jobs across Nissan’s Tennessee and Mississippi manufacturing operations through 2030.\nThe positions will support expanded vehicle and powertrain production, facility operations, and associated manufacturing activities.\nThe investment will also provide training opportunities as existing employees prepare for new technologies and assembly processes.\nTennessee Governor Bill Lee indicated that the announcement is expected to benefit nearly 850 families in his state.\nMississippi Governor Tate Reeves highlighted the expanded vehicle lineup and employment opportunities associated with the Canton investment.\nNearly $18 Billion Invested Across U.S. Manufacturing Operations\nIncluding the newly announced investments, Nissan has invested nearly $18 billion in U.S. manufacturing.\nThe company’s American manufacturing operations have created more than 13,000 jobs and pr",
+      "text_status": "ok"
+    },
+    {
+      "id": "a8e75a4f0f7c",
+      "title": "Johnson & Johnson Announces $850 Million+ California And Puerto Rico Investments As Part Of $55 Billion U.S. Expansion",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/johnson-johnson-announces-850-million-california-and-puerto-rico-investments-as-part-of-55-billion-u-s-expansion/",
+      "published_at": "2026-12-13T02:34:02.000Z",
+      "publisher_url": null,
+      "snippet": "Johnson & Johnson has announced more than $850 million in additional manufacturing and research investments across California and Puerto Rico, advancing its $55 billion commitment to U.S. manufacturing, research and development, and technology through early 2029. The investments include a more than $100 million expansion in Irvine, California, and nearly $750 million across three facilities in Puerto Rico.\nThe post Johnson & Johnson Announces $850 Million+ California And Puerto Rico Investments As Part Of $55 Billion U.S. Expansion appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 850000000,
+        "currency": "USD",
+        "raw": "$850 Million"
+      },
+      "company_guess": "Johnson & Johnson",
+      "group_key": "johnson & johnson",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/johnson-johnson-announces-850-million-california-and-puerto-rico-investments-as-part-of-55-billion-u-s-expansion/",
+      "text": "Johnson & Johnson Announces $850 Million+ California And Puerto Rico Investments As Part Of $55 Billion U.S. Expansion\nBy Amit Chowdhry\nToday at 9:34 PM\nJohnson & Johnson Announces $850 Million+ California And Puerto Rico Investments As Part Of $55 Billion U.S. Expansion\nJohnson & Johnson has announced more than $850 million in additional manufacturing and research investments across California and Puerto Rico, advancing its $55 billion commitment to U.S. manufacturing, research and development, and technology through early 2029. The investments include a more than $100 million expansion in Irvine, California, and nearly $750 million across three facilities in Puerto Rico.\nThe company expects to have invested or committed approximately $25 billion toward its U.S. expansion by the end of 2026.\nIts broader investment program now encompasses three new manufacturing facilities and five expansions, with plans to create more than 2,000 highly skilled jobs.\nIrvine Research Facility Receives More Than $100 Million\nJohnson & Johnson has started construction on a more than $100 million expansion of its electrophysiology research and development operations in Irvine, California.\nThe expansion will add approximately 100,000 square feet.\nThe facility will support testing and development of electrophysiology catheter technologies used in the treatment of heart rhythm conditions, including atrial fibrillation.\nJohnson & Johnson expects the added capacity to support product development and accelerate innovation across its medical technology portfolio.\nPuerto Rico Investments Approach $750 Million\nThe company is investing nearly $750 million across facilities in San Lorenzo, Gurabo, and Añasco, Puerto Rico.\nThese projects are intended to expand manufacturing capacity across its Innovative Medicine and MedTech businesses.\nThe investments are expected to create more than 675 jobs.\nJohnson & Johnson considers Puerto Rico an important center for advanced healthcare manufacturing and is investing in additional production capabilities on the island.\nThe company also works with Mech-Tech College and the Polytechnic University of Puerto Rico on workforce training and apprenticeship programs.\nJacksonville And North Carolina Projects Continue Advancing\nJohnson & Johnson is also progressing on projects announced previously as part of its $55 billion commitment.\nIn Jacksonville, Florida, the company is investing more than $1 billion to expand manufacturing, packaging, and distribution for ACUVUE contact lenses.\nOperations at the new distribution facility are targeted for 2028.\nIn Wilson, North Carolina, construction of its first manufacturing facility is progressing, with completion expected to exceed 80% by the end of 2026.\nA second major Wilson investment will establish an integrated biomanufacturing campus.\nThe two facilities are expected to support approximately 1,000 permanent jobs when fully operational.\nJohnson & Johnson also has a 10-year, $2 billion agreement with FUJIFILM to secure additional biopharmaceutical manufacturing capacity in Holly Springs, North Carolina.\nPennsylvania Manufacturing Project Enters Site Preparation\nIn Montgomery County, Pennsylvania, Johnson & Johnson has begun site preparation for a previously announced advanced manufacturing facility representing an investment exceeding $1 billion.\nThe project will increase the company’s domestic manufacturing capabilities.\nJohnson & Johnson estimates that its existing operations contribute approximately $10 billion annually to Pennsylvania’s economy.\nIts expansion is designed to strengthen domestic supply chains and increase production capacity for medicines and medical technologies.\nWorkforce Training Supports Manufacturing Growth\nAlongside facility investments, Johnson & Johnson is expanding training programs designed to prepare workers for advanced manufacturing careers.\nIn Jacksonville, the company is supporting Heroes MAKE America, an initiative serving transitioning military personnel and veterans.\nIt is also collaborating with Florida State College at Jacksonville on training in mechatronics, automation, and robotics.\nIn North Carolina, Johnson & Johnson is helping establish the Biomanufacturing Education and Skills Training Center at Wilson Community College.\nAdditional efforts involve science, technology, engineering, and mathematics education for younger students and workforce development partnerships in Pennsylvania and Puerto Rico.\nThe company expects these programs to reach thousands of students, workers, and job seekers as its U.S. manufacturing network expands.\nKEY QUOTES\n“America has the talent, scientific expertise, and advanced manufacturing capabilities needed to lead the next era of healthcare breakthroughs. For 140 years, Johnson & Johnson has invested in American innovation and economic growth. Our long-term investments across the U.S. create high-quality jobs, strengthen domestic supply chains, and most importantly, help us deliver life-changing medicines and medical technologies to patients.”\nJoaquin Duato, Chairman And CEO Of Johnson & Johnson\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "59020bd389bb",
+      "title": "Clara Capital Surpasses $500 Million In Cumulative Business Funding And Expands AI-Powered Financing Marketplace",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/clara-capital-surpasses-500-million-in-cumulative-business-funding-and-expands-ai-powered-financing-marketplace/",
+      "published_at": "2026-12-13T02:28:17.000Z",
+      "publisher_url": null,
+      "snippet": "Clara Capital, a Woodbury, New York-based provider of financing solutions for small and midsize businesses, has surpassed $500 million in cumulative business funding while expanding its financial services marketplace. The company has established additional partnerships to provide access to home equity lines of credit, Small Business Administration loans, equipment financing, conventional term loans, business credit services, and merchant services.\nThe post Clara Capital Surpasses $500 Million In Cumulative Business Funding And Expands AI-Powered Financing Marketplace appeared first on Pulse 2.",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 500000000,
+        "currency": "USD",
+        "raw": "$500 Million"
+      },
+      "company_guess": "Clara Capital Surpasses $500",
+      "group_key": "clara capital surpasses 500",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/clara-capital-surpasses-500-million-in-cumulative-business-funding-and-expands-ai-powered-financing-marketplace/",
+      "text": "Clara Capital Surpasses $500 Million In Cumulative Business Funding And Expands AI-Powered Financing Marketplace\nBy Amit Chowdhry\nToday at 9:28 PM\nClara Capital Surpasses $500 Million In Cumulative Business Funding And Expands AI-Powered Financing Marketplace\nClara Capital, a Woodbury, New York-based provider of financing solutions for small and midsize businesses, has surpassed $500 million in cumulative business funding while expanding its financial services marketplace. The company has established additional partnerships to provide access to home equity lines of credit, Small Business Administration loans, equipment financing, conventional term loans, business credit services, and merchant services.\nThe expansion builds on Clara Capital’s direct lending operations and its network of more than 30 lending relationships in the United States and 10 in Canada.\nClara Capital is self-funded and uses an integrated AI-driven technology platform to connect businesses with financing products and related services.\nCumulative Business Funding Exceeds $500 Million\nClara Capital announced that its cumulative business funding has exceeded $500 million.\nThe milestone reflects financing activity supported through its direct lending business, partnerships, and technology infrastructure.\nThe figure represents cumulative funding activity rather than a new capital raise or the company’s revenue.\nManagement said the milestone demonstrates continued demand from businesses seeking financing solutions.\nClara Capital intends to use its established customer relationships and technology to expand access to additional financial products.\nExpanding Small Business Financing Products\nThe company’s marketplace now provides access to a broader selection of capital products.\nThese include SBA loans, conventional business term loans, equipment loans, and home equity lines of credit.\nAdditional services include business credit repair and merchant payment solutions.\nThe expanded offering is intended to address financial requirements that may extend beyond a single working capital loan.\nBusiness owners can explore different products depending on their financing needs and eligibility.\nClara Capital delivers these services through relationships with lending and financial services partners.\nClara Connect Integrates AI And Financing Workflows\nClara Capital operates Clara Connect, an integrated technology platform that combines financing applications, customer engagement, marketing automation, and sales support.\nThe system enables partner products to be introduced through Clara Capital’s marketplace.\nIt also allows external businesses to incorporate Clara Capital’s financing solutions into their own customer-facing operations.\nThe company uses AI-driven lead generation and customer engagement capabilities to support these workflows.\nClara believes the combination of technology and lending relationships can simplify the process of identifying suitable financial products.\nMore Than 40 Lending Relationships Across North America\nClara Capital maintains more than 30 lending relationships in the United States and 10 in Canada.\nThese relationships provide access to different lending products and financing structures.\nThe company intends to continue expanding its partner network.\nIts strategy focuses on combining direct lending with a broader marketplace rather than relying exclusively on its own balance sheet to serve customers.\nClara Capital believes this model can increase the range of available financial solutions while supporting growth through partner distribution.\nSelf-Funded Company Pursues Further Expansion\nClara Capital CEO Ryan Adwar emphasized the company’s self-funded operating model.\nThe business combines technology, data-driven underwriting, and customer service to support financing solutions for small and midsize companies.\nIts product expansion is intended to increase the value of existing customer relationships and create additional partnership opportunities.\nClara Capital plans to continue adding products and financial services providers to its marketplace as it expands operations.\nKEY QUOTES\n“This is an exciting time at Clara Capital as we continue to expand what we can offer business owners and the partners who serve them. As a self-funded company, we are proud of what we have built and excited about the opportunities ahead. Our integrated technology gives us the flexibility to bring new partners into our marketplace and connect with their ecosystems, creating more ways to deliver value to customers.”\nRyan Adwar, CEO Of Clara Capital\n“The strength of our marketplace comes from how our technology, operations and partner relationships work together. We can connect new products with our existing customer portfolio and AI-driven lead sources while giving partners a practical way to reach business owners through Clara. We are grateful for the belief our partners have shown in us and the opportunity to continue growing together.”\nMatthew Byron, CFO Of Clara Capital\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "b422d3706060",
+      "title": "Cenomi Centers Closes $480M Riyad Bank Financing for Westfield Jeddah",
+      "publisher": "SaudiGulf Projects",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSTdNNUNXVTRiTU1aOUNjbUtmNVBwbFVENWxjLTY2N1lLRkl3c0R0M0p5cUpYR3ljVS1wQWFINnNDMGxLSmtuNkFKUVhfbHE5bHdvWVhLXzFtbURjOVNvVFZnMUs2SGpMWlI2YzVQVlg4cmdubUVJSGU2c1RGcERpSGdJVW5lU1lBSkxIaXpLb0d5V1JGb0kzX1JGNl9ZV1l3TUt4bmsxVG5oZw?oc=5",
+      "published_at": "2026-12-12T17:13:42.000Z",
+      "publisher_url": "https://www.saudigulfprojects.com",
+      "snippet": "Cenomi Centers Closes $480M Riyad Bank Financing for Westfield Jeddah SaudiGulf Projects",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 480000000,
+        "currency": "USD",
+        "raw": "$480M"
+      },
+      "company_guess": "Cenomi Centers",
+      "group_key": "cenomi centers",
+      "group_rank": 0,
+      "resolved_url": "https://www.saudigulfprojects.com/2026/12/westfield-jeddah-480-million-riyad-bank-murabaha-cenomi-centers/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "d5020d2a7fc4",
+      "title": "Jewish Federation raises $385M to expand Palm Beach County programs",
+      "publisher": "Bradenton Herald",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14cExOVHhvbEhrT3lZbmhSaUJrMU91cTZ3cTJ1ei1rcDVOZ2NCMEUyNV9xOXBzOVdIenMybEJYaDhOWFpHZEFrbDZCR3lpT05xWWhYWl9pREtCeVRqczRrOWYtMFR3Y0NEVWRGbW01bG5PNHo0?oc=5",
+      "published_at": "2026-12-11T23:17:00.000Z",
+      "publisher_url": "https://www.bradenton.com",
+      "snippet": "Jewish Federation raises $385M to expand Palm Beach County programs Bradenton Herald",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 385000000,
+        "currency": "USD",
+        "raw": "$385M"
+      },
+      "company_guess": "Jewish Federation",
+      "group_key": "jewish federation",
+      "group_rank": 0,
+      "resolved_url": "https://www.bradenton.com/news/state/florida/article318517380.html",
+      "text_status": "error:This operation was aborted"
+    },
+    {
+      "id": "e8d15e7d39f1",
+      "title": "Follow the Money: Metaplanet’s $129M Deal, JusToken’s Funding Round, and M&A Activity in the Sector",
+      "publisher": "Incrypted",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjFfdWJGNFRKRWZXME01MDVPdEhWaXRwWHVuaEcyZEg3YkpaNlU3dS10V3hoaDY0WmtCRnZxbU9uUkdwek5VS0VVS0FuZElfV2k0bnNmWUx5dWpqcjN3SE5VSHhXQ2xtdDYySmU5eFZkR2UwZVl3aW9jbTJqY0R0VFZUcEJmVVBtWEZFWGxXMlhld0lSTW0yN1gxV0ZxSHBSVVItUUJZZ0pWTFBmbk5sUVJGZVZnYmtUU0E?oc=5",
+      "published_at": "2026-12-12T10:05:16.000Z",
+      "publisher_url": "https://incrypted.com",
+      "snippet": "Follow the Money: Metaplanet’s $129M Deal, JusToken’s Funding Round, and M&A Activity in the Sector Incrypted",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 129000000,
+        "currency": "USD",
+        "raw": "$129M"
+      },
+      "company_guess": "Follow the Money",
+      "group_key": "follow the money",
+      "group_rank": 0,
+      "resolved_url": "https://incrypted.com/follow-the-money-sdelka-metaplanet-na-129-19-mln-raund-justoken-y-aktyvnost-v-sektore-m-a/",
+      "text": "12.12.2026\n6 мин\nFollow the Money: сделка Metaplanet на $129 млн, раунд JusToken и активность в секторе M&A\nSergey Khukharkin\nПоділитися в Telegram\nПоділитися в Twitter\nКопіювати посилання\nAI Summary\nВыбирайте нас в Google\nВ период с 1 по 11 декабря 2026 года включительно редакция Incrypted зафиксировала 24 инвестиционные сделки. По 11 из них известны суммы финансирования. В целом за указанный период объем сделок в сфере Web3 составил $172,05 млн.\nИнфографика Incrypted.\nВенчурные сделки\nЗа указанный период было 14 раундов из этой категории на общую раскрытую сумму $41,86 млн, включая:\n$10 млн — JusToken (ранее Agrotoken). Аргентинская компания привлекла финансирование в рамках раунда серии A, к которому присоединились Ripple и Vox Capital. Платформа специализируется на токенизации активов реального мира, в частности сельскохозяйственной продукции и энергетических ресурсов. Компания намерена расширить присутствие в этих сегментах и довести объем токенизированных активов до $10 млрд к 2027 году.\n$8 млн — Amadeus Protocol. Разработчик блокчейна первого уровня для ИИ-агентов раскрыл совокупный объем финансирования в рамках предпосевного и посевного раундов при участии Fundamental Labs, Lyrik Ventures, Figment Capital и CodeCraft Capital. Команда создает инфраструктуру для автономных финансовых операций ИИ-агентов, в том числе с сохранением конфиденциальности торговых стратегий.\n$5,3 млн — Twilight. Стартап вышел из скрытого режима разработки, заручившись поддержкой Sequoia Capital в рамках предпосевного раунда. Компания, основанная бывшим техническим директором Brevan Howard Digital, разрабатывает инфраструктуру для расчетов и перемещения ликвидности между традиционными финансовыми организациями и блокчейнами.\n$5 млн — Minds by Animoca Brands. Дочерняя структура Animoca Brands закрыла посевной раунд посредством соглашения SAFE при участии Kingsway Capital, Liberty City Ventures, Dream, Animoca Ventures и бизнес-ангелов. Платформа позволяет создавать персональных ИИ-агентов, которые располагают собственными кошельками и могут оплачивать вычислительные ресурсы и выполнение задач.\n$5 млн — Proto. Платформа рынков предсказаний на базе Solana получила финансирование в рамках посевного раунда под руководством Multicoin Capital при участии Coinbase Ventures и Reverie. Проект предлагает торговлю с кредитным плечом до 10x на основе количественных показателей, включая выручку компаний. Капитал направят на аудит смарт-контрактов и расширение пользовательской базы.\n$3,3 млн — Antseed. Команда объявила о привлечении нового капитала в рамках раунда под совместным руководством 1confirmation и Spark Capital при поддержке Collider, DCG, North Island Ventures, Reciprocal Ventures, Relayer Capital, Venice и других инвесторов. Проект развивает децентрализованную сеть, объединяющую поставщиков вычислительных ресурсов с пользователями ИИ-моделей. С учетом нового раунда общий объем финансирования достиг $5,7 млн.\n$3,16 млн — OZAV. Бразильский стартап привлек 18 млн бразильских реалов под руководством SaaSholic при участии Antler и бизнес-ангелов. Компания предоставляет финтех-сервисам инфраструктуру для интеграции кошельков, платежей и карт на базе стейблкоинов. Половину средств планируют использовать для обеспечения капитала, необходимого для получения лицензии поставщика услуг в сфере цифровых активов.\n$1,1 млн — X1 EcoChain. Разработчик энергоэффективного блокчейна первого уровня завершил посевной раунд при участии Quantix Capital, Evolution DAO и Oddiyana Ventures. Команда развивает инфраструктуру сети и ее экосистему.\n$1 млн — Goldfish Gold (GGBR). Компания заручилась стратегической поддержкой Vandergrid Ventures. Сделка предусматривает приобретение 250 000 токенов GGBR из резервов проекта и миноритарной доли в компании. Каждый токен соответствует одной тысячной тройской унции золота.\nТакже отметим, что некоторые проекты не раскрывают суммы привлеченного финансирования. За указанный период было пять таких кейсов:\nSats Terminal. Проект получил стратегические инвестиции от Stacks Endowment в рамках программы Foundry Onboard. Платформа объединяет инструменты торговли, кредитования и получения дохода на базе биткоина. Стороны намерены изучить возможности интеграции с экосистемой Stacks.\nCaddy Finance. Компания стала первым получателем стратегических инвестиций в рамках программы Foundry Onboard от Stacks Endowment. Проект разрабатывает финансовые решения на базе биткоина для институциональных клиентов.\nDebifi. Некостодиальная платформа кредитования под залог биткоина закрыла раунд под руководством Tether и Fulgur Ventures при участии Cantilever Advisers, Timechain, Вилли Ву и Брэда Миллса. Компания намерена предоставить банкам и финтех-сервисам доступ к кредитным продуктам с использованием мультиподписных кошельков.\nSeturion. Платформа цифровых расчетов привлекла стратегические инвестиции в рамках раунда под руководством Nasdaq Ventures при участии SBI Group, BNP Paribas, BNY, DekaBank, flatexDEGIRO, Lang & Schwarz, Morgan Stanley и Société Générale. Компания развивает общеевропейскую инфраструктуру расчетов по токенизированным ценным бумагам.\nAmFi. Бразильский финтех-стартап завершил раунд серии A под совместным руководством венчурного подразделения Bradesco и Volpe Capital. Компания создает инфраструктуру для управляющих частными кредитными фондами в Бразилии.\nТокенсейлы\nВ указанный период мы не зафиксировали событий из этой категории. С предстоящими токенсейлами можно ознакомиться ниже:\nИнфографика Incrypted.\nВы можете следить за обновлением соответствующего раздела на нашем сайте, чтобы не пропустить новые кейсы. Кроме этого, наша команда регулярно обновляет профильный Telegram-канал .\nКорпоративные сделки и размещения\nЗа указанный период мы не зафиксировали сделок из этой категории.\nСлияния и поглощения\nВ указанный период мы зафиксировали девять сделок в этой категории. Однако сумма известна только по одной — Metaplanet. Весь же перечень выглядит следующим образом:\n$129,19 млн — Superplanet. Японская компани",
+      "text_status": "ok"
+    },
+    {
+      "id": "6243e77ce205",
+      "title": "[Weekly funding roundup Dec 5-11] VC inflows surge on the back of $100M deals",
+      "publisher": "YourStory.com",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORkdjbUVkV2tCMGVOZDg3TTc3Q3lXWjlsVlp2ZEpxYTVrV0ZuZUlSMlE5a1lvaTNJaXV2X095a0N4NGJITUVYZ25iajFVQXA0TlF5UmNqb2ptMjk0eWk1aEEwM3VJaEI4dDFOeWY0d3NmMHhZNE16OXdqWU9jdVgwQWhpVFR4SldaUTN0bzhqZVJ0RVU?oc=5",
+      "published_at": "2026-12-11T14:32:19.000Z",
+      "publisher_url": "https://yourstory.com",
+      "snippet": "[Weekly funding roundup Dec 5-11] VC inflows surge on the back of $100M deals YourStory.com",
+      "source_feed": "gnews-g5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100M"
+      },
+      "company_guess": "[Weekly funding roundup Dec",
+      "group_key": "weekly funding roundup dec",
+      "group_rank": 0,
+      "resolved_url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "c70b039fe9ce",
+      "title": "Gavi raises Congo Ebola support to US$100 million",
+      "publisher": "NewsGhana",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YVV92UVBsczFPMW43OHA4eGZ0N0Q2VE1TX05XRUpfeXJWeVpVRll0N1RKSUNhUGxmbGttV2hINHhtRUJnallyd295YjAyZkNObDlLOVNnb015M0tBaC1SaXJ3cmh0TEpBdkNCTDRRRFZBZjZobnRvUFRzMTBxYWc?oc=5",
+      "published_at": "2026-12-12T09:45:58.000Z",
+      "publisher_url": "https://newsghana.com.gh",
+      "snippet": "Gavi raises Congo Ebola support to US$100 million NewsGhana",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "US$100 million"
+      },
+      "company_guess": "Gavi",
+      "group_key": "gavi",
+      "group_rank": 0,
+      "resolved_url": "https://newsghana.com.gh/gavi-raises-congo-ebola-support-to-us100-million/",
+      "text": "Home\n/ Health\nGavi raises Congo Ebola support to US$100 million\nThe vaccine alliance approved another $50 million and set aside up to $10 million of the total for diagnostics.\nBy NewsGhana\n19 minutes ago\nEbola cases\nListen to this story 2 min 1x\nGavi has approved up to $50 million more for the Ebola response in the Democratic Republic of the Congo, taking its total commitment to $100 million if the additional funding is needed. The vaccine alliance announced the decision on Friday, 11 December.\nThe new approval comes on top of $50 million already committed by Gavi’s chief executive. It is the largest commitment the alliance has made through its First Response Fund. Up to $10 million of the total can support diagnostics, including test kits and the movement of samples.\nThe outbreak is caused by the Bundibugyo virus. Testing helps health teams identify cases and decide where to concentrate their response. The diagnostic allocation is part of the $100 million commitment.\nMalaria vaccine support restored\nGavi also said malaria vaccine support would return to its originally planned level with a commitment of up to $214 million from GiveWell, funded by Coefficient Giving. That financing is separate from the Ebola response and is intended to sustain and expand access to malaria vaccination in eligible countries.\nThe alliance said it was also reversing earlier funding cuts affecting meningitis, cholera, measles and Japanese encephalitis programmes. The decisions affect what countries can plan for in their vaccination budgets as well as how quickly Gavi can respond to emergencies.\nWhere the outbreak is concentrated\nThe World Health Organization reported 12,550 confirmed cases and 6,209 confirmed deaths across eight Congolese provinces as of 2 December. Ituri and North Kivu accounted for more than 90% of newly reported cases in the preceding 21 days. Those are figures from the WHO’s 4 December report, rather than a count as of Gavi’s board announcement.\nWHO said insecurity, displacement and transport constraints had limited surveillance and follow-up of contacts. Weekly follow-up had ranged from 79% to 84% over eight weeks, below the 95% operational target. That gap helps explain why the funding covers testing and transport as well as vaccine access.\nNewsGhana Newsroom\nStories from the NewsGhana newsroom, reported and edited to our editorial standards .\nMore stories by NewsGhana →\nDR Congo Ebola GAVI Malaria Vaccines Vaccine Funding\nShare this story\nFollow NewsGhana on Google\nGet NewsGhana stories in Google News, and see more of our reporting at the top of your Google search results.\nFollow on Google News\nPrefer NewsGhana on Google\nGot a story?\nSend news tips, press releases, photos and videos to the NewsGhana newsroom.\nSend your story\n[email protected]\nComments ( 0 )\nCancel reply\nYour name\nYour comment\nBe respectful. Comments with links or abusive words are held for review.\nPost comment\nNo comments yet. Be the first to comment.\nShow more comments\nMore from Health\nHow Africa’s future doctors can learn to question AI\n2 hours ago",
+      "text_status": "ok"
+    },
+    {
+      "id": "44bfa560a66a",
+      "title": "AI Shoppable Hosts Sell in Real Time: Perfect Raises $70 Million, but 'Addictive' Label Sparks Backlash",
+      "publisher": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVQ2x3S3FLZ1V0bjI0cm94bE5PcWxhTkJNcjMxOXNlelVlNDlURi14Y2lveElLQnZBVWlDN09qVk14VWhjOW1TU0s5clp3amhrZFIxaXJ4WDRmN2d5bTBJcHdXelBQaEZiM0dSdVZKMDMxODd3WlE?oc=5",
+      "published_at": "2026-12-11T22:05:00.000Z",
+      "publisher_url": "https://finance.biggo.com",
+      "snippet": "AI Shoppable Hosts Sell in Real Time: Perfect Raises $70 Million, but 'Addictive' Label Sparks Backlash BigGo Finance",
+      "source_feed": "gnews-g4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 70000000,
+        "currency": "USD",
+        "raw": "$70 Million"
+      },
+      "company_guess": "AI",
+      "group_key": "44bfa560a66a",
+      "group_rank": 0,
+      "resolved_url": "https://finance.biggo.com/news/3aa9c5c2-2445-4a37-8cbc-6883e0348f58",
+      "text": "AI Shoppable Hosts Sell in Real Time: Perfect Raises $70 Million, but 'Addictive' Label Sparks Backlash\nAdd preferred source\nSouth Korean startup Perfect has unveiled a shopping app in which AI hosts hold real-time conversations with users while selling products, raising a $70 million seed round from Sequoia Capital, Index Ventures and others. The app blends TV home shopping with the endless scroll of social media, and since launch it has drawn both criticism that it encourages shopping addiction and praise that it opens a new market. A remark by investor Andrea Wang calling it \"the most addictive app ever\" fueled the backlash, and critics also noted that the app is rated for ages 9 and up on the App Store and carries no disclosure about its use of AI. Digital advertising academics expect AI presenters to erode the trust that underpins human influencers.\nKey Elements\nPerfect Sequoia Capital Index Ventures SV Angel Andrea Wang Nikita Bier Moritz Baier-Lentz Quan Xie OpenAI Business Insider\nA shopping app has arrived in which an artificial intelligence host chats with users in real time while selling products. Blending TV home shopping with the endless scroll of social media feeds, it has drawn both criticism that it encourages shopping addiction and praise that it opens a new market since its launch.\nThe startup Perfect has introduced a service that continuously streams product-selling videos while an AI shoppable host improvises answers when users ask questions. In a demo video released by the company, an AI presenter selling toothpaste shifts its pitch in response to a user's question about fragrance, while a host selling matcha responds to a question about whether the product is \"ceremonial grade.\" The app has not yet been fully opened to the public; users who download it are placed on a waitlist.\nPerfect raised a $70 million seed round from Sequoia Capital, Index Ventures and others. Senior figures from OpenAI and two co-founders of Mercor also joined as angel investors, and Instacart co-founder Max Mullen and former Discord CEO Jason Citron shared Perfect's launch announcement and praised the company.\nThe controversy centered on social media platform X. Founders and investors traded words this week describing the app as \"disgusting,\" \"demonic\" and \"behavioral manipulation,\" and some called it a \"slop generator\" that would breed dystopian shopping addiction. On the other side, Nikita Bier, former head of product at X and an angel investor in Perfect, wrote that the app had \"provoked the most sharply divided reaction I've seen in a long time.\" He argued that AI already helps people make purchasing decisions and that the criticism misses the mark, and said he himself got hooked while buying a coffee machine on the beta version.\nThe harshest backlash hit Andrea Wang, a partner at SV Angel who invested in Perfect. She expressed enthusiasm that the app would become \"the most addictive app ever,\" and once the remark circulated, the tech industry responded with comments such as \"addiction isn't a good thing\" and \"they've lost their minds.\" Another angel investor, Moritz Baier-Lentz, defended the company, saying it is \"working at the edge of what is technically possible\" and that \"in a year it may look brilliant.\" Perfect co-founder Ben Lafor (an early engineer at Cal.com) and the company did not respond to requests for comment.\nQuestions have also been raised about the service's very design. Perfect's age rating on the U.S. Apple App Store is 9 and up, and its app description contains no notice about its use of AI. It carries only the tagline \"for the love of shopping.\"\nSkepticism about the selling power of AI presenters is also substantial. Quan Xie, an associate professor of digital advertising at Southern Methodist University in the U.S., said that \"influencers sell products based on parasocial relationships with viewers and person-to-person bonds,\" adding that \"using AI figures will wipe out the trust between viewers and influencers entirely.\" Indeed, a Bentley University-Gallup survey conducted in May 2026 found that about half of Americans viewed AI marketing negatively, while only 19% viewed it positively.\nNevertheless, the AI shopping market is growing quickly. According to a June survey by McKinsey, more than half of consumers worldwide already shop via AI through chatbots and assistants. In the U.S., 17% of AI users have completed an actual purchase through AI, up from 10% in December 2025. In the same vein, Dalet Labs is already building an image-based, AI-generated shopping feed and received a $7 million pre-seed round led by Lightspeed Venture Partners last October.\nWhat the industry is watching is whether the service can establish an \"endless AI feed\" as a new content genre. Precedents already exist, including Meta's \"Vibes\" and OpenAI's failed \"Sora,\" and Meta CEO Mark Zuckerberg said on a 2024 earnings call that AI is opening up \"an entirely new content category.\"\nScott Belsky, an A24 partner and Perfect investor, also became a target of criticism. One X user wrote that he had invested in \"garbage\" and expressed disappointment, asking \"how many hours a day do you plan to spend on this app, and what about your kids?\" Belsky pushed back, saying \"the Perfect team are quite serious and creative builders\" and that \"you should give a startup a chance rather than judging it on its first experiment alone.\"\nThe market sees this debate as a test of the growth path for AI commerce. Expectations that real-time interaction can lift conversion rates are colliding head-on with concerns that algorithmic feeds can structurally encourage impulse buying and overspending. In particular, the low age threshold and the absence of an AI-use disclosure are cited as variables that could influence future review standards for regulators and platform operators.\nLike Favorite Share\nOnce added, BigGo Finance appears first in Google Search Top Stories, so you get the broadest, most up-to-the-minute, and mos",
+      "text_status": "ok"
+    },
+    {
+      "id": "0c4dcbc8d16a",
+      "title": "AIR Security Raises $50 Million to Protect Agents",
+      "publisher": "Brief IA",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjdkbmNCZDNTZFcxY2pjWFl3NG0xbDd3a1UxY21xem9yUlNjTU0yMVR0NXRBczFOMXJyVHBDMGprYWwzSkZxSlhJdHJXRDI0X21mNGwybGZzWVhpRFo1U1JwOThuUFloY0Z0QmpFRWxUNmJibGlqeDdoTno3VVBBRW1zbzAxNmg0eW1BckVyY0JTd3lMemY3MDBiVDN6eTdy?oc=5",
+      "published_at": "2026-12-11T12:19:20.000Z",
+      "publisher_url": "https://www.briefia.fr",
+      "snippet": "AIR Security Raises $50 Million to Protect Agents Brief IA",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "$50 Million"
+      },
+      "company_guess": "AIR Security",
+      "group_key": "air security",
+      "group_rank": 0,
+      "resolved_url": "https://www.briefia.fr/en/article/air-security-leve-50-millions-de-dollars-pour-proteger-les-agents",
+      "text": "Business & Startups · Tom Levy · December 11, 2026\nAIR Security Raises $50 Million to Protect Agents\nKey Takeaways\n1 AIR Security announced $50 million in funding on September 1, 2026.\n2 The company claims to have identified 17,822 vulnerable extensions to untrusted instructions.\n3 No independent production audit yet quantifies false positives or actual latency.\nWhy it matters : the proposed protections focus on external tools and content that agents consult, beyond just internal queries.\nThe Israeli startup AIR Security announced on September 1, 2026, a funding of $50 million for its firewall designed for AI agents. Its measures describe exposure to external content, without establishing the number of compromised systems. The effectiveness in production has yet to benefit from an independent assessment of false positives and added delays.\nIndependent Measures Still Lacking in Production\nThe results from WebSec, such as exclusion statistics, come exclusively from AIR Security's measures. Its CEO claims that at launch, AIR rejected about 27% of extensions and Skills. This proportion does not constitute independent validation: no third-party audit in production currently measures unjustified blocks or actual latency.\nThe firewall alone cannot guarantee the protection of agents. Precautions to consider before deploying more include an inventory of access, dependencies, and write permissions, as well as human approval for sensitive operations, such as a transfer or deletion. Restricted permissions and traceable decisions complement these measures.\nExternal Content Also Exposes Agents\nThe relevant use cases already exist: invoice processing, contract management, or customer assistance. An agent assigned to supplier invoices can browse documents and the Internet, access company software, and request extensions, Skills, or external MCP servers. These connections add exposure pathways: malicious instructions hidden in a supplier file can influence its behavior.\nAfter studying open-source components used by these assistants, AIR Security claims to have found 17,822 extensions sensitive to instructions from unreliable sources. The company attributes approximately 6.7 million installations to them. This total expresses a possible exposure, defined by its internal criteria, and not a count of systems actually compromised.\nThe evening letter Free · 7 pm\nThe AI brief the pros read every evening\nThe 7 best AI stories, the essentials in 5 min. Free.\nIncluded when you join: our pick of the best AI guides & comparisons.\nChoose your rhythm\nDaily Weekly Both Get tonight's brief\nFree · No spam · Unsubscribe in 1 click\nOn November 23, 2026, AIR Security made WebSec, its internal testing platform, public. The company classifies 1,026 pieces of content as risky or malicious among over 282,000 results examined, representing about 0.36% of the tested pages. A document search can thus expose an automated process to risky content.\nAIR Filters Each Execution of Agents\nAIR Security's system identifies the agents present in the organization and catalogs their dependencies. At each execution, rules apply in real-time to stop suspicious data before it influences their decisions. A catalog of controlled extensions also accompanies new deployments.\nThis filtering concerns the external tools called by the assistants. Monitoring dependencies must continue over time: a module initially legitimate can become dangerous following a compromised update.\nYair Saban and Niv Hoffman founded AIR Security in February 2026 around this firewall. The funding consists of two rounds: Sequoia Capital led the first round of $10 million, followed by Greenoaks with the second round of $40 million. These funds are used to strengthen research in the United States and Europe.\nProviders Develop Their Own Protections\nZenity, Noma Security, and Astrix Security also occupy this specialized niche. Meanwhile, Microsoft, Google, OpenAI , and Anthropic are enhancing their integrated devices. While these companies offer comparable safeguards, the incentive to pay an additional license may diminish, as could the market accessible to specialists.\nHowever, companies often gather multiple models and several AI providers. An independent platform could centralize their protection, but this potential advantage remains to be weighed against the total cost. The announced funding reflects investor interest, without demonstrating the profitability of AIR Security.\nTwitter LinkedIn Slack Teams Copy\nRead on Brief AI\nBrief AI — AI news in French\nThe essentials of artificial intelligence news, decoded and explained every day.\nSee all AI news →",
+      "text_status": "ok"
+    },
+    {
+      "id": "247595909fc0",
+      "title": "Forest Hills Co-op Raises Maintenance 23% as Mortgage Nearly Triples to $30 Million",
+      "publisher": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN3l5QXp6M09kNTg1WnU4cDFJOWlBOUQxcS1nbWlDUFlVbG5zS25UeUlQa19mUGpNZW5lUGRJcFlVTXVGWk1rWmhhZDBwU2lqRnQ5MzVIcGF4ZmMxWWlUZndoaEViRjN0b3c3U2JWOE04UkNjTVR5T2xObU5IY1Y2UnNhOTlLU2FFdzNWbUdMb19sWFRlcHdnOFNpa241YVFET2doMC15dnpMZw?oc=5",
+      "published_at": "2026-12-11T19:00:00.000Z",
+      "publisher_url": "https://wisevoter.com",
+      "snippet": "Forest Hills Co-op Raises Maintenance 23% as Mortgage Nearly Triples to $30 Million Wisevoter",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30 Million"
+      },
+      "company_guess": "Forest Hills Co-op",
+      "group_key": "forest hills op",
+      "group_rank": 0,
+      "resolved_url": "https://wisevoter.com/world/us/ny/new-york-city/2026/12/11/forest-hills-coop-maintenance-increase-mortgage",
+      "text": "Forest Hills Co-op Raises Maintenance 23% as Mortgage Nearly Triples to $30 Million\nQuality & Ruskin's new Morgan Stanley loan carries a 6.9% rate, up from 3.8%, S&P said, while a $12 million facade repair bill looms.\nBy Wisevoter Lifestyle Desk · Published Dec. 11, 2026, 2 p.m. ET\nA row of weathered brick apartment towers with a concrete garage ramp in the foreground. AI Illustration. Upload story photo >\nLive Poll\nAre your monthly housing costs rising faster than your household income?\n▲ Yes ▼ No\nQuality & Ruskin, a 520-unit co-op in Forest Hills, Queens, will raise monthly maintenance by 23% to cover higher debt service, according to Mark Moskowitz, CEO of Argo Real Estate.\nWhy it matters\nMonthly maintenance will be raised 23% to help cover the increase in debt service, according to Mark Moskowitz.\nBetween 2019 and 2024, insurance costs for co-op and condominium owners rose an average of 120%, or $777 per average owner, fuel costs rose 33% and property taxes rose 20%, according to CNYC. Since 2022, Manhattan monthly maintenance costs have risen an average of 6% annually, twice the rate of inflation, according to Miller Samuel.\nThe players\nMark Moskowitz\nCEO of Argo Real Estate, who said monthly maintenance at the co-op will rise 23%.\nJonathan Miller\nCEO of Miller Samuel, who said maintenance costs in other boroughs are similar to Manhattan's.\nMary Ann Rothman\nExecutive director of the Council of New York Cooperatives & Condominiums, who said the co-op's situation reflects a challenge facing most residential buildings.\nThe details\nThe co-op borrowed a $30 million mortgage from Morgan Stanley, replacing an $11 million mortgage, according to S&P. The new loan carries a 6.9% interest rate, compared with 3.8% on the old loan, S&P said. S&P said the new loan nearly triples the old one.\nThe co-op, a 12-building complex built in the early 1950s, needs $12 million for facade repairs mandated under the Facade Inspection and Safety Program, formerly Local Law 11, according to Crain's. It also faces an estimated $5 million bill to fix its underground parking garages under Local Law 126, according to Crain's.\nMoskowitz called the situation \"a tale of woe.\" Mary Ann Rothman, executive director of the Council of New York Cooperatives & Condominiums, said, \"It's a challenge for most every residential building.\"\nTimeline\n2021: Local Law 126 was enacted after a deadly garage collapse in Lower Manhattan.\n2019–2024: Insurance, fuel and property tax costs rose, according to CNYC.\nDec. 10, 2026: The Federal Reserve Board voted unanimously to raise the benchmark interest rate by a quarter point to a target range of 4% to 4.25%.\nDecember 2026: The co-op's 23% maintenance increase and new mortgage take effect.\nBackground\nInsurance, fuel and property tax costs rose sharply between 2019 and 2024, according to CNYC. Manhattan monthly maintenance costs have risen an average of 6% annually since 2022, twice the rate of inflation, according to Miller Samuel.\nS&P said the 23% maintenance increase could stress less-capitalized resident owners and could affect unit sale prices.\nFurther reading\nRead more in Residential coverage on Wisevoter.com.\nSource note: This article includes information reported by Habitat: Co-op/condo Real Estate.\nLive Poll\nAre your monthly housing costs rising faster than your household income?\n▲ Yes ▼ No\nWE Participate i\nUpload story photo ↗\nUpdate this story ↗\nSubmit a new story ↗\nToday's stories\nFine Art 1\nAmerican Folk Art Museum and Sotheby's to Present In Residence Works in Breuer Building\nWeddings 2\nJonathan Bennett to Officiate Micro-Wedding Ceremonies at One Times Square in December\nTransportation 3\nLong Island Rail Road Service Suspended in and out of Penn and Grand Central Stations Saturday Night\nFine Art 4\nChristie's to Offer Fra Bartolommeo Madonna and Child at New York Old Masters Sale on Feb. 3\nBaseball 5\nReliever Fernando Cruz Says Yankees Used Him \"Ridiculously\" After Non-Tender\nLaw Enforcement 6\nMTA Employee Finds Gun and Bullets Inside Queens E Train at Jamaica Center Station\nTrending polls\nElections\nWould you support Ocasio-Cortez moving from the House to the Senate?\n▲ Yes ▼ No\nElections\nWould you support Ocasio-Cortez moving from the House to the Senate?\n▲ Yes ▼ No\nPolitical Parties\nDo you think long-serving senators should step aside for new leaders?\n▲ Yes ▼ No\nInternational Relations\nDo you think the Russia-Ukraine war will end in the next year?\n▲ Yes ▼ No",
+      "text_status": "ok"
+    },
+    {
+      "id": "1bd658d217f0",
+      "title": "Zoomlogi’s $28 million pitch: shipment AI that picks up the phone",
+      "publisher": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBtZkdhcGxSRlFkU0Eyemo0S0ZtdXFqSDdRMVdmQU9abERiOUdhdVY2X3FBb3l6WXFDaWN3QkV6MjJvQTFX?oc=5",
+      "published_at": "2026-12-12T21:04:15.000Z",
+      "publisher_url": "https://digg.com",
+      "snippet": "Zoomlogi’s $28 million pitch: shipment AI that picks up the phone Digg",
+      "source_feed": "gnews-8",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 28000000,
+        "currency": "USD",
+        "raw": "$28 million"
+      },
+      "company_guess": "Zoomlogi’s $28 million pitch:",
+      "group_key": "zoomlogis 28 million pitch",
+      "group_rank": 0,
+      "resolved_url": "https://digg.com/tech/kk6ulw77",
+      "text": "Technology\nAnnouncement\nZoomlogi’s $28 million pitch: shipment AI that picks up the phone\nThe healthcare-focused startup emerged from stealth with combined seed and Series A funding to expand its logistics platform.\ndigg it 57 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9\nTN\nTI\nTB\n9 Sources , ,\nTLDR\nZoomlogi emerged from stealth with $28 million in combined seed and Series A funding led by Flare Capital Partners and General Catalyst. Focused on healthcare and life sciences, the startup says its AI agents work the phones to resolve shipment issues under customer-defined rules, rather than simply sending alerts. It plans expansion across North America and Europe, hiring and further AI development. Its performance figures remain company-reported.\nCombined views\n3.6K\n9 Sources , first seen 1d ago\nCombined views\n3.6K\n9 Sources , first seen 1d ago\n5 likes",
+      "text_status": "ok"
+    },
+    {
+      "id": "d2b1b331a7e0",
+      "title": "AMPIN Energy Secures Additional EUR 25 Million from OeEB, Taking Total Financing To EUR 50 Million",
+      "publisher": "SolarQuarter",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV013MjIzbW9hckFHVU41MXVpQVg5TjFaR2VDYk1mVGJxZzJkQ1pzMzdJTHJjdExSM1U0QVMzN0h6TUM3UkxsZG1JMmItTXlyMEItMGd0VHFPWTgyZUdRdnBqYnFlaVZzUnUzczFnYTM1ZGh2aEZsWldyMHZwN1FJZ045RlBQN0JiZ0ZQT25QQlZmVlhxMkhRbnFzUzhVMVlKTjZZZllmRnAyVzduT2Z6OHBaVk9ZUGkxSHV4SUZRSV9XY2Iwb3lPX0M3cHdFU3M?oc=5",
+      "published_at": "2026-12-11T04:36:37.000Z",
+      "publisher_url": "https://solarquarter.com",
+      "snippet": "AMPIN Energy Secures Additional EUR 25 Million from OeEB, Taking Total Financing To EUR 50 Million SolarQuarter",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "EUR",
+        "raw": "EUR 25 Million"
+      },
+      "company_guess": "AMPIN Energy",
+      "group_key": "ampin energy",
+      "group_rank": 0,
+      "resolved_url": "https://solarquarter.com/2026/12/11/ampin-energy-secures-additional-eur-25-million-from-oeeb-taking-total-financing-to-eur-50-million/",
+      "text": "News Finance & Investment AMPIN Energy Secures Additional EUR 25 Million from OeEB, Taking Total Financing...\nAMPIN Energy Secures Additional EUR 25 Million from OeEB, Taking Total Financing To EUR 50 Million\nBy Mohan Gupta\n11th December 2026\n20\nShare\nFacebook\nX\nPinterest\nWhatsApp\nLinkedin\nReddIt\nEmail\nPrint\nTelegram\nCopy URL\nAMPIN Energy Transition Private Limited has secured an additional EUR 25 million in long-term financing from OeEB, the Development Bank of Austria, taking the development bank’s total commitment to the Indian renewable energy company to EUR 50 million. The financing will support the development of renewable energy projects and strengthen the company’s investments in battery energy storage systems (BESS) and solar cell manufacturing in India.\nThe latest financing follows an earlier commitment of EUR 25 million from OeEB. The additional funding is expected to support AMPIN Energy’s expansion across renewable energy generation and clean energy infrastructure. It will also contribute to the development of India’s domestic renewable energy manufacturing ecosystem and accelerate the deployment of clean energy capacity.\nThe financing will support greenfield renewable energy projects, expansion of battery storage capabilities and the development of solar cell manufacturing facilities. These investments form part of AMPIN Energy’s strategy to build an integrated energy transition platform combining renewable power generation, energy storage and domestic manufacturing.\nAccording to the company, the long-term financing will strengthen its ability to serve commercial and industrial (C&I) customers as well as utility-scale renewable energy requirements. It will also support the development of energy infrastructure needed to improve the reliability and flexibility of renewable power supply.\nThe transaction is aligned with OeEB’s focus on green financing and climate protection. The financing is classified as 100% climate-creditable, meaning it contributes towards Austria’s climate financing targets.\nSabine Gaber, CEO and Member of the Executive Board of OeEB, said the institution was pleased to continue its partnership with AMPIN Energy. She highlighted that supporting renewable energy expansion, along with local solar cell and battery storage manufacturing, would help create long-term climate benefits, strengthen energy security and advance India’s sustainable development objectives.\nAlso Read GERC Examines Proposal To Revise FY25 RPOs Amid Supply Constraints In Gujarat\nPinaki Bhattacharyya, Founder, Managing Director and CEO of AMPIN Energy Transition, said the additional EUR 25 million financing reflected OeEB’s continued confidence in the company’s vision, execution capabilities and long-term growth strategy.\nHe added that the funding would help accelerate the development of renewable energy projects for C&I and utility-scale customers while advancing the company’s strategic initiatives in BESS and solar cell manufacturing.\nBhattacharyya also stated that AMPIN Energy aims to develop an integrated and sustainable energy transition platform combining renewable generation with domestic manufacturing and storage capabilities. The company remains committed to supporting India’s clean energy ambitions while maintaining global environmental and social responsibility standards.\nShare this:\nShare on LinkedIn (Opens in new window)\nLinkedIn\nShare on WhatsApp (Opens in new window)\nWhatsApp\nShare on Telegram (Opens in new window)\nTelegram\nShare on X (Opens in new window)\nX\nShare on Facebook (Opens in new window)\nFacebook\nShare on Pinterest (Opens in new window)\nPinterest\nEmail a link to a friend (Opens in new window)\nEmail\nPrint (Opens in new window)\nPrint\nLike this:\nLike Loading…\nDiscover more from SolarQuarter\nSubscribe to get the latest posts sent to your email.\nType your email…\nSubscribe\nTags\nAmpin Energy transition\nGreen Finance\nIndia\nOeEB Financing\nrenewableenergy\nShare\nFacebook\nX\nPinterest\nWhatsApp\nLinkedin\nReddIt\nEmail\nPrint\nTelegram\nCopy URL\nPrevious article\nADB Approves $175.5 Million Loan To Boost Rooftop Solar And Grid Modernization In Tripura\nNext article\nSolaer Secures Up To EUR 200 Million Investment Commitment From Phoenix For Renewable Energy And Storage Projects\nLEAVE A REPLY Cancel reply\nName\nEmail\nWebsite\nΔ\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\nRELATED ARTICLES\nSolaer Secures Up To EUR 200 Million Investment Commitment From Phoenix For Renewable Energy And Storage Projects\nFinance & Investment\n11th December 2026\nDakshin Haryana Bijli Vitran Nigam Reports 57% More Rural Power Interruptions Than National Average, Manesar Faces Frequent Outages\nProjects & Tenders\n11th December 2026\nNepal Invites Applications For 50–500 kW Solar Rooftop and Battery Storage Projects With 50% Subsidy\nProjects & Tenders\n11th December 2026\nSubscribe Today\nGET EXCLUSIVE FULL ACCESS TO PREMIUM CONTENT\nSUPPORT CLEANTECH JOURNALISM\nEXPERT ANALYSIS OF AND EMERGING TRENDS\nTOPICAL VIDEO WEBINARS\nGet unlimited access to our EXCLUSIVE Content and our archive of subscriber stories.\nExclusive content this week\nCompanies\nLONGi and Global Sign MoU to Advance Oman’s Energy Transition and Sustainability Goals\n11th December 2026\nCompanies\nEastman Wins Best Inverter Brand Award, Putting Its Solar Inverter Range in the Spotlight\n10th December 2026\nFinance & Investment\nICRA Assigns [ICRA]A (Stable) Rating To INR 620.86 Crore Debt For Juniper Green Energy’s 70 MW FDRE Project\n8th December 2026\nLatest article\nFinance & Investment\nSolaer Secures Up To EUR 200 Million Investment Commitment From Phoenix For Renewable Energy And Storage Projects\n11th December 2026\nProjects & Tenders\nDakshin Haryana Bijli Vitran Nigam Reports 57% More Rural Power Interruptions Than National Average, Manesar Faces Frequent Outages\n11th December 2026\nProjects & Tenders\nNepal Invites Applications For 50–500 kW Solar Rooftop and Battery Storage Projects With 50% Subsidy\n11th December 2026\nMore arti",
+      "text_status": "ok"
+    },
+    {
+      "id": "e19ace55e9ba",
+      "title": "Bicycle Health raises $24M for virtual opioid care",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa0MxUkNudi1GQVVaV0JXS0R0S3loakhEb19YWk9WaW1RSXFqY2lRVEU4UWVFYmRIM1NRZzlENW5qUUJKWUVWcE5EUHhHLWJralBaY3ZYbU9hTVNycVBSR3R5WnFkcmU5dktVOWFoSXFmRkJqTDQxZktfSWZhelVUZjg4TUZYNkpiRWRj?oc=5",
+      "published_at": "2026-12-12T03:12:53.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Bicycle Health raises $24M for virtual opioid care Dealroom",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 24000000,
+        "currency": "USD",
+        "raw": "$24M"
+      },
+      "company_guess": "Bicycle Health",
+      "group_key": "bicycle health",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/bicycle-health-raises-24m-for-virtual-opioid-care",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "e64354760a22",
+      "title": "Ex-Tesla Supercharger team raises $20M to secure London grid capacity for EVs and AI data centres",
+      "publisher": "Tech Funding News",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVlQ0NEthV1JMR1o1SUtiREtudkZoZnVsMTZDWUZDSEJGZDFfRHdUNFh2SERGWFJQYlNvTUlSSklNeFB2ZGtXdHhTUGVGcW44Xzd1OFFEenIxazA2Y1RNck1UOHJMZGliRXVqcWIxODl5cWpRcjBTZFRRUFB0S1ktQkZtbi1LazRncXJtTmNvNUhYOFo4c1R0WGdhWkZjV1c0OTJnb096ejNpOEVaSTlMdDJZVEJ2bzhocVFJN1cxZjZoSzg?oc=5",
+      "published_at": "2026-12-11T05:01:09.000Z",
+      "publisher_url": "https://techfundingnews.com",
+      "snippet": "Ex-Tesla Supercharger team raises $20M to secure London grid capacity for EVs and AI data centres Tech Funding News",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 20000000,
+        "currency": "USD",
+        "raw": "$20M"
+      },
+      "company_guess": "Ex-Tesla Supercharger team",
+      "group_key": "ex tesla supercharger team",
+      "group_rank": 0,
+      "resolved_url": "https://techfundingnews.com/ex-tesla-supercharger-team-raises-20m-to-secure-london-grid-capacity-for-evs-and-ai-data-centres/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "df2ed5751785",
+      "title": "Crypto VC funding: QIZ raises $19M, Amadeus secures $8M",
+      "publisher": "Crypto News",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sNEhqRXZnR3dqcU9jVEpCU0hHWVpzV09jbDItY1IxUUp4NktkR0ZtT1RINHRyZmp1T0Q4WVJPMXZCWkhzemZqYWpvbm9CV0RSeVVZblUyU1Uyc242enZnbHgwOXJSUFA4b2Qw?oc=5",
+      "published_at": "2026-12-12T08:27:46.000Z",
+      "publisher_url": "https://crypto.news",
+      "snippet": "Crypto VC funding: QIZ raises $19M, Amadeus secures $8M Crypto News",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 19000000,
+        "currency": "USD",
+        "raw": "$19M"
+      },
+      "company_guess": "Crypto VC funding: QIZ",
+      "group_key": "crypto vc funding qiz",
+      "group_rank": 0,
+      "resolved_url": "https://crypto.news/crypto-vc-funding-qiz-security-amadeus/",
+      "text": "Home &rarr; News &rarr; Crypto VC funding: QIZ raises $19M, Amadeus secures $8M\nCrypto VC funding: QIZ raises $19M, Amadeus secures $8M\nBy Lawrence Mondal\nDec 12, 2026 at 8:27 AM UTC\nEdited by Olivia Stephanie\nNews\nThe payment rail for your crypto. One card. Every chain. No limits. Spend with Apple Pay or Google Pay in 180+ countries.\nShare\nLink copied\nCrypto and blockchain-related companies announced at least $37 million in disclosed venture funding across four rounds between Dec. 5 and Dec. 11, led by quantum security startup QIZ Security’s $19 million Series A.\nSummary\nFour disclosed venture funding announcements accounted for $37 million during the Dec. 5–11 reporting period.\nTeam8 led QIZ Security’s $19 million Series A, bringing its total funding to $36 million.\nAmadeus Protocol secured $8 million to develop blockchain infrastructure for autonomous AI agents.\nMulticoin Capital led a $5 million investment in Solana-based prediction market platform Proto.\nAI agent projects Amadeus and Minds accounted for $13 million in combined funding.\nAmadeus Protocol raised $8 million, while prediction market startup Proto and Animoca Brands’ AI agent subsidiary Minds each announced $5 million in seed funding. Financial institutions also backed blockchain-based securities settlement infrastructure.\nFunding announcements tracked by DefiLlama , CryptoRank and Crypto Fundraising this week span quantum security, artificial intelligence, prediction markets and tokenized securities. The disclosed total excludes proposed investments and deals whose financial terms were not made public.\nCrypto VC funding: QIZ Security raises $19 million\nIsraeli cybersecurity startup QIZ Security announced a $19 million Series A on Dec. 7, led by Team8, with Bessemer Venture Partners, Merlin Ventures, Evolution Equity Partners, Qbeat Ventures and Singtel Innov8 among the returning investors.\nThe funding brings the company’s total capital raised to $36 million following a $17 million seed round in July.\nQIZ said it is working with more than 25 enterprises to identify where vulnerable cryptographic algorithms are used across their software and replace them as security requirements change.\nYou might also like:\nCrypto VC funding weekly: JusToken raises $10M, Sequoia backs Twilight\nThe investment follows a Dec. 2 advisory from the U.S. National Security Agency urging operators of national security systems to accelerate their transition to post-quantum cryptography.\nThe startup also recently received FedRAMP Moderate authorization, allowing U.S. federal agencies to use its technology.\nAmadeus Protocol raises $8 million for AI infrastructure\nAmadeus Protocol announced $8 million in combined pre-seed and seed funding on Dec. 9, with participation from Fundamental Labs, Lyrik Ventures, Figment Capital and CodeCraft Capital.\nAccording to Tech.eu , the blockchain was founded in October 2024 by Leslie Kivit and Ivan Svirid and has operated its mainnet since March 2025.\nAmadeus enables autonomous AI agents to manage digital assets, execute trades and interact with decentralized finance applications without exposing sensitive information such as portfolio holdings or proprietary trading strategies.\nIts AMA Hub product allows users to deploy agents for activities ranging from token swaps to cross-chain transfers. The company generates revenue through subscriptions, business software contracts and protocol fees.\nProto secures $5 million for Solana prediction markets\nMulticoin Capital announced a $5 million investment in Proto on Dec. 8, with Coinbase Ventures and Reverie also backing the startup.\nSolana co-founders Anatoly Yakovenko and Raj Gokal joined the seed round alongside executives from Phantom, Jito, Pendle and Meld.\nUnlike prediction markets centered on yes-or-no questions, Proto allows traders to take positions on specific numerical outcomes, such as the revenue generated by a company’s business division during a quarter.\nIts initial 14 markets cover metrics including Nvidia’s data center revenue, Venmo’s payment volume and spending by Amazon and Meta on capital projects.\nThe platform is designed to allow traders to express a view on a particular business segment without having to buy or sell the company’s entire stock.\nOther funding announcements and token sales\nMinds by Animoca Brands closed a $5 million seed round through a simple agreement for future equity on Dec. 9. Kingsway Capital, Liberty City Ventures, Dream and Animoca Ventures participated. The company said more than 70,000 registered users had created over 140,000 personal AI agents. Funding will support expansion across Asian messaging platforms and the development of its marketplace for third-party AI tools.\nTownSquare opened a public sale for its TOWN governance token through Legion on Dec. 8. Crypto Fundraising listed $4.44 million against the December sale, though the advertised hard cap was $2 million. TownSquare develops blockchain-based private credit products tied to assets such as real estate and energy infrastructure.\nGardenly opened a token sale through MetaDAO on Dec. 7, targeting $50,000, including $25,000 pre-committed by MetaDAO. The app uses photographs to identify plants and generates personalized care plans.\nCoinbase committed $1 million to Localhost Research to support Bitcoin cryptographic security research, including the development of quantum-resistant signatures and wallet infrastructure.\nUndisclosed strategic investments\nSeturion received strategic backing in a Nasdaq Ventures-led round announced Dec. 7. SBI Holdings said BNP Paribas, BNY, DekaBank, flatexDEGIRO, Lang & Schwarz, Morgan Stanley and Société Générale also participated. The Boerse Stuttgart Group-founded company is developing a pan-European settlement platform for tokenized securities that supports both public and private blockchains.\nHashUnBox announced an investment from TETH AI Group to support international expansion and inventory sourcing. The company operates a mystery-box",
+      "text_status": "ok"
+    },
+    {
+      "id": "16b1c96f3b05",
+      "title": "Energy management platform Edgecom raises $8-million Series A round",
+      "publisher": "BetaKit",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRHZEUnVucUJURjRIMnNjb2Y3dVFxYzkxT0sxczFIWjd5dmRldzRoQ0FJMERFeWUyZUd6SjBaajlHQkQxZlk0ODJINHN4TDRabXZJX2NwanE5eGp6NEVZVmRyd1M0bUxGWC1jVnpITG5DNDh1ZDNscFdLcFRwVkJiemRPbXRKOXdHQUpYQVU2UkU?oc=5",
+      "published_at": "2026-12-11T18:31:38.000Z",
+      "publisher_url": "https://betakit.com",
+      "snippet": "Energy management platform Edgecom raises $8-million Series A round BetaKit",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Edgecom",
+      "group_key": "edgecom",
+      "group_rank": 0,
+      "resolved_url": "https://betakit.com/energy-management-platform-edgecom-raises-8-million-series-a-round/",
+      "text": "Energy management platform Edgecom has raised an $8-million Series A round that it says will help build out its flagship product and expand its presence south of the border.\nThe news: Toronto-based Edgecom announced the raise Thursday, with BDC’s Sustainability Venture Fund leading the round, followed by return investment from GreenSky’s Fund VI and ABB. Calgary’s No Bull Capital also participated. Funding will go toward scaling the company’s NeuraCharge platform, which helps predict energy grid peaks and cut costs for large-scale industrial, commercial, and utility facilities.\nFrom the source: “Power demand is growing faster than anyone can build new supply,” said Behdad Bahrami, CEO and co-founder of Edgecom, in a statement. “A lot of the capacity North America needs over the next five years already sits inside factories, warehouses, and office towers. Our job is to turn that demand flexibility into something utilities can count on.”\nThe context: Founded in 2016, Edgecom is an AI-driven energy management company. Its tech allows commercial, industrial, or utility projects to both forecast grid demand and monitor energy use, as well as automatically integrate energy from infrastructure assets like battery storage, HVAC systems, or EV chargers into project and grid capacity. The company manages more than one gigawatt of energy load for more than 250 facilities in the US and Canada, with customers like Bell, RBC, and Sobeys.\nIn January 2025, Edgecom raised a $2.5-million seed round , with backing from GreenSky Ventures and ABB.\nFinal thought: Data centres have proven to be a boon for Edgecom. The rise in energy demand for AI compute, as well as the bring-your-own-capacity model imposed on data centre development by many jurisdictions , has positioned a company like Edgecom to take advantage of a massively scaling pain point for the AI rollout. As this happens, the company has more recently been catering its services toward AI data centres.\nFeature image courtesy Unsplash . Photo by Ben Ackerman",
+      "text_status": "ok"
+    },
+    {
+      "id": "bee43b1f33a2",
+      "title": "Amsterdam’s noew raises €400k pre-Seed to turn wearable data into personalised supplement advice - EU-Startups",
+      "publisher": "EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb3JZT3M5Ul93UmJpdmJJYVlpWlp3Y0dCSGE4VDh4T2lJWWNpYXl3bjJBNy13OXA2RVFWUnNPTUpkcm80OV9oX21PLTBQNW4tbnBTSk1VTU0yMWVwX05ZTEV5UWNCd1NELS11cnRRYWcyV2J0dGd0QVlMRGJzdXpfMzktZFo2V2hoaG05OVlWenNsdTBDeDA2azg5b2MwNUVXaS14MmdsVVE0cWtVdGF2YUtZMjJqRnQxRmxZNHRmS0F6NFpFX3ZKQUNHNkc?oc=5",
+      "published_at": "2026-12-11T12:51:07.000Z",
+      "publisher_url": "https://www.eu-startups.com",
+      "snippet": "Amsterdam’s noew raises €400k pre-Seed to turn wearable data into personalised supplement advice EU-Startups",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Amsterdam’s noew",
+      "group_key": "amsterdams noew",
+      "group_rank": 0,
+      "resolved_url": "https://www.eu-startups.com/2026/12/amsterdams-noew-raises-e400k-pre-seed-to-turn-wearable-data-into-personalised-supplement-advice/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "837e1747e2b4",
+      "title": "Crypto Startup Formation Drops 91% in 2026 as AI Attracts Venture Capital",
+      "publisher": "Analytics Insight",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU1E2bFdsUUJsdVFXSlpyNkdJNHo4YWxSWDNYbEJzV1p1OW16Nzl2Q0NGMnVzVnpEWDBsbzdtMUlkc0VjbWdaN0JlcURkT0JxRzVCSkVsOWpzb3JPTFF6OUlhcUd4aHhBSExnZ19ZLUZ3YmdiemFVUHNZM3VRb1hEcXBvZVd4dk52VjFXN2N2S2JnSTAyamZiVTNKN3Btc3hRSzlpZzVfUWh3RjZWak9r0gG8AUFVX3lxTFBKWTVSUkc3ZjBoUENLM05jX3lCV1lMcE5oMjkzUTgwTVU4eHdEb1dMcDFITkQ1RkhVaVZibmVPaGpKaHpaQ180VkhNVERPSXViR3dmRmprdVBrZ2g5cTBHVkxOUWdLU3YtRUJFb1RGN3dmR3lVUjB0cV9TVEswNjJxSWRQR21qQV92eTcza1V3MDFQcmxscUo5LVR4b0p0SVZuSEpLMVR4cXRKWXRMWTZHOW1YMTRIeEVISEZG?oc=5",
+      "published_at": "2026-12-12T17:30:00.000Z",
+      "publisher_url": "https://www.analyticsinsight.net",
+      "snippet": "Crypto Startup Formation Drops 91% in 2026 as AI Attracts Venture Capital Analytics Insight",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Crypto Startup",
+      "group_key": "crypto startup",
+      "group_rank": 0,
+      "resolved_url": "https://www.analyticsinsight.net/news/crypto-startup-formation-drops-91-in-2026-as-ai-attracts-venture-capital",
+      "text": "About Us\nTeam\nTrending\nContact Us\nAdvertise\nPromote\nUAE Edition\nUK Edition\nहिन्‍दी\nBooks\nePaper\nRankings\nInsights\nCryptocurrencies\nGadgets\nStocks\nMagazines\nIndustry\nGeography\nMedia\nNews\nMore\nReviews\nInsights\nCryptocurrencies\nGadgets\nStocks\nMagazines\nIndustry\nGeography\nMedia\nNews\nMore\nReviews\nNews\nCrypto Startup Formation Drops 91% in 2026 as AI Attracts Venture Capital\nCrypto startup formation declined by 91% from 2022 levels as venture capital shifted toward artificial intelligence. Early-stage crypto funding dropped to US$380 million in 2026, while established blockchain companies attracted a larger share of investment ahead of 2027.\nWritten By:\nKelvin Munene\nReviewed By:\nManisha Sharma\nPublished on :\n12 Dec 2026, 5:30 pm\nUpdated on :\n12 Dec 2026, 5:30 pm\nCopied\nThe number of new cryptocurrency startups has declined by nearly 91% since 2022 as venture capital investors increase their exposure to artificial intelligence (AI). Crypto funding has become increasingly concentrated among established businesses, while fewer startups are securing initial investments ahead of 2027.\nCrypto Startup Funding Declines as AI Investment Grows\nData from market intelligence firm Tracxn, reported by CoinDesk on December 11, shows that entrepreneurs founded just 291 crypto startups in 2026, compared with 3,170 in 2022.\nThe decline coincided with a reduction in funding for newly established blockchain businesses. Investors completed 126 pre-seed and seed funding rounds in 2026, down from 201 in 2025 and 380 in 2024.\nCapital raised through these funding rounds dropped from US$1.1 billion in 2024 to US$380 million in 2026, representing a decline of approximately 65%.\nMeanwhile, artificial intelligence companies have secured a growing share of global venture capital. Crunchbase data shows that AI-related companies raised US$37 billion in November alone, accounting for approximately 75% of global startup investment that month.\nDuring the third quarter of 2026, AI companies raised US$102 billion, representing 64% of global venture capital funding. Their share increased by 14 percentage points compared with the same period in 2025.\nCrypto Venture Capital Shifts Toward Established Companies\nDespite weaker demand for early-stage investments, established cryptocurrency businesses maintained access to funding. Tracxn recorded 54 late-stage funding rounds in 2026, compared with 60 in 2025 and 53 in 2024.\nThese companies secured US$4.3 billion in 2026, down more than 25% from the previous year. However, the amount remained above the US$1.16 billion that late-stage businesses raised in 2024.\nFunding rounds worth at least US$50 million accounted for more than 60% of crypto and Web3 venture capital investment in 2026.\nSeparate research from Galaxy Digital shows that crypto companies raised US$4.52 billion across 296 deals during the third quarter. Established startups received 76% of the capital.\nBusinesses operating in cryptocurrency trading, exchanges, investment and lending attracted approximately US$2.37 billion during the quarter. Meanwhile, payment and rewards companies recorded the highest number of deals, with 38 completed transactions.\nThe composition of crypto investors has changed as well. Corporate investors represented more than 40% of the 423 active crypto backers in 2026, while specialist blockchain venture capital firms accounted for less than 30%.\nCrypto Startups Face Funding Challenges Ahead of 2027\nTracxn found that only 7.25% of crypto startups that secured seed funding between 2022 and 2024 progressed to Series A within two years. In comparison, 14.74% of AI startups reached the same funding stage.\nThe gap widened at later funding stages. Only 5.35% of crypto startups progressed from Series A to Series B within two years, compared with 11.41% of AI businesses .\nAn unnamed Web3 investment executive told CoinDesk that startups could still secure funding through token sales if they offer “a clear way to share value.”\nRegulatory developments have provided further guidance on token-based business models. On September 28, the US Securities and Exchange Commission (SEC) staff updated its guidance on token buybacks.\nThe guidance explains that announcing a buyback of a non-security crypto asset does not, by itself, constitute a promise of essential managerial efforts when the network is functional and has no central controlling party.\nHowever, SEC staff noted that different considerations may apply to unfinished networks that promote buybacks as a source of returns for token holders. The guidance does not carry the force of law.\nHeading into 2027, industry executives cited by CoinDesk expect greater consolidation and increased attention toward blockchain infrastructure, institutional financial services and sustainable revenue models.\nAlso Read: Crypto Market Recovery: Developments That Could Bring Investors Back\nJoin our WhatsApp Channel to get the latest news, exclusives and videos on WhatsApp\nCrypto\nStartups\nRelated Stories\nWeekly Funding Roundup: AI Startups Raise US$1.18B; Exa Leads with US$500M Capital\nSomatirtha\n11 Dec 2026\nFlying Car Startup Bets Big on Urban Mobility as Customer Interest Surpasses USD 1 Billion\nAntara\n07 Dec 2026\nWeekly Funding Roundup: AI, Cybersecurity, Robotics Draw Massive Capital\nSomatirtha\n04 Dec 2026\nWeekly Startup Funding Roundup: Sierra Raises USD 1.75 Billion, Marlowe USD 277 Million\nSomatirtha\n27 Nov 2026\nFollow Us\nDisruptive Tech ⌄\nAI News\nBig Data\nData Science\nProgramming\nGadgets ⌄\nBest Laptops\nBest Smartphones\nBest Smartwatch\nBest in Tablets\nBusiness ⌄\nStocks\nIPO\nFintech\nGold\nTrending ⌄\nGenerative AI\nLLMs\nChatGPT\nBitcoin\nTop 10 ⌄\nHigh Salary Jobs in 2027\nGaming Headsets\nIMDB OTT Series\nSmartwatches for Men\nCryptocurrencies ⌄\nBitcoin\nEthereum\nXRP\nSolana\nCrypto News\nPrice Analysis\nBest Products ⌄\nBest Smartphones\nBest TVs\nBest Projectors\nBest Routers\nBest Soundbars\nBest Tablets\nReviews ⌄\nChatGPT Reddit Reputation\nReddit AI Search\nAndroid Time Machine\nReddit Google Search\nT",
+      "text_status": "ok"
+    },
+    {
+      "id": "653c5b431532",
+      "title": "'We've been underfunded': Lynchburg City Schools raises questions about city funding",
+      "publisher": "WSET",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQ3FiMjktYmxwc25yWjRGUzZ2a0J3NWM5c1gtNXIyMlpzc1N4ZGVrX1FSNDJWbGE4eDhfT2VETU8zcnN0OEpRcHZvLWgzUUVYcWV3X2tFWGUzOWlaRmJ0NGZ3dDRKVmFVOVV4b0dOaFNCY0lvamI0SGlaVENWeWdiSENmdS1tTDZjenpYMEdteHFYM2ttTXdOcDhxX2dQS204VjUxdm1jbUx5TXlWbXU3MXc4czVQY0VQS2VsV2hUcGtWTW5rVUhSVTM0LU1NQlVRamlVUWFsSkVDemhDMzZTYXBFRmptTjg2QVUtWg?oc=5",
+      "published_at": "2026-12-11T23:33:09.000Z",
+      "publisher_url": "https://wset.com",
+      "snippet": "'We've been underfunded': Lynchburg City Schools raises questions about city funding WSET",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "'We've been underfunded': Lynchburg",
+      "group_key": "weve been underfunded lynchburg",
+      "group_rank": 0,
+      "resolved_url": "https://wset.com/news/local/weve-been-underfunded-lynchburg-city-schools-raises-questions-about-city-funding-waste-watch-december-2026?teaserSource=trending",
+      "text": "'We've been underfunded': Lynchburg City Schools raises questions about city funding\nby Lily Riden Fri, December 11, 2026 at 6:31 PM\nUpdated Fri, December 11, 2026 at 6:42 PM\n3 VIEW ALL PHOTOS\nNew questions are emerging about how Lynchburg City Schools ended the last fiscal year $7.5 million over budget, as school leaders point to unexpected health insurance claims and rising special education costs. (Lynchburg City Schools)\n4 Comment\nShare\ntopics:\nLynchburg\nSchool funding\nBudget overrun\nHealth insurance\nSpecial education\nSchool board\nCity council\nEducation foundation\nLYNCHBURG, Va. (WSET) — New questions are emerging about how Lynchburg City Schools ended the last fiscal year $7.5 million over budget, as school leaders point to unexpected health insurance claims and rising special education costs.\nAccording to the division, approximately $5.7 million of the overrun came from employee health insurance claims. Another $671,000 was attributed to special education services, with about $1.1 million tied to future financial commitments.\nSchool Board Chair Dr. Atul Gupta said the division faced 53 high-cost insurance claims last year, including two that exceeded $1 million each.\nGupta defended the division's decision to cover the claims, emphasizing the importance of providing care for employees facing serious medical emergencies.\n\"This is not a budget decision. This is more of a human-level decision,\" Gupta said.\nRELATED: City of Lynchburg auditors reveal LCS spent $7.5 million over their budget last year\nHe questioned whether the division should deny claims simply because it lacked the money to cover them.\n\"The issue at hand is, do you want us to take care of your child who's sick in ICU and pay their bills, or deny those claims with the reason that we don't have money?\" Gupta said.\nTrending Stories\nJefferson Forest falls to Varina in Class 4 Football State Championship Game\nJefferson Forest came up just short in its bid for a perfect season, losing the Class 4 Football State Championship Game to Varina Friday night in Salem.\nVOTE: Who should win ABC13's Football Friday Player of the Year?\nWho do you think should win ABC13's Football Friday Player of the Year?\nPerson injured in church fire in Roanoke County, cat found dead\nA person was injured and a cat was found dead after a fire broke out at a church in Roanoke County, according to Roanoke County Fire and Rescue.\nRising special education needs have also contributed to the financial strain. Gupta said the number of students with individualized education programs, or IEPs, has increased significantly during his time on the School Board.\n\"When I joined the School Board, we had 1,000 students on IEPs. Now we have 1,800 students on IEPs,\" Gupta said.\nHowever, not everyone believes the school division is solely responsible for the financial situation.\nKarl Loos, president of the Lynchburg Education Foundation, said he believes the city's funding decisions have contributed to the budget challenges.\n\"The people that are making the most noise are the people who are directly responsible for the underfunding,\" Loos said.\nHe said the school division has repeatedly requested additional funding from City Council over the past five years but has not received the full amount requested.\nLoos said he hopes the newly elected City Council will take a closer look at the division's financial needs and provide greater support.\n\"This just proves we've been underfunded,\" Loos said.\nThe remaining question is how Lynchburg City Schools will address the financial shortfall.\nGupta said the division has two options: identify additional savings internally or ask the city to contribute funding to help cover the costs.\n\"There are two options. Either we tighten our belts up and find savings internally, or the city pitches in for that $1.4 million,\" Gupta said.\nThe City says they're considering all options at this time, and the audit is still being processed.\nRecommended For You\nJefferson Forest falls to Varina in Class 4 Football State Championship Game\nJefferson Forest came up just short in its bid for a perfect season, losing the Class 4 Football State Championship Game to Varina Friday night in Salem.\nVOTE: Who should win ABC13's Football Friday Player of the Year?\nWho do you think should win ABC13's Football Friday Player of the Year?\nPerson injured in church fire in Roanoke County, cat found dead\nA person was injured and a cat was found dead after a fire broke out at a church in Roanoke County, according to Roanoke County Fire and Rescue.\nAnimal Control outlines believed timeline of deadly Campbell County dog attack\nNew details are being shared about a deadly dog attack that claimed the lives of a mother and son in Campbell County.\nLCA dominates William Byrd to win Class 3 State Football Championship\nLiberty Christian Academy struck early and did not let up, winning the Class 3 State Football Championship against William Byrd.\nAdvocates hold vigil near Farmville ICE Detention Center amid reported hunger strike\nReports of a hunger strike inside the Farmville Detention Center prompted advocates to gather nearby for a prayer vigil, calling attention to concerns they say detainees have raised about conditions and medical care.\nGov. Spanberger announces legislation to regulate AI in Virginia\nGov. Abigail Spanberger on Thursday announced a series of bills that she said will address the growing risks posed by artificial intelligence.",
+      "text_status": "ok"
+    }
+  ]
+}
