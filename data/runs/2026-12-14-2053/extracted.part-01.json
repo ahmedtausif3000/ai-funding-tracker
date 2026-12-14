@@ -1,0 +1,354 @@
+{
+ "run_date": "2026-12-14-2053",
+ "extractor": "claude-code routine",
+ "notes": "ClickHouse amount unconfirmed (Reuters headline only; Bloomberg reported talks of ~$500M, not used). Perplexity size undisclosed. ClickHouse and Monzo rows duplicated in part 2 (full details there).",
+ "rows": [
+  {
+   "group_key": "dubai",
+   "candidate_ids": [
+    "20a1fa02563f",
+    "ef971ad4b6e3"
+   ],
+   "company": "Dubai unicorns report",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-14",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "n/a",
+   "description": "Statistics article on Dubai unicorns; not a funding round.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Dubai Attracts 16 Unicorns With Combined Valuation Of $66.6B",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.forbesmiddleeast.com/innovation/startups/dubai-adds-six-unicorns-since-d33-launch-bringing-total-to-16"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-14-2053"
+  },
+  {
+   "group_key": "perplexity",
+   "candidate_ids": [
+    "84ba1eb00f30",
+    "7cbb60f30656",
+    "a2138fb76c4e"
+   ],
+   "company": "Perplexity",
+   "website": "perplexity.ai",
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-14",
+   "lead_investors": [],
+   "investors": [
+    "Nvidia"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI answer engine and enterprise agents.",
+   "description": "AI-powered answer engine and enterprise agents; closed round at $35B valuation, size not disclosed.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+    "round": "recently closed a funding round at a $35 billion valuation",
+    "lead": null,
+    "investors": "“substantial backing from Nvidia.”"
+   },
+   "source_urls": [
+    "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-14-2053"
+  },
+  {
+   "group_key": "november 2026 us venture",
+   "candidate_ids": [
+    "98d29eabde93"
+   ],
+   "company": "AlleyWatch November 2026 report",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-14",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "n/a",
+   "description": "Monthly US venture funding statistics report.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "The November 2026 US Venture Capital Funding Report",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.alleywatch.com/2026/12/us-venture-capital-statistics-november-2026/"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-14-2053"
+  },
+  {
+   "group_key": "data platform",
+   "candidate_ids": [
+    "5bbee8c9ce2b",
+    "714bfc3bc9a3"
+   ],
+   "company": "ClickHouse",
+   "website": "clickhouse.com",
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-14",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Analytics database positioned for AI workloads.",
+   "description": "Real-time analytics database; round at $25B valuation, amount not confirmed in sources.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "Data platform ClickHouse valued at $25 billion in funding round",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.reuters.com/technology/data-platform-clickhouse-valued-25-billion-funding-round-2026-12-14/",
+    "https://dealroom.co/news/180117-clickhouse-in-talks-to-raise-about-500m-at-a-25b-valuation-led-by-goldma/"
+   ],
+   "exclude_reason": "duplicate",
+   "run_date": "2026-12-14-2053"
+  },
+  {
+   "group_key": "southeast asian tech funding",
+   "candidate_ids": [
+    "ae844ae03368"
+   ],
+   "company": "Southeast Asian tech funding report",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-14",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "n/a",
+   "description": "Regional funding statistics.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Southeast Asian tech funding reaches US$13.5 billion this year, with Singapore accounting for 94%",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.zaobao.com.sg/en/finance/singapore/southeast-asian-tech-funding-reaches-us13-5-billion-year-singapore-accounting-94"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-14-2053"
+  },
+  {
+   "group_key": "45df12fea7db",
+   "candidate_ids": [
+    "45df12fea7db"
+   ],
+   "company": "AI agent funding report",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-14",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "n/a",
+   "description": "Aggregate statistics on AI agent funding.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "AI Agent Funding: $9.6B in 145 Rounds Since July 2026",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://everything-pr.com/ai-agent-funding-rounds"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-14-2053"
+  },
+  {
+   "group_key": "british digital bank monzo",
+   "candidate_ids": [
+    "39064bc93aaa"
+   ],
+   "company": "Monzo",
+   "website": "monzo.com",
+   "amount_usd": 527000000,
+   "amount_disclosed": true,
+   "currency_note": "EUR 453M converted at ~1.16",
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-14",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "GB",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Digital bank; no AI claim in text.",
+   "description": "British digital bank.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "fresh €453 million funding round",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.eu-startups.com/2026/12/british-digital-bank-monzo-hits-e8-6-billion-valuation-with-fresh-e453-million-funding-round/"
+   ],
+   "exclude_reason": "duplicate",
+   "run_date": "2026-12-14-2053"
+  },
+  {
+   "group_key": "iren faces 6 billion",
+   "candidate_ids": [
+    "6dc45b07e51a"
+   ],
+   "company": "IREN",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-14",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI cloud provider.",
+   "description": "Public AI cloud provider facing a funding gap.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "IREN Faces $6 Billion Funding Gap Despite $20 Billion Backlog",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.tradingview.com/news/gurufocus:51a7c0db4094b:0-iren-faces-6-billion-funding-gap-despite-20-billion-backlog/"
+   ],
+   "exclude_reason": "public-company",
+   "run_date": "2026-12-14-2053"
+  },
+  {
+   "group_key": "coreweave",
+   "candidate_ids": [
+    "681f62b46b32"
+   ],
+   "company": "CoreWeave",
+   "website": null,
+   "amount_usd": 4300000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-14",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI cloud infrastructure.",
+   "description": "Public AI cloud infrastructure company; $4.3B delayed-draw term loan.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "closed a $4.3 billion investment-grade delayed-draw term loan facility",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/coreweave-closes-4-3-billion-investment-grade-financing-facility-to-expand-ai-cloud-infrastructure/"
+   ],
+   "exclude_reason": "public-company",
+   "run_date": "2026-12-14-2053"
+  },
+  {
+   "group_key": "phillips 66",
+   "candidate_ids": [
+    "bfe42cca5b06"
+   ],
+   "company": "Phillips 66",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-14",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Energy company.",
+   "description": "Public energy company capital budget.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "$3.6 billion capital spending budget for 2027",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/phillips-66-announces-3-6-billion-capital-budget-for-2027-to-advance-western-gateway-pipeline-and-refining-projects/"
+   ],
+   "exclude_reason": "public-company",
+   "run_date": "2026-12-14-2053"
+  }
+ ]
+}
