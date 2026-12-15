@@ -1,0 +1,962 @@
+{
+  "run_date": "2026-12-15",
+  "generated_at": "2026-12-15T10:03:27.407Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 59
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 47
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 67
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 39
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 59
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 61
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 9
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 28
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 19
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 27
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 34
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 55
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 59
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 48
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 22
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 57
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 949,
+    "prefiltered": 126,
+    "dropped": {
+      "not_funding": 256,
+      "no_ai_hint": 105,
+      "below_min": 141,
+      "fund_close": 6,
+      "seen": 180,
+      "duplicate_link": 130,
+      "known_round": 95,
+      "noise": 5
+    },
+    "groups": 80,
+    "selected_groups": 21,
+    "candidates": 31,
+    "articles_fetched": 16,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "cencora",
+      "company_guess": "Cencora",
+      "amount_hint_usd": 900000000,
+      "candidate_ids": [
+        "a56081213e63"
+      ]
+    },
+    {
+      "key": "gic joins monzos near us 500",
+      "company_guess": "GIC joins Monzo’s near-US$500",
+      "amount_hint_usd": 500000000,
+      "candidate_ids": [
+        "55c37a709c5e"
+      ]
+    },
+    {
+      "key": "finom",
+      "company_guess": "Finom",
+      "amount_hint_usd": 300000000,
+      "candidate_ids": [
+        "ee45898fb12a"
+      ]
+    },
+    {
+      "key": "slate medicines",
+      "company_guess": "Slate Medicines",
+      "amount_hint_usd": 245000000,
+      "candidate_ids": [
+        "b0ea3a06a861"
+      ]
+    },
+    {
+      "key": "cim group makes 120",
+      "company_guess": "CIM Group Makes $120",
+      "amount_hint_usd": 120000000,
+      "candidate_ids": [
+        "8b41977e4c07"
+      ]
+    },
+    {
+      "key": "doomers",
+      "company_guess": "Doomers AI",
+      "amount_hint_usd": 55000000,
+      "candidate_ids": [
+        "a0e24c6ee9ae"
+      ]
+    },
+    {
+      "key": "kmi space",
+      "company_guess": "KMI Space",
+      "amount_hint_usd": 34000000,
+      "candidate_ids": [
+        "b495ce68f92a"
+      ]
+    },
+    {
+      "key": "jsa",
+      "company_guess": "JSA",
+      "amount_hint_usd": 32000000,
+      "candidate_ids": [
+        "afb4cd1d2684"
+      ]
+    },
+    {
+      "key": "paris based calcore",
+      "company_guess": "Paris-based Calcore",
+      "amount_hint_usd": 31000000,
+      "candidate_ids": [
+        "d7798e9abc3d",
+        "53dc74cecba6",
+        "c06c9adea6ab"
+      ]
+    },
+    {
+      "key": "d2c appliances brand solara",
+      "company_guess": "D2C appliances brand Solara",
+      "amount_hint_usd": 27000000,
+      "candidate_ids": [
+        "ad40cf6689e6"
+      ]
+    },
+    {
+      "key": "country delight",
+      "company_guess": "Country Delight",
+      "amount_hint_usd": 25000000,
+      "candidate_ids": [
+        "9763e31d1f4f",
+        "4fd055884fd5"
+      ]
+    },
+    {
+      "key": "madrids zinco",
+      "company_guess": "Madrid’s Zinco",
+      "amount_hint_usd": 23280000,
+      "candidate_ids": [
+        "47dc49518b07",
+        "ed8afa2b8418",
+        "c4ec36eb33a1",
+        "f79bd2a395ca"
+      ]
+    },
+    {
+      "key": "abu dhabi police recover",
+      "company_guess": "Abu Dhabi Police recover",
+      "amount_hint_usd": 19700000,
+      "candidate_ids": [
+        "0114ed9dd8d0"
+      ]
+    },
+    {
+      "key": "from cad upload to",
+      "company_guess": "From CAD Upload to",
+      "amount_hint_usd": 17500000,
+      "candidate_ids": [
+        "f3dc111c54d7"
+      ]
+    },
+    {
+      "key": "achromat",
+      "company_guess": "Achromat Corp",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "a93ba06a8324"
+      ]
+    },
+    {
+      "key": "terasort",
+      "company_guess": "TeraSort",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "75fa6c8e5310"
+      ]
+    },
+    {
+      "key": "japans nook",
+      "company_guess": "Japan's nook",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "69c63c4b6430"
+      ]
+    },
+    {
+      "key": "astrm",
+      "company_guess": "ASTRM",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "df04a9605f4b",
+        "231a6ca0b9b5",
+        "73621e42f258"
+      ]
+    },
+    {
+      "key": "unmannd",
+      "company_guess": "Unmannd",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "f82c9711f6cd",
+        "fe7b703bac3d",
+        "825d7f38da29"
+      ]
+    },
+    {
+      "key": "bitcoin quantum security push",
+      "company_guess": "Bitcoin Quantum-Security Push",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "7e31286c6065"
+      ]
+    },
+    {
+      "key": "creme castle",
+      "company_guess": "Creme Castle",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "8e7463bd3f76"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "a56081213e63",
+      "title": "Cencora Closes $900 Million EyeSouth Partners Transaction",
+      "publisher": "Kevin Parker",
+      "link": "https://www.citybiz.co/article/946531/cencora-closes-900-million-eyesouth-partners-transaction/",
+      "published_at": "2026-12-14T22:07:06.000Z",
+      "publisher_url": null,
+      "snippet": "Conshohocken, Pennsylvania-based Cencora, Inc. (NYSE: COR) has completed its approximately $900 million transaction with EyeSouth Partners, adding 50 retina physicians... Read More\nThe post Cencora Closes $900 Million EyeSouth Partners Transaction appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 900000000,
+        "currency": "USD",
+        "raw": "$900 Million"
+      },
+      "company_guess": "Cencora",
+      "group_key": "cencora",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/946531/cencora-closes-900-million-eyesouth-partners-transaction/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "55c37a709c5e",
+      "title": "GIC joins Monzo’s near-US$500 million funding round",
+      "publisher": "联合早报",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeXZlMzBqTlIzMFFyU1BJVHRzeEhEcXJqSlA5bGVNMmtvZUZFa2dSYXJmaEV0aE9ISDhGOWVzMDJtYlEtTDFHNHZUZk1uOVZGVjNkeVBUTy1iZzJTM0JqQTBkVTNJU0pnOVVWWVdNOGN5S2Vkd0p1YU94TWRfLXNETFNNVkNnaExoQVdycVRWdTBYV2FUZ1QtYmpEcGM?oc=5",
+      "published_at": "2026-12-15T00:54:41.000Z",
+      "publisher_url": "https://www.zaobao.com.sg",
+      "snippet": "GIC joins Monzo’s near-US$500 million funding round 联合早报",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 500000000,
+        "currency": "USD",
+        "raw": "US$500 million"
+      },
+      "company_guess": "GIC joins Monzo’s near-US$500",
+      "group_key": "gic joins monzos near us 500",
+      "group_rank": 0,
+      "resolved_url": "https://www.zaobao.com.sg/en/finance/singapore/gic-joins-monzos-near-us500-million-funding-round",
+      "text": "GIC joins Monzo’s near-US$500 million funding round\nAI-translated article with transliterated names. Read original Chinese article here.\nThe funding round was led by D.E. Shaw Ventures, with participation from Amex Ventures, the corporate venture capital arm of American Express, as well as existing Monzo investors ICONIQ and Singapore’s GIC. （File Picture）\nBritish digital bank Monzo announced on Monday (14 December) that it had raised nearly US$500 million in fresh funding, lifting its valuation to US$9.4 billion, more than 60% above its previous valuation in October 2024.\nThe funding round was led by D.E. Shaw Ventures, with participation from Amex Ventures, the corporate venture capital arm of American Express, as well as existing Monzo investors ICONIQ and Singapore’s GIC.\nThe total includes investment in new shares and funds for a proposed purchase of existing shares through secondary-market transactions. The latter is expected to be completed in early 2027.\nThe US$500 million funding round follows Monzo’s entry into Ireland and Spain earlier this year. The digital bank obtained a European banking licence in December 2025.\nMonzo said the fresh funding would help it sustain its growth momentum and expand further in Europe, bringing its services to more consumers across the region, while stepping up investment in its home market.\nFounded in 2015, Monzo offers personal and business bank accounts, as well as products such as credit cards and investment tools. It currently has 17 million customers.\nIn the 2026 financial year, Monzo’s revenue grew 39% to £1.7 billion, while gross profit exceeded £1 billion for the first time.\nThis is an AI-translated article and some names may be transliterated. The original Chinese text remains authoritative, and SPH Media is not responsible for translation errors.\nDigital Bank Financing UK",
+      "text_status": "ok"
+    },
+    {
+      "id": "ee45898fb12a",
+      "title": "Finom Secures $300M Growth Funding from General Catalyst as ARR Hits €100M",
+      "publisher": "FF News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQWIwOFEwQ1F1Z211N1kyQnZ0WHdxTzA4THl6UGVVTUpUQjdjcFdUb3Fwd25hbUZQSDRVdDFCbV9YNUxLVWlzTzRSSFBiYlhzMzhfejJuUmptd185Z29rZlFJc0dGTFowd0xWcjdzU1o3dEVHTGR3akNmQmVqVWM3Mks4d3g0WEVQZnVES1BRZWVWX2pBOGJ0endEYy03OUhId2hjT2lEMVdSaVktdUU3a3d6QQ?oc=5",
+      "published_at": "2026-12-15T07:34:57.000Z",
+      "publisher_url": "https://ffnews.com",
+      "snippet": "Finom Secures $300M Growth Funding from General Catalyst as ARR Hits €100M FF News",
+      "source_feed": "gnews-8",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 300000000,
+        "currency": "USD",
+        "raw": "$300M"
+      },
+      "company_guess": "Finom",
+      "group_key": "finom",
+      "group_rank": 0,
+      "resolved_url": "https://ffnews.com/news/finom-porte-a-300-millions-de-dollars-son-financement-de-croissance-aupres-de-ge-6f8028f7",
+      "text": "Published Tuesday 15th December 2026 · Press release and insight approved by Effie Foxtrot\nFinom Secures $300M Growth Funding from General Catalyst as ARR Hits €100M\nAt a Glance\nFinom has reached €100M in ARR and secured a $300M growth funding extension from General Catalyst to expand its AI-driven financial ecosystem for SMEs across Europe.\nFunding Amount: $300 million\nAnnual Recurring Revenue: €100 million\nMonthly Transaction Volume: €4.1 billion (Oct 2026)\nCustomer Base: 300,000+ SMEs and freelancers\nCore Markets: Germany, France, Italy, Spain, Netherlands",
+      "text_status": "ok"
+    },
+    {
+      "id": "b0ea3a06a861",
+      "title": "Slate Medicines Announces Closing of Merger with Fulcrum Therapeutics and Previously Announced Concurrent $245 Million Private Placement Financing",
+      "publisher": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQSUhHRDRrWFNJYTNIM0c4QjU1MXZjQnEwTWdkR1NhUHNucC1xejRkanFHcnZrSE9maGhJeko2M0pvdkt6VkJpdUY4aDBxSFNrTi1qNHdnZ1NEYmJRbldzdGdqaW9zdUpKQ0JjNHowQktfVmFud2t1Rk1vWWZNdXU1eXUzMHVYaDNZYVV5bzhHNjl0bDlpeDhDYzVzYndiNVV6Qi14ck1HMTA4ZEJRWE9zM0tBMGM4bmtyTU84N1dGdlp5bFBKYUgtZ1owaG9rR2swSzM3R0VLcjVUb1AwcXZ1Rk5jbUZHMDJSMFZBVi1pMnRjaTRtWGdJLXBBMmRxWWJ1SkdZNFpLdTB4T1FOaWV5a3VJVWdQNUhzQjBWMmo3ZHZpenJBLXdKTm9mRTZSN2tWUENwM1k4cmpJY1pQZzQwZNIBxgJBVV95cUxOQmJseGxYM2ctZTdjY0xFTXNIa1VWeVh5MFFLVER5NERxdTFpM3hxNk5aSEhudXhydE5UeEc0Mmwyc3ZfRFFELVRlcm9kbDdQQ2RQcWNRUDk3MWc0elktaDdXZ2VnNmFERl8ybkxFNG1pU1BlZldKRnM1LVp6WEFidTNTV2FKVHVXUkNOZ1hCZXRvWVdSbGd3Z1g0dDNRWm1aVFR6MmVnMWtjdUswajIxSFgwSDh6Uk1tZFlhR19Ga09wT0k1Ym9DcjJPemxLTlpQdWpwX1VQc0lRX1RCcDVsWWdGdXdCZDdiZXlZdmFleU4xRkNGS2c3V1JTTFFLRVcta2lQT1BiSTFXS19wcnE1TXRmTFh0aWt2Wk1RWnBIbXltTkRCdG9UQTlmUFlYand4cm5IaDBsMHB1b2lZZHFzMmlJSm52UQ?oc=5",
+      "published_at": "2026-12-14T21:16:30.000Z",
+      "publisher_url": "https://www.manilatimes.net",
+      "snippet": "Slate Medicines Announces Closing of Merger with Fulcrum Therapeutics and Previously Announced Concurrent $245 Million Private Placement Financing The Manila Times",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 245000000,
+        "currency": "USD",
+        "raw": "$245 Million"
+      },
+      "company_guess": "Slate Medicines",
+      "group_key": "slate medicines",
+      "group_rank": 0,
+      "resolved_url": "https://www.manilatimes.net/2026/12/15/tmt-newswire/globenewswire/slate-medicines-announces-closing-of-merger-with-fulcrum-therapeutics-and-previously-announced-concurrent-245-million-private-placement-financing/2490038",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "8b41977e4c07",
+      "title": "CIM Group Makes $120 Million Loan Commitment To Support IENTC Telecomunicaciones Expansion In Mexico",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/cim-group-makes-120-million-loan-commitment-to-support-ientc-telecomunicaciones-expansion-in-mexico/",
+      "published_at": "2026-12-15T04:53:09.000Z",
+      "publisher_url": null,
+      "snippet": "CIM Group has closed a $120 million loan commitment to IENTC Telecomunicaciones, a Mexican telecommunications infrastructure and services company. The financing will support the continued buildout of fiber networks and cell towers to meet broadband demand in underserved markets.\nThe post CIM Group Makes $120 Million Loan Commitment To Support IENTC Telecomunicaciones Expansion In Mexico appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 120000000,
+        "currency": "USD",
+        "raw": "$120 Million"
+      },
+      "company_guess": "CIM Group Makes $120",
+      "group_key": "cim group makes 120",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/cim-group-makes-120-million-loan-commitment-to-support-ientc-telecomunicaciones-expansion-in-mexico/",
+      "text": "CIM Group Makes $120 Million Loan Commitment To Support IENTC Telecomunicaciones Expansion In Mexico\nBy Amit Chowdhry\nYesterday at 11:53 PM\nCIM Group Makes $120 Million Loan Commitment To Support IENTC Telecomunicaciones Expansion In Mexico\nCIM Group has closed a $120 million loan commitment to IENTC Telecomunicaciones, a Mexican telecommunications infrastructure and services company. The financing will support the continued buildout of fiber networks and cell towers to meet broadband demand in underserved markets.\nIENTC was founded in 2011 and serves network operators, enterprise clients and hyperscalers throughout Mexico. CIM’s relationship with the company dates to 2022, when it provided debt and equity capital to support growth.\nSince then, IENTC’s network has grown from 3,500 km to 37,500 km across 30 states. The company has expanded from a regional provider into a national player with fiber deployments across the country. IENTC is the seventh largest telecommunications provider in Mexico by number of users, based on APNIC data of the telecommunication economic groups as of December 2026.\nThe company designs, builds and operates fiber-optic networks and wholesale solutions, including transport, dedicated links and interconnection services.\nCIM Group is a real estate and infrastructure owner, operator, lender and developer. Since 1994, it has delivered more than $60 billion of real estate and infrastructure projects across the Americas.\nKEY QUOTES:\n“When CIM first invested in 2022, we were a regional operator. Today, our network reaches 30 states and carries traffic for the largest operators in Mexico. This commitment lets us keep building fiber where the country still needs them most, and it comes from a partner who knows our business from the inside.”\nCarlos Arguimbau, Founder and CEO, IENTC\n“CIM Group has a long track record of investing in digital infrastructure, and our existing relationship with IENTC gave us a deep understanding of the company and its growth strategy. We believe this financing will support IENTC’s continued expansion and ability to deliver critical services to customers throughout Mexico.”\nAvi Shemesh, Co-Founder and Principal, CIM Group\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "a0e24c6ee9ae",
+      "title": "Doomers AI Hits $55 Million Annual Run Rate In First Year Running AI Launches",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/doomers-ai-hits-55-million-annual-run-rate-in-first-year-running-ai-launches/",
+      "published_at": "2026-12-15T05:14:13.000Z",
+      "publisher_url": null,
+      "snippet": "Doomers AI, a launch firm for fast-growing technology companies, closed its first year at a $55 million annual run rate. That is more than five times the $10 million run rate it had in August.\nThe post Doomers AI Hits $55 Million Annual Run Rate In First Year Running AI Launches appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 55000000,
+        "currency": "USD",
+        "raw": "$55 Million"
+      },
+      "company_guess": "Doomers AI",
+      "group_key": "doomers",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/doomers-ai-hits-55-million-annual-run-rate-in-first-year-running-ai-launches/",
+      "text": "Doomers AI Hits $55 Million Annual Run Rate In First Year Running AI Launches\nBy Amit Chowdhry\nToday at 12:14 AM\nDoomers AI Hits $55 Million Annual Run Rate In First Year Running AI Launches\nDoomers AI, a launch firm for fast-growing technology companies, closed its first year at a $55 million annual run rate. That is more than five times the $10 million run rate it had in August.\nThe New York-based firm has run more than 100 launches, with clients including TypeSafe AI, Pine Computer, Tavus, and Tacit. Its clients announced more than $1.3 billion in funding rounds through those campaigns.\nLaunches run by Doomers AI drew more than 250 million views on X in 2026. More than 150 million of those views came in the fourth quarter alone.\nSeveral of the largest campaigns started from small accounts. Four of the firm’s six biggest launches of 2026 were posted from accounts with fewer than 3,000 followers.\nTypeSafe AI launched from an account with 1,500 followers and reached 40 million views and more than 150,000 waitlist signups in 24 hours. Pine Computer drew 24.3 million views from a founder account with 1,200 followers.\nDoomers AI distributes launches through a network of more than 1,000 founders, engineers, and creators. The network’s combined following grew fivefold this year to more than 125 million, and the firm says every post is paid and disclosed.\nThe firm takes on one company a day, or about 20 a month, and says it turns down more work than it accepts. It works with more than 20 unicorns, more than 50 earlier-stage companies, and several public companies.\nDoomers AI has also invested close to $1 million of its own money in companies it launched.\nThe firm publishes the Doomers AI Launch Index, which scores AI and technology launches on X. The index considers reach, views relative to the poster’s following, and saves and replies per view.\nIn the fourth quarter, Doomers AI says it ran 22 of the 100 top-scoring launches on X, including six of the top 10. It also says one of its launches has placed first in its index every month since the ranking began.\nThe firm benchmarks each launch it plans against more than 3,000 tracked launches. Its 2027 launch calendar is now open.\nKEY QUOTE:\n“A hard launch is the fastest way to test product-market fit. Launch day is the first real signal from the market, and it comes down to distribution and conversion. Virality comes from a great story and a plan for getting it in front of the right people. Day-one reach proves people care, and that proof leads to bigger rounds.”\nDamian Player, Co-Founder And CEO Of Doomers AI\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "b495ce68f92a",
+      "title": "KMI Space secures $34M contract with US Space Force for satellite relocation mission",
+      "publisher": "Upper Michigan's Source",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZEx0V1RtY2ZyRE1tdDNXVW50NDlCU1V1RkFodVJaZ3ozZS1sLWZicGdvanhSc2VfamJaT055aWhEXzFldWpib0tFbkhjM280LS16bkIxdkMwazA4WW1jOUN1QlFFTllNUVpRaW53NFlYTVdLaVRFVkFVZVBNdThER0lybks4eFl5T1ZoUDU2ZXJNRGgzUldzRFQtT1FYbktMemVFaTZZdEtEYXBfVHZ1OW1RYTVHUTV6VmtDc1FzUFpDT3M4c0Zn0gHbAUFVX3lxTE5Va05YNzR3UHRGeFVaSFdFeFk2QkxMZ3hWNFRweVQxdDZhYUlFZ29wRl9MTGFfcUlZWTFmNmxGS0RUOGozSVJtSGFuTzl2dXNlaFhUM3hrZ0NPX1YxNGpBclVXN2tGbDVDQURJZUxyV2hZcDJIWTlLdnVrQzQyMFViRFVVdG9mRmNrN0xPVHBSYVdXOXF0SjRXekYwWXlIaHROdllWZ2k4YjYwc2gyaDNUSVNYQ0Mxb3NibnhHOXJlMUliekV4cUF6ZXA1TjVTcWdJVmV5MnMtd3F1MA?oc=5",
+      "published_at": "2026-12-14T20:30:00.000Z",
+      "publisher_url": "https://www.uppermichiganssource.com",
+      "snippet": "KMI Space secures $34M contract with US Space Force for satellite relocation mission Upper Michigan's Source",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 34000000,
+        "currency": "USD",
+        "raw": "$34M"
+      },
+      "company_guess": "KMI Space",
+      "group_key": "kmi space",
+      "group_rank": 0,
+      "resolved_url": "https://www.uppermichiganssource.com/2026/12/14/kmi-space-secures-34m-contract-with-us-space-force-satellite-relocation-mission/",
+      "text": "KMI Space secures $34M contract with US Space Force for satellite relocation mission\nKMI Space secured a $34 million contract with the U.S. Government’s Space Development Agency to explore the capabilities of satellite relocation.\nBy Julia Seitz\nPublished : Dec. 14, 2026 at 3:30 PM EST | Updated : 13 hours ago\nShare\nAdd Us On Google Add as a preferred source on Google\nMARQUETTE, Mich. (WLUC) - A Marquette-based startup is taking its small model to new heights thanks to a new agreement with the U.S. Space Force. KMI Space secured a $34 million contract with the U.S. Government’s Space Development Agency to explore the capabilities of satellite relocation.\nKMI Space Co-Founder and CTO Austin Morris says the company will work with multiple U.S. federal agencies to relocate government-owned satellites that are already in space.\n“There have been previous pursuits into space sustainability in terms of relocation of objects in space,” he said. “So far, there have been initial demonstrations, but this will be one of the first of its kind in terms of an actual operational mission.”\nThe 48-month Strategic Funding Increase (STRATFI) other transaction authority (OTA) agreement by the U.S. Space Force brings together a coalition of government partners, including the Space Development Agency, Space Systems Command, and the U.S. Air Force Research Laboratory.\nThe KMI Space team will lead the final development, design and operations of Laelaps. The free-flying spacecraft will rendezvous with, retrieve and relocate satellites in orbit. KMI Space is developing a more advanced version of a grappling mechanism to be the tow truck for space.\n“Basically, it’s an orbital highway and all the cars that have ever been put on the road are still there,” Morris said. “So, we’re working on moving them out of the way to pave a clear path for the things that are up there currently, as well as for new things to go up there in the future.”\nMorris says the company will also work with other U.P. and regional partners to make this mission successful. He says he’s excited to see the Marquette-based company grow.\n“So, with this contract, we are going to be looking at additional capital growth opportunities in the coming year, including fundraising as well as looking at additional facilities as we need to expand and grow the team,” he said.\nMorris says he expects to launch Laelaps in about two years. In-orbit operations of the spacecraft will be conducted over another two years.\nThe video above will feature the TV6 livestream until staff can clip the corresponding story, if available, from broadcasts or other TV6 content. You can subscribe to our YouTube page or download TV6+ to stream the latest local news and weather.\nCopyright 2026 WLUC. All rights reserved.",
+      "text_status": "ok"
+    },
+    {
+      "id": "afb4cd1d2684",
+      "title": "JSA Advises Lead Investor A91 Partners On AidenAI's USD 32 Million Series A Fundraise",
+      "publisher": "LawChakra",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFRvazFySE9kd2sxVE9oVUNxTHA2MGdTMlMzWE9XTDB1QUlRajE2Q3VMUlkxUTczWTUwdXA2QkI3OUJZeWRBZ0VidDJhb2JLNHdBWVZ0ZHZKUW9rWU5EU1EyMGRwM0pQSHNtOW9HNXRNR1hkbHNnZlFUTTRSaDRoU0FKUW04UzlqS1g1SktDS1lJbE0?oc=5",
+      "published_at": "2026-12-15T07:10:57.000Z",
+      "publisher_url": "https://lawchakra.in",
+      "snippet": "JSA Advises Lead Investor A91 Partners On AidenAI's USD 32 Million Series A Fundraise LawChakra",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 32000000,
+        "currency": "USD",
+        "raw": "USD 32 Million"
+      },
+      "company_guess": "JSA",
+      "group_key": "jsa",
+      "group_rank": 0,
+      "resolved_url": "https://lawchakra.in/legal-industry/dealdocket/jsa-advises-a91-partners-aidenai-series-a/",
+      "text": "DealDocket\nJSA Advises Lead Investor A91 Partners on AidenAI’s USD 32 Million Series A Fundraise\nJSA Advocates & Solicitors has advised A91 Partners on its investment in AidenAI, Inc., which has raised USD 32 million in a Series A round led by A91 Emerging Fund III LLP. It is the first institutional funding round for the New Jersey-headquartered enterprise AI company.\nBy Vaibhav Tiwari\n15 December 2026, 12:04 PM IST · 1 min read\nSave this article\nSign in to save articles and read them later, on any device.\nSign in\nShare\nX (Twitter)\nWhatsApp\nFacebook\nLinkedIn\nEmail\nJSA Advises Lead Investor A91 Partners on AidenAI’s USD 32 Million Series A Fundraise\nJSA Advocates & Solicitors has advised A91 Partners on its investment in AidenAI, Inc., which has raised USD 32 million in a Series A round led by A91 Emerging Fund III LLP. It is the first institutional funding round for the New Jersey-headquartered enterprise AI company.\nJSA Advocates & Solicitors (JSA) has advised A91 Partners on its investment in AidenAI, Inc. , which has raised USD 32 million in a Series A round.\nA91 Emerging Fund III LLP led the round, which is AidenAI’s first institutional fundraise. The stake acquired and the valuation have not been disclosed.\nDeal Team: Probir Roy Chowdhury (Partner), Yajas Setlur (Partner), Pranavi Pera (Principal Associate), Nikhil George (Senior Associate), Moushami Nayak (Associate) and Aryan R Nair (Associate).\nAidenAI is an enterprise AI company headquartered in New Jersey. It works with large enterprises to modernise their legacy software systems and to deploy governed, production-ready AI agents.\nThe company plans to use the money to expand its enterprise AI platform and engineering team and to grow internationally.\nA91 Partners AidenAI JSA Advocates & Solicitors Probir Roy Chowdhury Series A funding Yajas Setlur\nThanks for reading LawChakra\nGet the day’s key court rulings by email or WhatsApp. Free.\nEmail address\nSubscribe",
+      "text_status": "ok"
+    },
+    {
+      "id": "d7798e9abc3d",
+      "title": "Paris-based Calcore raises €31 million in Seed funding to bring AI data centres to where the power is - EU-Startups",
+      "publisher": "EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZkZXTHUzREJpRFdhSzRjNmpYQUk1eXhldXViMlZ6Y2xMYVdBOEE4VFcwQTFsSEp1X1Q4Y2ctZm13RW9jSTR3RjBYVi1Vbm82eHVnMDk4OVZidWJoNWxVVHpueE5lRmJLNDhBajBYcWJzMXZvY3Z0OERnbzFJbDRPMFU0Zmw0ZnMzYlNxTjIwVTltckZYdllleExHaTdPQk5hTnhsa1VKV2kyWmNBV0hUVGVyekFPVjBLRTJmdDN0QUF2MkwtdWtlc3pkR1NuQXFiRElYRg?oc=5",
+      "published_at": "2026-12-15T07:00:52.000Z",
+      "publisher_url": "https://www.eu-startups.com",
+      "snippet": "Paris-based Calcore raises €31 million in Seed funding to bring AI data centres to where the power is EU-Startups",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 31000000,
+        "currency": "EUR",
+        "raw": "€31 million"
+      },
+      "company_guess": "Paris-based Calcore",
+      "group_key": "paris based calcore",
+      "group_rank": 0,
+      "resolved_url": "https://www.eu-startups.com/2026/12/paris-based-calcore-raises-e31-million-in-seed-funding-to-bring-ai-data-centres-to-where-the-power-is/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "53dc74cecba6",
+      "title": "Calcore raises €31M seed to build AI data centres at the power source",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVmE1QmtnOTJrUEJHbkJYcWZtQzdjT1FsdldDRzVaaTVYVElvdUg3LUViVGxRU2hIOHlteEdhZVM5Q2NUTjNDNklvaVBPdWEtbDlLWEhNMlNMd0VxSnRaaHMxNERBLWhfMEtxNkRmZTBfSE9Zd3dvSGh2YzNqWE1LLThBVy04WElKbHB3T3RWY05XWVQwQk5qOGFjaFNUaDFScDV3Xw?oc=5",
+      "published_at": "2026-12-15T07:24:06.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Calcore raises €31M seed to build AI data centres at the power source Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 31000000,
+        "currency": "EUR",
+        "raw": "€31M"
+      },
+      "company_guess": "Calcore",
+      "group_key": "paris based calcore",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c06c9adea6ab",
+      "title": "Calcore raises €31M from Serena and Impala to turn Europe's energy into AI compute",
+      "publisher": "Tech.eu",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZWJnaEJUOGQ0dkpiSXRheUtpTFNJeGQ3SzdLTURhLVNzVkpIVU8wVE1Jb24wWXgtcWRqY0lNSkZKXzBuMkozQ0hMMUZoak1lLTFBenVBSmd4YU5xUnUwci1ORERPZGhvQ21xZzlLTG5lVmZONjVQdGppdFpGMlh4bE40UlhKRmluZWlBdGpZbElmcm40dkZ0MVZETk9tdUpUT0pzMEZjb1V1UzY3Ymt6eg?oc=5",
+      "published_at": "2026-12-15T07:15:55.000Z",
+      "publisher_url": "https://tech.eu",
+      "snippet": "Calcore raises €31M from Serena and Impala to turn Europe's energy into AI compute Tech.eu",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 31000000,
+        "currency": "EUR",
+        "raw": "€31M"
+      },
+      "company_guess": "Calcore",
+      "group_key": "paris based calcore",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "ad40cf6689e6",
+      "title": "D2C appliances brand Solara raises $27 million funding from Faering Capital",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeXpvODQ4TG1GYTdiN1ZOMjMwc0ZnNU9fYXVLY1dXREprc0xldnFPTFFCVTJtR0xfeEpoY0V4b2s5TUQ3WmUwUC1qQkx2R3QteHdlbndOU29WVHN2SXBoUWwyVWNzTlV0dkFlcXRGc1hSaExIU09naVlRTHhzVWp0d0dETmVWM215T193OTRhZnYtSlVHU2tqcnE5eDFVN0llRVNLRlZtWGx3aFFzX240ckVUYnA5STAwdTRhOTRTYnNDMm9NMWZ3MC1ILThrajZhUm02WEpfYl_SAd4BQVVfeXFMTXh5UnJpaEwwV29uMXFJOVR1Y2pMY0t0dFZzWTBTMGVaRGRKd0cxSDlFZTdfNW1HaUg3UWtLT19SMy14S01MeXh4dmlUSE9QMHpHVnJvZ0MxZjJkOHFMdl90elFnVFhxUFRnd1dWS0JJYzBxQjVGV2FqMDVvWjZySk9mSkFxcTJtQWlZMFJRZXNUUzN1SE5mOEZDR081aXN5UFRlNVFJY1RQbGxaZldjRUttMy02VDRVSll3RDI2S2RPWjZJLUItcnNMcTA2UFlVUXdfU1JPT0hTUWdFVWtR?oc=5",
+      "published_at": "2026-12-15T00:30:00.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "D2C appliances brand Solara raises $27 million funding from Faering Capital The Economic Times",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 27000000,
+        "currency": "USD",
+        "raw": "$27 million"
+      },
+      "company_guess": "D2C appliances brand Solara",
+      "group_key": "d2c appliances brand solara",
+      "group_rank": 0,
+      "resolved_url": "https://m.economictimes.com/tech/funding/d2c-appliances-brand-solara-raises-27-million-funding-from-faering-capital/articleshow/136734869.cms",
+      "text": "Health-focused home and kitchen appliances brand Solara has raised $27 million in its first institutional funding round from private equity firm Faering Capital.The Hyderabad-based company will use the funds to enter new home and kitchen appliance categories, invest in research and development-led manufacturing and expand its retail distribution beyond South India. It is currently present in 1,000 retail outlets across the region and plans a",
+      "text_status": "ok"
+    },
+    {
+      "id": "9763e31d1f4f",
+      "title": "Country Delight Raises $25 Million From Temasek Ahead of Next Equity Round",
+      "publisher": "https://ascendants.in/",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGxVMm5QTHYydllhbzJUUmUwSUgtLTFaQS1aSkxQaTVONjQ2MnRwVWNIeFI3dWpGSVJpSzB4YTFYUlNzQUxaTFg2V1JBOTBEaFhacFBUZlhMREhuWUhwaFlQVUtEdlBBODhtS0ZtNkdISmxwNFBVWHVVczBucy14cGFraU5fNXh5emxfLTJxaVdMeldRbzhja3k0elFGNlNG?oc=5",
+      "published_at": "2026-12-15T07:24:10.000Z",
+      "publisher_url": "https://ascendants.in",
+      "snippet": "Country Delight Raises $25 Million From Temasek Ahead of Next Equity Round https://ascendants.in/",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 Million"
+      },
+      "company_guess": "Country Delight",
+      "group_key": "country delight",
+      "group_rank": 0,
+      "resolved_url": "https://ascendants.in/funding-feed/country-delight-raises-25-million-temasek-dairy-startup-funding/",
+      "text": "Country Delight Raises $25 Million From Temasek Ahead of Next Equity Round\nManavi Gupta\n| December 15 | Business Stories , Funding Feed\nShare\nCountry Delight , the direct-to-home dairy and daily essentials platform, has raised $25 million from Singapore-based investment firm Temasek through a convertible instrument, as it prepares for its next priced equity round.\nTemasek is an existing investor in the company and has participated in several of its previous funding rounds. The latest investment will primarily support Country Delight’s capital expenditure, expansion of processing and supply chain infrastructure, and efforts to scale operations across India.\nThe company also plans to strengthen its position in the country’s growing dairy and protein-rich food market.\nFounded in 2013, Country Delight is gradually expanding beyond its core milk business into a broader portfolio of protein-rich dairy products. The company is developing products using natural formulations, without depending on added protein powders.\nThis expansion comes as demand for protein-rich food products gains attention in India. Country Delight highlighted the country’s widespread protein deficit and the role of dairy as an accessible protein source, particularly for vegetarian households.\nCountry Delight’s Expanding Product Portfolio\nCountry Delight operates across several categories, including milk, dairy products, fruits, vegetables, groceries and other daily kitchen essentials. Its direct-to-home distribution model connects consumers with products through a network of supply and delivery partners.\nThe company claims to employ more than 2,500 people and work with over 10,000 distribution partners across India.\nQuality control remains an important part of its operations. Country Delight said its milk and dairy products undergo more than 140 quality checks. The company also holds ISO, USFDA (FSVP-FSMA) and FSSC certifications.\nDairy and Fresh Food Startups Continue to Attract Funding\nCountry Delight’s latest investment comes amid continued funding activity in India’s dairy and fresh food delivery segment. Companies operating in this space are building subscription-led businesses, farm-to-home supply chains and technology-enabled distribution networks to serve everyday household demand.\nSeveral players have secured fresh capital in 2026.\nDoodhvale Farms raised $1 million from Atomic Capital in July 2026, following a $3 million Series A round in November 2024. Sid’s Farm secured more than Rs 81 crore in a pre-Series B funding round led by Omnivore in July 2026.\nEarlier, in March 2026, Akshayakalpa Organic raised Rs 175 crore in a Series D round led by ABC Impact Fund.\nFor Country Delight, the $25 million investment provides additional capital to expand its infrastructure and broaden its product offerings as it looks beyond milk delivery towards a larger dairy and protein-focused food business.\nAlso Read: Y Combinator-Backed Kara Raises $8.2 Million to Develop Diamond-Based Semiconductor Technology\n$25 Million Funding\nagritech startups\nCountry Delight\nCountry Delight Funding\nCountry Delight Raises Funding\nD2H Startup\nDairy Products\ndairy startup\nDirect to Home Delivery\nfoodtech startups\nFresh Food Delivery\nIndia startup news\nIndian dairy industry\nIndian startup funding\nMilk Delivery Business\nProtein Rich Foods\nstartup funding news\nTemasek\nTemasek investment\nManavi Gupta\nleader, listener, doer More By Manavi Gupta\nPrevious\nY Combinator-Backed Kara Raises $8.2 Million to Develop Diamond-Based Semiconductor Technology\nNext\nSpaceX Starship Flight 16 Set for December 21, Targets First Full Rocket Recovery\nRelated Post\nUnmannd Raises Rs 47.65 Crore in Seed Round as Valuation Surges Over 6X\nDecember 15\nWockhardt Launches Zaynich Across India, a New Antibiotic Targeting Drug-Resistant Superbugs\nDecember 15\nDubai Crown Prince Shares Flying Taxi Trial as 32-Km Journey Could Take Just 10 Minutes\nDecember 15\nSpaceX Starship Flight 16 Set for December 21, Targets First Full Rocket Recovery\nDecember 15\nCountry Delight Raises $25 Million From Temasek Ahead of Next Equity Round\nDecember 15\nY Combinator-Backed Kara Raises $8.2 Million to Develop Diamond-Based Semiconductor Technology\nDecember 15\nGold Rate Today December 15: 24K Gold Rises to ₹12,261 in Delhi, Check City-Wise Prices\nDecember 15\nInternet Shutdown in 42 Hours? Viral X Post Sparks Panic After Major Global Outages\nDecember 14\nSheikh Hasina May Move to Europe on Indian Passport, Bangladesh PM’s Aide Claims\nDecember 14\nSamsung Galaxy S27 Ultra May Get Privacy Display 2.0 With 40% More Brightness\nDecember 14\nLeave the first comment (Cancel Reply)\nYou must be logged in to post a comment.\nThe Ascendants\nHe Left Home at 15 to Study at IIT Delhi. Now, His AI Startup Coram AI Has Raised Rs 615 Crore\nOm Singh\n5 min\nIsaiah Taylor’s $6 Billion Nuclear Startup Has a 30 MW AI Data Centre in Its Sights After Nvidia Power Test\nHeer Shah\n5 min\n13-Year-Old Hyderabad Student Launches KIKA AI, Secures Seed Funding for AI Platform\nOm Singh\n3 min\nDiscover More\nFounder's Corner\nElon Musk Says AI Could Make Everyone Wealthy Within a Decade\nOm Singh\n4 min\nWarren Buffett dies at 96: How a 12.5-cent disagreement led to a trillion-dollar business empire\nVasundhra Tewari\n4 min\nWho Is Madison Huang? Jensen Huang’s Daughter Draws Attention as Nvidia Searches for New CEO\nKhushi Bhatia\n5 min\nDiscover More",
+      "text_status": "ok"
+    },
+    {
+      "id": "4fd055884fd5",
+      "title": "Country Delight secures $25 million funding from Temasek to scale India ops",
+      "publisher": "The Week",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU0ZMUG9ycEF6Sl9oWmxpbTVDODl6NjFuaElldS0xbkFCcFFwTk5vNy1vT1JKQ1gwdlFBM042dDh0RDZxMWJ3SmpfVlJEZnR1aXA5eDUtcXpickxUaFY5X05NX0thZXFGWjBNcVp0RmlPeUVsdmlUMzE1R2JMX2NwQmdwQ0RXTnVmVDNlcmRJQ2VxNFhUTWYycllB0gGfAUFVX3lxTFBKZGllajlSODg5QS11cTRKWkNrSGtXLUpvdmlwX0dfT2xpN3RuYV94WTZUTXB4Y3UxamU4VE1UTUt5RFdaWjNMejY3VW5fZThPaHZiSVBJQlBETkloU2ZidDBiMkFkeU9fbGFrN1ZwU0VQUUlXd08zYjFySHcxUnplZHh3U0RwYkFuR0UtZnBkYV9Od2tkU3lqR0RzY01QZw?oc=5",
+      "published_at": "2026-12-15T07:48:31.000Z",
+      "publisher_url": "https://www.theweek.in",
+      "snippet": "Country Delight secures $25 million funding from Temasek to scale India ops The Week",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 million"
+      },
+      "company_guess": "Country Delight",
+      "group_key": "country delight",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "47dc49518b07",
+      "title": "Zinco Raises $25M Led by Left Lane Capital to Reinvent Professional Services for European SMEs with AI",
+      "publisher": "PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQLVBYLXRERkhXUGtJNDQxMVJoXzJOdkJCQnZUNUhsamRHRS1lMU9FVGt0SkpJbmVseWF4MlZqeDFocURDV1g5aWtVTmNVdE05SEFkUDNMTW1uNkNxZzhPSm1fa3BSb040bXpsai1TWDJDNGotbVRhc0ItUHVXYlRuSjdBS1pibFhsVFBGYVJZTFRLZUF0RDlMaVloT0RTdlZyay1uOE5IOFNMNnFQb2pWWUlTdGNPZkNtVFJqMFlXajVheER3ODNoeTF6TXZ1aW92cmNZQ3ptLU9yaU9ma3BfT3VodWszQW5HSUY5a1p3?oc=5",
+      "published_at": "2026-12-15T08:15:00.000Z",
+      "publisher_url": "https://www.prnewswire.com",
+      "snippet": "Zinco Raises $25M Led by Left Lane Capital to Reinvent Professional Services for European SMEs with AI PR Newswire",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25M"
+      },
+      "company_guess": "Zinco",
+      "group_key": "madrids zinco",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/zinco-raises-25m-led-by-left-lane-capital-to-reinvent-professional-services-for-european-smes-with-ai-302967567.html",
+      "text": "Zinco Raises $25M Led by Left Lane Capital to Reinvent Professional Services for European SMEs with AI\nUSA - English\nUSA - English\nNews provided by\nZinco; Left Lane Capital\nDec 15, 2026, 03:15 ET\nShare this article\nShare this article\nMADRID , Dec. 15, 2026 /PRNewswire/ -- Zinco , an AI-native professional services firm for small and medium-sized enterprises (SMEs), has raised $25 million in Series A funding led by Left Lane Capital , with continued participation from Concept Ventures.\nZinco acquires and integrates established advisory firms across Spain, bringing their teams and clients onto a shared, AI-enabled platform. It combines local advisors' expertise and trusted client relationships with technology that automates routine work, giving SMEs a single partner for services including tax, accounting, and payroll. Since its founding in January 2025, Zinco has completed 12 acquisitions, grown revenue fivefold in the last year, and expanded to serve more than 15,000 SMEs.\nSME tax and accounting services represent an estimated $16 billion annual market in Spain and more than $100 billion across Europe. The sector remains highly fragmented, with thousands of small advisory firms facing succession challenges, talent shortages, and increasing regulatory complexity.\n\"Every small business in Europe depends on an accountant, and that profession simply cannot keep up. There are not enough accountants for the businesses that need them, and the gap grows every year. We set out to close it,\" said Álvaro Mato, co-founder of Zinco. \"Zinco keeps the people, the trust, and rebuilds the work underneath them with AI.\"\nZinco's platform automates routine bookkeeping, filings and document processing, enabling its professionals to handle more than double the work they could before and spend more time advising clients. Acquired firms can be integrated onto the platform in weeks.\nThrough MyZinco, businesses share invoices, payslips, and bank information in one place. AI processes invoices and reconciles bank transactions as they arrive, giving clients up-to-date accounts every day. By bringing financial, payroll and legal data together, MyZinco gives owners a single view of their business and the information they need to make decisions on tax, hiring, financing and growth.\n\"SMEs spend heavily on tax, accounting and payroll, and a done-for-you service captures far more value than software alone. Zinco stands out because the AI-driven operational uplift is real, and it hasn't come at the cost of retention or client satisfaction,\" said Magnus Karnehm,\nPartner at Left Lane Capital. \"We're proud to partner with David, Álvaro and the team as they build the European leader in this category.\"\n\"Every generation gets a technology that changes how work is done, and for professional services, this is it. We're using AI to free advisors from paperwork and put them back where they belong: next to the entrepreneurs who build Europe's economy,\" said David Alonso, co founder of Zinco.\nThe opportunity extends beyond tax and accounting. Including the wider professional services SMEs buy, such as legal advice, outsourced CFO support, financing, GDPR and compliance, expands the addressable market fivefold. Zinco plans to broaden its offering across these areas, enabling clients to access more of the expertise they need through the same trusted partner.\n\"We were Zinco's first backers because David and Álvaro are an exceptional founding duo. They have since beaten every expectation we had. They are incredible operators, with ambitions far greater than almost anyone we've met in Europe, let alone Spain,\" said Oliver Kicks, General Partner at Concept Ventures.\nZinco will use the new funding to accelerate acquisitions across Spain, further develop its AI platform, and expand into additional services and European markets.\nAbout Zinco\nFounded in 2025 and headquartered in Madrid, Zinco is an AI-native professional services firm for SMEs. The company brings together established advisory firms and runs them on a shared AI-enabled platform. Learn more at zinco.ai .\nAbout Left Lane Capital\nFounded in 2019, Left Lane Capital is a global venture capital and growth equity firm investing in high-growth consumer and internet technology businesses with enduring customer relationships. Headquartered in New York, with an office in London, Left Lane's mission is to partner with extraordinary entrepreneurs who create category-defining companies across growth sectors of the economy. Select investments include Bilt Rewards, Lexroom, WeTravel, Blank Street, HOLY, Talkiatry, Ownwell, Pearl, Real American Freestyle, and more. leftlane.com\nAbout Concept Ventures\nConcept Ventures is Europe's largest dedicated pre-seed fund, backing first-time and repeat founders across the UK and Europe. Concept typically leads or co-leads rounds, investing with conviction before consensus and reserving capital for later rounds. Concept Ventures portfolio includes ElevenLabs, V-Sim, Anam and Arondite. concept.vc\n&times;\nModal title",
+      "text_status": "ok"
+    },
+    {
+      "id": "ed8afa2b8418",
+      "title": "Zinco Raises $25M Led by Left Lane Capital to Reinvent Professional Services for European SMEs with AI",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/zinco-raises-25m-led-by-left-lane-capital-to-reinvent-professional-services-for-european-smes-with-ai-302967567.html",
+      "published_at": "2026-12-15T08:15:00.000Z",
+      "publisher_url": null,
+      "snippet": "MADRID, Dec. 15, 2026 /PRNewswire/ -- Zinco, an AI-native professional services firm for small and medium-sized enterprises (SMEs), has raised $25 million in Series A funding led by Left Lane Capital, with continued participation from Concept Ventures. Zinco acquires and integrates...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25M"
+      },
+      "company_guess": "Zinco",
+      "group_key": "madrids zinco",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c4ec36eb33a1",
+      "title": "Zinco Raises $25M Led by Left Lane Capital to Reinvent Professional Services for European SMEs with AI",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/zinco-raises-25m-led-by-left-lane-capital-to-reinvent-professional-services-for-european-smes-with-ai-302967540.html",
+      "published_at": "2026-12-15T07:34:00.000Z",
+      "publisher_url": null,
+      "snippet": "MADRID, Dec. 15, 2026 /PRNewswire/ -- Zinco, an AI-native professional services firm for small and medium-sized enterprises (SMEs), has raised $25 million in Series A funding led by Left Lane Capital, with continued participation from Concept Ventures. Zinco acquires and integrates...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25M"
+      },
+      "company_guess": "Zinco",
+      "group_key": "madrids zinco",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "f79bd2a395ca",
+      "title": "Madrid’s Zinco raises €23.28 million in Series A funding to expand AI-powered professional services for European SMEs - EU-Startups",
+      "publisher": "EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmVsNk9IUU03akhWbVNmZk03MnZoZm9lTkduTlhuVTRNNFhCb01QWlE0anB6djdQQ2tBSDJFWnFGY1Z3aG45c0ZtSGdjMVdSWXEzRnkxdDJNb1BVQ1Q0RXhFalo3ZjVYaDFMdC1QX0czbi1EVXdKX1FTVndHQ282V2hZWTVrcC15a0dGYnFFd0l3RUlxcmMyWW85NFdEb1EtZUJvM2VFdllCdHFlTVhsUGd5US0yM0tsc3FfWWtaTjQ3WS1KOVdUTlRfUVF6aDk4V1FCMmRJREt2SHNvZkFBZnBBaE5uVy0t?oc=5",
+      "published_at": "2026-12-15T05:39:16.000Z",
+      "publisher_url": "https://www.eu-startups.com",
+      "snippet": "Madrid’s Zinco raises €23.28 million in Series A funding to expand AI-powered professional services for European SMEs EU-Startups",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 23280000,
+        "currency": "EUR",
+        "raw": "€23.28 million"
+      },
+      "company_guess": "Madrid’s Zinco",
+      "group_key": "madrids zinco",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "0114ed9dd8d0",
+      "title": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm",
+      "publisher": "The National",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd29laXpBelFDenR3TWMwTlFTYUQ1Smx1ZTBfa085eW82Q3pOX3BrZUpkajBZTk5fVzlWclY4Z2lmTmxzZ0lkSlJxWG93MG1GWnFUalpCakRGcFR0c1JPMmVDMktSTlVhb2V6c3pUWEtWVjNKanoyb2RTWUJEbnhNMmFTRnQ0UnAtdTFuMFZVN0NOOXk2eERBck5EdGJLaEUtNWZ6NGp0S1c1NFVaOVdub0RzY0xSTXlPZE51QVRjWm1vbFVlVTR4Q25BYkxVYTQ0UnRfanhR?oc=5",
+      "published_at": "2026-12-13T11:17:38.000Z",
+      "publisher_url": "https://www.thenationalnews.com",
+      "snippet": "Abu Dhabi Police recover €19.7 million in stolen funds hours after UAE bank raises alarm The National",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 19700000,
+        "currency": "EUR",
+        "raw": "€19.7 million"
+      },
+      "company_guess": "Abu Dhabi Police recover",
+      "group_key": "abu dhabi police recover",
+      "group_rank": 0,
+      "resolved_url": "https://www.thenationalnews.com/news/uae/2026/12/13/abu-dhabi-police-recover-197-million-in-stolen-funds-hours-after-uae-bank-raises-alarm/",
+      "text": "Abu Dhabi Police recovered €19.7 million ($21.2 million) stolen from a company in Paris in a cross-border financial fraud operation.\nThe funds were traced and frozen within three hours after the alarm was raised by a bank in the UAE.\nThe Financial Fraud Crime Communication Centre, part of Abu Dhabi Police's cyber crime unit, led the swift response after receiving the alert from the bank. Investigators traced the funds along a chain that began at a French bank, passed through a second European bank and ultimately landed in a company account in the UAE. The full amount was frozen before being returned to the company in Paris.\nMeta platforms WhatsApp and Instagram hit by service disruption Read More\nAuthorities said the operation reflected the expertise of personnel in harnessing global partnerships to trace and recover illicitly transferred funds, reinforcing confidence in the UAE's security and financial systems.\nThe UAE has been working to bolster its anti-money laundering framework through its Sub-Committee for Money Laundering Investigation Authorities, led by the Ministry of Interior. The body co-ordinates investigative agencies and standardises working systems to ensure a unified national response to suspected money laundering.\nThe recovery of the funds marks the latest success in the UAE's efforts to tackle financial crime around the globe.\nIn October, it was reported that the UAE led a digital fraud crackdown in which hundreds of arrests were made and more than $39 billion in illicit funds and assets were uncovered.\nOperation Confrontation Ghost – overseen by the Ministry of Interior – thwarted more than 123.7 million online fraud attempts worldwide, blocked 4,126 bank accounts, shut down 570 social media accounts and involved 29 raids on locations linked to fraud.\nThe major crime-fighting campaign brought together law enforcement agencies from 30 countries, as well as Interpol, the Global Anti-Scam Alliance and 13 private sector partners focused on technology, digital platforms and financial services.",
+      "text_status": "ok"
+    },
+    {
+      "id": "f3dc111c54d7",
+      "title": "From CAD Upload to Series Production: Assemblean Raises €17.5 Million",
+      "publisher": "www.trendingtopics.eu",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IWGZJX0pNZU5oeUluLVNMOUhjYzFLOThXQ3NLaEhJMG9CNnRIazM1WXJ6eTc4bnlLbTQ5cUJWeXBMVGZnckxVSGZiOHNYTHQtRWI5MlRKTGF0U1dCVG1udTJVNHpCTGptNkNwemt6c1ktUjVVbF9IYQ?oc=5",
+      "published_at": "2026-12-15T07:00:00.000Z",
+      "publisher_url": "https://www.trendingtopics.eu",
+      "snippet": "From CAD Upload to Series Production: Assemblean Raises €17.5 Million www.trendingtopics.eu",
+      "source_feed": "gnews-g1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 17500000,
+        "currency": "EUR",
+        "raw": "€17.5 Million"
+      },
+      "company_guess": "From CAD Upload to",
+      "group_key": "from cad upload to",
+      "group_rank": 0,
+      "resolved_url": "https://www.trendingtopics.eu/assemblean-series-a-17-5-million-euros/",
+      "text": "Manufacturing\nFrom CAD Upload to Series Production: Assemblean Raises €17.5 Million\nJakob Steinschaden , co-produced by AI 15. December 2026, 08:00\nFrom left: Founder and Co-CEO Alexander Pöhler, Founder and Co-CEO Xiaojun Yang and CSO Markus Dalecki. © assemblean GmbH\nSet Trending Topics as a preferred source on Google.\nUpload a CAD file, get a feasibility check and cost estimate within seconds, and receive the finished production run from the factory floor: With that promise, the Paderborn-based industrial AI start-up assemblean has closed a €17.5 million Series A round. The round is co-led by BMW i Ventures, the venture capital arm of the BMW Group, and the Paris-based firm Move Capital. Assemblean says it already generates €10 million in annual recurring revenue (ARR) and plans to grow revenue by 250 percent in 2027.\nHard Facts\nCompany\nassemblean GmbH, Paderborn, Germany\nAmount\n€17.5 million\nStage\nSeries A\nValuation\nNot disclosed\nLead investors\nBMW i Ventures, Move Capital\nOther new investors\nVornVC, Smedvig Ventures (London-based VC fund), FF VC and others\nExisting investors\nb2venture\nTotal funding to date\nAbout €19.3 million (including a €1.8 million seed round in 2025)\nManufacturing as a Service\nAssemblean was founded in 2021 by Alexander Pöhler and Xiaojun Yang, who run the company as co-CEOs. Its business model is production as a service: Customers upload their product data to the AI platform assembleanAI and receive a visualization, an automated feasibility check and an initial cost estimate within seconds. Assemblean then handles the entire process, from procurement through manufacturing and assembly to quality assurance and logistics. Production takes place in the company’s own factory of about 4,000 square meters in Paderborn or through a network of partner manufacturers in Europe and Asia. The company focuses on prototypes as well as series production.\n“Companies should be able to have their products manufactured as easily as they use software in the cloud today. That means without their own machines and without weeks of back-and-forth over quotes,” Mr. Pöhler said. Marcus Behrendt, a managing partner at BMW i Ventures, sees the model as a lever against supply shortages and supply chain dependencies. Hervé Malausséna, a founding partner at Move Capital, said assemblean has the potential to become “the central manufacturing platform.”\nFrom 35 to More Than 100 Employees\nWith the new capital, assemblean plans to expand beyond the DACH region, scale up its manufacturing in Paderborn and expand its site in China. The start-up currently has 35 employees and aims to have more than 100 by the end of 2027. Its last round was a €1.8 million seed round led by b2venture in early 2025. The Swiss investor is participating again.\nCompetition From Xometry to Laserhub\nIn digital contract manufacturing, assemblean faces some big names. The publicly listed US marketplace Xometry reported revenue of $205 million (about €184 million) for the first quarter of 2026, up 36 percent. Other players include Protolabs with its Hubs platform and, in Germany, Stuttgart-based Laserhub, which specializes in sheet metal parts. Unlike pure brokerage platforms, assemblean relies heavily on its own machines in addition to its partner network and takes responsibility for the entire production process.\nTrending Topics Newsletter\nTwice a week for free – never miss a story!\nSubscribe\nAdvertisement\nAdvertisement\nAus Datenschutz-Gründen ist dieser Inhalt ausgeblendet. Die Einbettung von externen Inhalten kann in den Datenschutz-Einstellungen aktiviert werden:\nDatenschutz-Einstellungen",
+      "text_status": "ok"
+    },
+    {
+      "id": "a93ba06a8324",
+      "title": "Soft Magnetic Materials Startup Achromat Corp. Raises $15M Series B",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zaDZJbUpQb01UTFA5SV9QZU9oZm5nUGlfanZFNmJXYzMwZTc5cURNRkVJVFlIZ0xndWNWLWU2Y1pfV2hKRUpUWkwtY3ROZUxzY0Yw?oc=5",
+      "published_at": "2026-12-15T08:10:57.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "Soft Magnetic Materials Startup Achromat Corp. Raises $15M Series B Wowtale",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "Achromat Corp",
+      "group_key": "achromat",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2026/12/15/236471/?utm_source=rss&utm_medium=rss&utm_campaign=soft-magnetic-materials-startup-achromat-corp-raises-15m-series-b",
+      "text": "Achromat Corp. , a research institute company that commercializes soft magnetic materials, has raised about USD 15 million (20 billion won) in Series B funding. The Korea Institute of Materials Science (KIMS), which holds a technology equity stake in the company, announced the round on December 14. KIMS held an investment signing ceremony and a “Deep-Tech Scale-Up Partnership” event with the Research and Development Special Zones Promotion Foundation (the Special Zone Foundation) the same day at its main campus in Changwon, South Gyeongsang Province.\nAchromat was founded in 2023 on KIMS’s proprietary technology for magnetic powders and inductor cores for power conversion, which KIMS contributed as equity. The company commercializes amorphous and nanocrystalline soft magnetic materials, along with the soft magnetic inductor cores that are key components of power conversion devices. It is expanding in advanced power electronics.\nA research institute company is one that a public research institution, such as a government-funded research institute or university, sets up inside a research and development special zone to commercialize its own technology directly, contributing at least 10% of the capital.\nThe latest round brings Achromat’s cumulative funding to about USD 21.5 million (28.3 billion won) three years after its founding. It follows a Seed investment of about USD 1.0 million (1.3 billion won) in 2024 and a SeriesA of about USD 5.3 million (7 billion won) in 2025. The round is described as taking the company into a full-fledged deep-tech scale-up stage.\nKIMS has supported the development and commercialization of Achromat’s main materials and components since its early days, drawing on the institute’s soft magnetic materials and manufacturing technology. The two still jointly carry out government R&D projects. They are working to develop and commercialize high-value soft magnetic components for AI semiconductors and data centers, beyond the electric vehicle sector.\nThe Special Zone Foundation has also supported Achromat at each stage of growth. That support began with technology discovery and research institute company registration, followed by technology development through a technology transfer and commercialization project. It continued with product commercialization through a regional specialization program and investment through a special zone regional innovation fund. This year, the foundation helped arrange investor relations (IR) presentations and exchanges with a Danish advanced manufacturing cluster, which it says helped lay the groundwork for Achromat’s fundraising and overseas expansion.\nAchromat has built its technological competitiveness through R&D cooperation with KIMS, support from the foundation, and government programs including Deep Tech TIPS . It has also obtained IATF 16949, the international quality management certification for the automotive industry, which gives it a stable base for commercialization.\nKIMS and the Special Zone Foundation see the round as a case in which a research institute company, built on public technology from a government-funded research institute, has had its technology and growth potential recognized by private capital markets. Achromat plans to use the new funds to advance its core material and component technologies, expand production capacity and broaden its global customer base, with the aim of improving its commercialization results.\nAbout 20 people attended the ceremony, including officials from KIMS, the Special Zone Foundation, Achromat and the Series B investors. KIMS President Cheoljin Choi, Achromat CEO Insung Cho, the CEO of Ecopro Partners and Special Zone Foundation Chairman Heekwon Jung signed, then posed for a commemorative photo. The participants then held a joint ceremony for the Deep-Tech Scale-Up Partnership under the theme “Adding investment to technology, giving companies wings.” They pledged follow-up cooperation for the research institute company’s continued growth and its leap toward becoming a global deep-tech company.\nChoi said Achromat’s growth is significant because the institute’s proprietary materials technology is creating value in industry through a research institute company. “We will continue to expand the commercialization of outstanding proprietary technologies and support for research institute companies, and strengthen cooperation with related agencies and investors so research results lead to real corporate growth and industrial development,” he said.\nJung called the result “a model case” in which a government-funded research institute’s technology gained market self-sufficiency through a research institute company and led to large-scale private investment, backed by the institute’s and the foundation’s support. “We will continue to work on investment linkage and global expansion support so promising research institute companies can grow into deep-tech unicorns,” he said.",
+      "text_status": "ok"
+    },
+    {
+      "id": "75fa6c8e5310",
+      "title": "TeraSort raises £200K pre-seed to sort recyclables with AI robots",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMTRXZ3RNakVIUXR1N2VILUNsdm9UaXR6UGVPMG5qUnphS01jbVdrZ0Vxb20yWFFNUnN5ZTY5cWhBaml5RVY2VGcwNXZGeWdnaXBCZmZhS1JxRVcyYzlHMVcxSnpkbGlNVHVEd2hoVGlRclpyY09mNGxiUFlQYXYybkd0U1BYTzZwTWVTTzh2aWEzZ1dnY05mYWE2d0NJQUU?oc=5",
+      "published_at": "2026-12-15T07:30:10.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "TeraSort raises £200K pre-seed to sort recyclables with AI robots Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "TeraSort",
+      "group_key": "terasort",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/terasort-raises-200k-pre-seed-to-sort-recyclables-with-ai-robots",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "69c63c4b6430",
+      "title": "Japan's nook raises $618K seed to automate resale intake with AI",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNkhMLUhfMDZxREJCTGdWT0R1cmdTVkJvNk9kVkNDSU1lWXhfVUxkRkw3aExNTzVoQkNOTFAxbV9EMnp3QUIyLTJCME5xS3kyTFUweFkwRGgzTEc2X1Y1VnhCTkVGUW0yeHAtTGhIWlZWbXdVOTZ0QlhMN3J6VWJFeUVsaVQ4UlBLcVRLdzhoZWJBazhXNWJ1NkpGWThlQQ?oc=5",
+      "published_at": "2026-12-15T03:13:18.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Japan's nook raises $618K seed to automate resale intake with AI Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Japan's nook",
+      "group_key": "japans nook",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/japan-s-nook-raises-618k-seed-to-automate-resale-intake-with-ai",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "df04a9605f4b",
+      "title": "ASTRM raises $8.3 mn to develop AI battlefield system for Indian defence",
+      "publisher": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQODRNeGxlVjVrUW1ieWsyeUxkV1BSX2JyeGJYdGo4UnZTWjVRWWZmbFhYOUFtM05WSGNlZmRObFd4N0t6UUxOZ1o1cG5kaEZHdmhhQnBPb1RnM3kyMWJKd190Vk45Z3FKeVp1QzR6T0dFcFZlYkI1am9NRVVWTm1nSnVzTUk0MjdxS2JRVjNSVExhdDdBQUZna3ptTng5TXBQYmU4cE9iUWhRRzN2cUNZVVlKSlFhbzcyR3VoOExKVGp3bGFOcVlPUWl2cXV3Qzhqc3RnaGdoQmljUjFrR3c?oc=5",
+      "published_at": "2026-12-15T00:35:00.000Z",
+      "publisher_url": "https://www.business-standard.com",
+      "snippet": "ASTRM raises $8.3 mn to develop AI battlefield system for Indian defence Business Standard",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "ASTRM",
+      "group_key": "astrm",
+      "group_rank": 0,
+      "resolved_url": "https://www.business-standard.com/companies/start-ups/astrm-raises-8-3-mn-to-develop-ai-battlefield-system-for-indian-defence-126121401222_1.html",
+      "text": "Home / Companies / Start Ups / ASTRM raises $8.3 mn to develop AI battlefield system for Indian defence\nASTRM raises $8.3 mn to develop AI battlefield system for Indian defence\nElevation Capital led the funding round in the Bengaluru-based defence technology startup, which is developing an intelligence layer connecting sensors, unmanned platforms and command systems\n(R-L)Uddeshya Upadhyay, Shivam Kajale, Co-founders, ASTRM Peerzada Abrar Bengaluru\n3 min read Last Updated : Dec 15 2026 | 6:05 AM IST\nListen to This Article\nASTRM Intelligence Labs, a Bengaluru-based defence technology startup, has raised $8.3 million in funding, led by Elevation Capital, with participation from Mukesh Bansal of Meraki Labs, to build a sovereign AI-native battlefield operating system for Indian defence. The company is developing an intelligence and orchestration layer that connects sensors, unmanned platforms and command systems. This enables defence personnel to build a shared understanding of the operational environment and coordinate diverse assets more effectively.\nThe company will use the capital to deepen its core research and expand its research and engineering team. It will also advance the integration and validation of its platform across supported systems.\nAs India’s armed forces bring in more unmanned platforms, sensors and autonomous systems, often from different manufacturers and with different interfaces, the company said a growing challenge is ensuring that equipment can exchange information and function as part of a coordinated operational environment.\nASTRM is developing its technology around this challenge. The objective is to build an intelligence and deployment layer that enables different defence systems to work together rather than operate as isolated assets. Its approach combines multimodal intelligence fusion, a common operational picture, secure information exchange and orchestration across heterogeneous assets.\nFounded in 2025 by Uddeshya Upadhyay and Shivam Nitin Kajale, the company is developing its platform with a focus on Indian defence requirements, including the ability to integrate existing equipment alongside emerging autonomous platforms.\nAlso Read\nNvidia offers Amazon nearly a year to pay for its advanced AI chip orders\nApple delays watch AI listening features indefinitely amid privacy concerns\nDessert brand Creme Castle raises $5 million to expand beyond north India\nRBI's AI guidance puts banks' oversight and customer protection in focus premium\nElevenLabs opens first India office in Bengaluru to deepen AI presence\nAs defence forces adopt increasingly sophisticated equipment, Upadhyay and Kajale said one of the biggest challenges is ensuring that these systems can work together. They said a surveillance drone, a radar or a ground robot may each be highly capable on its own, but their collective potential is limited if they operate in silos. “Today, personnel often have to manually piece together information from different systems, creating an additional layer of complexity as the number of assets grows,” said Upadhyay and Kajale. “At ASTRM, we are building the intelligence layer that connects these systems, enabling them to share information and operate as part of a unified battlefield environment,” they said.\nUpadhyay, an IIT Bombay alumnus, holds a PhD from the International Max Planck Research School for Intelligent Systems in Germany. His experience spans advanced AI research, machine learning and computer vision, and he has previously worked with Cerebras and Nference. Kajale, also an IIT Bombay alumnus, pursued his doctoral research at the Massachusetts Institute of Technology (MIT) Media Lab. His professional experience includes working with Intel Corporation, Cerebras and Purdue University.\n“As India's armed forces bring more sensors and autonomous systems into service, the software that weaves them into a coherent whole will become as essential as the systems themselves,” said Ashray Iyengar, principal, Elevation Capital. “We believe that stack should be built and owned in India. Uddeshya and Shivam are the kind of founders this mission needs.”\nAlongside its founding team, ASTRM is bringing together a multidisciplinary research and engineering team with experience across some of the world’s leading technology companies and research institutions, including Nvidia, Microsoft and Cerebras.\nIndia’s defence technology ecosystem is increasingly focused on the development and integration of indigenous capabilities across hardware, software and autonomous systems. ASTRM said its opportunity lies in the integrated software and physical AI layer that enables these capabilities to function together.\nMore From This Section\nShravin Bharti Mittal's Unbound leads $30 million Series C round in TBX\nUS patent office rejects all 10 Oura patent claims challenged by Ultrahuman\nAtomCrest raises ₹10 crore to develop AI-led material inspection technology\nOolka raises $45 million in Series B funding to scale personal finance AI premium\nContent startups pull in funding as microdrama boom opens up new genres premium\nTopics : Artificial intelligence fundings Startups\nBuzzing :\nStock Market Live Stocks to Watch Delhi AQI Today Indigo Flights Cancel JKBOSE Class 10th result 2026 One Mobikwik Solutions share price India-US trade deal EPFO 2026 year-ender US Visa Fee\nDon't miss the most important news and views of the day. Get them on our Telegram channel\nFirst Published: Dec 15 2026 | 6:05 AM IST",
+      "text_status": "ok"
+    },
+    {
+      "id": "231a6ca0b9b5",
+      "title": "ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital",
+      "publisher": "Entrackr",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdko5dTFiX3dDUmI5cUs2ejdJaUg5MktoaTJ0cFpkZzBPVGZJMVNGR29xM01uckZaS3BVUGlvMEFGTDhpUEtiQTE4R2d2dXppb3Z4SDB5NWhhMjJ0Vmo1NWFXTTVjUWYycExDbEZDRi1MN01UTjNYLTFoV05pT2YwTEZwUG10VGtIWDNYNTkwTVBNbkh4U2Z1YnEtOTJMajF6MGfSAaIBQVVfeXFMUHZKOXUxYl93Q1JiOXFLNno3SWlIOTJLaGkydHBaZGcwT1RmSTFTRkdvcTNNbnJGWktwVVBpbzBBRkw4aVBLYkExOEdndnV6aW92eEgweTVoYTIydFZqNTVhV001Y1FmMnBMQ2xGQ0YtTDdNVE4zWC0xaFdOaU9mMExGcFBtdFRrSFgzWDU5ME1QTW5IeFNmdWJxLTkyTGoxejBn?oc=5",
+      "published_at": "2026-12-15T07:34:01.000Z",
+      "publisher_url": "https://entrackr.com",
+      "snippet": "ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital Entrackr",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "ASTRM Intelligence Labs",
+      "group_key": "astrm",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "73621e42f258",
+      "title": "ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital",
+      "publisher": "Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOQ3pFdzdjc2Z4Yl9JWTZQYk5BbjE4RktYZC0zN0R0NnpYM09ONDdBZjVoZlpnbjhnYWZObU5SSmpram5QSXdhY3MyQ2Z2VGpoUUV0RV8tbkxPRzdlTFNPS0xBX3JfVU80ZEpENm9KZmNEY1BYZ0hRemtpZVJJQjloWFA3NTZnaGliRnpDaUMtWUdWMkl2RDlFaFY2V29MVURfSFhuMnM1amYySUxsSTEyUUUxSy1lVXhpaUZoNnMweEZ6QmM1bWg3WlFNRlZlaHkzdEsxMk5JWXFnVE9NVkNHVGhYblNXTEhlaEpvbUVZdURjSWRhTGFBc0RxZ21hUmw3TmxFX2dubXB2cFMxZ3ZBRlpvbGF3ZktHWVE0UFQxY2dPZHUyY3hRTGtyWEE2d2NPYWdvVFp1OHUzLVdoelB0OHo3THpJVTV0SmpRWg?oc=5",
+      "published_at": "2026-12-15T07:42:35.000Z",
+      "publisher_url": "https://m.dailyhunt.in",
+      "snippet": "ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital Dailyhunt",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "ASTRM Intelligence Labs",
+      "group_key": "astrm",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "f82c9711f6cd",
+      "title": "Unmannd Raises Rs 47.65 Crore in Seed Round as Valuation Surges Over 6X",
+      "publisher": "ascendants.in",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQay1LX0JTcVVDb0pCNkNmSm0zZUtnX0VGai13MzMwNk9EdTg0aUszeHRWVm1oQmVSWjlnUmtuMmFWQjhsVWtYRk0tWVpXZUtqUENFci1GbjQ1bm5nRzNmZGFBOHAxRFp6enEyYS1vcHhvREFFMGhfNHhQVVp5M0RQWG5pZ05WdkdMd2dkWERnNnEzVmZHQWZLWjZuVV9zajJQRlUzcUNxN3NOR1k?oc=5",
+      "published_at": "2026-12-15T09:47:27.000Z",
+      "publisher_url": "https://ascendants.in",
+      "snippet": "Unmannd Raises Rs 47.65 Crore in Seed Round as Valuation Surges Over 6X ascendants.in",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Unmannd",
+      "group_key": "unmannd",
+      "group_rank": 0,
+      "resolved_url": "https://ascendants.in/funding-feed/unmannd-raises-47-65-crore-seed-funding-accel-speciale-invest-valuation/",
+      "text": "Unmannd Raises Rs 47.65 Crore in Seed Round as Valuation Surges Over 6X\nOm Singh\n| December 15 | Business Stories , Funding Feed\nShare\nDefence technology startup Unmannd has raised Rs 47.65 crore (approximately $5.2 million) in a seed funding round led by Accel, with participation from existing investor Speciale Invest. The latest investment values the company at Rs 306 crore in FY26, representing a more than sixfold increase from its estimated valuation of around Rs 50 crore during its pre-seed round in FY25.\nThe funding was secured through the allotment of 4,339 compulsorily convertible preference shares (CCPS) at an issue price of Rs 1,09,825 per share, according to regulatory filings accessed by Entrackr .\nAccel invested Rs 28.65 crore in the round, while Speciale Invest contributed Rs 19 crore. The latest transaction marks another investment from both firms, which had previously backed Unmannd’s pre-seed funding.\nAccel and Speciale Invest Increase Their Stakes\nThe new allotment has also established the post-funding shareholding structure of the company. Accel holds a 22.22% stake, making it Unmannd’s largest external shareholder. Speciale Invest follows with a 20.26% holding.\nCo-founders Yeshwanth Reddy and Hemaditya Prasad hold 24.65% and 22.19%, respectively. The company’s employee stock ownership plan (ESOP) accounts for the remaining 10.68%.\nThe ownership structure reflects the continued involvement of the two early investors alongside the founders as the company moves beyond its initial funding stage.\nFrom Pre-Seed Funding to a Rs 306 Crore Valuation\nUnmannd had previously raised $2 million in a pre-seed funding round led by Speciale Invest and Accel in September last year. The latest Rs 47.65 crore investment marks a substantial increase in the company’s reported valuation compared with that earlier round.\nFounded in February 2025 by Yeshwanth Reddy and Hemaditya Prasad, Unmannd develops autonomous systems for defence logistics and aerial security.\nIts product portfolio includes Titan, a heavy-duty drone designed to transport and deliver supplies. The company’s focus is on developing autonomous systems for applications within the defence sector.\nDefence Technology Startups Continue to Attract Investors\nUnmannd’s latest funding comes amid continued investment activity in India’s defence technology sector.\nRaphe mPhibr recently raised Rs 200 crore at a valuation of $2.25 billion, becoming India’s first defence technology unicorn. The company had earlier secured $100 million in funding from General Catalyst.\nAnother defence technology startup, Tsecond.ai, raised $21.5 million in a funding round led by MSN Holdings.\nWith its latest seed investment, Unmannd has secured additional capital from its existing backers while recording a significant increase in its valuation since its earlier funding round.\nAlso Read: Y Combinator-Backed Kara Raises $8.2 Million to Develop Diamond-Based Semiconductor Technology\nACCEL\nAutonomous Defence Systems\ndefence tech startup\ndefence technology India\nDrone Technology\nHemaditya Prasad\nIndian defence startups\nSpeciale Invest\nstartup funding India\nUnmannd\nUnmannd Funding\nUnmannd Seed Funding\nYeshwanth Reddy\nOm Singh\nOm Singh is an AI enthusiast, helping budding founders leverage technology to grow their businesses. More By Om Singh\nPrevious\nWockhardt Launches Zaynich Across India, a New Antibiotic Targeting Drug-Resistant Superbugs\nRelated Post\nUnmannd Raises Rs 47.65 Crore in Seed Round as Valuation Surges Over 6X\nDecember 15\nWockhardt Launches Zaynich Across India, a New Antibiotic Targeting Drug-Resistant Superbugs\nDecember 15\nDubai Crown Prince Shares Flying Taxi Trial as 32-Km Journey Could Take Just 10 Minutes\nDecember 15\nSpaceX Starship Flight 16 Set for December 21, Targets First Full Rocket Recovery\nDecember 15\nCountry Delight Raises $25 Million From Temasek Ahead of Next Equity Round\nDecember 15\nY Combinator-Backed Kara Raises $8.2 Million to Develop Diamond-Based Semiconductor Technology\nDecember 15\nGold Rate Today December 15: 24K Gold Rises to ₹12,261 in Delhi, Check City-Wise Prices\nDecember 15\nInternet Shutdown in 42 Hours? Viral X Post Sparks Panic After Major Global Outages\nDecember 14\nSheikh Hasina May Move to Europe on Indian Passport, Bangladesh PM’s Aide Claims\nDecember 14\nSamsung Galaxy S27 Ultra May Get Privacy Display 2.0 With 40% More Brightness\nDecember 14\nLeave the first comment (Cancel Reply)\nYou must be logged in to post a comment.\nThe Ascendants\nHe Left Home at 15 to Study at IIT Delhi. Now, His AI Startup Coram AI Has Raised Rs 615 Crore\nOm Singh\n5 min\nIsaiah Taylor’s $6 Billion Nuclear Startup Has a 30 MW AI Data Centre in Its Sights After Nvidia Power Test\nHeer Shah\n5 min\n13-Year-Old Hyderabad Student Launches KIKA AI, Secures Seed Funding for AI Platform\nOm Singh\n3 min\nDiscover More\nFounder's Corner\nElon Musk Says AI Could Make Everyone Wealthy Within a Decade\nOm Singh\n4 min\nWarren Buffett dies at 96: How a 12.5-cent disagreement led to a trillion-dollar business empire\nVasundhra Tewari\n4 min\nWho Is Madison Huang? Jensen Huang’s Daughter Draws Attention as Nvidia Searches for New CEO\nKhushi Bhatia\n5 min\nDiscover More",
+      "text_status": "ok"
+    },
+    {
+      "id": "fe7b703bac3d",
+      "title": "Unmannd Raises Rs 47.65 Crore in Seed Round as Valuation Surges Over 6X",
+      "publisher": "ascendants.in",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTkoxT2xtRjVWNGpkRENuVE5KVzFZS2E4UC1uM000dFFYcDlPNlZwS3NMWUxpQ2ExM0szcjRBZXBfZFYzWnAtNktPYVZNdS13eEUzbXRaNmgtWVNFRDVFODJhRnItV2FoR2d6Ul9VUXFfM2V1WHJlY1Y1NHdtbkh5Y1dGOVg1dFpTY3YzalZ6THdEYjBRRmRUUGJFOUpra091VURBRl9ZUnpJQVRqY2pJQzNyM1lYZ2RXRjR0QnBVYW9yczN1?oc=5",
+      "published_at": "2026-12-15T09:47:27.000Z",
+      "publisher_url": "https://ascendants.in",
+      "snippet": "Unmannd Raises Rs 47.65 Crore in Seed Round as Valuation Surges Over 6X ascendants.in",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Unmannd",
+      "group_key": "unmannd",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "825d7f38da29",
+      "title": "Exclusive: Unmannd raises Rs 48 Cr in seed round at 6X valuation premium",
+      "publisher": "Entrackr",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS0JqNDB4c2hiZDF2TUN5T3QxRW5FVkJ2Um5oVHRjenMyeFgtZ2RMUGZRYlBOdkNSMF9DaEVjZENVMDJ4R3JVc2lXa2ZNNWgtb0FwQWNwTmRKZnd2ZHhQUlhGOHVIY2Z1bHdfUU04aHB1QzE4WDdKYzB1enh0TUl1MnFIWWRZSzRYZC15TnJLWklBNTVYX1JsSGlickpMOHpGd21uRnJBMU5mdXRlc3UtT9IBsAFBVV95cUxOS0JqNDB4c2hiZDF2TUN5T3QxRW5FVkJ2Um5oVHRjenMyeFgtZ2RMUGZRYlBOdkNSMF9DaEVjZENVMDJ4R3JVc2lXa2ZNNWgtb0FwQWNwTmRKZnd2ZHhQUlhGOHVIY2Z1bHdfUU04aHB1QzE4WDdKYzB1enh0TUl1MnFIWWRZSzRYZC15TnJLWklBNTVYX1JsSGlickpMOHpGd21uRnJBMU5mdXRlc3UtTw?oc=5",
+      "published_at": "2026-12-15T09:24:19.000Z",
+      "publisher_url": "https://entrackr.com",
+      "snippet": "Exclusive: Unmannd raises Rs 48 Cr in seed round at 6X valuation premium Entrackr",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Unmannd",
+      "group_key": "unmannd",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "7e31286c6065",
+      "title": "Bitcoin Quantum-Security Push Raises Tensions Between Wall Street and Developers Over Satoshi’s 1.1 Million BTC",
+      "publisher": "bloomingbit",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53amxjRnF6SVhPcVNURzlYbWg0S0ExNU1MS25ZMHZXQi1ZWU5DRmk0T3NlZGJ2WGpEOVByb3FaLVZTN0ZtRDZSOHd3UmdQN2E0ckVOZg?oc=5",
+      "published_at": "2026-12-15T06:38:01.000Z",
+      "publisher_url": "https://en.bloomingbit.io",
+      "snippet": "Bitcoin Quantum-Security Push Raises Tensions Between Wall Street and Developers Over Satoshi’s 1.1 Million BTC bloomingbit",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Bitcoin Quantum-Security Push",
+      "group_key": "bitcoin quantum security push",
+      "group_rank": 0,
+      "resolved_url": "https://en.bloomingbit.io/feed/news/126608",
+      "text": "Bitcoin Quantum-Security Push Raises Tensions Between Wall Street and Developers Over Satoshi’s 1.1 Million BTC\nPublished 11:38 PM Dec 14, 2026 Source Minseung Kang\nSummary About STAT AI\nThis AI analysis is provided for reference only and its accuracy is not guaranteed.\nIt is not investment advice, and you are solely responsible for any investment decisions you make.\nFor more details, see STAT AI’s analysis criteria.\nWall Street firms including BlackRock and Fidelity will provide $15 million over three years to strengthen Bitcoin’s quantum-resistant security .\nAdopting a new quantum-resistant signature system and scrapping the current one could freeze Satoshi Nakamoto’s 1.1 million BTC and trigger a debate over property rights.\nIf the current system is left in place and quantum computers later steal a large amount of Bitcoin, it could trigger a price shock and create risks for spot Bitcoin exchange-traded funds (ETFs) and financial firms with large holdings.\nForecast Trend Report by Period\nSee more mid- to long-term trend analysis\nPhoto: Shutterstock\nBitcoin’s response to threats to its cryptographic system from artificial intelligence and quantum computing is raising the prospect of a clash of interests between Wall Street financial firms and developers.\nThe Wall Street Journal reported on December 14 that major financial firms including BlackRock and Fidelity have recently begun backing developers working to strengthen Bitcoin’s quantum-resistant security. The Bitcoin Security Consortium includes nine companies, including BlackRock, Fidelity Digital Assets, Coinbase and Strategy.\nThe consortium plans to provide funding, technical review and testing for an effort by nine Bitcoin Core developers to introduce quantum-resistant signatures. Member companies have committed a total of $15 million over three years for the related research and development.\nThe biggest issue is how to handle the existing signature method if a new one is introduced. Eliminating the current system would reduce the risk of theft through quantum computers, but it could also permanently make some long-dormant Bitcoin unusable.\nA key point of contention is the roughly 1.1 million BTC believed to be held by Bitcoin creator Satoshi Nakamoto. The holdings are worth more than $50 billion at current prices.\nIf the current signature method is scrapped and those holdings are frozen, that would reduce the risk of hackers stealing them. But it could also leave legitimate owners unable to access their assets, raising a debate over property rights.\nOn the other hand, keeping the current system in place carries its own risk. If quantum computers are eventually able to steal those Bitcoin holdings, a large volume of coins could flood the market and shock prices. That would also pose a direct risk to financial firms that run spot Bitcoin exchange-traded funds, or ETFs, or hold large amounts of Bitcoin.\nStrike founder Jack Mallers said, “We must not forget that even as we prepare for future threats, what we are trying to protect is property rights.”\nNic Carter, co-founder of Castle Island Ventures, said large ETF issuers could eventually play a role in Bitcoin’s decision-making process, a shift he said could clash with a Bitcoin culture that has long been strongly anti-Wall Street.\n#Quantum Computing\nBTC\nMinseung Kang minriver@bloomingbit.io Blockchain journalist | Writer of Trade Now & Altcoin Now, must-read content for investors.",
+      "text_status": "ok"
+    },
+    {
+      "id": "8e7463bd3f76",
+      "title": "Creme Castle Raises $5 Mn To Expand Dessert Business Across India",
+      "publisher": "BW Disrupt",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUZWYm9qYkhqQTV4M25OWXdWZHhHQVY2RWs1czkyOTkzSVcwTTVDV0lkQlhMYkMwRGY1ZW5wUTl5TVFpT3RfUG1RcWp6OG43TlU1Y3pfRVJBeXlWdDM3TmphVi1wTmhZYW93bTZSZXFzaGZORW5RNEVoTVBtM19FYkFEcUdIRTg2UDJCbDMyUU5tVUwtd2FqRnRmSnRHQnVYd2hwMUlQakw?oc=5",
+      "published_at": "2026-12-15T06:13:35.000Z",
+      "publisher_url": "https://www.bwdisrupt.com",
+      "snippet": "Creme Castle Raises $5 Mn To Expand Dessert Business Across India BW Disrupt",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Creme Castle",
+      "group_key": "creme castle",
+      "group_rank": 0,
+      "resolved_url": "https://www.bwdisrupt.com/article/creme-castle-raises-5-mn-to-expand-dessert-business-across-india-638256",
+      "text_status": "blocked:403"
+    }
+  ]
+}
