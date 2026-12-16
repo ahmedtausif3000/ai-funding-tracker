@@ -1,0 +1,11 @@
+# catchup-2026-12-16_2026-12-16-0554
+- Combined runs 2026-12-16 and 2026-12-16-0554 (2 pending, unioned). Feed health: 163 candidates, 41 articles fetched, 65 groups; many Google News links unresolved/403.
+- Counts: 163 candidates, 21 rows extracted, 21 inserted, 0 merged, 340 in view (2004 total).
+- In-scope rounds added (US, AI/ML, >= $15M):
+  - Goodfire — $200M Series C, lead NEA
+  - Doppel — $150M Series D, lead 9Yards Capital
+  - Westmag — $80M Series A, leads a16z + Lightspeed
+  - Aurascape — $55M Series B, leads Seligman Ventures + Mayfield
+  - Fullcast — $34M (unspecified), no lead named
+  - AI Clearing — $32M Series B, lead Future Energy Ventures
+- Suspicious/skipped: HQ unknown for All Purpose ($180M NEA), Hyperagent, Manifest, Spectral Labs, Freebuff, so not counted in scope. Irregular HQ set IL (reported Israeli). Halter amount: Forbes AU figures are AUD; used USD $255M. Skipped unverifiable: Nevis (Oct 2026 round), Federato (Nov 2025), Elucid, Converge, BVIO, Noho, Strydent, Antares Nuclear, Goldman $500M item.
