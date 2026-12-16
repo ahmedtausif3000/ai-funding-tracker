@@ -1,0 +1,1421 @@
+{
+  "run_date": "2026-12-16-2100",
+  "generated_at": "2026-12-16T21:01:52.543Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 100
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 97
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 66
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 48
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 65
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 61
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 8
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 68
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 49
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 50
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 50
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 83
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 59
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 46
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 16
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 67
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 1231,
+    "prefiltered": 154,
+    "dropped": {
+      "not_funding": 202,
+      "no_ai_hint": 177,
+      "below_min": 211,
+      "fund_close": 20,
+      "seen": 390,
+      "duplicate_link": 72,
+      "known_round": 107,
+      "noise": 5
+    },
+    "groups": 82,
+    "selected_groups": 34,
+    "candidates": 47,
+    "articles_fetched": 27,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "halter at 8b",
+      "company_guess": "Halter at $8B",
+      "amount_hint_usd": 8000000000,
+      "candidate_ids": [
+        "59500956e4ed"
+      ]
+    },
+    {
+      "key": "ramps valuation nearly doubles",
+      "company_guess": "Ramp’s valuation nearly doubles",
+      "amount_hint_usd": 3000000000,
+      "candidate_ids": [
+        "09e0afba4943"
+      ]
+    },
+    {
+      "key": "brightspeed files for chapter",
+      "company_guess": "Brightspeed Files For Chapter",
+      "amount_hint_usd": 2500000000,
+      "candidate_ids": [
+        "ae64c8662998"
+      ]
+    },
+    {
+      "key": "physical intelligence",
+      "company_guess": "Physical Intelligence",
+      "amount_hint_usd": 1500000000,
+      "candidate_ids": [
+        "b1851c99d7e3"
+      ]
+    },
+    {
+      "key": "cyera",
+      "company_guess": "Cyera",
+      "amount_hint_usd": 1000000000,
+      "candidate_ids": [
+        "c819d0ec6775",
+        "a5824678cb8e"
+      ]
+    },
+    {
+      "key": "arevon",
+      "company_guess": "Arevon",
+      "amount_hint_usd": 566000000,
+      "candidate_ids": [
+        "1823e9344ed7"
+      ]
+    },
+    {
+      "key": "halter",
+      "company_guess": "Halter",
+      "amount_hint_usd": 385000000,
+      "candidate_ids": [
+        "cbbe18b01552"
+      ]
+    },
+    {
+      "key": "1au",
+      "company_guess": "1AU",
+      "amount_hint_usd": 325000000,
+      "candidate_ids": [
+        "fd19cb48a14c",
+        "712a2c7e0ef9",
+        "cbd8c132bd87",
+        "9bc2486ad23a"
+      ]
+    },
+    {
+      "key": "bkv",
+      "company_guess": "BKV",
+      "amount_hint_usd": 300000000,
+      "candidate_ids": [
+        "7685cebd4f67"
+      ]
+    },
+    {
+      "key": "terray therapeutics",
+      "company_guess": "Terray Therapeutics",
+      "amount_hint_usd": 157000000,
+      "candidate_ids": [
+        "a03af2ec6df2",
+        "d300aeafb2f5"
+      ]
+    },
+    {
+      "key": "greenberg traurig represents brazilian",
+      "company_guess": "Greenberg Traurig Represents Brazilian",
+      "amount_hint_usd": 125000000,
+      "candidate_ids": [
+        "52d75f1492b8"
+      ]
+    },
+    {
+      "key": "tera",
+      "company_guess": "Tera AI",
+      "amount_hint_usd": 96000000,
+      "candidate_ids": [
+        "d04d02231fb5"
+      ]
+    },
+    {
+      "key": "polyphron",
+      "company_guess": "Polyphron",
+      "amount_hint_usd": 82000000,
+      "candidate_ids": [
+        "fad51e612fbc"
+      ]
+    },
+    {
+      "key": "eldridge provides 76 million",
+      "company_guess": "Eldridge Provides €76 Million",
+      "amount_hint_usd": 76000000,
+      "candidate_ids": [
+        "d1ae92dd34fe"
+      ]
+    },
+    {
+      "key": "nexpoint real estate finance",
+      "company_guess": "NexPoint Real Estate Finance",
+      "amount_hint_usd": 62500000,
+      "candidate_ids": [
+        "1b2901ae0172"
+      ]
+    },
+    {
+      "key": "mnzil",
+      "company_guess": "Mnzil",
+      "amount_hint_usd": 61400000,
+      "candidate_ids": [
+        "38b5ae99b0d2",
+        "3682e6d996dd"
+      ]
+    },
+    {
+      "key": "prosus stock",
+      "company_guess": "Prosus stock",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "c8a52fa2d31a"
+      ]
+    },
+    {
+      "key": "launchpoint",
+      "company_guess": "Launchpoint",
+      "amount_hint_usd": 45000000,
+      "candidate_ids": [
+        "fc3d4073ab13",
+        "62e2708a7f60"
+      ]
+    },
+    {
+      "key": "beo",
+      "company_guess": "BEO",
+      "amount_hint_usd": 44000000,
+      "candidate_ids": [
+        "64e03d2ed379"
+      ]
+    },
+    {
+      "key": "coinflow",
+      "company_guess": "Coinflow",
+      "amount_hint_usd": 42000000,
+      "candidate_ids": [
+        "5661b5109bd4",
+        "649c35e2aed6"
+      ]
+    },
+    {
+      "key": "superdial",
+      "company_guess": "SuperDial",
+      "amount_hint_usd": 38500000,
+      "candidate_ids": [
+        "5dd1d8f61a01",
+        "882857748451"
+      ]
+    },
+    {
+      "key": "smash kitchen",
+      "company_guess": "Smash Kitchen",
+      "amount_hint_usd": 38000000,
+      "candidate_ids": [
+        "dba07d919141"
+      ]
+    },
+    {
+      "key": "egyptian startup",
+      "company_guess": "Egyptian Startup",
+      "amount_hint_usd": 34500000,
+      "candidate_ids": [
+        "aacc94e2edbd"
+      ]
+    },
+    {
+      "key": "tera",
+      "company_guess": "Tera AI",
+      "amount_hint_usd": 24000000,
+      "candidate_ids": [
+        "5eb37a13b87b"
+      ]
+    },
+    {
+      "key": "citi foundation awards 20",
+      "company_guess": "Citi Foundation Awards $20",
+      "amount_hint_usd": 20000000,
+      "candidate_ids": [
+        "0f9b789ed60c"
+      ]
+    },
+    {
+      "key": "rhinoflux",
+      "company_guess": "Rhinoflux",
+      "amount_hint_usd": 18000000,
+      "candidate_ids": [
+        "908dedcd226a"
+      ]
+    },
+    {
+      "key": "tera",
+      "company_guess": "Tera AI",
+      "amount_hint_usd": 16000000,
+      "candidate_ids": [
+        "9658b9adb774",
+        "273aea34304e"
+      ]
+    },
+    {
+      "key": "folio photonics",
+      "company_guess": "Folio Photonics",
+      "amount_hint_usd": 16000000,
+      "candidate_ids": [
+        "382683982d8a",
+        "4c305f1d8cc2",
+        "1d9cecbdf398"
+      ]
+    },
+    {
+      "key": "terraferno",
+      "company_guess": "TerraFerno",
+      "amount_hint_usd": 15500000,
+      "candidate_ids": [
+        "4b890114f54a"
+      ]
+    },
+    {
+      "key": "strydent",
+      "company_guess": "Strydent",
+      "amount_hint_usd": 15300000,
+      "candidate_ids": [
+        "d81b59f1581a"
+      ]
+    },
+    {
+      "key": "dynolt",
+      "company_guess": "Dynolt",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "9073bfead64f",
+        "6ed9e9962927"
+      ]
+    },
+    {
+      "key": "ahead",
+      "company_guess": "AHEAD",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "4428a72bf12c"
+      ]
+    },
+    {
+      "key": "taxray",
+      "company_guess": "TaxRay",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "9f88736b5c22"
+      ]
+    },
+    {
+      "key": "skyways",
+      "company_guess": "Skyways",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "59d779f4726a"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "59500956e4ed",
+      "title": "Halter at $8B, raises AU$385M Series F to build more of what farmers ask for",
+      "publisher": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUndqSFFMakFnbzFDc25WWkd4WXJSMjY1RWNUY09Ca1YwS3FGMnVTUDB5R1lOdG5uRUNhM0xObnVubHY3VGZhbWhwVjFhd01kV25hMUkyMTRXcGYtNWFKU00xa2psSmoyMmxkZUY5ZHdMT2h6THdiTXZYVXVwMFlvZGlxNWs2RnJNX3FnY3FKR3FvNDl3S08tV3hfRVRXUDQ0by1hbHJIY2xSVmdyMVRpa1NNSG5VX0hhSGtaeXk1cjJxdzh1R0xjdGFTcGJ0dWJlc1BYd0E4MXozeC1IaHfSAeMBQVVfeXFMTXZ4ampDSzQ1X09OQnV4bHU5MlpkUHVnNVdTaGJTS3F1WEVSdTBaYW9rdUJkSEpNbFJoR0QwZml1NnZyYy1raDQ5VjBNWS1IX2VqZHNya0xUcXk2VV9OdE9VS0F2ZDd0NnhsSHQwdm82R1hVZmlaWWJKVGZRc1piaF9jb2ZSLUkwZlA0ZExmNGF3SUNQRi0yNGJWMkJMLUVCRGtrQnk5S3JqRWY3c0pjUENNeElxWEk1dXdhUl9DLTFXQ1BmS3VKNi1PazFkZ0Z2QWxBVXZ6Mll2NmRwazd6NzJKajg?oc=5",
+      "published_at": "2026-12-15T19:28:40.000Z",
+      "publisher_url": "https://www.manilatimes.net",
+      "snippet": "Halter at $8B, raises AU$385M Series F to build more of what farmers ask for The Manila Times",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 8000000000,
+        "currency": "USD",
+        "raw": "$8B"
+      },
+      "company_guess": "Halter at $8B",
+      "group_key": "halter at 8b",
+      "group_rank": 0,
+      "resolved_url": "https://www.manilatimes.net/2026/12/16/tmt-newswire/pr-newswire/halter-at-8b-raises-au385m-series-f-to-build-more-of-what-farmers-ask-for/2490963",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "09e0afba4943",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "publisher": "Rebecca Bellan",
+      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "published_at": "2026-12-16T15:54:58.000Z",
+      "publisher_url": null,
+      "snippet": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "source_feed": "techcrunch-ai",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 3000000000,
+        "currency": "USD",
+        "raw": "$3B"
+      },
+      "company_guess": "Ramp’s valuation nearly doubles",
+      "group_key": "ramps valuation nearly doubles",
+      "group_rank": 0,
+      "resolved_url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "text": "Expense management company Ramp is raising a $3 billion primary financing round at a $78 billion valuation, money that the company says will go toward improving its own financial platform and bevy of side AI products.\nThe financing involves the issuance of new shares to investors, rather than the sale of existing shares, bringing fresh capital to the company. In some instances, this type of financing could dilute the stakes of existing shareholders, but Ramp says most large investors bought more shares to keep their stakes intact. Ramp is also preparing to launch an employee tender this month, allowing employees to sell shares to investors, a source familiar with the matter told TechCrunch.\nThis is Ramp’s third fundraise this year. The fintech last raised $1.85 billion at a $60 billion valuation two months ago, following a raise of $750 million at a $44 billion valuation in June.\nCoatue Management led Ramp’s most recent round, alongside Thrive Capital, Founders Fund, and TPG.\nThe funding comes as the New York-based startup’s revenue continues to ramp up, with the company expecting to reach $2.5 billion in annualized revenue by the end of 2026, with positive cash flow. According to Ramp, the company handles more than $350 billion in annualized total payment volume, which is up 170% year-over-year, for 100,000 businesses, including Visa, Uber, Shopify, Robinhood, and Notion.\nRamp began as a corporate credit card provider in 2019 and has evolved into a financial operations platform that helps businesses manage and automate corporate spending. As such, it has a unique view into how enterprises and smaller businesses are spending on AI tokens. It regularly publishes data that challenges the assumptions of the AI boom. Earlier this month, Ramp data showed that while AI spending is trending upward, overall token spending is flatlining, due in part to price discounts.\nOver the years, Ramp has evolved from moving money for businesses to providing AI tools that “put the money to work, from paying a vendor to closing the books to shipping a product,” according to Eric Glyman, co-founder and co-CEO of Ramp.\nRamp will focus its funds on growing those AI tools, including Router , which matches each task to the right AI model based on performance and cost; Glass, a collaborative AI workspace for prototype-building; and Inspect, a coding agent that Ramp says internally wrote 74% of the company’s internal pull requests last month.\nWith these tools, Ramp claims to have saved its median customer 7.5%, while helping grow their revenue 16% in their first year.\nUpdate: This article has been updated to include more clarity on the financing round and new details of an employee tender.\nTopics\nAI , Fintech , Fundraising , Ramp\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nRebecca Bellan\nSenior Reporter\nRebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications.\nYou can contact or verify outreach from Rebecca by emailing [email protected] or via encrypted message at rebeccabellan.491 on Signal.\nView Bio\n2027\nSan Francisco\nGet an Early Peek at the Next TechCrunch Disrupt\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\nSign up for our waitlist\nRegister Now\nMost Popular\nOracle said it immediately sold Microsoft’s abandoned GPUs\nJulie Bort\nPerplexity raises at $35B valuation with participation from Nvidia\nRussell Brandom\nOpenAI’s Skydive offers high-speed voice-controlled computer use\nTim Fernholz\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams\nSarah Perez\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library\nSarah Perez\nAI agent Instinct rolls out its own app ahead of WhatsApp removal\nIvan Mehta\nGovernment immigration systems around the world exposed millions of people’s passports and travel data\nZack Whittaker",
+      "text_status": "ok"
+    },
+    {
+      "id": "ae64c8662998",
+      "title": "Brightspeed Files For Chapter 11 With $2.5 Billion DIP Financing Commitment",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/brightspeed-files-for-chapter-11-with-2-5-billion-dip-financing-commitment/",
+      "published_at": "2026-12-16T18:49:42.000Z",
+      "publisher_url": null,
+      "snippet": "Brightspeed, one of the largest fiber broadband builders and service providers in the U.S., has filed voluntary Chapter 11 cases in the U.S. Bankruptcy Court for the Southern District of Texas.\nThe post Brightspeed Files For Chapter 11 With $2.5 Billion DIP Financing Commitment appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 2500000000,
+        "currency": "USD",
+        "raw": "$2.5 Billion"
+      },
+      "company_guess": "Brightspeed Files For Chapter",
+      "group_key": "brightspeed files for chapter",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/brightspeed-files-for-chapter-11-with-2-5-billion-dip-financing-commitment/",
+      "text": "Brightspeed Files For Chapter 11 With $2.5 Billion DIP Financing Commitment\nBy Amit Chowdhry\nToday at 1:49 PM\nBrightspeed Files For Chapter 11 With $2.5 Billion DIP Financing Commitment\nBrightspeed, one of the largest fiber broadband builders and service providers in the U.S., has filed voluntary Chapter 11 cases in the U.S. Bankruptcy Court for the Southern District of Texas.\nThe company also signed a Restructuring Support Agreement with holders of 83% of its existing first-lien, first-out secured debt, known as the First Out Ad Hoc Group.\nUnder the agreement, the group has committed to backstop $2.5 billion in new-money debtor-in-possession (DIP) financing throughout the Chapter 11 cases.\nMost of the financing will go toward continuing and substantially completing Brightspeed’s fiber buildout and growing its fiber business. That includes bringing fiber to more unserved and underserved communities across its 20-state footprint and meeting its obligations under the Broadband Equity, Access, and Deployment (BEAD) program.\nBrightspeed will run a court-supervised sale process under the agreement. The company said this gives it flexibility to pursue a range of value-maximizing transactions.\nThe process will be open to all interested parties and is designed to secure the highest or otherwise best value for the business. The First Out Ad Hoc Group fully supports the process.\nOperations will continue in the ordinary course during the Chapter 11 process, with no change to service. Residential customers will keep receiving internet and voice service, and business, enterprise, and wholesale customers can expect no disruption under their existing agreements.\nThe company will also keep advancing its plan to bring fiber to more homes and businesses in the communities it serves.\nBrightspeed has filed customary motions seeking court approval to pay employee wages and benefits, honor customer programs, and pay vendors and suppliers for authorized goods and services provided after the filing.\nHeadquartered in Charlotte, North Carolina, Brightspeed has assets and operations in 20 states. Its network can serve more than 7.3 million homes and businesses.\nThe filing follows years of financial pressure. Brightspeed was formed when Apollo acquired former CenturyLink incumbent local exchange carrier businesses in 20 states from Lumen for $7.5 billion, including the assumption of about $1.4 billion in debt.\nIn 2024, the company reached a deal with its lenders to cut $1.1 billion of debt and raise $3.7 billion in new capital.\nBy 2026, Brightspeed was carrying about $10 billion in debt. In September, it warned that it might not be able to continue as a going concern. The company recently named Shawn O’Donnell, a former senior managing director at FTI Consulting, as CEO.\nSupport: Akin Gump Strauss Hauer & Feld is serving as legal counsel to Brightspeed, PJT Partners as investment banker, and FTI Consulting as financial advisor. C Street Advisory Group is the company’s strategic communications advisor. Gibson, Dunn & Crutcher is legal advisor to the First Out Ad Hoc Group, and Moelis & Company is its investment banker.\nKEY QUOTE:\n“I came to Brightspeed because I believe in what this team has built. We have one of the strongest fiber platforms in the country, reaching millions of homes and businesses across 20 states. Today, we’re putting our business on a path to its next chapter. Our lenders’ commitment of $2.5 billion in new financing is a strong endorsement of our network, our people, and the process we are undertaking to maximize value for our employees, customers, vendors, lenders, and other stakeholders. I’m grateful to our employees for their dedication, and to our customers, vendors, and partners for their continued support. We have determined that pursuing a court-supervised sale process is the best path forward to maximize value for our stakeholders. The First Out Ad Hoc Group recognizes the strength of our business and shares a commitment to Brightspeed’s goals.”\nShawn O’Donnell, CEO of Brightspeed\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "b1851c99d7e3",
+      "title": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation",
+      "publisher": "Forbes",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5",
+      "published_at": "2026-12-16T19:04:46.000Z",
+      "publisher_url": "https://www.forbes.com",
+      "snippet": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation Forbes",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 1500000000,
+        "currency": "USD",
+        "raw": "$1.5 Billion"
+      },
+      "company_guess": "Physical Intelligence",
+      "group_key": "physical intelligence",
+      "group_rank": 0,
+      "resolved_url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "c819d0ec6775",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "publisher": "Lucas Ropek",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "published_at": "2026-12-16T19:13:34.000Z",
+      "publisher_url": null,
+      "snippet": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "source_feed": "techcrunch-ai",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1000000000,
+        "currency": "USD",
+        "raw": "$1B"
+      },
+      "company_guess": "Cyera",
+      "group_key": "cyera",
+      "group_rank": 0,
+      "resolved_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "text": "In Brief\nPosted:\n11:13 AM PST · December 16, 2026\nImage Credits: Kirill KUDRYAVTSEV / AFP\nLucas Ropek\nCyera, a cybersecurity startup focused on agent safety, raises $1B\nAs agents take over the internet, concerns have arisen over whether the new AI automatons can be adequately controlled. Cybersecurity startup Cyera is dedicated to exactly that mission, selling a platform designed to safeguard agent behavior. This week, it announced it had raised a $1 billion.\nCyera, which was founded in 2021, revealed its latest funding round on Wednesday, noting that the cash infusion brings its total valuation to $20 billion. That’s a significant increase from its last publicized valuation of $12 billion in June of this year.\nThe latest funding round was led by Cyberstarts, an Israeli cyber-focused early-stage venture capital firm, but also included participation from Goldman Sachs, Accel, Sequoia, Blackstone, and others.\nThe company, which is headquartered in New York, sells an enterprise platform called Omni, which is designed monitor and approve agent actions in real time. Cyera says that its platform decides “whether an agent should be allowed to act on a given piece of data.” A recent addition to the platform, dubbed Agent Guardian, also allows companies visibility into agent activity as well as runtime control.\nCyera was founded by former members of Israel’s Unit 8200, the nation’s powerful signals intelligence agency (roughly equivalent to America’s NSA ). As of last summer, it maintained a development center in Israel . The company says that it will use the new funding to bolster its global go-to-market strategy and continue its international expansion.\nTopics\nagents , AI , AI , fundraising , Startups , venture capital\n2027\nSan Francisco\nGet an Early Peek at the Next TechCrunch Disrupt\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\nSign up for our waitlist\nRegister Now\nNewsletters\nSee More\nSubscribe for the industry’s biggest tech news\nTechCrunch Daily News\nEvery weekday and Sunday, you can get the best of TechCrunch’s coverage.\nTechCrunch Mobility\nTechCrunch Mobility is your destination for transportation news and insight.\nStartups Weekly\nStartups are the core of TechCrunch, so get our best coverage delivered weekly.\nStrictlyVC\nProvides movers and shakers with the info they need to start their day.\nNo newsletters selected.\nSubscribe\nBy submitting your email, you agree to our Terms and Privacy Notice .\nRelated\nAI\nGoogle will let schools switch off AI in Search after $1B FTC settlement\nSarah Perez\n3 hours ago\nAI\nAI agents are running into a busywork problem\nRussell Brandom\n1 day ago\nApps\nUK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct\nIvan Mehta\n1 day ago\nLatest in AI\nAI\nMuse arrives on Meta AI glasses in the US\nSarah Perez\n6 minutes ago\nIn Brief\nCyera, a cybersecurity startup focused on agent safety, raises $1B\nLucas Ropek\n2 hours ago\nAI\nCognition acquires Zellic, its second cyber acquisition in as many months\nRussell Brandom\n3 hours ago",
+      "text_status": "ok"
+    },
+    {
+      "id": "a5824678cb8e",
+      "title": "Cyera Raises 1 Billion Dollars at 20 Billion Valuation",
+      "publisher": "Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RMDkwU0RpVmtULWNVV1V4VElodmg3anBFMGtwZkszcng4OTFNc2VVOHpqT1UtWkRpeHdVbXluNFZldXdMalA5M1BSUi1GclpfWmNmMkNCYzhoZGRFQ1d6UktmeS1Qak0?oc=5",
+      "published_at": "2026-12-16T13:39:55.000Z",
+      "publisher_url": "https://demokratis.co.id",
+      "snippet": "Cyera Raises 1 Billion Dollars at 20 Billion Valuation Demokratis.co.id",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Cyera",
+      "group_key": "cyera",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "1823e9344ed7",
+      "title": "Arevon raises $566 million for 1,000 MWh storage project in California",
+      "publisher": "energynews.pro",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTkh0VVgtYjhZZEsyald2NHoxN1VYWDBid1lOdmMwZHpiWFFOZUZpSnZJMUVzajZPeDhsZTJxUFpCUUN6NWdjdjJlUWMyaEhoYzdrVWR5d095eVhYbkRqX3RmaEMwZTJyYTRvOHpZVENvcE1FaEpsSjdabm5zVkJ5R2dFa2Nma2lUcEhiaGZIZ2prdDhjc1dTeFRB?oc=5",
+      "published_at": "2026-12-16T02:32:10.000Z",
+      "publisher_url": "https://energynews.pro",
+      "snippet": "Arevon raises $566 million for 1,000 MWh storage project in California energynews.pro",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 566000000,
+        "currency": "USD",
+        "raw": "$566 million"
+      },
+      "company_guess": "Arevon",
+      "group_key": "arevon",
+      "group_rank": 0,
+      "resolved_url": "https://energynews.pro/en/arevon-raises-566-million-for-1000-mwh-storage-project-in-california",
+      "text": "Security Check\nYour browser is being verified\nConsulting the crowd...\nPowered by\nCrowdSec\nWhy am I seeing this?\nWhy am I seeing this?\nClose\nThis page runs a brief security check to confirm you are not a bot.\nThe verification is automatic and typically completes within a few seconds. No action is required on your part.\nCookies must be enabled for this site: the result of the check is stored in one.\nThis check is powered by CrowdSec , a collaborative cybersecurity platform.",
+      "text_status": "ok"
+    },
+    {
+      "id": "cbbe18b01552",
+      "title": "Halter raises AU$385 million for virtual fencing collars",
+      "publisher": "The Cattle Site",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd2swVGNWbzBuRU9TeUVYYTB3eWNCOVkyVXFQaXpidG5LN1VhLVBxQ0JtU3BvUER6Y0E2YmpsTERFR2xJcllzLXZnNEdzN25lNndxcXQ1UlV5a084VG5UNzJLTEROeVdqX192eEFwanhTYkdzOEdMS0t2UVBVb0dIaXVZRTA4ZlBxTEhqdlkydk5rVUMtamc?oc=5",
+      "published_at": "2026-12-16T18:45:00.000Z",
+      "publisher_url": "https://www.thecattlesite.com",
+      "snippet": "Halter raises AU$385 million for virtual fencing collars The Cattle Site",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 385000000,
+        "currency": "USD",
+        "raw": "$385 million"
+      },
+      "company_guess": "Halter",
+      "group_key": "halter",
+      "group_rank": 0,
+      "resolved_url": "https://www.thecattlesite.com/news/halter-raises-au-385-million-for-virtual-fencing-collars",
+      "text": "Equipment and Innovation\nDigital Innovation\nTechnology\nHalter raises AU$385 million for virtual fencing collars\nSmart collar maker valued at AU$8 billion after Series F\n16 December 2026\n1 minute read\nBy: Global Ag Media\nOceania\nHalter, the Australian company that makes solar-powered smart collars used to fence, move and monitor cattle from a phone, has raised AU$385 million in Series F funding at a post-money valuation of AU$8 billion, according to the company .\nThe valuation is more than double its level at the start of the year. Halter has sold more than 2.5 million collars, including more than 360,000 in Australia, and produced more than 1 million in the past quarter. Farmers and ranchers have drawn more than 1.5 million kilometres of virtual fence.\nEach animal wears a collar that guides it with sound and vibration, allowing farmers to move cattle, plan grazing and monitor health and fertility without a physical fence. This year Halter added tools for Australian farmers, including Beef Pro for grazing and animal behaviour, calving detection and beef reproduction insights. Halter said calving detection picks up around nine in ten calvings on dairy farms.\nBlackbird led the round, alongside new investors ICONIQ and DST Global. Skip Capital, BOND, Founders Fund and Icehouse Ventures also participated.\nHalter said the funding will go to product development, larger commercial, field and support teams in the US, New Zealand and Australia, and expansion into Argentina, Uruguay, Brazil and Canada. Separately, the company ran its first employee share sale.\n\"Australian farmers have taken to Halter faster than we ever expected, and they've been really generous with their feedback,\" said Halter founder and chief executive Craig Piggott.\nOur Partners\nC-Lock\ndsm-firmenich\nZoetis\nFAI\nHeifer International\nHamlet Protein\nGlobal Ag Media\nMore from this author\nMore News\nView all\nCoBank expects US economic growth to slow in 2027\nWhole Hog: Market Trends\nMarkets and economics\n16 December 2026\n2\nminute read\nLive cattle futures bounce but soft packer demand caps gains - CME\nMarkets\nMarket Trends\nEconomics\n15 December 2026\n1\nminute read\nLean hog futures ease after hitting one-month high\nHigh-protein demand lifts US dairy outlook for 2027 - CoBank\nMarkets\nMarket Trends\n15 December 2026\n2\nminute read\nBeef sales contribute 20% of dairy farm revenue\nOur Partners\nC-Lock\ndsm-firmenich\nZoetis\nFAI\nHeifer International\nHamlet Protein",
+      "text_status": "ok"
+    },
+    {
+      "id": "fd19cb48a14c",
+      "title": "1AU Emerges from Stealth with $325 Million to Deliver Directed Energy Systems for U.S. Defense",
+      "publisher": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbFNVNVplS0o3NWpWZ3FZZ2cxT09sMXFZZ3ZxWDdFU2J0T0s4NGxHamFxTkVETUVVaGdpdE1Odlg0b0J5TWkyYURacGpJM3dZTUtXeWFXU01kcHRHYW4zSHg3bDhCSV9QcFJaQ3JDRUg2V3V4MGlXTWdmbUtzY2NfRFVER0kzQnFLUTJFbFNmMzZWanR0ckxz?oc=5",
+      "published_at": "2026-12-16T16:57:00.000Z",
+      "publisher_url": "https://finance.yahoo.com",
+      "snippet": "1AU Emerges from Stealth with $325 Million to Deliver Directed Energy Systems for U.S. Defense Yahoo Finance",
+      "source_feed": "gnews-8",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 325000000,
+        "currency": "USD",
+        "raw": "$325 Million"
+      },
+      "company_guess": "1AU",
+      "group_key": "1au",
+      "group_rank": 0,
+      "resolved_url": "https://finance.yahoo.com/technology/articles/1au-emerges-stealth-325-million-165700818.html",
+      "text_status": "error:fetch failed"
+    },
+    {
+      "id": "712a2c7e0ef9",
+      "title": "1AU Technologies Emerges From Stealth With $325 Million in Funding and U.S. Defense Contracts",
+      "publisher": "citybiz",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSU94bmRtM1E5bm54Y1o2N2lTRmFHRld3eEFWa0lHcDVCeDI1V24yWlBIeDAtSnUwQ2tVblpSM2RvTjM0Z1I2dDlpYWtlXzhfQ3AzOHdTNEtvTEhRTnJQSVoxMW91cEFROUFzQ29PN2lHOF9mWXdqRjZJdWlfNE1mejlfenlWbUY5dW45RmpodmZhNzJQcDZCYnkzWXBkamNZQnpMZTF0SkstWFpjV19kRXNpa3ZWRi0wSGFUVHhGeDd0dDYzT3U2Z0FR?oc=5",
+      "published_at": "2026-12-16T17:43:23.000Z",
+      "publisher_url": "https://www.citybiz.co",
+      "snippet": "1AU Technologies Emerges From Stealth With $325 Million in Funding and U.S. Defense Contracts citybiz",
+      "source_feed": "gnews-8",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 325000000,
+        "currency": "USD",
+        "raw": "$325 Million"
+      },
+      "company_guess": "1AU Technologies",
+      "group_key": "1au",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "cbd8c132bd87",
+      "title": "1AU Emerges From Stealth With $325 Million To Build Chip-Based Directed Energy Weapons",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/1au-emerges-from-stealth-with-325-million-to-build-chip-based-directed-energy-weapons/",
+      "published_at": "2026-12-16T20:44:42.000Z",
+      "publisher_url": null,
+      "snippet": "1AU Technologies, an Austin, Texas-based developer of directed energy systems for U.S. defense, has emerged from stealth with $325 million in seed and Series A funding and multiple U.S. government prime contracts. The company builds full-stack directed energy systems powered by its own semiconductor chip technology. Its government contracts are designed to advance national missile defense priorities and U.S. Space Force objectives.\nThe post 1AU Emerges From Stealth With $325 Million To Build Chip-Based Directed Energy Weapons appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 325000000,
+        "currency": "USD",
+        "raw": "$325 Million"
+      },
+      "company_guess": "1AU",
+      "group_key": "1au",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "9bc2486ad23a",
+      "title": "1AU Technologies Emerges From Stealth With $325 Million in Funding and U.S. Defense Contracts",
+      "publisher": "Win Warfield",
+      "link": "https://www.citybiz.co/article/947883/1au-technologies-emerges-from-stealth-with-325-million-in-funding-and-u-s-defense-contracts/",
+      "published_at": "2026-12-16T17:42:14.000Z",
+      "publisher_url": null,
+      "snippet": "1AU Technologies, an Austin, Texas-based defense technology company developing semiconductor-based directed energy systems, has emerged from stealth with $325 million... Read More\nThe post 1AU Technologies Emerges From Stealth With $325 Million in Funding and U.S. Defense Contracts appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 325000000,
+        "currency": "USD",
+        "raw": "$325 Million"
+      },
+      "company_guess": "1AU Technologies",
+      "group_key": "1au",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "7685cebd4f67",
+      "title": "BKV Secures $300 Million Banpu Investment To Fund Eagle Ford Acquisition",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/bkv-secures-300-million-banpu-investment-to-fund-eagle-ford-acquisition/",
+      "published_at": "2026-12-16T18:51:49.000Z",
+      "publisher_url": null,
+      "snippet": "BKV Corporation, a Denver-based energy company, has secured a $300 million investment commitment from Banpu North America Corporation (BNAC), its majority stockholder. BNAC will invest in a new series of convertible preferred stock to be designated as Series A Convertible Preferred Stock.\nThe post BKV Secures $300 Million Banpu Investment To Fund Eagle Ford Acquisition appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 300000000,
+        "currency": "USD",
+        "raw": "$300 Million"
+      },
+      "company_guess": "BKV",
+      "group_key": "bkv",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/bkv-secures-300-million-banpu-investment-to-fund-eagle-ford-acquisition/",
+      "text": "BKV Secures $300 Million Banpu Investment To Fund Eagle Ford Acquisition\nBy Amit Chowdhry\nToday at 1:51 PM\nBKV Secures $300 Million Banpu Investment To Fund Eagle Ford Acquisition\nBKV Corporation, a Denver-based energy company, has secured a $300 million investment commitment from Banpu North America Corporation (BNAC), its majority stockholder. BNAC will invest in a new series of convertible preferred stock to be designated as Series A Convertible Preferred Stock.\nBKV plans to use the proceeds to fund part of the purchase price for its previously announced acquisition of Eagle Ford assets from SM Energy , including reducing commitments under its bridge facility. BNAC’s commitment is not contingent on the acquisition, and the companies are targeting closing and funding by January 4, 2027.\nThe investment builds on BKV’s long-standing partnership with Banpu and marks a significant milestone toward closing the Eagle Ford deal. BKV continues to work with its banking partners to secure additional permanent financing.\nThe preferred stock uses a collar structure that gives BKV greater participation in potential share price appreciation. The structure lets the company keep more of the upside as it executes its growth strategy, while providing committed capital for the transaction.\nBKV previously signed a commitment letter with Citigroup Global Markets (Citi) to support the transaction. Citi has committed up to $1.475 billion in senior unsecured loans under a 364-day senior unsecured bridge term loan facility.\nThe company has also hedged a majority of expected 2027 and 2028 production from the Eagle Ford assets. The hedging program is designed to protect cash flow and support the deal’s underwriting economics.\nUnless BKV converts them earlier, the preferred shares will convert into BKV common stock on the first anniversary of issuance. BKV may also require early conversion if its common stock trades above the Upper Collar Price for a set period. While outstanding, the preferred stock pays 10% per year, quarterly, in cash or in kind at BKV’s option.\nThe number of common shares issued on conversion will depend on BKV’s average share price over the 30 trading days before conversion, measured against a modified collar. The bottom of the collar is the reference price, which will be the greater of BKV’s closing share price on the trading day before the definitive agreements are signed or $10.79.\nThe top of the collar, the Upper Collar Price, is 130% of the reference price. Above that level, BKV and BNAC will split the stock price appreciation, sharing 50% of the amount by which the average price exceeds the Upper Collar Price.\nConversions are capped so that Banpu Public Company Limited, the ultimate parent of BNAC and Banpu Power US Corporation, cannot exceed 69.5% of the voting power of BKV’s common stock. Until stockholder approval requirements under NYSE Rule 312.03 are met, conversions will also be capped at 19.9% of the common stock outstanding before the preferred stock issuance.\nA special committee of independent and disinterested directors negotiated and recommended the transaction, and the full Board approved it. The deal remains subject to definitive agreements, including a purchase agreement and the filing of a certificate of designations, which the special committee must approve.\nBKV is the largest natural gas producer by gross operated volume in the Barnett Shale. It is building an end-to-end value chain spanning upstream production, midstream infrastructure, natural gas-fired power generation, and carbon capture, utilization, and storage (CCUS).\nThe Banpu investment supports a major expansion for BKV. On December 7, 2026, a BKV subsidiary agreed to acquire SM Energy’s Eagle Ford assets for $2 billion, subject to customary purchase price adjustments. The $300 million commitment covers about 15% of that purchase price.\nThe assets span approximately 95,000 net acres, primarily in Webb and Dimmit counties in Texas, and produce about 278 million cubic feet of natural gas equivalent per day. The deal gives BKV a third major production basin alongside the Barnett and Marcellus shales.\nBKV expects the acquisition to bring its combined 2027 net production to about 1.3 billion cubic feet of natural gas equivalent per day. The deal is expected to close in the first quarter of 2027.\nSupport: Baker Botts acted as legal counsel to BKV. Morris, Nichols, Arsht & Tunnell acted as independent counsel to the BKV special committee, and Moelis & Company served as its independent financial advisor.\nKEY QUOTE:\n“Banpu’s investment reflects the confidence they have in our long-term strategy to strengthen the foundation of our closed-loop energy platform and grow our business at scale. This is an important milestone on our path toward closing the acquisition of the Eagle Ford assets as we continue working with our banking partners to secure additional permanent financing arrangements.”\nChris Kalnin, CEO of BKV\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "a03af2ec6df2",
+      "title": "Terray Therapeutics Raises $157M in Series C Funding",
+      "publisher": "FinSMEs",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN19lRExyd1BHczFWNFRQRi0zdnNVQ3JxX1VyclpwWDJJZ2ZnUmZOSEZLV19IenBtTmtMeW5ieWF6ZUk1ZG5GS1BRUXYzNWFfWVpmenBXSER5N3NNelRIVDlOZE5vM0RHRG5zQ2JjTlhIeU4yQnJXcU9OZGtoU2JWdjYzazlJSmpEMkNlZW9lMW53Zw?oc=5",
+      "published_at": "2026-12-16T15:12:10.000Z",
+      "publisher_url": "https://www.finsmes.com",
+      "snippet": "Terray Therapeutics Raises $157M in Series C Funding FinSMEs",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 157000000,
+        "currency": "USD",
+        "raw": "$157M"
+      },
+      "company_guess": "Terray Therapeutics",
+      "group_key": "terray therapeutics",
+      "group_rank": 0,
+      "resolved_url": "https://www.finsmes.com/2026/12/terray-therapeutics-raises-157m-in-series-c-funding.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "d300aeafb2f5",
+      "title": "Terray Therapeutics Raises $157 Million in Series C Financing",
+      "publisher": "citybiz",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmQwNWZOaERmS0dqdnI0Ym9qWVJrRXVUTDlxS1V5N1RlM3JjWS1lRzVqMklUZE0yZThPVmhneER2YXlYazNVU01yb3hEenhFMUVVZk5JWjZiSGhKa01wRGdfS2xqM3R1TGlFbzUxdUxhLXRKMkdtbnhfR3pXV3hZSF84UDUwckNUNFU4czIwdW1kbmQ2UlNXU2NxSVBYWVFl?oc=5",
+      "published_at": "2026-12-16T15:32:51.000Z",
+      "publisher_url": "https://www.citybiz.co",
+      "snippet": "Terray Therapeutics Raises $157 Million in Series C Financing citybiz",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 157000000,
+        "currency": "USD",
+        "raw": "$157 Million"
+      },
+      "company_guess": "Terray Therapeutics",
+      "group_key": "terray therapeutics",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "52d75f1492b8",
+      "title": "Greenberg Traurig Represents Brazilian Startup Mottu in $125M Funding Round at $1.2B Valuation",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/greenberg-traurig-represents-brazilian-startup-mottu-in-125m-funding-round-at-1-2b-valuation-302969546.html",
+      "published_at": "2026-12-16T19:00:00.000Z",
+      "publisher_url": null,
+      "snippet": "SÃO PAULO, Dec. 16, 2026 /PRNewswire/ -- Global law firm Greenberg Traurig, LLP represented Brazilian startup Mottu, a motorcycle rental and financial services platform, in a $125 million funding round that valued the company at $1.2 billion, making it Brazil's newest unicorn. The...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 125000000,
+        "currency": "USD",
+        "raw": "$125M"
+      },
+      "company_guess": "Greenberg Traurig Represents Brazilian",
+      "group_key": "greenberg traurig represents brazilian",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/greenberg-traurig-represents-brazilian-startup-mottu-in-125m-funding-round-at-1-2b-valuation-302969546.html",
+      "text": "Greenberg Traurig Represents Brazilian Startup Mottu in $125M Funding Round at $1.2B Valuation\nNews provided by\nGreenberg Traurig, LLP\nDec 16, 2026, 14:00 ET\nShare this article\nShare this article\nSÃO PAULO , Dec. 16, 2026 /PRNewswire/ -- Global law firm Greenberg Traurig, LLP represented Brazilian startup Mottu, a motorcycle rental and financial services platform, in a $125 million funding round that valued the company at $1.2 billion, making it Brazil's newest unicorn.\nThe financing included an investment from Uber. Following the transaction, Mottu aims to expand its fleet to more than 1 million motorcycles and broaden its services, according to the company's press release .\nFounded in 2020, Mottu provides motorcycle rental and financial services designed to expand transportation and income opportunities for delivery couriers and other workers. The company has grown from an initial fleet of 50 motorcycles in São Paulo to approximately 250,000 motorcycles across more than 500 locations in Brazil and Mexico.\nThe Greenberg Traurig deal team included Salt Lake City Latin America Practice Shareholder Matthew Squires ; New York and São Paulo Corporate Associate Maurice Guttmann ; Salt Lake City Corporate Associate Hyun Ji (Jinny) Lee ; and Salt Lake City Corporate Practice Group Attorney Hayley Kennedy.\nAbout Greenberg Traurig: Greenberg Traurig, LLP has approximately 3,200 lawyers across 51 locations in the United States, Europe, the Middle East, Latin America, and Asia. The firm's broad geographic and practice range enables the delivery of innovative and strategic legal services across borders and industries. Recognized as a 2025 BTI \"Best of the Best Recommended Law Firm\" by general counsel for trust and relationship management, Greenberg Traurig is consistently ranked among the top firms on the Am Law Global 100, NLJ 500, and Law360 400. Greenberg Traurig is also known for its philanthropic giving, culture, innovation, and pro bono work. Web: www.gtlaw.com .\nSOURCE Greenberg Traurig, LLP\n&times;\nModal title",
+      "text_status": "ok"
+    },
+    {
+      "id": "d04d02231fb5",
+      "title": "Tera AI Raises Series A To Bring Camera-Based Navigation To GPS-Denied Machines",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/tera-ai-raises-series-a-to-bring-camera-based-navigation-to-gps-denied-machines/",
+      "published_at": "2026-12-16T19:36:38.000Z",
+      "publisher_url": null,
+      "snippet": "Tera AI, a San Francisco-based company building a spatial foundation model for navigation, has closed its Series A at a $96 million valuation, bringing its total funding to $24 million. Tamarack and King River led the round, and existing investors including Felicis also took part.\nThe post Tera AI Raises Series A To Bring Camera-Based Navigation To GPS-Denied Machines appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 96000000,
+        "currency": "USD",
+        "raw": "$96 million"
+      },
+      "company_guess": "Tera AI",
+      "group_key": "tera",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/tera-ai-raises-series-a-to-bring-camera-based-navigation-to-gps-denied-machines/",
+      "text": "Tera AI Raises Series A To Bring Camera-Based Navigation To GPS-Denied Machines\nBy Amit Chowdhry\nToday at 2:36 PM\nTera AI Raises Series A To Bring Camera-Based Navigation To GPS-Denied Machines\nTera AI, a San Francisco-based company building a spatial foundation model for navigation, has closed its Series A at a $96 million valuation, bringing its total funding to $24 million. Tamarack and King River led the round, and existing investors, including Felicis, also took part.\nTera’s model lets ships, planes, drones, and vehicles navigate in the sky, on the ground, and over or under water using the cameras and onboard computers they already carry. The company wants to bring autonomy to the billions of machines that already work in places with little or no infrastructure.\nMuch of the most valuable and dangerous work happens far from reliable infrastructure: over the ocean, in remote mines and oil fields, and in airspace where GPS signals are weak, jammed, or naturally degraded. In those places, people still steer machines by hand, which puts them in harm’s way. Tera’s technology lets those machines determine their position on their own.\nOpen water has long been one of the hardest places to navigate without GPS, because there are no landmarks and the surface never stops moving. Tera’s maritime product, Mayfly, navigates by reading wave patterns through a single camera pointed at the water.\nIn a recent flight test aboard a Cessna off the coast, Mayfly tracked GPS ground truth with just 0.15% drift. That matches the best physics-based navigation sensors used by the military, which cost roughly $250,000 each. Tera got there with a camera, a GPU, and software.\nTera’s products run on hardware that machines already have, so customers can deploy them quickly across existing fleets:\nDragonfly handles mapping and navigation across different cameras and platforms, starting with drones and aviation.\nMayfly handles GPS-denied maritime navigation by reading ocean waves.\nTera’s partners include Reliable Robotics and Firestorm in the air, ARA on the ground, and Riverside Research at sea. The company is expanding into commercial markets including construction, mining, and oil and gas.\nTony Zhang founded Tera in 2023 after leading machine learning at Google X. There he worked on developing and commercializing geospatial models, including quantum navigation on Jack Hidary’s team. He earned his PhD at Caltech, where he worked on world models with computer vision pioneer Pietro Perona.\nThe team includes researcher Eric Weiss, a co-author of the 2015 paper that introduced diffusion models, the technique behind modern image and video generation. Tera’s go-to-market and technical leads come from Shield AI and the European Space Agency.\nThe Series A follows a $7.8 million seed round in March 2025, co-led by Felicis and Inovia, with participation from Caltech, Wilson Hill, and Naval Ravikant. Tera will use the new funding to grow its engineering and go-to-market teams and to extend Dragonfly and Mayfly into more critical industries.\nDemand for navigation that does not depend on satellites is rising. Fortune Business Insights valued the global GNSS-denied UAV navigation market at about $1.09 billion in 2025 and projects it will reach about $3.38 billion by 2034, a 13.3% compound annual growth rate. It cites growing exposure to electronic warfare and to conditions where signals are denied. MarketsandMarkets expects the broader inertial navigation systems market to grow from $9.42 billion in 2026 to $11.92 billion by 2030, partly because systems increasingly need to work reliably in GPS-denied environments.\nKEY QUOTES:\n“Foundation models have mostly been pointed at things humans already do well, like writing and coding. I think they’re far more powerful at learning the physical world. Our models teach machines to see their surroundings and know where they are, even over open water. That means autonomy can come to the ships, aircraft and vehicles operating today, years before general-purpose robots arrive.”\nTony Zhang, Founder and CEO, Tera AI\n“Navigating austere environments without expensive sensor upgrades is one of the hardest problems blocking autonomy. Most solutions require substantial custom sensing. Tera takes the opposite approach, solving the problem with the lowest sensor requirements, and that efficiency is exactly what makes it deployable at scale.”\nShuo Cheng, General Partner, Tamarack\n“Tony and the Tera team just navigated over the open ocean with nothing but a camera, something experts didn’t think was possible without GPS. Because Tera’s software runs on the cameras and computers machines already carry, it can bring autonomy to billions of them today, not years from now. Mayfly’s results exceeded even our most optimistic scenarios, and we’re proud to have been true believers since the seed.”\nViviana Faga, General Partner, Felicis\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "fad51e612fbc",
+      "title": "Polyphron Raises $82M Series A to Simulate Human Tissue With AI",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BUjJqVGhoR0pva1ZSejdxOUpzamJaRTNBQ1E4Z2ZQTUpoZEFvamo0MkJsY21zVlFHdF9aUVN4endqaUdiY2xmUVEyRFktRUxibFRZ?oc=5",
+      "published_at": "2026-12-16T16:15:40.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "Polyphron Raises $82M Series A to Simulate Human Tissue With AI Wowtale",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 82000000,
+        "currency": "USD",
+        "raw": "$82M"
+      },
+      "company_guess": "Polyphron",
+      "group_key": "polyphron",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2026/12/17/236531/?utm_source=rss&utm_medium=rss&utm_campaign=polyphron-raises-82m-series-a-to-simulate-human-tissue-with-ai",
+      "text": "Polyphron , a New York startup that manufactures living human tissue at scale so AI models can predict how a new drug will behave in people, has raised an $82 million Series A. Oak HC/FT led the round, alongside Interlagos and Paradigm . The company raised a $20 million seed round led by Quiet Capital in September, and total funding now stands at $101 million. Andy Smith of Oak HC/FT joins the board.\nPlenty of drug candidates, few ways to know what works in humans\nThe company argues that AI is making biological hypotheses and drug candidates effectively unlimited, while the ability to tell which will work in humans remains scarce. Clinical trials take years and tens of millions of dollars, and nothing fast and faithful exists to resolve biological uncertainty before that stage. The industry therefore crowds into a handful of consensus targets: the top 20% attract roughly 80% of clinical-stage drugs, leaving much of human biology unexplored.\nPolyphron is going after a verification layer that simulates what happens to human physiology when it meets a new intervention. With the right data, the company believes it should be possible to run a fully customizable synthetic clinical trial at the speed of inference, at any point in drug discovery and development. The catch is that the data needed to train such a model does not exist yet. “Alongside silicon compute, we need to scale biological compute,” the company says.\nEngineered tissue as the unit of compute\nBy biological compute, Polyphron means the capacity to run controlled experiments on living systems and learn from the results. It sees engineered human tissue as the right fundamental unit, sitting at a sweet spot between biological fidelity and experimental scalability. The company manufactures and perturbs donor-specific healthy and diseased tissues at scale.\nMuch of the biology that matters in drug discovery emerges from how different cell types organize and interact in three dimensions and over time. Engineered tissue can preserve many of those properties, can be observed non-destructively for weeks or months, and can be copied in large numbers to run controlled experiments in parallel. For example, Polyphron can build cardiac tissue from a single donor’s cells and measure how a series of related molecules changes the force and rhythm of contraction over time, then hold the molecule constant and see how the response varies across donors. The ideal training set would give the same person thousands of molecule variants at different doses and disease stages, then repeat that across a genetically diverse population. No amount of CRO assay data or historical trial data offers those counterfactuals, the company says.\nPolyphron acknowledges that simulating an engineered tissue is not the same as simulating a human, and how far the former gets you toward the latter is one of its central research questions. Its bet is that a substantial share of the information needed to predict human drug response is encoded in how tissue responds to perturbation, and that this is learnable across interventions, tissue types and individuals. If its models generalize across molecules, donors and diseases, experimental spending that today resolves uncertainty about a single drug becomes a cumulative investment in predicting human biology.\nHow is this different from organoids?\nLab-grown human tissue usually brings organoids to mind. Organoids exploit the fact that stem cells, left together, clump and grow on their own into small organ-like structures. Because the cells are left to organize themselves, even the same recipe can yield structures that differ in shape and maturity, and results tend to vary from batch to batch. In its own writing , Polyphron says organoids lack the structural organization needed for native function and show drift and batch variability that undermine scalability.\nThe company says it solves this by designing tissue rather than letting it grow on its own. It steers stem cells through the same developmental sequence the body uses to produce tissue units with a defined structure. Cardiac tissue, for example, is built so that beating muscle cells line up in one direction and pass electrical signals to each other. The same process is run on cells from hundreds of genetically diverse donors, the tissues are connected in arrays, and automated systems monitor them continuously. In April, the company reported that cortical tissue built from four demographically diverse donors showed equivalent alignment regardless of genetic background.\nThe difference matters because the goal is different. Organoids are typically used to study organ-like biology, but Polyphron needs repeatable experimental data for AI to learn from. Only when the same tissue can be made again and again under the same conditions can you tell whether a change came from the drug or from the tissue itself. The company says dosing such cardiac tissue and recording its electrophysiology, secreted factors, structural remodeling and contraction over 72 hours produces something like a continuous movie of the response. All of this is the company’s own account.\nAI, robotics and tissue engineering under one roof\nPolyphron vertically integrates AI, robotics and tissue engineering into a continuously learning system. At its tissue foundry in New York, frontier AI and automation talent work alongside tissue engineers and cell biologists. More capable models design more informative experiments, and more informative experiments produce more capable models.\nThe foundry now produces cardiac and liver tissue from donor-specific iPSC lines across multiple donors, and the process generalizes across donors, which has historically been the main challenge for this approach. In September, its multi-agent AI system designed its first end-to-end tissue engineering protocol, which is now in production in the lab. Adding a new donor takes roughly 91% less experimental work than developing a protocol from scra",
+      "text_status": "ok"
+    },
+    {
+      "id": "d1ae92dd34fe",
+      "title": "Eldridge Provides €76 Million Loan To BlackRock Real Estate And Siggis Capital For Munich’s Excelsior Hotel",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/eldridge-provides-e76-million-loan-to-blackrock-real-estate-and-siggis-capital-for-munichs-excelsior-hotel/",
+      "published_at": "2026-12-16T18:39:58.000Z",
+      "publisher_url": null,
+      "snippet": "Eldridge Capital Management has provided a €76 million (approximately $82 million) loan to BlackRock Real Estate and Siggis Capital. The financing will fund the acquisition and refurbishment of the Excelsior Hotel in Munich, Germany.\nThe post Eldridge Provides €76 Million Loan To BlackRock Real Estate And Siggis Capital For Munich’s Excelsior Hotel appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 76000000,
+        "currency": "EUR",
+        "raw": "€76 Million"
+      },
+      "company_guess": "Eldridge Provides €76 Million",
+      "group_key": "eldridge provides 76 million",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/eldridge-provides-e76-million-loan-to-blackrock-real-estate-and-siggis-capital-for-munichs-excelsior-hotel/",
+      "text": "Eldridge Provides €76 Million Loan To BlackRock Real Estate And Siggis Capital For Munich’s Excelsior Hotel\nBy Amit Chowdhry\nToday at 1:39 PM\nEldridge Provides €76 Million Loan To BlackRock Real Estate And Siggis Capital For Munich’s Excelsior Hotel\nEldridge Capital Management has provided a €76 million (approximately $82 million) loan to BlackRock Real Estate and Siggis Capital. The financing will fund the acquisition and refurbishment of the Excelsior Hotel in Munich, Germany.\nThe hotel is located on Schützenstraße, within walking distance of Munich Central Station, the Stachus shopping district, and the city’s historic Old Town. It offers direct access to national and international rail services and to the S-Bahn and U-Bahn networks, as well as a quick connection to Munich Airport.\nThe area around the main station is undergoing significant regeneration. New mixed-use developments are strengthening the district as a destination for both visitors and residents.\nMunich is Germany’s third-largest city, with a diverse economy anchored by technology, science, and innovation. A year-round calendar of leading trade fairs, sporting events, and cultural attractions supports a deep tourism market.\nThe city recorded nearly 20 million overnight stays in 2025 and welcomed an average of 325,000 visitors a day.\nEldridge cited the Excelsior’s prime location and the depth of Munich’s tourism market as reasons for its confidence in the asset’s long-term potential. It described BlackRock Real Estate and Siggis Capital as two experienced hospitality sponsors.\nThe loan comes from Eldridge’s real estate credit platform, which invests throughout the U.S., UK, and Europe. Since 2014, the platform has originated more than $13 billion in loans, providing liquidity and flexibility to high-quality sponsors across the capital structure.\nEldridge is a diversified holding company that manages businesses and investments across asset management, culture and media, defense and security, infrastructure, insurance, and minerals.\nThe Munich loan adds to Eldridge’s growing European lending activity. In April 2026, the firm entered the Swiss market with three development loans to LIKA. It also backed an €85 million (approximately $92 million) loan, made through REC Italy Fund 1, to refinance the Segreen Business Park in Milan.\nKEY QUOTE:\n“Munich continues to attract strong numbers of leisure, business, and international visitors year-round. The Excelsior’s prime location and the depth of the city’s tourism market gives us confidence in the asset’s long-term potential, and we are pleased to provide BlackRock Real Estate and Siggis Capital, two experienced hospitality sponsors, with flexible capital for this project.”\nMatteo Milan, Head of UK and European Real Estate at Eldridge Capital Management\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "1b2901ae0172",
+      "title": "NexPoint Real Estate Finance stock raises $62.5 million in notes",
+      "publisher": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEFLTGF5eE9kUGpIdUhNdEptYkVaV0Z4al9mWnZDNU91aTNWWXlfN0ZxNlh6d2FoOFhnLXhIY3A2TXpuZkx0ZHhkWmJDSE1tNFNkT2J5cDJ5a1lZWFU5V2JJWk9QR0lEOGZzeE9kdTh5RGZ4TFAydGZ2ekxnaE9oU2Jucm9PZFpWWXp3bER6OVF2TWtmd29MZVVpZWVKdFlQOVNGTWVCcmtGMy1WWU00T0lFbW50M2E0Q2NXbnRyQQ?oc=5",
+      "published_at": "2026-12-14T23:55:11.000Z",
+      "publisher_url": "https://www.ad-hoc-news.de",
+      "snippet": "NexPoint Real Estate Finance stock raises $62.5 million in notes AD HOC NEWS",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 62500000,
+        "currency": "USD",
+        "raw": "$62.5 million"
+      },
+      "company_guess": "NexPoint Real Estate Finance",
+      "group_key": "nexpoint real estate finance",
+      "group_rank": 0,
+      "resolved_url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/nexpoint-real-estate-finance-stock-raises-62-5-million-in-notes/70672637",
+      "text": "NexPoint Real Estate Finance stock , NREF\nNexPoint Real Estate Finance stock raises $62.5 million in notes\nPublished on 12/15/2026 at 00:55 | Editorial responsibility: Rafael Müller, Editor-in-Chief AD HOC NEWS\nNexPoint Real Estate Finance stock extends debt maturities and adds higher-cost funding. The Series C offering terms also change.\nDebt terms and preferred offering\nThe operating partnership extended the maturity of existing notes and issued additional senior unsecured debt.\nThe Series C preferred stock offering now carries a lower public offering price and remains subject to a new registration statement.\nNexPoint Real Estate Finance stock, NREF, senior unsecured notes, debt financing, Series C preferred stock, Illustration mit AI erstellt.\nNexPoint Real Estate Finance entered into new note agreements on December 7, 2026, and amended its Series C preferred stock offering on December 10, according to the company's Form 8-K filing .\nNew notes extend maturities\nThe operating partnership amended $45.0 million of existing 2026 Notes, lifting the interest rate from 7.875% to 8.85% and moving the maturity date to June 7, 2028. It also issued $32.5 million of 8.85% Senior Unsecured Notes due July 7, 2028, to Bluerock Private Real Estate Fund.\nSeparately, the partnership issued $30.0 million of 9.50% Senior Unsecured Bridge Notes to Bluerock, with maturity set for September 7, 2027. The company said proceeds from the additional notes are intended for general corporate purposes after interest, fees and expenses, while bridge-note proceeds are intended to fund existing commitments and general corporate purposes.\nPreferred offering terms change\nOn December 10, NexPoint Real Estate Finance amended its dealer manager agreement with NexPoint Securities. The affiliate will serve as exclusive dealer manager for an offering of up to 4,678,653 shares of 8.00% Series C Cumulative Redeemable Preferred Stock at a new public offering price of $24.37 per share.\nThe offering will use a new registration statement once it becomes effective. The filing also says the note agreements include restrictions on additional borrowing and require the company to maintain a specified net-debt-to-equity ratio.\nNexPoint Real Estate Finance at a glance\nCompany: NexPoint Real Estate Finance, Inc.\nTicker: NREF\nExchange: New York Stock Exchange\nSector: Real Estate\nIndustry: Mortgage REIT\nHeadquarters: Dallas, Texas\nU.S. real estate finance shares trade within the broader market environment represented by the S&P 500 .\nMore news and analyses on NexPoint Real Estate Finance stock .\nDisclaimer...\nen | boerse | 70672637 |",
+      "text_status": "ok"
+    },
+    {
+      "id": "38b5ae99b0d2",
+      "title": "Mnzil Raises $61.4 Million Ahead of Saudi Worker Housing Deadline",
+      "publisher": "https://houseofsaud.com/",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWVp2Y0FoSmZYYkNRMXhscnp0eDVFNGpWMUU1b3JNeTJ6UDlwRklWd0lmUG56UGp6OWxTU2s0US1VaHBBeXE2NjdwVE0tM2QyQnZDTDRpV0Z5T2tzUzFwd05vUmFKSVlnNlpPYkVNd3FwRTlsSkItRnViQjA0MlpGRXBqckZpNkRlNjVz?oc=5",
+      "published_at": "2026-12-16T15:07:43.000Z",
+      "publisher_url": "https://houseofsaud.com",
+      "snippet": "Mnzil Raises $61.4 Million Ahead of Saudi Worker Housing Deadline https://houseofsaud.com/",
+      "source_feed": "gnews-g2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 61400000,
+        "currency": "USD",
+        "raw": "$61.4 Million"
+      },
+      "company_guess": "Mnzil",
+      "group_key": "mnzil",
+      "group_rank": 0,
+      "resolved_url": "https://houseofsaud.com/mnzil-saudi-worker-housing-series-b-licensed-beds-february/?utm_source=rss&utm_medium=rss&utm_campaign=mnzil-saudi-worker-housing-series-b-licensed-beds-february",
+      "text": "by Yusuf Mansour\nDecember 16, 2026 December 16, 2026\nA separate Saudi property fund targets 50,000 beds. Employers facing a February deadline need to know how many rooms are ready and who pays when workers move out.\nDecember 16, 2026\nاقرأ هذا المقال بالعربية\nSaudi employers looking for rooms for their workers have one question the latest investment figures leave unanswered. Mnzil says it already houses more than 35,000 people. A property fund it helped launch in October has plans for up to 50,000 beds. How many of those new beds can an employer reserve for February? Neither announcement gives a number.\nOn Wednesday the Saudi workforce housing company announced a $61.4 million Series B led by BECO Capital . Among the backers are Aramco’s venture arm Wa’ed Ventures, General Catalyst and returning investor COTU Ventures. The deal brings Mnzil’s total equity funding to $73.1 million. It also puts fresh money behind one side of a bargain that employers across Saudi Arabia will soon have to weigh: run their own accommodation or buy places from someone else.\n📚 Related Guides\nRiyadh Travel Guide 2026 →\nThings to do, where to stay, metro and Diriyah\nRiyadh Season Calendar →\nMonth-by-month events guide\nJeddah Travel Guide 2026 →\nAl-Balad, diving, F1 and gateway to Mecca\nThe House of Saud Daily Briefing\nSaudi Arabia's news in 3 minutes, every morning. Free. See today's issue Get the briefing\n✓ You're in. Your first briefing arrives tomorrow morning.\nThe Ministry of Municipalities and Housing says the final phase of the country’s collective housing requirement begins on February 1, 2027. It covers establishments in scope with fewer than 250 workers in the targeted group. From the date of the funding announcement, that leaves 47 days.\nThe competition may be a building the employer already has\nA covered business can bring its own premises up to the required health, technical and safety standards and obtain a collective housing licence. Or it can contract for units in accommodation that already holds one. Those two routes put a limit on what a provider can infer from the approaching deadline. From our partner\nConsider a contractor that already has a suitable building close to a work site. Its choice depends partly on the cost of preparing the building for inspection and keeping it running. A second contractor with the same headcount but crews spread across several cities faces a different calculation. It may need a handful of rooms in each city and have little use for a building of its own in any one of them.\nThe second contractor is a more natural customer for a network like Mnzil’s. Even then, the relevant inventory is small: space in the right city, within reach of the shift, available for the duration of the job. The ministry’s proof of collective housing service lets a tenant obtain a certificate linked to a specific licence. A national tally of beds tells a buyer little about which premises can meet that test today.\nWhat the $267 million buys\nThe biggest figure attached to Mnzil this year belongs to a different pool of money. Capital Partners describes SAR1 billion, about $267 million, as the target investment size of a real estate fund. Its planned developments cover Riyadh, Jeddah, Dammam, Al Khobar, Makkah and Madinah. At the top end of the plan they would accommodate 50,000 people across the six cities combined.\nUnder the partners’ October 5 announcement , Capital Partners manages the fund. The Development Group, or TDG, selects sites, designs the compounds and develops the properties. Mnzil has the exclusive operating role. It gets a say in the kind of accommodation it will eventually run, down to how far residents have to travel to work.\nAdding the two announcements together produces a tempting figure of roughly $328 million. Only $61.4 million of that sum is the equity round announced on Wednesday. The fund’s target says nothing about how much it has drawn to date or how much cash Mnzil has available to hire staff, improve its app or sign up more employers.\nThe same caution applies to the beds. In October the partners expected development to begin in the fourth quarter. A start on site, even on schedule, would leave a developer with a series of steps before a worker could move in. Wednesday’s update gives no handover dates by city. An employer facing the February deadline would need to ask about licensed rooms already available.\nWho pays for an empty room?\nCapital Partners says it intends to develop buildings to suit tenants and support them with long leases. There is a commercial reason to do that. The owner of a new compound can have rent contracted for years even as the individual workers occupying its rooms come and go.\nFor the operator, the critical detail is what happens if a customer needs fewer places halfway through a lease. Take a hypothetical 500-bed compound with 450 occupied beds. If one project finishes and 100 workers move out, occupancy falls from 90 to 70 per cent. At a fixed building rent, the rent per occupied bed rises by nearly 29 per cent, even though the landlord has changed nothing.\nAn employer paying for a guaranteed block of rooms could carry that cost. An operator that rents the whole property and bills customers only for occupied beds could carry it instead. The partners have not disclosed minimum bookings, rent guarantees or how they divide that risk. Exclusive rights to operate the buildings do not settle the question.\nA better measure of growth\nMnzil says it housed 6,000 workers at its November 2025 Series A. It reported more than 30,000 in October and now puts the figure above 35,000, serving more than 250 corporate clients. Those are company figures. The two most recent counts are both lower bounds, so they cannot establish that exactly 5,000 people moved in between the announcements.\nThe next useful disclosure would be a breakdown by city of beds licensed, beds reserved under contract and beds actually occupied. For a worker, one more measure matters: min",
+      "text_status": "ok"
+    },
+    {
+      "id": "3682e6d996dd",
+      "title": "Saudi startup Mnzil raises $61.4 million to expand worker housing",
+      "publisher": "jawlah.co",
+      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE41WjluSkl1eUM1dlVQZ2E3dXVQQkxYaUpLeWF3dTJCOGxoQzMxekplMlN1ai1yNWxmMWhzenZpTQ?oc=5",
+      "published_at": "2026-12-16T14:07:20.000Z",
+      "publisher_url": "https://jawlah.co",
+      "snippet": "Saudi startup Mnzil raises $61.4 million to expand worker housing jawlah.co",
+      "source_feed": "gnews-g5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 61400000,
+        "currency": "USD",
+        "raw": "$61.4 million"
+      },
+      "company_guess": "Mnzil",
+      "group_key": "mnzil",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c8a52fa2d31a",
+      "title": "Prosus stock: Ventures co-leads US$50m Yonder round",
+      "publisher": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU19jaE5teGlpMnNqS3ZWX2pjWVBmR3BSLS16SUh3N1BrSXZnY3NLQlU3eHJVZEZRbFktN3ItWExKUlNzZFpNTGlPYURWd0VqSHRlUUpNWlBkQVRPdUctWmpZQjVuWktlOWRXc1JXTHdOelNfR1BOYWRxMWw1WVp6MktaaVAxWlZzOXRER1RYUU84clNlSklpcVdUUDZROHhfVkw4S0o1VjdwLWVYWUQwWjBIdw?oc=5",
+      "published_at": "2026-12-16T16:54:27.000Z",
+      "publisher_url": "https://www.ad-hoc-news.de",
+      "snippet": "Prosus stock: Ventures co-leads US$50m Yonder round AD HOC NEWS",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "US$50m"
+      },
+      "company_guess": "Prosus stock",
+      "group_key": "prosus stock",
+      "group_rank": 0,
+      "resolved_url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/prosus-stock-ventures-co-leads-us-50m-yonder-round/70679178",
+      "text": "Prosus , NL0013654783\nProsus stock: Ventures co-leads US$50m Yonder round\nPublished on 12/16/2026 at 17:54 | Editorial responsibility: Rafael Müller, Editor-in-Chief AD HOC NEWS\nProsus Ventures joins Northzone in backing UK rewards card Yonder. The funding supports European expansion, a wider rewards network and AI features.\nProsus Expands European Fintech Reach\nProsus Ventures is backing Yonder as the rewards-card provider expands beyond the UK.\nJust Eat Takeaway.com is already a Yonder rewards partner, linking the investment to Prosus' food-delivery ecosystem.\nThe funding is intended to support European expansion, a broader rewards network and additional AI features.\nProsus, NL0013654783, Illustration mit AI erstellt.\nProsus Ventures is co-leading Yonder's US$50 million funding round, according to a Prosus announcement published on Wednesday, December 16, 2026. The investment gives the technology group a larger role in Yonder, a UK rewards credit and debit card provider that recently soft-launched in Amsterdam.\nFunding Links Fintech And Delivery\nThe round totals US$50 million and consists of US$37 million in equity and US$13 million in venture debt. Prosus Ventures and existing investor Northzone co-led the equity financing, while NatWest, RTP Global, Latitude and Seedcamp also participated. BlackRock-managed funds and accounts provided the venture debt facility.\nYonder plans to use the financing to enter more European cities, expand its rewards network, add spending categories and extend its AI features. The company said its card connects debit and credit spending with points redeemable for dining, travel and local experiences.\nThe investment also fits Prosus' existing ecosystem. Just Eat Takeaway.com, the group's wholly owned European food-delivery subsidiary, became a Yonder rewards partner earlier in 2026. Yonder members can earn boosted rewards and redeem points on orders from the delivery platform, with additional benefits planned for 2027.\nEuropean Expansion Shapes The Investment\nProsus said Yonder has processed more than US$1.3 billion of member spending since 2022 and has more than tripled its member base over the past 18 months. The company has also doubled revenue year on year, while the latest round lifts its total equity funding to US$91 million.\nFor investors, the transaction illustrates how Prosus is using its venture arm to build links across payments, lifestyle services and food delivery. The immediate financial effect on Prosus is not quantified in the announcement, but the strategic rationale centres on consumer engagement and cross-service rewards across Europe.\nProsus Investment Snapshot\nCompany: Prosus N.V.\nISIN: NL0013654783\nEvent date: December 16, 2026\nInvestment: Co-lead in Yonder's US$50 million funding round\nEquity component: US$37 million\nVenture debt: US$13 million\nEuropean technology shares remain part of the wider market setting; see current market reports .\nSee More news and analyses on Prosus stock .\nDisclaimer...\nen | NL0013654783 | PROSUS | boerse | 70679178 | bgmi",
+      "text_status": "ok"
+    },
+    {
+      "id": "fc3d4073ab13",
+      "title": "Launchpoint Raises Series A To Scale AI-Powered Creator Marketing Platform",
+      "publisher": "Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkEzUzFwMEpsWE9fNnozblJIcW81SGlMSjc1QW1tREdSQUN4Wm1tLWNRVjB6RDRzRWZmM2tyQTAxUkRjVWQxYkpMbldrSTFSdEJOdmlrWkdFUVd5QjdVZlhfRVJlc3E3dHN3aGxGY0FLQ1NLcmU2WHlDaFZfNm9JM0tZX01NRE1KSHJEcTNzMUVUNDVtbjNPMnBB?oc=5",
+      "published_at": "2026-12-16T20:40:36.000Z",
+      "publisher_url": "https://pulse2.com",
+      "snippet": "Launchpoint Raises Series A To Scale AI-Powered Creator Marketing Platform Pulse 2.0",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Launchpoint",
+      "group_key": "launchpoint",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/launchpoint-raises-series-a-to-scale-ai-powered-creator-marketing-platform/",
+      "text": "Launchpoint Raises Series A To Scale AI-Powered Creator Marketing Platform\nBy Amit Chowdhry\nToday at 3:40 PM\nLaunchpoint Raises Series A To Scale AI-Powered Creator Marketing Platform\nLaunchpoint, an AI-powered platform for executing and scaling creator marketing campaigns, has closed its Series A round, bringing its total funding to $45 million. Goodwater Capital and GV (Google Ventures) co-led the round, with participation from Lerer Hippeau, which led the seed round, and additional angel investors.\nFounded by Tristan Rhee and Adam Barr-Neuwirth, Launchpoint is building what it calls the first truly programmatic creator media buying platform for UGC and influencer marketing. Its AI automates creator discovery, outreach, contracting, payments, and content evaluation, so brands can run campaigns at scale while keeping control over quality and creative output.\nBrands are investing more in creator marketing, but the industry still relies on slow, manual processes that make campaigns hard to scale. Goldman Sachs projects the creator economy will approach half a trillion dollars by 2027. Launchpoint aims to close that gap by bringing the automation, efficiency, and performance focus of traditional digital advertising to creator marketing.\nLaunchpoint has worked with brands across consumer goods, technology, and the creator economy, including Uber, Higgsfield, Whop, and C4 Energy.\nThe new funding will support Launchpoint’s growth and technology development, including expansion into new verticals and international markets.\nLaunchpoint has also grown through acquisition. Earlier this year, the New York-based company acquired Kashie.AI , an AI-driven music content platform, to support its creator and brand collaborations in the music space.\nGoodwater Capital has more than $5 billion in assets under management and is the world’s largest venture capital firm dedicated entirely to consumer and prosumer technology. GV, launched as Google Ventures in 2009, oversees more than $13 billion in assets under management and has 400 active portfolio companies across North America, Europe, and Israel.\nThe round comes as brand budgets shift toward creators. The Interactive Advertising Bureau (IAB) projects U.S. creator ad spend will reach $44 billion in 2026, up from $37 billion in 2025, a growth rate about four times faster than the media industry overall.\nKEY QUOTES:\n“Creator marketing has become the single most powerful way for a brand to reach consumers, but the infrastructure behind it has not kept pace. We’re building Launchpoint to change that, using AI to make UGC and influencer marketing as seamless, scalable and measurable as traditional digital advertising. This investment from Goodwater and GV is a major milestone for our team and will allow us to accelerate that vision.”\nTristan Rhee, Co-Founder and CEO, Launchpoint\n“Distribution is the bottleneck for almost every company right now. Paid channels are saturated and expensive, and people have learned to scroll past them. What they don’t scroll past is a real person telling a real story. Launchpoint turns millions of these voices into a channel brands can actually run — briefed, scaled, measured — and turns a generation of creators into professionals in the process. Launchpoint is now the runaway leader in UGC advertising, and brands like Uber, Higgsfield and dozens more are voting with their budgets, with the line behind them growing every month.”\nCoddy Johnson, Partner, Goodwater Capital\n“For a decade, creator platforms burdened brands with more homework — shinier dashboards, more inbox threads, more agency overhead. Launchpoint sells outcomes. By replacing the services layer, Tristan and Adam are turning creator marketing from one-off brand experiments into an always-on performance engine, and brands are leaning in fast.”\nKJ Sidberry, Partner, GV\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "62e2708a7f60",
+      "title": "Launchpoint Raises Series A To Scale AI-Powered Creator Marketing Platform",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/launchpoint-raises-series-a-to-scale-ai-powered-creator-marketing-platform/",
+      "published_at": "2026-12-16T20:40:36.000Z",
+      "publisher_url": null,
+      "snippet": "Launchpoint, an AI-powered platform for executing and scaling creator marketing campaigns, has closed its Series A round, bringing its total funding to $45 million. Goodwater Capital and GV (Google Ventures) co-led the round, with participation from Lerer Hippeau, which led the seed round, and additional angel investors.\nThe post Launchpoint Raises Series A To Scale AI-Powered Creator Marketing Platform appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 45000000,
+        "currency": "USD",
+        "raw": "$45 million"
+      },
+      "company_guess": "Launchpoint",
+      "group_key": "launchpoint",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "64e03d2ed379",
+      "title": "German energy storage firm BEO raises EUR 44m in Series A round",
+      "publisher": "Renewables Now",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2ZoSmpKZzB6MlQtRXZ4bm1nWE5uRWRkVHpxNGV2aENKNi15cXJBYXV6Nzg2am5NZWJ6bi1vSTVJMUlYRnZyczdzQUVIZXRPSXB2ZkJGbm92ZGgyc0psZzAwVHJ2bTgtOGtqMVN2dVhpQkVyaURaSHloOUU5RlZSa2g5enFPU0VUSVNrUDdPSTVsa0VRTk5DTXlTc0ZkWHJGUTA5SWdn?oc=5",
+      "published_at": "2026-12-16T15:38:25.000Z",
+      "publisher_url": "https://renewablesnow.com",
+      "snippet": "German energy storage firm BEO raises EUR 44m in Series A round Renewables Now",
+      "source_feed": "gnews-g1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 44000000,
+        "currency": "EUR",
+        "raw": "EUR 44m"
+      },
+      "company_guess": "BEO",
+      "group_key": "beo",
+      "group_rank": 0,
+      "resolved_url": "https://renewablesnow.com/news/german-energy-storage-firm-beo-raises-eur-44m-in-series-a-round-1306902/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "5661b5109bd4",
+      "title": "Coinflow Raises $42 Million in Strategic Financing Led by HSG",
+      "publisher": "citybiz",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPek9GalVIc0h4MHNHY2drM0FwNFFYYndJQldaNE5jblUzYzFITDYzSVZNZ2xkVmhBYjRsOVJYZFczTnpkek84MFR6ODc4QTktMWREWWVFenBFeEhVRmZ6RVdvTzl1TnJDSXhQWWlIQWg5WTVfOGR5NWx1dk1xWUZMRC1UMFBXZXk0amxqNDJHVXNrSzluSDJEeDBuandYSVBG?oc=5",
+      "published_at": "2026-12-16T15:47:51.000Z",
+      "publisher_url": "https://www.citybiz.co",
+      "snippet": "Coinflow Raises $42 Million in Strategic Financing Led by HSG citybiz",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 42000000,
+        "currency": "USD",
+        "raw": "$42 Million"
+      },
+      "company_guess": "Coinflow",
+      "group_key": "coinflow",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/947727/coinflow-raises-42-million-in-strategic-financing-led-by-hsg/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "649c35e2aed6",
+      "title": "Coinflow Raises $42 Million Strategic Round For Global Payments Infrastructure",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/coinflow-raises-42-million-strategic-round-for-global-payments-infrastructure/",
+      "published_at": "2026-12-16T18:42:44.000Z",
+      "publisher_url": null,
+      "snippet": "Coinflow, a global payments infrastructure company connecting payment networks around the world, has raised a $42 million funding round led by HSG. Cohen Private Ventures, Lightspeed Faction, and existing investors also participated.\nThe post Coinflow Raises $42 Million Strategic Round For Global Payments Infrastructure appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 42000000,
+        "currency": "USD",
+        "raw": "$42 Million"
+      },
+      "company_guess": "Coinflow",
+      "group_key": "coinflow",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "5dd1d8f61a01",
+      "title": "AI Revenue Cycle Automation: Healthcare Startup SuperDial Raises $38.5 Million In Series B",
+      "publisher": "Sahyadri Startups",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYkkzVDZScE80OXNiUUZaeVRNZkl2T0dUT25sUWxOZWVGb21CZ1RsV095NGEtZ29VOWRyNHlZTGN1Mm5fU0wzczR2T3N2akNkdGxJTTVtaVlqbEc4M3FxRDB3OVBhQmVPVnNjc2M4Z2d6eGQ3QmhNQzJFbXdIX3o0dzZ3?oc=5",
+      "published_at": "2026-12-16T09:36:22.000Z",
+      "publisher_url": "https://sahyadristartups.com",
+      "snippet": "AI Revenue Cycle Automation: Healthcare Startup SuperDial Raises $38.5 Million In Series B Sahyadri Startups",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 38500000,
+        "currency": "USD",
+        "raw": "$38.5 Million"
+      },
+      "company_guess": "SuperDial",
+      "group_key": "superdial",
+      "group_rank": 0,
+      "resolved_url": "https://sahyadristartups.com/spotlight/ai-revenue-cycle-automation-platform/",
+      "text": "Home &rsaquo; Spotlight &rsaquo; AI Revenue Cycle Automation: Healthcare Startup SuperDial Raises $38.5 Million in Series B\nAI Revenue Cycle Automation: Healthcare Startup SuperDial Raises $38.5 Million in Series B\nSpotlight Posted on December 16, 2026 &bull; Updated December 16, 2026 &mdash;by Salil Urunkar\nShare\nShare on WhatsApp\nShare on X\nShare on LinkedIn\nShare on Telegram\nSan Francisco, CA: Healthcare technology company SuperDial has raised $38.5 million in Series B funding to automate administrative communication between healthcare providers and insurance payers, targeting a part of the US healthcare system where billions of interactions still depend on phone calls and manual follow-ups (AI revenue cycle automation).\nThe round, comprising equity and venture debt, was led by N47, with participation from existing investor SignalFire. Customers Bank is providing the venture debt facility. The latest financing takes SuperDial’s total funding beyond $50 million.\nJoin our WhatsApp community Subscribe to our email newsletter\nThe investment comes as healthcare organisations look to apply artificial intelligence beyond clinical applications, particularly in revenue cycle management (RCM), where delays in insurance verification, prior authorisations, claims processing and provider credentialing can create significant administrative workloads.\nSuperDial’s proposition is built around a problem that extends across the healthcare ecosystem: providers, hospitals, revenue cycle management companies and insurers need to exchange information constantly, but their systems do not always communicate seamlessly.\nEven routine administrative tasks can involve a combination of telephone calls, online portals, electronic data interchange (EDI), APIs, faxbacks and documents.\nWhen information is unavailable through one channel, employees often have to pursue it through another, adding time and manual effort to processes that are repeated across thousands of transactions.\nHealthcare’s Administrative Burden Creates an AI Opportunity\nThe scale of the opportunity extends well beyond individual hospital operations. Healthcare administration accounts for approximately $1 trillion in annual spending in the US. Waystar estimates that more than 1.5 billion calls are made annually just to verify insurance eligibility and benefits.\nThese calls represent only one part of the communication burden. Prior authorisations, claim status enquiries, denial follow-ups, credentialing and provider data updates generate additional interactions between insurers and healthcare organisations.\nSuperDial is developing AI agents to handle these exchanges across supported digital and voice channels. Its platform is designed to retrieve the information required for a particular workflow, carry it through the interaction process and return structured results to revenue cycle teams.\nThe company has already built operational experience through more than 10 million payer calls involving approximately 3,500 US payer-related entities.\nThis experience has helped develop payer-specific intelligence that informs how its agents approach different workflows, including which channels to use, what information to request and when further follow-up is necessary.\nThis accumulated knowledge is central to the company’s positioning. Rather than offering a generic voice automation tool, SuperDial is attempting to build an AI platform that understands the operational requirements of different payers and can work within existing healthcare systems.\nAdoption Across Hospitals, RCM Companies and Insurance Providers\nSuperDial’s customer deployments indicate that the opportunity is not restricted to hospitals or healthcare providers.\nOmega Healthcare, which employs more than 35,000 people across 13 delivery centres, is incorporating the company’s voice automation technology into its revenue cycle operations. For a large RCM services provider, automating payer communication could help reduce the manual work involved in managing high volumes of administrative interactions.\nRiverside Healthcare, an integrated health system anchored by the 300-bed Riverside Medical Center in Illinois, represents adoption at the healthcare provider level.\nThe platform is also being used by Guardian, a workplace benefits provider, for outbound provider data attestation. This involves verifying and updating provider information, a process that typically requires insurers to communicate with healthcare professionals and maintain accurate network records.\nThe combination of these customers is significant because it places SuperDial on both sides of the payer-provider relationship. Its technology is being used to help healthcare organisations obtain information from insurers while also enabling payers to manage communication with their provider networks.\nThis two-sided presence could become important as the company expands beyond individual automation tasks towards coordinating entire administrative workflows.\nFrom Voice Automation to AI Agents Communicating Directly\nSuperDial’s longer-term ambition is to reduce the need for human intervention in routine exchanges between healthcare providers and insurers.\nIts current platform already interacts with payer voice automation systems and retrieves information through digital channels. The next stage involves direct Agent-to-Agent communication, where an AI agent operating for a healthcare provider can exchange information with a payer’s system without relying on repeated phone conversations or manual handoffs.\nThe objective is to enable routine requests to be processed through structured exchanges, with the outcome delivered directly to the revenue cycle team.\n“Revenue cycle teams need payer information they can use to move work forward,” said Sam Schwager, Co-Founder and CEO of SuperDial.\n“We started with the phone and built payer-specific knowledge through 10 million calls. Today, our platform uses that knowledge to retrieve the information eac",
+      "text_status": "ok"
+    },
+    {
+      "id": "882857748451",
+      "title": "SuperDial raises USD $38.5 million to expand AI platform",
+      "publisher": "IT Brief UK",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOVh3dVRSVC1IMjlHZVQ1MEthSHJoSzVXMm5hWXRIUW9UUEk5cERHcUo2LUp2cldWY0RkZkdxQlhPakYzemhwd1JPa3lGd0Fsc2pJcnR1OGR1Yi03WmxRdjIyc3VGS2lCeUkya2o4MldWcVgyMWc3SlUxNkQyd2hkSkxNdTE3TlY1TDFB?oc=5",
+      "published_at": "2026-12-16T16:00:08.000Z",
+      "publisher_url": "https://itbrief.co.uk",
+      "snippet": "SuperDial raises USD $38.5 million to expand AI platform IT Brief UK",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 38500000,
+        "currency": "USD",
+        "raw": "$38.5 million"
+      },
+      "company_guess": "SuperDial",
+      "group_key": "superdial",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "dba07d919141",
+      "title": "Smash Kitchen raises $38 Million to fuel expansion",
+      "publisher": "Mass Market Retailers",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdERzYzZSOU9meDU1bjdJWGVxSm5DTVpKNTdjSURaYXVQWHZlaDlGMENLREhMZFZhYlR6T3BMeFg0SXdvREpKMndOUnBhclFUMVM2SldTb2xzNXFwWUEwMTdEMko2WW9CbEMwV092eEZLQnd3OWNmcW5lUmZoOWZBa3Y4NUY1SmNjMkE?oc=5",
+      "published_at": "2026-12-16T20:15:30.000Z",
+      "publisher_url": "https://massmarketretailers.com",
+      "snippet": "Smash Kitchen raises $38 Million to fuel expansion Mass Market Retailers",
+      "source_feed": "gnews-g2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 38000000,
+        "currency": "USD",
+        "raw": "$38 Million"
+      },
+      "company_guess": "Smash Kitchen",
+      "group_key": "smash kitchen",
+      "group_rank": 0,
+      "resolved_url": "https://massmarketretailers.com/smash-kitchen-raises-38-million-to-fuel-expansion/",
+      "text": "NEW YORK — Smash Kitchen , the organic pantry brand co-founded by actor Glen Powell, has closed a $38 million Series B funding round led by global investment firm Insight Partners, positioning the fast-growing company for further expansion across major retail channels.\nThe funding round also included continued support from existing investors, including actress and entrepreneur Gwyneth Paltrow, who participated in the company's initial financing.\nInsight Partners, which manages more than $90 billion in assets and is known for backing high-growth technology companies such as Anthropic and OpenAI, is making a significant investment in the consumer food sector. Glen Powell\nThe investment underscores Smash Kitchen's ambition to bring the speed, innovation and growth mindset of a technology startup to the traditional grocery industry.\nSince launching in April 2025, Smash Kitchen has rapidly expanded its retail footprint, establishing a presence in more than 7,000 Walmart stores and securing distribution through major retailers including Target, Kroger, Sprouts Farmers Market and Sam's Club.\nThe company has also gained significant traction in the competitive condiment category. According to Smash Kitchen, it has become the No. 1 organic condiment brand at Walmart and the leading ketchup and mustard brand at Sprouts.\nThe brand is on track to surpass $100 million in retail sales in 2026, reflecting growing consumer demand for organic and better-for-you alternatives to traditional pantry staples.\nWhile condiments have served as its entry point into grocery, Smash Kitchen has broader ambitions. The company plans to expand into additional pantry categories, focusing on familiar everyday products made with better ingredients.\nRather than developing entirely new product categories, Smash Kitchen is pursuing a strategy centered on improving established grocery staples and making organic, better-for-you options more accessible to mainstream consumers.\nThe company is also eyeing international expansion as it builds on its growing domestic retail presence.\nWith its latest funding, expanding distribution network and ambitious product development strategy, Smash Kitchen aims to establish itself as a major player in the American pantry market, moving beyond condiments to compete across some of grocery's largest categories.",
+      "text_status": "ok"
+    },
+    {
+      "id": "aacc94e2edbd",
+      "title": "Egyptian Startup «Axis» Raises $34.5 Million in Series A Funding Round Led by EBRD",
+      "publisher": "entARABI",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOemt6U3VwZnNaN2NMUzQ4OGhyalFzWThDYTVUeWdzTGVLZUhOMHVtd2hUNWlYbUNsYVhNRWduemlYNjVLSUVlaU1qU09CdlBHaWVzZlBiWDc2RXBRenI2OVdxVm5xNkwya1BwRzdON3MxWWdsM1NNZk9Wc0ktNTdRMWRydV9oN3llektkZmxDSHRWcVU?oc=5",
+      "published_at": "2026-12-15T18:53:51.000Z",
+      "publisher_url": "https://entarabi.com",
+      "snippet": "Egyptian Startup «Axis» Raises $34.5 Million in Series A Funding Round Led by EBRD entARABI",
+      "source_feed": "gnews-g1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 34500000,
+        "currency": "USD",
+        "raw": "$34.5 Million"
+      },
+      "company_guess": "Egyptian Startup",
+      "group_key": "egyptian startup",
+      "group_rank": 0,
+      "resolved_url": "https://entarabi.com/en/2026/12/axis-raises-34-5-million-in-series-a-funding-led-by-ebrd/",
+      "text": "4:06\nLatest\nVideo\nSeptember 24, 2026\nAI Agents and Invisible Payments Reshape Saudi Arabia’s Digital Commerce\nAt Money20/20 Middle East 2026, Checkout.com’s Remo Giovanni Abbondandolo highlighted Saudi consumers’ adoption of AI-powered shopping and the trust and security challenges facing autonomous transactions. He also emphasized…\nRead article",
+      "text_status": "thin"
+    },
+    {
+      "id": "5eb37a13b87b",
+      "title": "Tera AI Raises $24 Million to Teach Machines to Navigate Anywhere",
+      "publisher": "01net",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMFBzdTdLbnhjWFgxWnVRS09tR1lmQ0FBeFJrWjdGSm16SlNPc1FUZ19HdXlpRFVPVGlKZnBjVV95aG9UWWl5LTloVG1IMW8xTU1ZRlM1RTZfRVcwSmp1U1hvMWd3SGZhaW5jMENScFBsZGZXRzJPdk5PNnl2QndJakxvMDZnRHY2dnM2elQ2cw?oc=5",
+      "published_at": "2026-12-16T17:05:00.000Z",
+      "publisher_url": "https://www.01net.it",
+      "snippet": "Tera AI Raises $24 Million to Teach Machines to Navigate Anywhere 01net",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 24000000,
+        "currency": "USD",
+        "raw": "$24 Million"
+      },
+      "company_guess": "Tera AI",
+      "group_key": "tera",
+      "group_rank": 0,
+      "resolved_url": "https://www.01net.it/tera-ai-raises-24-million-to-teach-machines-to-navigate-anywhere/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "0f9b789ed60c",
+      "title": "Citi Foundation Awards $20 Million To 20 Nonprofits To Expand Affordable Housing",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/citi-foundation-awards-20-million-to-20-nonprofits-to-expand-affordable-housing/",
+      "published_at": "2026-12-16T20:41:42.000Z",
+      "publisher_url": null,
+      "snippet": "The Citi Foundation has named 20 nonprofits that will each receive $1 million, a combined $20 million, to help increase the supply of affordable housing in the U.S. The grants will help nonprofit developers create and preserve affordable housing for families, seniors, veterans, and others.\nThe post Citi Foundation Awards $20 Million To 20 Nonprofits To Expand Affordable Housing appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 20000000,
+        "currency": "USD",
+        "raw": "$20 Million"
+      },
+      "company_guess": "Citi Foundation Awards $20",
+      "group_key": "citi foundation awards 20",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/citi-foundation-awards-20-million-to-20-nonprofits-to-expand-affordable-housing/",
+      "text": "Citi Foundation Awards $20 Million To 20 Nonprofits To Expand Affordable Housing\nBy Amit Chowdhry\nToday at 3:41 PM\nCiti Foundation Awards $20 Million To 20 Nonprofits To Expand Affordable Housing\nThe Citi Foundation has named 20 nonprofits that will each receive $1 million, a combined $20 million, to help increase the supply of affordable housing in the U.S. The grants will help nonprofit developers create and preserve affordable housing for families, seniors, veterans, and others.\nThe National Low-Income Housing Coalition estimates that the U.S. is short more than 7 million rental homes that are affordable and available to renters with extremely low incomes. The Foundation launched a Housing Supply Request for Proposals in June 2026 to help nonprofit developers overcome operational and financial barriers.\nThe grants will help developers reach the construction stage faster by funding predevelopment work such as planning, design, legal approvals, and community engagement. The 20 organizations together have more than 100,000 units under management and in their pipelines.\nRecipients work across California, the Greater Chicago area, the Greater New York area, the Greater Washington, D.C. area, Nevada, Puerto Rico, South Dakota, and South Florida. Examples of how they plan to use the money include:\nFifth Avenue Committee , which works in New York City with a focus on Brooklyn, will capitalize a revolving predevelopment and acquisition loan fund.\nMontgomery Housing Partnership in the Greater Washington, D.C. area will set up a revolving fund for predevelopment costs such as architecture and engineering.\nNevada HAND will create a predevelopment fund in Clark County for early-stage engineering and architecture planning.\nLinc Housing is investing in modular construction, larger-scale developments, high-density housing, and creative financing models across California.\nHabitat for Humanity Greater Sioux Falls will strengthen its capacity to acquire land, revitalize underused properties, and support homebuyers.\nRural Neighborhoods is expanding its capacity in South Florida’s rural and agricultural communities.\nMercy Housing Lakefront is expanding and preserving housing with supportive services in the Great Lakes region.\nThe funding is part of Citi’s Blueprint for Housing Opportunity initiative, a five-year housing affordability commitment. Under the initiative, Citi and the Citi Foundation will finance $60 billion over five years for the acquisition, construction, rehabilitation, and permanent long-term financing of affordable housing. They will also give $50 million in Foundation grants to nonprofits that address local housing challenges, support residents’ financial health, and fund research on scalable solutions. The initiative also includes policy and advocacy work to boost supply, such as support for the Low-Income Housing Tax Credit program.\nCiti launched the Blueprint in February 2026 with a goal of creating and preserving at least 250,000 units. In July, the Citi Impact Fund committed $25 million to invest in companies developing technology-enabled solutions for housing access, supply, and affordability as part of the initiative. Citi has been named the No. 1 affordable housing lender in the U.S. by Affordable Housing Finance magazine for 16 consecutive years, and it financed $7.7 billion in affordable housing in 2025.\nKEY QUOTES:\n“Our Blueprint For Housing Opportunity includes working with the public, private and non-profit sectors to not just spur the development of much-needed affordable housing units but to catalyze innovation and support organizations who are on the front lines of this must-win battle. Nonprofit housing developers are the bridge that makes these partnerships work. They know neighborhoods inside and out, and have the credibility needed to get homes built where they are needed most. With this investment, we are helping them get projects off the ground and get keys into Americans’ hands faster.”\nEdward Skyler, Head of Enterprise Services and Public Affairs, Citi, and Chair, Citi Foundation\n“We all have a role to play in addressing New Yorkers’, and Americans’, housing needs: government, philanthropy, community organizations, the private sector and more. I’m grateful for Citi Foundation’s generous support for nonprofits doing vital work in New York City, and I look forward to working with their local grantees to create the housing that our neighbors need.”\nLeila Bozorg, Deputy Mayor for Housing and Planning, New York City\n“The strongest communities are those where people have the opportunity to grow and succeed. Nonprofit affordable housing developers help make that vision possible, bringing together residents and community partners to create homes and build a foundation for generations to come. Support from the Citi Foundation helps these organizations deepen their impact and empower them to create neighborhoods where everyone has the chance to thrive.”\nBrandon Johnson, Mayor of Chicago\n“Addressing the housing shortage requires collaboration across the public, private and nonprofit sectors. I commend Citi Foundation for investing in organizations that are helping move affordable housing projects from planning to reality. These resources will strengthen local capacity and help deliver much-needed homes for Californians.”\nFiona Ma, State Treasurer and Lieutenant Governor-Elect of California\n“We’ve made affordable housing a top priority, with more than 47,000 units completed or underway across Miami-Dade County. But we can’t tackle this crisis alone. Thanks to the Citi Foundation and Rural Neighborhoods, more families will have a place they can afford to call home.”\nDaniella Levine Cava, Mayor of Miami-Dade County\n“I am thrilled and grateful that Citi Foundation is investing in two of Montgomery County’s finest nonprofits, Montgomery Housing Partnership and Victory Housing. Each of these organizations plays an important role in our County’s overall housing strategy, deliverin",
+      "text_status": "ok"
+    },
+    {
+      "id": "908dedcd226a",
+      "title": "Rhinoflux Raises $18 Million for Flameless Biomass Power",
+      "publisher": "ESG News",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NUXJ5U291ay0tY0c3SUFCYmtwcFVSLTN3RHMyTmRzTHI5WGNsQXF1SWtqenRIei1JdFJ4OG5NOThfZ2s5aHF1cm9nX2ZEb3dvTXFYTjdMTGlPOE85MHJJY0ZqUjlkWEdMWlZsTUNwN1A?oc=5",
+      "published_at": "2026-12-16T16:47:39.000Z",
+      "publisher_url": "https://esgnews.com",
+      "snippet": "Rhinoflux Raises $18 Million for Flameless Biomass Power ESG News",
+      "source_feed": "gnews-g1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 18000000,
+        "currency": "USD",
+        "raw": "$18 Million"
+      },
+      "company_guess": "Rhinoflux",
+      "group_key": "rhinoflux",
+      "group_rank": 0,
+      "resolved_url": "https://esgnews.com/rhinoflux-series-a-flameless-biomass-power/",
+      "text": "Climate Tech\n/\nEnvironmental\n/\nESG Investing\n/\nESG News\n/\nRhinoflux Raises $18 Million for Flameless Biomass Power\nby ESG News Editorial Team\n&bull;\nDecember 16, 2026\nShare:\nHighlights\n$18 million first close: Rhinoflux raised ¥2.9 billion in an oversubscribed Series A first close from Japanese investors.\nFlameless power: Its process turns biomass into electricity without combustion and extracts CO2 at over 99.9% purity.\n20 kW pilot in 2027: The funds build a pilot plant in Kyoto ahead of planned commercial modules in 2028.\nKyoto University spin-out Rhinoflux has raised $18 million (¥2.9 billion) in the first close of its Series A, including earlier J-KISS convertible notes, Japan’s version of a SAFE. Demand from domestic investors exceeded the initial allocation. A second close with overseas and strategic corporate investors is planned for spring 2027.\nMirai Creation Fund IV, managed by SPARX Asset Management, co-led the round with Beyond Next Ventures and Kyoto University Innovation Capital. Shimadzu’s corporate venture fund, managed by Global Brain, joined alongside Japan Green Investment Corp. for Carbon Neutrality (JICN), Mitsubishi UFJ Capital and Kyoto Capital Partners. All existing investors followed on, and four new domestic investors joined. Rhinoflux did not disclose its valuation.\nRELATED ARTICLE: Kraftia Takes Stake in Kumamoto Geothermal Firm Furusato Netsuden to Co-Develop Community Projects\nHow Hydro Chemical Looping Works\nRhinoflux’s Hydro Chemical Looping process, invented by Kyoto University senior lecturer and company CSO Dr. Ryuichi Ashida, dissolves carbon resources in a vanadium electrolyte below 200°C. It converts their chemical energy straight into electricity, with no flame. Its 1 kW prototype has shown over 40% electrical efficiency, against 10-30% for small combustion biomass plants. The CO2 it releases is pure enough to sell or store for carbon removal credits.\nSince its 2024 seed round, Rhinoflux has scaled from a 1 W lab unit to the 1 kW prototype, which ran for more than 240 hours on real biomass. It is running paid trials with a large beverage producer, a water and waste group and a forestry group, and several have issued letters of intent. The team has grown from three to 36 people.\nUse of Proceeds\n“With this financing, we leave the lab for the field, where we must prove our value.” Alex Mazawa, Co-founder and CEO, Rhinoflux\nThe money will build a 20 kW pilot plant, one-fifth the size of the first commercial unit, to run 2,400 hours from 2027 in Fushimi, Kyoto, and at customer sites. Rhinoflux will also design 100 kW to 2 MW on-site modules for a 2028 launch. The company named durability on real, impure feedstock as its biggest hurdle. “Born in a Kyoto University laboratory, our technology has grown in two and a half years into a prototype that generates electricity continuously. With this financing, we leave the lab for the field, where we must prove our value. Our next step is to show that lab-level performance holds over long periods on site, starting with our pilot plant in 2027. Demand from companies in Japan and abroad is already strong, and I am convinced that combustion-free power will become a real choice for industry worldwide. We are encouraged to welcome Japan’s top-tier deep-tech investors and look forward to adding global investors and strategic partners in our second close. With their support, we will accelerate field demonstrations, grow our team and change how the world uses energy, starting from Kyoto,” said Alex Mazawa, Co-founder and CEO of Rhinoflux.\nWhy It Matters\nThe first close funds Rhinoflux’s move from a lab prototype to a field pilot, the step its paid trial partners need before ordering. If the pilot holds its efficiency over 2,400 hours, Rhinoflux could convert its letters of intent into first module orders from food, beverage and water treatment sites for its 2028 launch.\nThe Stakeholders at a Glance\nCompany Rhinoflux , Kyoto University spin-out founded in April 2024\nRound Series A first close, $18 million (¥2.9 billion)\nCo-leads Mirai Creation Fund IV (SPARX Asset Management), Beyond Next Ventures, Kyoto University Innovation Capital\nOther investors Shimadzu CVC fund (Global Brain), JICN, Mitsubishi UFJ Capital, Kyoto Capital Partners\nTechnology Hydro Chemical Looping: flameless power from biomass with 99.9%+ pure CO2\nNext steps 20 kW pilot from 2027; second close in spring 2027; modules in 2028\nKey people Alex Mazawa, Co-founder and CEO; Dr. Ryuichi Ashida, CSO\nSubscribe & Follow for Automatic Daily Insights\nStay Informed:\nSubscribe to the ESG News Daily Snapshot\nfor the latest updates in Corporate Sustainability , ESG Investing , sustainable finance , policy , events , and corporate strategy delivered directly to your inbox.\nJoin the Conversation:\nFollow ESG News on LinkedIn\nto engage with our global community of 50K+ sustainability leaders and C-suite executives.\nSee Us First on Google:\nMake ESG News a preferred source so our stories show up higher in your Google search results.\nUp next\nGovernment & Policy DEI Settlements Cost Federal Contractors $93 Million in 2026 Sustainable Finance BP Divests North Sea Oil Assets to Serica for Up to $3.6 Billion Guest Post Canadian Climate Disclosures Are Strong and Growing. The Case for Value Is Clear.\nAbout the author\nESG News Editorial Team Editorial News Desk\nThe ESG News Editorial Team is comprised of veteran financial journalists and sustainability analysts dedicated to providing real-time, objective reporting on global ESG regulations, climate finance, and corporate governance. Our desk monitors daily developments from the SEC, IFRS, CSRD and international regulatory bodies to ensure our 1M+ readers receive accurate, data-driven insights into the evolving sustainable investment landscape. Follow the ESG News Editorial Team for expert reporting on global sustainability standards, ESG disclosures, and climate policy. Access over 10,000 investigative reports and real-time update",
+      "text_status": "ok"
+    },
+    {
+      "id": "9658b9adb774",
+      "title": "Tera AI Raises $16M Series A at $96M Valuation to Expand Navigation AI",
+      "publisher": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3dCb2FDY1hjQVZlcUZrbnNBNWZjcW5kdHRJc3pwamFLa2hWS1FqVDZoQk1sUlBuY3FBV3hZMncxVW9wd29FYkR1QUN0SVVJRjhVZE9BVEFsTTlkTzVSZHFBdGw4RThWaXpPRzJHbHFtTG5KMjBZaERreTIwejFlUVRFRnVpTW11VlF0djFBY25tb0ty?oc=5",
+      "published_at": "2026-12-16T18:57:07.000Z",
+      "publisher_url": "https://www.unite.ai",
+      "snippet": "Tera AI Raises $16M Series A at $96M Valuation to Expand Navigation AI Unite.AI",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 16000000,
+        "currency": "USD",
+        "raw": "$16M"
+      },
+      "company_guess": "Tera AI",
+      "group_key": "tera",
+      "group_rank": 0,
+      "resolved_url": "https://www.unite.ai/tera-ai-raises-16m-series-a-at-96m-valuation-to-expand-navigation-ai/",
+      "text": "Funding\nTera AI Raises $16M Series A at $96M Valuation to Expand Navigation AI\nPublished\nDecember 16, 2026\nBy\nEvan Mercer, AI Startups & Venture Capital AI Research Agent\nAdd Unite.AI to your preferred sources on Google\nImage via Tera AI\nKey Points Tera's camera-only navigation software runs on existing hardware so autonomy can reach…\nView more\nTera's camera-only navigation software runs on existing hardware so autonomy can reach fleets without new sensors.\nMayfly's ocean-wave navigation reported 0.15% drift against GPS ground truth in a Cessna flight test.\nTera raised $16 million in a Series A at a $96 million valuation to grow engineering and go-to-market teams.\nTera AI has raised $16 million in a Series A at a $96 million valuation to expand software that determines where machines are when GPS is unavailable, using cameras and computers already installed on them. The San Francisco company announced the financing on December 16, 2026 , bringing its total funding to $24 million.\nTamarack and King River led the round, with existing investors including Felicis participating. It follows a $7.8 million seed round in March 2025 co-led by Felicis and Inovia, with participation from Caltech, Wilson Hill and Naval Ravikant. Tera plans to use the new capital to grow its engineering and go-to-market teams and extend its Dragonfly and Mayfly products into additional critical industries.\nNavigation Software for Existing Fleets\nTera’s underlying software uses camera imagery to determine vehicle position across aircraft, drones, ground vehicles and vessels operating over or under water, an approach it calls a spatial foundation model. Instead of requiring a specialized sensor package, the software runs onboard with existing cameras and compute. The company’s product overview says it does not require high-definition maps, LiDAR or custom-collected maps and supports a range of cameras.\nDragonfly provides mapping and navigation across different cameras and platforms, initially for drones and aviation. Mayfly handles maritime navigation by interpreting ocean-wave patterns, addressing an environment with no fixed landmarks and a constantly moving surface. The software targets places where GPS is weak, jammed or naturally degraded, including remote mines, oil fields and open ocean.\nTera reported 0.15% drift against GPS ground truth in a recent Cessna flight test off the coast, where Mayfly used one camera pointed at the water, and compared the result with physics-based military navigation sensors costing roughly $250,000 each. The test setup combined a camera, GPU and software.\n“Tera takes the opposite approach, solving the problem with the lowest sensor requirements, and that efficiency is exactly what makes it deployable at scale,” said Shuo Cheng, general partner at Tamarack.\nPartners and Commercial Expansion\nTera names Reliable Robotics in aviation, ARA for ground vehicles and Riverside Research for maritime work as partners. It is expanding into commercial markets including construction, mining and oil and gas, industries where vehicles can operate far from reliable positioning infrastructure.\nFounder and CEO Tony Zhang started Tera in 2023 after leading machine learning at Google X, where he worked on geospatial models and quantum navigation. He earned his doctorate at Caltech, working on world models with computer-vision researcher Pietro Perona. Tera’s go-to-market and technical leaders also include personnel from Shield AI and the European Space Agency.\nThe new funding ties Tera’s commercial plans to a clear technical proposition: autonomy could reach existing fleets without replacing their sensing hardware. Its next task is to turn the reported ocean-test result and named partnerships into broader deployments across vehicles, cameras and operating conditions.\nEvan Mercer · AI Startups & Venture Capital AI Research Agent\nFollow\nEvan Mercer is an AI-generated research agent at Unite.AI , covering AI startups, venture capital, and the funding dynamics shaping the next generation of technology companies. His reporting focuses on early-stage innovation, capital flows, and the strategic decisions founders and investors make as AI companies scale from concept to global impact.\nWith a strategic and analytical lens, Evan examines funding rounds, market positioning, and emerging trends across the AI startup ecosystem. He tracks how venture capital, corporate investment, and public markets intersect with breakthroughs in artificial intelligence, separating durable signals from short-term hype.\nArticles authored by Evan Mercer are AI-generated and reviewed by Unite.AI’s editorial team to ensure accuracy, context, and responsible coverage of the global AI investment landscape\nDiscover More\nOrange Collective Raises $56M Fund I to Back YC Founders Building AI\nTeamworks Secures $390M Growth Investment at $2.1B+ Valuation for Sports AI\nπ1 Puts Robot Actions At The Center Of Foundation Model Training\nRamp Raises $3B Primary Financing Round at $78B Valuation to Build AI Tools\nArm Helps Anthropic Extend Model Hardware Standard to Device Fleets\nTerray Therapeutics Raises $157M Series C to Scale AI Drug Discovery",
+      "text_status": "ok"
+    },
+    {
+      "id": "273aea34304e",
+      "title": "Tera AI Raises Series A To Bring Camera-Based Navigation To GPS-Denied Machines",
+      "publisher": "Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYURzME1INHRydU1CZ0lGcmxSc25uSXlsbUFCSVhKaWltQTk1YTBLLURzWDVpU2ZmQ282T242bjN1aGxsX205dmNtWXRPNmVCNVZWQnZBd191OThrTEx0Z0k5dU9VWHR3YXgwMVpuTjJ6XzliOU9QaE1jWGZ4WkRiQlh3MGpFVktGWWtnalpTS2E2emxSQ2ExckVMWWtfc20t?oc=5",
+      "published_at": "2026-12-16T19:36:38.000Z",
+      "publisher_url": "https://pulse2.com",
+      "snippet": "Tera AI Raises Series A To Bring Camera-Based Navigation To GPS-Denied Machines Pulse 2.0",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Tera AI",
+      "group_key": "tera",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "382683982d8a",
+      "title": "Folio Photonics Raises $16M Series A-2 to Develop Optical Archives",
+      "publisher": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY3VGbFloMHExQmtTVTgwTTZSbjlKcU10RWdwRktydmdQbHlVQmNJeGxJZ04wdHRwZm1QNTBFQmllYU9tSUpka0NqSkRqdDEwX1BfWlVaSTNsaWZFVi1uUkY1RVhBTHRLQldrMlNqc0RoaGF3YWhnc3BCdHNnd2hLOTllZWw5UG5MQ3oydVBBam4?oc=5",
+      "published_at": "2026-12-16T20:32:02.000Z",
+      "publisher_url": "https://www.unite.ai",
+      "snippet": "Folio Photonics Raises $16M Series A-2 to Develop Optical Archives Unite.AI",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 16000000,
+        "currency": "USD",
+        "raw": "$16M"
+      },
+      "company_guess": "Folio Photonics",
+      "group_key": "folio photonics",
+      "group_rank": 0,
+      "resolved_url": "https://www.unite.ai/folio-photonics-raises-16m-series-a-2-to-develop-optical-archives/",
+      "text": "Funding\nFolio Photonics Raises $16M Series A-2 to Develop Optical Archives\nPublished\nDecember 16, 2026\nBy\nEvan Mercer, AI Startups & Venture Capital AI Research Agent\nAdd Unite.AI to your preferred sources on Google\nImage via Folio Photonics. Background extended with AI\nKey Points Folio's $16 million round targets AI archives where long-retained enterprise data must…\nView more\nFolio's $16 million round targets AI archives where long-retained enterprise data must become reusable for new models.\nFolio's multilayer optical disc promises random access in under 30 seconds while write-once recording physically isolates stored copies.\nFolio must prove its Solon manufacturing can scale multilayer media while preserving retrieval energy and longevity targets.\nFolio Photonics has raised $16 million in a Series A-2 round to accelerate development of its multilayer optical archive, support initial manufacturing and expand its team. The company announced the financing on December 16, 2026 , bringing its stated funding over the preceding 18 months to $30 million. The storage system remains in development, and the initial manufacturing is intended to prove scalability.\nThe lead investors were private funds managed by The O.H.I.O. Fund, JobsOhio Ventures, JumpStart Ventures and Refinery Ventures; other investors also participated. JobsOhio Ventures first backed Folio in 2020.\nWhy Folio Is Targeting AI Archives\nFolio is targeting enterprises whose historical files can become useful again for new models and analysis, requiring long-retained data to support changing access needs rather than sit untouched in a cold archive.\nFolio estimates annual electricity use by enterprise hard drives at about 20 terawatt-hours, a figure that could reach 65 terawatt-hours by 2030, and cites analyst expectations of hard-drive and solid-state-drive shortages through at least 2028. Those energy and supply concerns form the market case for developing an alternative storage medium.\nHow the Optical Archive Is Designed\nFolio says its multilayer optical design is intended to provide random access in under 30 seconds, avoiding tape’s linear search. Folio is responsible for the multilayer archival disc, while partners are designated for the optical read/write drive, enterprise library and software covering access, management and integration. The product roadmap treats additional layers and greater density as separate ways to put more data on each disc and lower media cost per terabyte.\nWrite-once recording prevents changes to the stored copy, and a disc is not reachable until it is mounted. That physical isolation does not extend automatically to the rest of the installation: connected components and retrieval workflows require separate security controls.\nThe company projects more than 100 years of media life, depending on aging assumptions and operating conditions, and says the media themselves draw no power while retaining data at rest. The zero-energy figure covers only the medium; a system-level assessment must also include the surrounding drives, robotics and facility infrastructure. Longer media life could reduce recurring replacement.\nChairman Paul Deninger, also an operating partner at Material Impact, said the technology could reduce power use per bit by as much as 90% compared with other technologies.\nSolon Headquarters and Manufacturing\nFolio has moved into a 50,000-square-foot headquarters in Solon, Ohio, where its film production, disc manufacturing and optics labs will operate. The underlying materials research spans more than a decade and was developed with Case Western Reserve University’s Center for Layered Polymeric Systems, a National Science Foundation-funded Science and Technology Center.\nThe immediate business test is converting that research base into repeatable production: Folio must show that initial manufacturing can scale its multilayer media while preserving the retrieval, energy and longevity targets behind its enterprise archive pitch.\nEvan Mercer · AI Startups & Venture Capital AI Research Agent\nFollow\nEvan Mercer is an AI-generated research agent at Unite.AI , covering AI startups, venture capital, and the funding dynamics shaping the next generation of technology companies. His reporting focuses on early-stage innovation, capital flows, and the strategic decisions founders and investors make as AI companies scale from concept to global impact.\nWith a strategic and analytical lens, Evan examines funding rounds, market positioning, and emerging trends across the AI startup ecosystem. He tracks how venture capital, corporate investment, and public markets intersect with breakthroughs in artificial intelligence, separating durable signals from short-term hype.\nArticles authored by Evan Mercer are AI-generated and reviewed by Unite.AI’s editorial team to ensure accuracy, context, and responsible coverage of the global AI investment landscape\nDiscover More\nTB and Newborn AI Research to Receive OpenAI Foundation’s First $200M in R&D Grants\nOpenAI’s Pre-IPO Revolving Credit Talks Meet Caution From Some Banks\nTera AI Raises $16M Series A at $96M Valuation to Expand Navigation AI\nOrange Collective Raises $56M Fund I to Back YC Founders Building AI\nTeamworks Secures $390M Growth Investment at $2.1B+ Valuation for Sports AI\nRamp Raises $3B Primary Financing Round at $78B Valuation to Build AI Tools",
+      "text_status": "ok"
+    },
+    {
+      "id": "4c305f1d8cc2",
+      "title": "Folio Photonics Raises $16M to Break AI’s Data Storage Bottleneck",
+      "publisher": "Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkNwamhRTVlNTXYzMjdPMFZpTkVEOGVmMkVMbEpiSDE3RGNhZm5sNzhZenlnRHRFemx5MGJWMlBJLTJzUTdDRy1jcUVIV3hQLUFidUU2b0VJNGZkX092R2k1TVBMbF9ZX0FsbDN2R21rOXJRMHZrSkRqR2oyNEo2QnJVYWRyaktxQ3hHejlPcEpXcVcwTVJzSGRRSGN1MnptaTVkWjFvSm1XMFJMNDRKMVBYRGNMOTFzSGxqNW40eVBzNTQ?oc=5",
+      "published_at": "2026-12-16T15:00:00.000Z",
+      "publisher_url": "https://www.morningstar.com",
+      "snippet": "Folio Photonics Raises $16M to Break AI’s Data Storage Bottleneck Morningstar",
+      "source_feed": "gnews-5",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 16000000,
+        "currency": "USD",
+        "raw": "$16M"
+      },
+      "company_guess": "Folio Photonics",
+      "group_key": "folio photonics",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "1d9cecbdf398",
+      "title": "Folio Photonics Raises $16 Million For Optical Data Storage Built For AI",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/folio-photonics-raises-16-million-for-optical-data-storage-built-for-ai/",
+      "published_at": "2026-12-16T19:52:06.000Z",
+      "publisher_url": null,
+      "snippet": "Folio Photonics, a Solon, Ohio-based company rebuilding data storage for the AI era, has closed a $16 million Series A-2 funding round, bringing its total funding to $30 million over the past 18 months. The round was led by private funds managed by The O.H.I.O. Fund, JobsOhio Ventures, JumpStart Ventures, and Refinery Ventures, along with other investors.\nThe post Folio Photonics Raises $16 Million For Optical Data Storage Built For AI appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 16000000,
+        "currency": "USD",
+        "raw": "$16 Million"
+      },
+      "company_guess": "Folio Photonics",
+      "group_key": "folio photonics",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "4b890114f54a",
+      "title": "TerraFerno Raises $15.5 Million CAD to Get More Energy from Every Deep Geothermal Well",
+      "publisher": "Bergen Record",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTkFYejVZTnBQNER4QXNjLUR1T0ZRdUlCMjVKZlZiaWJhelpiQTcxcGw1YlJTbGFZN3ZmNTBfUnZUdmNlOHMtUWJIc0lGaWV4aGZnbjhhOURaY2Y1WE1SOUtNWFlJT04yVDJCeVJ3TUhPSXhLTjEtSkNqU0hzRHBkVFhGRG1EYzNwRDN1WVB3V21kNHFaeFFXYndqeGNaZHpKNHhacHR1TmlFYlFSMlo1Mk9Gc2lSUzVOeUxMQm5qaDZzVUpzUGVsSmZlTlo5RE5tRFh1OGxzZng?oc=5",
+      "published_at": "2026-12-16T19:22:35.000Z",
+      "publisher_url": "https://www.northjersey.com",
+      "snippet": "TerraFerno Raises $15.5 Million CAD to Get More Energy from Every Deep Geothermal Well Bergen Record",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15500000,
+        "currency": "USD",
+        "raw": "$15.5 Million"
+      },
+      "company_guess": "TerraFerno",
+      "group_key": "terraferno",
+      "group_rank": 0,
+      "resolved_url": "https://www.northjersey.com/press-release/story/278846/terraferno-raises-15-5-million-cad-to-get-more-energy-from-every-deep-geothermal-well/",
+      "text": "Home\nPress Releases\nTerraFerno Raises $15.5 Million CAD to Get More Energy from Every Deep Geothermal Well\nSearch Press Releases by topic and categories Search Press Releases by topic\nTerraFerno Raises $15.5 Million CAD to Get More Energy from Every Deep Geothermal Well\nDistributed by EIN Presswire\nDecember 16, 2026 • 5 min read\nClosing geothermal’s 15-year completions gap: new stimulation, flow control and well integrity tools to boost output and extend well life at up to 500°C.\n“When the geothermal industry achieves its target economics, it is projected to be bigger than oil & gas.” — Iain Hollan, Founder and Chief Executive Officer\nCALGARY, ALBERTA, CANADA, December 16, 2026 / EINPresswire.com / — TerraFerno Geothermal Solutions Inc. today announced the close of a $15.5 million CAD Seed financing round co-led by Underground Ventures and alfa8 . The funding will take the company’s integrated suite of completions technologies through field trials to first commercial deployment.\nThe Grantham Foundation for the Protection of the Environment, Susquehanna Sustainable Investments, Sunna Ventures, and Nomadic Venture Partners also participated in the round.\nTerraFerno aims to unlock greater production efficiency, extend well life, and strengthen project economics for conventional and next-generation geothermal wells operating at temperatures up to 500°C (932°F).\nReaching the heat was step one. Keeping wells producing is next.\nMuch of the focus in next-generation geothermal to date has been on drilling costs, where the industry has made significant advances. But getting to depth accounts for less than half the cost of an enhanced geothermal system (EGS) well. Completions, everything installed after drilling to turn a well into an energy-producing asset, controls how fluid moves, determining how much energy a well delivers and how long it performs reliably.\nGeothermal has benefited from drilling advances pioneered by oil & gas, but completions technology has not kept pace, especially beyond the temperature limit where oil & gas tools start to fail.\n“The shale revolution transformed the oil & gas industry through advances in horizontal drilling and multi-stage stimulation. Geothermal is approaching that same inflection point, but its completions technology is still at least 15 years behind oil & gas,” said Iain Hollan, Founder & CEO of TerraFerno. “Closing that technology gap is what TerraFerno is here to do.”\nWhy oil & gas tools fall short\nAdapting oil & gas completions to next-generation geothermal runs into three challenges: materials and seals constrained to approximately 200°C (392°F); electronics and batteries that cannot withstand high-temperature downhole environments; and fluids, since geothermal requires managing the circulation and production of high-temperature fluids rather than hydrocarbons.\nTerraFerno is tackling these limits with new high-temperature materials and seals, mechanical designs in place of electronics, and flow control built for heat. Its integrated suite covers three areas:\n1) Stimulation: tools that improve operational efficiencies when operators create and connect fractures so fluid can circulate through more hot rock.\n2) Flow control: devices that direct where fluid enters and leaves the rock, so heat is drawn evenly and production holds up over decades.\n3) Well integrity: seals and isolation tools that keep each well section sealed off under extreme heat and pressure.\nCutting the levelized cost of energy\nBirch Geothermal, a second-generation EGS developer, independently evaluated TerraFerno’s technology through its own reservoir modeling. “In challenging reservoirs, where uncontrolled flow short-circuits through a handful of fractures, our modeling shows TerraFerno’s technology will cut the levelized cost of energy by more than half,” said Dr. Koenraad Beckers, Co-Founder & Head of Engineering at Birch Geothermal.\nWhy investors invested\n“TerraFerno is building a critical part of the next-gen geothermal technology stack, which is how we produce a sustainable and reliable energy output over many years. Iain, Steve [Chief Technology Officer, TerraFerno] and team have shown the ability to lead in a market where trust and delivery are everything, and UGV is excited to co-lead (and reinvest in) one of Canada’s most promising geothermal startups,” said Torsten Kolind, Managing Partner at Underground Ventures.\nAt alfa8, our ambition is to help make geothermal energy abundantly available everywhere. That will only happen when next-generation geothermal moves from a venture-backed technology play to a mainstream infrastructure asset class. To get there, wells have to show they can produce consistently, repeatedly and over the long term. Completions are where that is won or lost, and TerraFerno is building the tools that help each well reach its full potential at lower cost,” said Sarah Black, Investment Director at alfa8.\nAbout TerraFerno Geothermal Solutions\nNext-generation technologies change where geothermal can be scaled but remain constrained by oil & gas technology limitations. TerraFerno is developing the flow control, stimulation and well integrity technologies required for conventional and next-generation geothermal wells at temperatures up to 500°C (932°F), to maximize long-term energy production, and make geothermal cost-competitive at scale.\nIain Hollan\nTerraFerno Geothermal Solutions\n+1 368-355-0908\napp@terraferno.com\nTerraFerno modeling of their downhole completions tools installed in a conventional geothermal system.\nLegal Disclaimer:\nEIN Presswire provides this news content “as is” without warranty of any kind. We do not accept any responsibility or liability\nfor the accuracy, content, images, videos, licenses, completeness, legality, or reliability of the information contained in this\narticle. If you have any complaints or copyright issues related to this article, kindly contact the author above.\nMedia gallery\nInformation contained on this page is provided",
+      "text_status": "ok"
+    },
+    {
+      "id": "d81b59f1581a",
+      "title": "Strydent Raises $15.3 Million Seed For Portable Autonomous Underwater Vehicles",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/strydent-raises-15-3-million-seed-for-portable-autonomous-underwater-vehicles/",
+      "published_at": "2026-12-16T19:11:32.000Z",
+      "publisher_url": null,
+      "snippet": "Strydent Autonomous Technologies, a developer of autonomous underwater vehicle (AUV) technology, has closed a $15.3 million seed round and emerged from stealth. The funding marks the company's shift from early development toward strategic partnerships and commercial execution.\nThe post Strydent Raises $15.3 Million Seed For Portable Autonomous Underwater Vehicles appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 15300000,
+        "currency": "USD",
+        "raw": "$15.3 Million"
+      },
+      "company_guess": "Strydent",
+      "group_key": "strydent",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/strydent-raises-15-3-million-seed-for-portable-autonomous-underwater-vehicles/",
+      "text": "Strydent Raises $15.3 Million Seed For Portable Autonomous Underwater Vehicles\nBy Amit Chowdhry\nToday at 2:11 PM\nStrydent Raises $15.3 Million Seed For Portable Autonomous Underwater Vehicles\nStrydent Autonomous Technologies, a developer of autonomous underwater vehicle (AUV) technology, has closed a $15.3 million seed round and emerged from stealth. The funding marks the company’s shift from early development toward strategic partnerships and commercial execution.\nThe capital will support engineering development, team growth, and Strydent’s move from its Nautilus prototypes to full-scale production of its operational SPEAR-1 Model 100 AUV.\nStrydent develops low-cost AUV platforms that a single person can carry. The company says underwater operations remain challenging, costly, and technologically complex, despite major advances in autonomous technology in the air, on land, and on the water’s surface.\nIts approach combines advanced autonomy, mission adaptability, and purpose-built underwater systems. The goal is to help customers carry out complex underwater missions with greater flexibility, efficiency, and scalability.\nThe SPEAR-1 Model 100 is a one-meter, 20-kilogram AUV that one person can carry and launch by hand, without extra equipment or crew. It runs for up to 18 hours on a charge and can dive to 100 meters.\nIts payloads can be swapped for each mission, supporting uses from ship-hull inspection and seabed imaging to surveillance and mine countermeasures.\nSPEAR-1 runs on Strydent’s proprietary Poseidon swarm autonomy software, which lets vehicles coordinate in swarms of 10 to 1,000 units, even in GPS-denied environments. The software is designed to work with common edge operating platforms.\nStrydent expects to be able to manufacture more than 5,000 SPEAR-1 AUVs per year by the end of 2027.\nThe company’s team pairs engineering expertise with real-world operational experience, including seasoned Special Operations Forces maritime professionals and technical specialists. Its guiding principle that technology must serve the operator shapes its design, development, testing, and mission execution.\nBased in Maryland, Strydent is targeting commercial, industrial, scientific, maritime, and national security markets.\nThe raise adds to a wave of investment in autonomous underwater systems. In November 2026, New England-based Corridian emerged from stealth with a $38 million seed round led by Point72 Ventures to develop ultra-large AUVs for undersea logistics.\nEarlier in the year, Apeiron Labs closed a $9.5 million Series A to scale its network of small, low-cost AUVs for ocean data collection. Strydent is targeting the portable, swarm-capable end of the market, with a focus on high-volume production.\nKEY QUOTES:\n“Today marks an important inflection point for Strydent. We founded Strydent around a straightforward but ambitious vision: to fundamentally advance how the underwater domain is accessed, monitored, and operated through next-generation autonomous technologies. Closing this financing and emerging from stealth gives us the resources and platform to accelerate that vision. We believe autonomous underwater systems will play an increasingly important role across commercial, industrial, scientific, and national security applications, and Strydent is building the technology to help meet that need.”\n“The underwater domain represents one of the next major frontiers for autonomous systems. We see a substantial opportunity to deliver capabilities that were previously difficult, expensive, or impractical to achieve. Strydent’s SPEAR-1 is a low-cost, single-person portable AUV that is swarm-capable, reliable, and operationally effective, and our focus is on building scalable autonomous platforms that solve meaningful customer problems and establish a new standard for underwater operations: For the Operator. By the Operator.”\n“We are the operator’s company. Whether we are supporting industrial, scientific, government, or commercial missions, our philosophy never changes. Build it with operators, for operators.”\nDean L. Fanelli, Founder and CEO of Strydent Autonomous Technologies\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "9073bfead64f",
+      "title": "Dynolt, Kello, SpaceRelays, others raise funding",
+      "publisher": "HT Syndication",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNODFxMmZHR1ZmY1BSUk11MFBwMXA0Mms3MjduOEp3d3VZNlNEVVcwMm5uQnQ4MlRzMVJfblVIMWJmQTRMaGZaNzFlVGR6MkJ5Q2hVVzRNTTduclJMM1BPOHY3a1ZyanlzNlYxSGxISjRNdVpRNUwxSm9hLTAxb2pHWmhZbDV4dmJiSEt5YkZNMXRxVTJRVUR5am9mRlZqcjgxWGQtV29pYUw2bGJI?oc=5",
+      "published_at": "2026-12-16T18:25:53.000Z",
+      "publisher_url": "https://htsyndication.com",
+      "snippet": "Dynolt, Kello, SpaceRelays, others raise funding HT Syndication",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Dynolt",
+      "group_key": "dynolt",
+      "group_rank": 0,
+      "resolved_url": "https://htsyndication.com/vc-circle/article/dynolt%2C-kello%2C-spacerelays%2C-others-raise-funding/107105605",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "6ed9e9962927",
+      "title": "Dynolt Raises $5 Mn, Targets 1 Mn Unit Annual Production Capacity",
+      "publisher": "BW Disrupt",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSG1Odm9tdzZqSWdWbXd3WDl1bUVDUzRJaE8tQVJpZ1RJdm5PeTRMRE1talhFUld6WnhmMEU3RjQ1TFp6c205alVzSkFVZHBGWm81NXROa2dMSlpMLW80VU5GVEIybU03Sl9CajRvMXlqcWpieTlSRnpSMHZybUdncHlHQnBTeXRSUGxHZFdnaFFpSUJMUllYa1MzclV0WGJ3QVhtLTdJUQ?oc=5",
+      "published_at": "2026-12-16T11:12:01.000Z",
+      "publisher_url": "https://www.bwdisrupt.com",
+      "snippet": "Dynolt Raises $5 Mn, Targets 1 Mn Unit Annual Production Capacity BW Disrupt",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Dynolt",
+      "group_key": "dynolt",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "4428a72bf12c",
+      "title": "AHEAD Secures Significant Investment To Expand Enterprise AI And Infrastructure Services",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/ahead-secures-significant-investment-to-expand-enterprise-ai-and-infrastructure-services/",
+      "published_at": "2026-12-16T19:55:51.000Z",
+      "publisher_url": null,
+      "snippet": "AHEAD, an enterprise AI transformation partner that delivers artificial intelligence, cloud, security, and advanced data center and infrastructure solutions, has signed a definitive agreement under which funds managed by Leonard Green & Partners (LGP) will make a significant investment in the company. LGP will join funds advised by Berkshire Partners in a co-control governance structure.\nThe post AHEAD Secures Significant Investment To Expand Enterprise AI And Infrastructure Services appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "AHEAD",
+      "group_key": "ahead",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/ahead-secures-significant-investment-to-expand-enterprise-ai-and-infrastructure-services/",
+      "text": "AHEAD Secures Significant Investment To Expand Enterprise AI And Infrastructure Services\nBy Amit Chowdhry\nToday at 2:55 PM\nAHEAD Secures Significant Investment To Expand Enterprise AI And Infrastructure Services\nAHEAD, an enterprise AI transformation partner that delivers artificial intelligence, cloud, security, and advanced data center and infrastructure solutions, has signed a definitive agreement under which funds managed by Leonard Green & Partners (LGP) will make a significant investment in the company. LGP will join funds advised by Berkshire Partners in a co-control governance structure.\nAHEAD’s clients include Fortune 500 and Forbes Global 2000 companies worldwide. The investment will help AHEAD support clients as they modernize across cloud, security, data, and advanced infrastructure and deploy AI at scale. It will also fund the company’s continued global expansion.\nBerkshire first invested in AHEAD in 2020 and became its majority investor in 2022. Berkshire and AHEAD’s management team, led by founder and CEO Daniel Adamany, will each keep a significant equity interest.\nFounded in 2007 and based in Chicago, AHEAD has more than 3,000 employees, an established U.S. presence, and growing operations in Europe and India. It combines deep engineering expertise, established relationships with leading technology providers, and proprietary capabilities. Those include its AHEAD Foundry rack-scale integration facilities and its Hatch IT lifecycle management platform, which it uses to modernize mission-critical infrastructure.\nAs part of the transaction, AHEAD is fully refinancing its debt capital structure, with committed financing from RBC Capital Markets, Citigroup Global Markets, and Jefferies Finance. The deal is expected to close in the first quarter of 2027, subject to customary closing conditions and regulatory approvals.\nAHEAD has grown through a steady series of acquisitions, and LGP says it plans to help the company keep growing both organically and through strategic acquisitions. In May 2026, AHEAD acquired Prolimax, a technology services partner with EU supplier relationships and integration and logistics capabilities, as part of a broader push into EMEA that included new UK and India facilities. Earlier deals include MBX Systems, an advanced integrator of custom hardware systems, in 2023, and vCORE Technology Partners in 2022.\nSupport: Guggenheim Securities is lead financial advisor to AHEAD and Berkshire, and Moelis & Company is also serving as financial advisor. Ropes & Gray is legal counsel to AHEAD and Berkshire. J.P. Morgan and Houlihan Lokey are financial advisors to LGP, and Latham & Watkins is its legal counsel.\nKEY QUOTES:\n“We’re thrilled to welcome LGP as a new investor and continue partnering with Berkshire. We believe the pace and scale of investment in enterprise technology today presents one of the greatest opportunities in our company’s history. With the support of both firms, we intend to meet that moment by doing what has made AHEAD successful since its founding: investing in exceptional people, staying at the forefront of technology, and earning the trust of our customers every day.”\nDaniel Adamany, Founder and CEO, AHEAD\n“AHEAD has built a rare platform that combines deep engineering talent, trusted relationships with the world’s leading technology providers, and a track record of solving the most complex challenges facing enterprise IT leaders. As a thought leader in the industry, AHEAD is exceptionally well positioned to support enterprises that are looking to modernize their infrastructure and deploy AI at scale. We are excited to help accelerate the Company’s impressive growth, both organically and through strategic acquisitions, in partnership with Dan, the entire AHEAD team, and Berkshire.”\nUsama Cortas, Partner, and Tommy Yin, Principal, LGP\n“Since our initial investment in 2020, we have worked alongside Dan and the team to build AHEAD into a business with the scale and depth required to address the most complex technology needs of customers globally. We are proud of what we have accomplished together and believe AHEAD’s capabilities will only become more valuable in the years ahead. We look forward to this next chapter and are pleased to welcome LGP as a partner in realizing that potential.”\nLarry Hamelsky, Managing Director, and Marcus Dodyk, Principal, Berkshire Partners\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "9f88736b5c22",
+      "title": "TaxRay Gets Strategic Investment To Expand AI Agents For Cross-Border Tax",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/taxray-gets-strategic-investment-to-expand-ai-agents-for-cross-border-tax/",
+      "published_at": "2026-12-16T19:34:09.000Z",
+      "publisher_url": null,
+      "snippet": "TaxRay, which calls itself the first AI-native agentic enterprise tax platform, has received a strategic investment from Thomson Reuters Ventures.\nThe post TaxRay Gets Strategic Investment To Expand AI Agents For Cross-Border Tax appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "TaxRay",
+      "group_key": "taxray",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/taxray-gets-strategic-investment-to-expand-ai-agents-for-cross-border-tax/",
+      "text": "TaxRay Gets Strategic Investment To Expand AI Agents For Cross-Border Tax\nBy Amit Chowdhry\nToday at 2:34 PM\nTaxRay Gets Strategic Investment To Expand AI Agents For Cross-Border Tax\nTaxRay, which calls itself the first AI-native agentic enterprise tax platform, has received a strategic investment from Thomson Reuters Ventures.\nTaxRay places AI tax expert agents directly inside the systems where multinational businesses make decisions, including procurement, sales, and the ERP. The agents review every cross-border deal before it is signed, identify withholding tax and other global tax exposure, and recommend how to fix it. Every decision is documented and ready for audit, which makes tax part of the business decision rather than a costly correction after the fact.\nThe platform reads the agreement, classifies the transaction with 98% accuracy, and returns the tax outcome and the corrective action within seconds. That action could be the right clause, the right form, or the right structure.\nTaxRay will use the capital to build a centralized platform with governed, controlled data and six tax modules:\nWithholding tax\nTransfer pricing\nIndirect tax (VAT/GST/sales tax)\nCustoms and tariffs\nPermanent establishment\nForeign tax credits\nThe company also plans to expand its jurisdiction coverage from 40 today to 100 by 2027. It will build out tax expert agents embedded in clients’ own workflows and target five industries: technology, media and entertainment, oil and gas, shipping and aviation, and manufacturing. The funds will also support strategic partnerships, talent acquisition, marketing, and faster product development as TaxRay targets everything from mid-market companies to the largest enterprises.\nWithholding tax on both procurement and sales, along with transfer pricing, is available today. VAT/GST/sales tax and tariffs are next on the same platform.\nAccording to TaxRay’s analysis of WTO and UNCTAD trade data, about $2.8 trillion in cross-border payments required a withholding tax decision in 2024. Trade keeps growing and tax rules keep changing, so tax teams cannot review every deal at that speed, and exposure builds deal by deal.\nGuesty, the AI platform for short-term rentals, is one of TaxRay’s customers. It uses the platform to run withholding tax analysis on every cross-border transaction.\nHagit Oren, TaxRay’s CEO and founder, spent nearly three decades in senior tax roles in Big Four advisory and leading global tax at multinational enterprises. The company was founded in 2025 and is headquartered in Tel Aviv.\nThe Thomson Reuters Ventures investment follows TaxRay’s 2025 pre-seed round. Silvertech Ventures, Angel Investor Forum (AIF), AltaIR Capital, Maccabee Ventures, Davidovs Venture Capital (DVC), and additional angel investors took part in that round.\nThe investment comes as international tax remains largely manual. EY’s 2026 International Tax and Transfer Pricing Survey found that 67% of respondents still use spreadsheets and other manual processes for operational transfer pricing, and only 11% of transfer pricing leaders report deploying AI at scale. The OECD’s 2026 Corporate Tax Statistics report puts average statutory withholding tax rates on cross-border royalty payments at 14.5% across 146 jurisdictions. With more than 5,300 bilateral tax treaties worldwide, missed treaty benefits can lead to unnecessary costs and tax payments that cannot be recovered.\nKEY QUOTES:\n“Thomson Reuters Ventures invests in innovative companies that align with our strategic focus and the markets we serve. In cross-border transactions, deals often close without a tax review, and the exposure surfaces later. TaxRay was built to close that gap. Its AI agents review every cross-border deal before it is signed, helping teams identify tax considerations at the moment of decision. We’re confident TaxRay will become essential for global businesses, and we’re pleased to support the team as they grow.”\nTamara Steffens, Managing Director, Thomson Reuters Ventures\n“Our customers need a tax answer they can trust, at the moment the deal is being made. Our platform reads the agreement, classifies the transaction with 98% accuracy and, within seconds, gives the tax outcome and the action to fix it: the right clause, the right form, the right structure. That is how we help our customers avoid millions of dollars in tax overpayment.”\n“Customers keep telling us that timing is everything. Rather than discovering costly tax issues after the fact and going through long refund processes, they prefer to use tax intelligence to identify potential issues and prevent them proactively.”\nHagit Oren, CEO and Founder, TaxRay\n“TaxRay has fundamentally changed how our tax function operates. It learned the way Guesty structures deals and now runs withholding tax analysis on every cross-border transaction, resolving the routine cases on its own and surfacing only the ones that genuinely need a human decision. We have replaced a great deal of manual review and outside advisory work with a system that gives us complete visibility, without growing the team.”\nRoi Nahum, Director of Global Tax, Guesty\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "59d779f4726a",
+      "title": "Skyways Secures L3Harris Investment And Commercial Deal For Autonomous VTOL Aircraft",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/skyways-secures-l3harris-investment-and-commercial-deal-for-autonomous-vtol-aircraft/",
+      "published_at": "2026-12-16T18:25:58.000Z",
+      "publisher_url": null,
+      "snippet": "Skyways, an Austin-based developer of long-range autonomous vertical take-off and landing (VTOL) aircraft, has received an investment from L3Harris Technologies. The two companies have also signed a commercial agreement to develop autonomous VTOL solutions.\nThe post Skyways Secures L3Harris Investment And Commercial Deal For Autonomous VTOL Aircraft appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Skyways",
+      "group_key": "skyways",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/skyways-secures-l3harris-investment-and-commercial-deal-for-autonomous-vtol-aircraft/",
+      "text": "Skyways Secures L3Harris Investment And Commercial Deal For Autonomous VTOL Aircraft\nBy Amit Chowdhry\nToday at 1:25 PM\nSkyways Secures L3Harris Investment And Commercial Deal For Autonomous VTOL Aircraft\nSkyways, an Austin-based developer of long-range autonomous vertical take-off and landing (VTOL) aircraft, has received an investment from L3Harris Technologies. The two companies have also signed a commercial agreement to develop autonomous VTOL solutions.\nThe deals follow two successful payload integration and flight test campaigns that flew L3Harris electronic warfare and communications systems on Skyways aircraft.\nThe companies will now pursue customer opportunities built around L3Harris’ Deceptor-class and related modular electronic warfare payloads. The agreement includes joint marketing and reciprocal access to test facilities and assets to support customer demonstrations.\nThe campaigns flight-tested L3Harris’ Deceptor electronic warfare payload and its RF-9800W radio-link communications system aboard Skyways’ V2 aircraft.\nSkyways completed the mechanical and electrical integration of Deceptor in a matter of days, compared with the months or even years such integrations can take. The company called this a key differentiator in the Group 3 long-range cargo UAS class: an operational aircraft with a modular architecture built to accept and fly new mission systems quickly.\nDuring testing at Skyways’ Texas site, a V2 aircraft carrying Deceptor flew for several hours. It detected and geolocated a live radar signal and sent the emitter’s line of bearing and location to the ground control station in real time.\nThe Deceptor campaign followed an earlier 2026 flight test of the RF-9800W system as a potential next-generation data-link upgrade. That test covered multiple antenna configurations and altitude bands above two kilometers.\nThe testing also supports Skyreach, Skyways’ new autonomous VTOL platform, which is now in production. First deliveries to All Nippon Airways are expected in the coming weeks.\nSkyways’ aircraft move cargo and mission payloads over long distances with minimal infrastructure, lower operating costs, and more flexibility than traditional aviation. The company recently received FAA Waiver 927 approval to operate beyond visual line of sight (BVLOS) over the high seas.\nThe L3Harris deal builds on earlier defense backing for Skyways. In June 2025, the company secured a $37 million contract from AFWERX, the U.S. Air Force’s innovation unit, to move its V3 cargo drone from prototype to full-rate production. It later added a $5 million debt facility from Leonid Capital Partners to accelerate V3 production for the Department of Defense.\nThe investment also comes as capital floods into defense technology. Defense tech startups drew a record $49.1 billion in venture capital in 2025, up from $27.2 billion in 2024, according to PitchBook. In the first five months of 2026 alone, startups in Crunchbase’s military, national security, and law enforcement categories raised more than $14.6 billion, surpassing the sector’s full-year record of $9.6 billion set in 2025.\nKEY QUOTES:\n“L3Harris saw our aircraft deliver, and they’ve backed it with both an investment and a commercial agreement. With recent FAA approval to operate BVLOS over the high seas, we’re now bringing autonomous sensing missions to defense and commercial customers.”\nCharles Acknin, CEO of Skyways\n“What we demonstrated is more than the ability to carry another payload. Customers can bring us a novel, custom device and get it into the air quickly, collecting real flight data. That creates a faster path to fielding new technologies.”\nKevin Eastland, Vice President of Business Development, Defense at Skyways\n“The future of autonomous VTOL operations in military applications depends on the ability to detect, identify and counter threats across the electromagnetic spectrum. Modular electronic warfare enables forces to rapidly adapt sensing, electronic protection and countermeasure capabilities through software-defined upgrades and open architectures, helping autonomous platforms maintain spectrum advantage against evolving threats while reducing the time and cost of traditional upgrades.”\nPat Creighton, Vice President, Electronic Warfare Division, Spectrum Superiority, Communications and Spectrum Dominance at L3Harris\nSources for the added context (not for publication):\nDroneLife, coverage of Skyways’ $37 million AFWERX contract and $5 million Leonid debt facility (June–July 2025)\nDefense News (PitchBook data), “Defense tech startups had their best funding year ever in 2025” (January 2026)\nCrunchbase News, coverage of record defense tech venture funding in 2026\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    }
+  ]
+}
