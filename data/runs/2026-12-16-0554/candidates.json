@@ -1,0 +1,992 @@
+{
+  "run_date": "2026-12-16-0554",
+  "generated_at": "2026-12-16T05:55:58.368Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 100
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 55
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 97
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 68
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 49
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 64
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 36
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 42
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 43
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 46
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 46
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 30
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 59
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 1155,
+    "prefiltered": 117,
+    "dropped": {
+      "not_funding": 252,
+      "no_ai_hint": 122,
+      "below_min": 191,
+      "fund_close": 13,
+      "seen": 380,
+      "duplicate_link": 77,
+      "known_round": 86,
+      "noise": 3
+    },
+    "groups": 67,
+    "selected_groups": 21,
+    "candidates": 31,
+    "articles_fetched": 14,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "cloudflare signs 8 6 billion",
+      "company_guess": "Cloudflare signs $8.6 billion",
+      "amount_hint_usd": 8600000000,
+      "candidate_ids": [
+        "7541d07d3bd0"
+      ]
+    },
+    {
+      "key": "ashish agarwal",
+      "company_guess": "Ashish Agarwal",
+      "amount_hint_usd": 335000000,
+      "candidate_ids": [
+        "8923febbe3df"
+      ]
+    },
+    {
+      "key": "former sequoia",
+      "company_guess": "Former Sequoia",
+      "amount_hint_usd": 335000000,
+      "candidate_ids": [
+        "b258456c2442",
+        "388f89bf65bb"
+      ]
+    },
+    {
+      "key": "mettle capital",
+      "company_guess": "Mettle Capital",
+      "amount_hint_usd": 335000000,
+      "candidate_ids": [
+        "0ada11f522f0",
+        "17dd58b2d5cc"
+      ]
+    },
+    {
+      "key": "gravitics",
+      "company_guess": "Gravitics",
+      "amount_hint_usd": 270000000,
+      "candidate_ids": [
+        "595962bdabee"
+      ]
+    },
+    {
+      "key": "halter",
+      "company_guess": "Halter",
+      "amount_hint_usd": 255000000,
+      "candidate_ids": [
+        "90d150e87a2f"
+      ]
+    },
+    {
+      "key": "irregular",
+      "company_guess": "Irregular",
+      "amount_hint_usd": 200000000,
+      "candidate_ids": [
+        "ed007746b3ef",
+        "01e81b38a321",
+        "c98fdd97966e"
+      ]
+    },
+    {
+      "key": "goodfire",
+      "company_guess": "Goodfire",
+      "amount_hint_usd": 200000000,
+      "candidate_ids": [
+        "24debf84492c"
+      ]
+    },
+    {
+      "key": "all purpose",
+      "company_guess": "All Purpose",
+      "amount_hint_usd": 180000000,
+      "candidate_ids": [
+        "85f0f98b1594"
+      ]
+    },
+    {
+      "key": "doppel",
+      "company_guess": "Doppel",
+      "amount_hint_usd": 150000000,
+      "candidate_ids": [
+        "ece98720d435",
+        "6e79cd9e5dd0",
+        "f032e9005682",
+        "0a3aa6302ed1"
+      ]
+    },
+    {
+      "key": "westmag",
+      "company_guess": "Westmag",
+      "amount_hint_usd": 80000000,
+      "candidate_ids": [
+        "9bdbd185d0f7"
+      ]
+    },
+    {
+      "key": "nevis",
+      "company_guess": "Nevis",
+      "amount_hint_usd": 70000000,
+      "candidate_ids": [
+        "41e3d6231a31"
+      ]
+    },
+    {
+      "key": "aurascape",
+      "company_guess": "Aurascape",
+      "amount_hint_usd": 55000000,
+      "candidate_ids": [
+        "9c1e1c5396ea",
+        "a1f1198f07cf",
+        "967b4f1669f5"
+      ]
+    },
+    {
+      "key": "shizes ipsc cell therapy",
+      "company_guess": "Shize's iPSC cell therapy",
+      "amount_hint_usd": 44800000,
+      "candidate_ids": [
+        "c214109a822c"
+      ]
+    },
+    {
+      "key": "monarch quantum",
+      "company_guess": "Monarch Quantum",
+      "amount_hint_usd": 40000000,
+      "candidate_ids": [
+        "bd29ed306c12"
+      ]
+    },
+    {
+      "key": "egyptian axis",
+      "company_guess": "Egyptian «Axis»",
+      "amount_hint_usd": 34500000,
+      "candidate_ids": [
+        "965bc27ae273"
+      ]
+    },
+    {
+      "key": "spectral",
+      "company_guess": "Spectral Labs",
+      "amount_hint_usd": 27000000,
+      "candidate_ids": [
+        "d2582aee461a"
+      ]
+    },
+    {
+      "key": "bvio",
+      "company_guess": "BVIO Technology",
+      "amount_hint_usd": 22000000,
+      "candidate_ids": [
+        "eba6833380f8",
+        "1066a8ec4158"
+      ]
+    },
+    {
+      "key": "spectral",
+      "company_guess": "Spectral Labs",
+      "amount_hint_usd": 20000000,
+      "candidate_ids": [
+        "b2512c00d0de"
+      ]
+    },
+    {
+      "key": "almightycampus",
+      "company_guess": "AlmightyCampus",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "05fff57f610a"
+      ]
+    },
+    {
+      "key": "aktoria robotics",
+      "company_guess": "Aktoria Robotics",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "b1bd971b3dca"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "7541d07d3bd0",
+      "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdjFhY3lHTE1Db05kTkthMUpiVjE0Z2MwRzFROVh0NTZsMTdPNGU1cjlZTFN0OEtJV2RETmZjcXppQ1dNZGo2WXVyalVPQmszQjhleWE3QXlWMEtHOWdYdGE3WWdJSXZKSFI4Q0o0Y2dobTVsZVpIaVR6cmtWVThNQkpLV1gwdkcwYVFIRlRwNVFWMFRUakxrSjVudHE2Mi1pUU1TS1dlYjZwMTVXTUlZYzNCSmpHajltaXJiQ2xNejRSbGQ2LXpDTldiRmVuU2xHaXB2c1FCVU1xV3JD0gHiAUFVX3lxTE1SVjc5RjNMbUtjTnhjbEJxdjM1anNOY1VuSGMyY0taMUZEbW9XUWFnVUg3NXpqWTl4U29FX25IcEpuOXRmcDkwYWpyV0FVTW8xcXRpZVJrU28xbzlEWVNoZ1BVUHB3bm9PUXd1Yk1jUHJLczZ0RzVBN1hGRjU5elJkRjZqWnBrZjFaTEFTYmpTRDZ2WndqYkZwX2M4cjZBQS1selNQdWFrSEgxN29taHFuSFBlVjJkWkNhSGQtbk5Sb1N3Q1h4WDFPaVcyMlR1Nlo0aEZxTkZiaXFEcmpvd0pJNnc?oc=5",
+      "published_at": "2026-12-15T05:18:28.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts The Economic Times",
+      "source_feed": "gnews-7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 8600000000,
+        "currency": "USD",
+        "raw": "$8.6 billion"
+      },
+      "company_guess": "Cloudflare signs $8.6 billion",
+      "group_key": "cloudflare signs 8 6 billion",
+      "group_rank": 0,
+      "resolved_url": "https://m.economictimes.com/tech/artificial-intelligence/cloudflare-signs-8-6-billion-ai-deal-raises-revenue-forecasts/articleshow/136747027.cms",
+      "text": "Synopsis\nCloudflare said on Monday it signed a seven-year agreement worth more than $8.6 billion with an unnamed US-based AI company, as it looks to meet the surging demand for computing power needed to run AI agents at scale.\nListen to this article in summarized format Listen\nReuters The Cloudflare logo and binary code are seen in this illustration taken December 3, 2026.\nCloudflare said on Monday it signed a seven-year agreement worth more than $8.6 billion with an unnamed US-based AI company, as it looks to meet the surging demand for computing power needed to run AI agents at scale.\nShares of the cloud services firm rose more than 3% in extended trading.\nThe deal includes a $7.9 billion contract for CPU computing infrastructure and an expanded commitment of more than $750 million for cloud services\nCloudflare plans to deliver about 45% of the computing capacity by the end of second quarter next year and to be fully deployed by the end of 2027, the company said\nIt expects to spend about $2.3 billion on new equipment, using cash in hand\nCloudflare raised its fourth quarter revenue target to $875 million to $876 million to reflect the new agreement, from $845 million to $846 million earlier\nThe company also raised its full-year revenue outlook to $2.993 billion to $2.994 billion from $2.963 billion to $2.964 billion\nAdd as a Reliable and Trusted News Source\nAdd Now!\nRead more news on\nCloudflare AI deal Cloudflare $8.6 billion agreement Cloudflare revenue forecast AI computing infrastructure Cloudflare CPU computing contract\n(Catch all the Technology News News , and Latest News Updates on The Economic Times .)\n...more\nAdd Comment",
+      "text_status": "ok"
+    },
+    {
+      "id": "8923febbe3df",
+      "title": "Ashish Agarwal, Ishaan Mittal and Tejeshwi Sharma raise $335 million for Mettle Capital’s maiden fund",
+      "publisher": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMUFac0dHLTNFbHFpVmZQb1VVSlI1ZDlWSWlNWHdIaHBiS0ZEZTZlMGd6RkZZR2tVY1czX0RBTTRTcV81RWt2ZzhaSGJ1Z3Y5TkVDRDNYbFZQaFRVanVaLXdZcXpzdXFPWEZ0eUhUOWRyai1ZbTEwZXBIRTRGa2c5bDRKQk44MUJpQS1iOHotSWRiQ05saS1BM2l4cTZ0M1RPYjY2RHVMclBnb3Jpb1BlR3psc0VsbGJHbjROdUlidGE2NjBSUkNvVTJ4WnNfdkxsMGNuaTRRYV8tN1NuSjZnVkkzR0otbDFzSXQ3dE1PN0dmUXVtUU1Z0gH8AUFVX3lxTFBUYWZ4aERBWVcyMDZxUjBOekNXOG91WmxGOUVya0xLTTZuLTA2ZHdQNzY2cWFHVzJkRDhjX3NxaGVXUlN5ZENTeFBhZEs1VDMwNUpocDhGVmF1andwNjFwcVBha2lMVG42SXZPcFVTWnNIeUxBaFBwMUJiZkEtLU51aFVFdkJBaTZSbUFwcVhrZEhfTkk4ZlpxSkJsQlJpc0NGYUlhbklJa0xuMFA1TlNjLWY3UGRPRmJqQnpNNFdNbzlScFpfVGVCS1pIeDcwYjlDOWh0bUVXR2R4d1N6SlJUcmt4YnIzekNZQ3p2SG1PbTFxNjNrREhKa19fUA?oc=5",
+      "published_at": "2026-12-16T00:25:00.000Z",
+      "publisher_url": "https://www.moneycontrol.com",
+      "snippet": "Ashish Agarwal, Ishaan Mittal and Tejeshwi Sharma raise $335 million for Mettle Capital’s maiden fund Moneycontrol.com",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 335000000,
+        "currency": "USD",
+        "raw": "$335 million"
+      },
+      "company_guess": "Ashish Agarwal",
+      "group_key": "ashish agarwal",
+      "group_rank": 0,
+      "resolved_url": "https://www.moneycontrol.com/news/business/startup/ashish-agarwal-ishaan-mittal-and-tejeshwi-sharma-raise-335-million-for-mettle-capital-s-maiden-fund-14104701.html",
+      "text": "Select language English\nHindi\nGujarati\nSpecials\nSearch Quotes, News, Mutual Fund NAVs\nQuotes\nMutual Funds\nETFs\nCommodities\nFutures & Options\nUnlisted Shares\nCurrency\nNews\nTopic\nCryptocurrency\nForum\nNotices\nVideos\nGlossary\nAll\nMy Alerts\nGo Ad-Free\nHello, Login\nHello, Login\nLog-in or Sign-Up\nMy Account\nMy Profile\nMy Portfolio\nMy Watchlist\nMy Alerts\nMy Messages\nPrice Alerts\nMy Profile\nMy PRO\nMy Portfolio\nMy Watchlist\nMy Alerts\nMy Messages\nPrice Alerts\nLogout\nLoans up to ₹50 LAKHS\nFixed Deposits\nCredit Cards Lifetime Free\nCredit Score\nLoan against MFs\nChat with Us\nDownload App\nFollow us on:\n->->MC_ENG_DESKTOP/MC_ENG_NEWS/MC_ENG_BUSINESS_AS/MC_ENG_ROS_NWS_BUS_AS_ATF_728\nGo PRO Now PRO\nAdvertisement\nRemove Ad\nPRO\nMarkets\nHOME\nINDIAN INDICES\nGLOBAL MARKETS\nSTOCK ACTION\nAll Stats\nTop Gainers\nTop Losers\nOnly Buyers\nOnly Sellers\n52 Week High\n52 Week Low\nPrice Shockers\nVolume Shockers\nMost Active Stocks\nTECHNICAL TRENDS\nASSET CLASS RETURNS\nOPEN INTEREST TRENDS\nTRENDING STOCKS\nTECHNICAL ANALYSIS\nUNLISTED SHARES\nCORP LENS\nECONOMIC CALENDAR\nECONOMIC INDICATORS\nSTOCK SCANNER\nFundamental Scanner\nTechnical Scanner\nEARNINGS\nSECTOR ANALYSIS\nIPO\nUS MARKETS\nINDEX CONTRIBUTION\nPRE MARKET\nMARKET ACTION\nF&O\nFII & DII Activity\nMarket Turnover\nCorporate Action\nCorporate Filings\nPRO STOCK LISTS\nSEASONALITY ANALYSIS\nETFs\nBIG SHARK PORTFOLIOS\nBUSINESS GROUPS\nSTOCK IDEAS\nBONDS\nDEALS (Bulk, Block & Intraday)\nCOMMODITY\nCURRENCY\nCRYPTOCURRENCY\nNews\nLATEST NEWS\nElections 2026\nBUSINESS\nEconomy\nCompanies\nMutual Funds\nPersonal Finance\nIPO\nStartup\nDeals & Mergers\nBank Holidays 2026\nBanking\nNATION & WORLD\nIndia\nCity\nWorld\nPolitics\nDefence\nMARKETS\nStocks\nTechnical Analysis\nEquity Research\nCommodities\nCurrency\nGold Rate\nSilver Rate\nAQI\nEarnings\nSPECIAL\nTrends\nOpinion\nExplainers\nMC Buzz\nMC Features\nTECHNOLOGY\nPersonal Tech\nAuto\nFintech\nMEDIA\nPodcast\nPhotos\nVideos\nWeb Stories\nCRYPTO DASHBOARD\nIFSC CODE FINDER\nPETROL PRICE IN INDIA\nDIESEL PRICE IN INDIA\nECO PULSE\nMC LEARN\nOTHERS\nEntertainment\nSports\nLifestyle\nHealth and Fitness\nEducation\nJobs\nScience\nAstro\nReligion\nTravel\nEditor’s Picks\nTech\nIndia\nGamechangers\nPortfolio\nWatchlist\nCommodities\nMutual Funds\nEXPLORE\nHome\nTop Rated Funds\nCategory-wise MFs\nETFs\nLoan Against Mutual Funds\nGold Loan\nNFO\nLearn\nTOOLS\nReturns Calculator\nLumpsum SIP Balancer\nDelay Cost Calculator\nDISCOVER\nLong Term Wealth Generators\nNifty Outperformers\nSIP Leaders\nMF FORUM\nTRACK\nYour MF Investment\nMF Prices\nPersonal Finance\nEXPLORE\nHome\nInvesting\nInsurance\nBanking\nFinancial Planning\nProperty\nTools\nVideo\nAsk Expert\nExplainer\nNPS\nFIXED DEPOSIT\nFDs @ 8.15% p.a.\nFixed Deposit Comparison\nFixed Deposit Interest Calculator\nCorporate Deposits\nTAX\nIncome tax Filing Guide\nIncome Tax Calculator\nLTCG Tax on Property\nBANK HOLIDAYS 2026\nLOANS & CREDIT CARDS\nLoans\nLoans up to ₹50 LAKHS\nPick your Loan Amount\n₹50K Personal Loan\n₹1L Personal Loan\n₹2L Personal Loan\n₹5L Personal Loan\n₹10L Personal Loan\n₹15L Personal Loan\nTop Loan Providers\nRING\nPREFR\nL&T Finance\nFIBE\nCASHE\nBajaj Finserv\nAditya Birla Finance\nPersonal Loan\nLoan Against Mutual Funds\nGold Loan\nInstant Loan\nEMI Calculator\nPersonal Loan Articles\nTOOLS\nProvident Fund Calculator\nAssets Allocation Planning\nDebt Reduction Planner\nDebt Evaluation Calculator\nCurrent Expense Calculator\nMore Calculators →\nCREDIT CARDS LIFETIME FREE\nCredit Score\nFINANCE TRACKER\nREAL ESTATE : TRENDS & ANALYTICS\nGOLD PRICE TODAY\nUpcoming Chat | Previous Transcripts\nAll Schedule | Previous Transcript\nForum\nEXPLORE FORUM\nHomepage\nMembership Rules\nForum Topics\nAsk the Expert\nTop Boarders\nUSER PROFILE\nFORUM TOPICS\nLatest Threads\nStocks\nIndex\nGold\nPersonal Finance\nJust Posted\nMF FORUM\nPOLLS\nLatest Polls\nHistorical Polls\nMarket Sentiments\nSUPPORT\nFAQs\nCode of Conduct\nFeedback\nWrite to us\nVideos\nVIDEOS\nHomepage\nVideo on Demand\nMarkets With Moneycontrol\nMC Specials with Nalin Mehta\nWealth Formula\nLatha and the Leaders\nPolitical Economy\nInternational\nPODCAST\nHomepage\nPodcast on Demand\nThe Week on Dalal Street\nMarket Minutes\nMC Special Podcast\nSimply Save\nPolicy Talks\nLIVE TV\nHindi\nGujarati\nInvest Now\nWealth Review\nPowered By\nYour portfolio. Reviewed by experts.\nA complementary check for gaps and risk.\nStart Free review\nInvest in U.S. Stocks & ETFs\nPowered By\nBuild a Global Portfolio. Diversify Beyond India\nInvest in Apple, Nvidia, Microsoft, Tesla and 9,000+ U.S. stocks & ETFs. Start from just ₹1.\nInvest Now\nBusiness\nMarkets\nStocks\nEconomy\nCompanies\nTrends\nIPO\nOpinion\nEV Special\nEco Pulse\n15\nArray\n(\n[direction] => -1\n[utm_campaign] => News Article\n[market_status] => red\n)\nHome\nNews\nBusiness\nStartup\nAshish Agrawal, Ishaan Mittal and Tejeshwi Sharma raise $335 million for Mettle Capital’s maiden fund\nTrending Topics\nSensex Today\nEternal Stock Rating\nSvatantra Microfin IPO subscription\nAtomberg IPO Allotment Status\nGold and Silver Price Today\nAshish Agrawal, Ishaan Mittal and Tejeshwi Sharma raise $335 million for Mettle Capital’s maiden fund\nThe fund, launched by former Sequoia India and Peak XV Partners managing directors, will invest between $5 million and $30 million in around 20 companies, with a focus on AI, consumer, fintech and deeptech, the partners told Moneycontrol in an interview.\nChandra R Srikanth\n&\nTushar Goenka\nDecember 16, 2026 / 05:55 IST\nMettle Capital founders (L to R): Ashish Agarwal, Ishaan Mittal and Tejeshwi Sharma\nAshish Agrawal, Ishaan Mittal and Tejeshwi Sharma, former MDs and Partner at Peak XV Partners, have come together to launch Mettle Capital, an early-stage venture capital firm with a $335 million inaugural fund (around Rs 3,200 crore), betting that the next wave of value creation in India will be driven by artificial intelligence and a broader set of technology-led businesses.\nMettle Capital will invest between $5 million and $30 million in companies at the seed to Series B stages, the three partners told Moneycontrol in an interview. While early-stage investors are plentiful, the pool of backers thins as companies mature and move into Series B – another segment where Mettl",
+      "text_status": "ok"
+    },
+    {
+      "id": "b258456c2442",
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "publisher": "Jagmeet Singh",
+      "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "published_at": "2026-12-16T00:30:00.000Z",
+      "publisher_url": null,
+      "snippet": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+      "source_feed": "techcrunch-venture",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 335000000,
+        "currency": "USD",
+        "raw": "$335M"
+      },
+      "company_guess": "Three former Sequoia investors",
+      "group_key": "former sequoia",
+      "group_rank": 0,
+      "resolved_url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "text": "A partnership forged through school, college, and more than a decade of investing together at Sequoia Capital’s former India arm has culminated in a new $335 million venture capital fund. The new firm aims to back some of the country’s most ambitious founders building businesses for both domestic and global markets.\nThe firm is Mettle Capital , a Bengaluru-based venture capital firm founded by Ashish Agrawal, Ishaan Mittal, and Tejeshwi Sharma (pictured above, from left to right). All of them are former partners at Sequoia Capital India and Southeast Asia and later at its spinoff, Peak XV Partners. The trio left the venture firm in February and raised capital for their debut fund in about six months, Agrawal told TechCrunch.\nMettle plans to back about 20 companies, half the number a typical venture fund invests in, Agrawal told TechCrunch. He added that the fund would write initial checks of $5 million to $30 million in rounds ranging from seed to Series B.\n“We feel a very small set of companies will drive the vast majority of gains and of value creation associated with entrepreneurship,” Agrawal said.\nMost of Mettle’s capital came from international investors, including university endowments, foundations, pension funds, family offices, and funds of funds. Its domestic backers include 25 Indian startup founders, alongside family offices and foundations. Agrawal declined to name the fund’s limited partners or disclose the proportion of capital raised domestically.\nAll three partners are under 40 and have spent about 15 years investing in India’s startup ecosystem. Their previous investments include online brokerage Groww, payments infrastructure provider Razorpay, beauty and personal care company Honasa Consumer, and data management startup Atlan. More than 10 companies they have worked with have crossed $100 million in annual revenue and six have gone public in India, according to Mettle.\nThe personal ties among Mettle’s founders go back as far as middle school, where Mittal and Agrawal studied together. Mittal and Sharma attended college together, while Agrawal and Sharma have worked together for more than a decade.\nAfter years of backing others, with this new firm the three are now builders themselves. “We are founders, and we are excited about that opportunity,” Mittal said.\nThe trio is building Mettle as an equal partnership, operating out of a single office in Bengaluru. The firm currently employs six people, including three operating staff, and is hiring, Sharma told TechCrunch.\nStarting afresh with a small team has allowed the partners to build a structure intended to enable faster investment decisions, Mittal said. The firm is also using AI to improve its internal workflows, he said.\n“We have designed the firm around this idea that founders are increasingly choosing the investor they want to partner with versus the firm,” Agrawal described.\nThe trio’s departure from Peak XV earlier this year followed what the firm’s managing director, Shailendra Singh, previously described as an “internal disagreement.” Disputes over carried interest and payouts reportedly led to their departure. Mettle’s founders declined to discuss how their carried-interest arrangements differ from those at their former firm.\nMettle is part of a wave of new venture capital firms coming out from India this year. Other investors setting up their own include former Peak XV managing directors Shailesh Lakhani and Harshjit Sethi, who co-founded Ambition Capital, and former Mirae Asset Venture Investments India head Ashish Dave, who is setting up Sanskrit Capital. Former Fundamentum co-founder Ashish Kumar also launched Fundamentum Frontier Advisors, an investment firm focused on AI and deep tech.\nWhile Mettle has not earmarked a specific portion of its fund for AI startups, Sharma said about 80% of the deal flow the firm currently sees involves AI companies. “We don’t see AI as a vertical. We see AI as horizontal,” Sharma told TechCrunch.\nSharma expects AI to shift from capital-intensive areas such as infrastructure, semiconductors, and frontier models toward applications over the next five to 10 years. “That’s where Indian founders in the Indian ecosystem will really shine as founders build applications not just for domestic use cases for consumption and for consumers and enterprises in India but also consumers and enterprises globally as well,” he said.\nAlongside AI applications, Mettle is bullish on deep-tech opportunities in India. The returns generated by earlier investments in consumer and fintech startups will help fund more ambitious deep-tech ventures in the country, Sharma stated.\nTopics\nIndia , Peak XV Partners , Sequoia , Venture\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nJagmeet Singh\nReporter\nJagmeet covers startups, tech policy-related updates, and all other major tech-centric developments from India for TechCrunch. He previously worked as a principal correspondent at NDTV.\nYou can contact or verify outreach from Jagmeet by emailing [email protected] .\nView Bio\n2027\nSan Francisco\nGet an Early Peek at the Next TechCrunch Disrupt\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\nSign up for our waitlist\nRegister Now\nMost Popular\nOracle said it immediately sold Microsoft’s abandoned GPUs\nJulie Bort\nOpenAI’s Skydive offers high-speed voice-controlled computer use\nTim Fernholz\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams\nSarah Perez\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library\nSarah Perez\nAI agent Instinct rolls out its own app ahead of WhatsApp removal\nIvan Mehta\nGovernment immigration systems around the world exposed millions of people’s passports and travel data\nZack Whittaker\nNvidia has reduced CEO Jensen Huang’s salary to $1\nRussell Brandom",
+      "text_status": "ok"
+    },
+    {
+      "id": "388f89bf65bb",
+      "title": "Former Sequoia Partners Raise $335 Million for India Startup Fund",
+      "publisher": "www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kdHdZVzdWY3lBcnd0MjNyZDI0U3dCSEdrZFp3RUxyRWZRS3ZiT3doNXgwQ3hjTXRHTjdmaXZ1SFBMZEV2SW1fTFZqLXNUWk9pbWZLQ0U1c2M?oc=5",
+      "published_at": "2026-12-16T00:35:00.000Z",
+      "publisher_url": "https://www.tokenpost.com",
+      "snippet": "Former Sequoia Partners Raise $335 Million for India Startup Fund www.tokenpost.com",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 335000000,
+        "currency": "USD",
+        "raw": "$335 Million"
+      },
+      "company_guess": "Former Sequoia",
+      "group_key": "former sequoia",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "0ada11f522f0",
+      "title": "Mettle Capital launches with a $335 million inaugural fund to back India's most ambitious founders",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/mettle-capital-launches-with-a-335-million-inaugural-fund-to-back-indias-most-ambitious-founders-302968186.html",
+      "published_at": "2026-12-16T01:00:00.000Z",
+      "publisher_url": null,
+      "snippet": "Backed by leading global institutions and 25 of India's prominent start-up founders, the firm will invest at Seed to Series B stages in Artificial Intelligence, Consumer, Fintech and Deep-tech sectors. BENGALURU, India, Dec. 16, 2026 /PRNewswire/ -- Mettle Capital, an early-stage venture...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 335000000,
+        "currency": "USD",
+        "raw": "$335 million"
+      },
+      "company_guess": "Mettle Capital",
+      "group_key": "mettle capital",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/mettle-capital-launches-with-a-335-million-inaugural-fund-to-back-indias-most-ambitious-founders-302968186.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "17dd58b2d5cc",
+      "title": "Mettle Capital launches with a $335 million inaugural fund to back India's most ambitious founders",
+      "publisher": "StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObjVmMHphNmlzM0xNS3NNYk1RRm1XLWV3VUs4V0JQUG1IZVlmNG00eU42RE4wcnZoQzlNbzFlVVZkS3pHbGVBOGdGbEY2N3Nqdk5iMDE5TDljRlBLMlJmbEMyTTRCcTBTV0RJUXpleV9kWjJqNE53ZkRNWGkzcmJRb05iSHI2T1hqazlBQmNkSkp6djhBMkxOYk9FbHg4d3ZYMS1MUmNreTdsZDJVb3dPelFYbnViRlpUdFpxdE5KOEcwa1BuT196ZDV6alBrazV1NnJWYjVVd0ttdXNSa0FYUjE1eHRkRkFIQ1E?oc=5",
+      "published_at": "2026-12-16T01:01:49.000Z",
+      "publisher_url": "https://www.streetinsider.com",
+      "snippet": "Mettle Capital launches with a $335 million inaugural fund to back India's most ambitious founders StreetInsider",
+      "source_feed": "gnews-g8",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 335000000,
+        "currency": "USD",
+        "raw": "$335 million"
+      },
+      "company_guess": "Mettle Capital",
+      "group_key": "mettle capital",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "595962bdabee",
+      "title": "Marysville space firm Gravitics secures $270 million cargo deal",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlFmczV2cXVadzdmYzdkUmd2QTBlb2dkYjE1ZlRRaWZoYzBhcnA3dWhRNGtIbUtqUWUwWG5oME5fZXBjclhwdUw5eVBPSTlFVjgyai13NnNzQzBhb21aa2RFbVhDZ005Rl82QlJPem1ycjA1UWh1R0ZLSmNDR0liSjlFSndYTndRV2FXSUNiMzdOcmJhVWRWNE9ZVDNWaWFYVzZ1OFN5YUw?oc=5",
+      "published_at": "2026-12-15T22:04:00.000Z",
+      "publisher_url": "https://www.bizjournals.com",
+      "snippet": "Marysville space firm Gravitics secures $270 million cargo deal The Business Journals",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 270000000,
+        "currency": "USD",
+        "raw": "$270 million"
+      },
+      "company_guess": "Gravitics",
+      "group_key": "gravitics",
+      "group_rank": 0,
+      "resolved_url": "https://www.bizjournals.com/seattle/news/2026/12/15/gravitics-axiom-space-station-international-nasa.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "90d150e87a2f",
+      "title": "Halter Raises $255 Million Series F At $5.3 Billion Valuation For Smart Cattle Collars",
+      "publisher": "Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeWJOV0djdmNRQ2JVajRvTUwxUzNMWFB1dzhVX1FMSy14WDBFVy1LZV92NERBLTZOaHhwREpoX2o3ME5MZ3QxM0l4WG1BclRvamtjckV6MGMyVGZ0X0p6cFlHc1RTUzNXSFVwTWdqVFNSSmZ5Ni1SdjAtTVN5aGRLcjIwMWZXZHg1TUJGRlhSbVc4WjN2ci16Mm9jbUhXUFljVThoQmJndw?oc=5",
+      "published_at": "2026-12-15T19:00:10.000Z",
+      "publisher_url": "https://pulse2.com",
+      "snippet": "Halter Raises $255 Million Series F At $5.3 Billion Valuation For Smart Cattle Collars Pulse 2.0",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 255000000,
+        "currency": "USD",
+        "raw": "$255 Million"
+      },
+      "company_guess": "Halter",
+      "group_key": "halter",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/halter-raises-255-million-series-f-at-5-3-billion-valuation-for-smart-cattle-collars/",
+      "text": "Halter Raises $255 Million Series F At $5.3 Billion Valuation For Smart Cattle Collars\nBy Amit Chowdhry\nYesterday at 2:00 PM\nHalter Raises $255 Million Series F At $5.3 Billion Valuation For Smart Cattle Collars\nHalter, which makes solar-powered smart collars that let ranchers manage cattle from their phones, has raised $255 million in Series F funding at a $5.3 billion post-money valuation. The company’s valuation has more than doubled since the start of the year. Blackbird led the round alongside new investors ICONIQ and DST Global. Skip Capital, BOND, Founders Fund, and Icehouse Ventures also participated.\nHalter has sold more than 2.5 million collars worldwide, including more than 700,000 in the U.S. It produced more than 1 million collars in the past quarter alone to meet demand.\nThe collars guide animals with sound and vibration, allowing ranchers to move cattle and plan grazing without building or maintaining a physical fence. The app also helps them monitor the health and fertility of their herds.\nFarmers and ranchers have used Halter to draw more than a million miles of virtual fencing around the world.\nThe company introduced several products this year, including a collar that connects directly to satellites and works without towers or cell coverage. Halter says it is the only virtual fencing collar with that capability.\nIt also launched Beef Pro, which supports grazing and detects heat and calving, and Mav, an AI advisor that turns collar data into daily recommendations.\nHalter will use the funding to speed up product development and add deeper animal health and pasture tools. It also plans to grow its commercial, field, and support teams in the U.S., New Zealand, and Australia.\nThe company intends to expand into Argentina, Uruguay, Brazil, and Canada.\nSeparately, Halter held its first employee share sale, which allowed longer-term staff to sell a portion of their vested shares to investors. The company grants share options to every employee.\nCraig Piggott founded Halter in 2016. Headquartered in Auckland, New Zealand, the company employs more than 800 people and supports thousands of farmers and ranchers across New Zealand, Australia, and the Americas.\nKEY QUOTES:\n“This funding means we can be more ambitious and make more things happen, faster. We didn’t start Halter to raise money, and we don’t see this as a milestone. It’s a commitment to the ranchers who’ve trusted us with their operations. The number we really care about is how many of them are growing more grass, running more cattle and getting their evenings back.”\n“Our team backed Halter before most people had heard of it, and plenty of startups promise that’ll pay off one day. It’s good to actually deliver on that. The vast majority of the team chose to keep 100% of their shares anyway, which tells you how they feel about what’s coming.”\n“Ranchers are the heroes of the Halter story, and they’re adopting it faster than we could have ever dreamed. It’s a privilege we don’t take lightly, and we’ve got so much more to come.”\nCraig Piggott, Founder And CEO Of Halter\n“We first invested when Halter had three customers and have doubled down every round since. After beating every forecast for eight quarters in a row, with growth accelerating at scale across three continents, we are delighted to again lead this investment round. Halter is not just a product, it has become a movement.”\nSam Wong, Partner At Blackbird\n“Before partnering, we spoke with hundreds of ranchers, and none of them saw a real alternative to Halter. In our view, the product is years ahead of others in the category, and it’s quickly becoming a key tool for American ranchers.”\nRoy Luo, General Partner At ICONIQ\n“Halter is already demonstrating how the convergence of AI, robotics and space technology can transform the agricultural industry, and we believe there is much more to come. We are pleased to support Craig Piggott and his exceptional team and are excited about the next chapter of their journey.”\nJohn Lindfors, Co-Founder And Managing Partner Of DST Global\n“Halter has transformed the way we manage cattle, giving us the ability to graze with intention and put animals exactly where they can have the greatest impact. The result has been healthier pastures, better utilization of our land, and less dependence on synthetic fertilizers and chemicals. This tool has allowed us to build a more sustainable operation with less labor. For us, Halter isn’t just changing how we manage cattle, it’s changing how we care for the land.”\nLee Jespersen, Nebraska Rancher And Halter Customer\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "ed007746b3ef",
+      "title": "Frontier AI Security Lab Irregular Raises $200M Series B at $1.5B Valuation",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpdXdyT19DSHU3YW5XTUVJYlpPeWRhdzM4QTBGTjM1SnVjLUpSXzZ5NXdxMkZJMzgzX0pkNjJNMDk0Zk1BaERyLS1PNkFOeWdTTWFN?oc=5",
+      "published_at": "2026-12-15T20:22:01.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "Frontier AI Security Lab Irregular Raises $200M Series B at $1.5B Valuation Wowtale",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 200000000,
+        "currency": "USD",
+        "raw": "$200M"
+      },
+      "company_guess": "Irregular",
+      "group_key": "irregular",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2026/12/16/236487/?utm_source=rss&utm_medium=rss&utm_campaign=frontier-ai-security-lab-irregular-raises-200m-series-b-at-1-5b-valuation",
+      "text": "Irregular, a frontier AI security lab that tests advanced AI models and builds defenses against them, has raised a $200 million Series B at a $1.5 billion valuation. The company says the round more than tripled its valuation.\nGreenoaks led the round, with participation from Thrive Capital , Sequoia Capital , Redpoint Ventures , Swish Ventures and several angel investors. Sequoia and Redpoint also led the company’s $80 million Series A in September 2025, when it was still known as Pattern Labs.\nThe problem: AI is advancing faster than security\nIrregular is built around a simple worry: AI is getting more capable faster than security can keep up. In February, the company gave AI models a cyber challenge none could solve. By April, the strongest model could solve it occasionally, at an expected inference cost of roughly $2,000. By June, several models could solve it reliably for about $20.\nThe company says rising AI capability lifts offense faster than defense. Costs are falling roughly tenfold a year, and models play a growing role in their own development. Capabilities now limited to frontier models are expected to become widely accessible within months, which narrows the window for building effective defenses.\nHow Irregular works\nIrregular works directly with OpenAI, Anthropic, Google DeepMind and Meta, among others, which gives it a firsthand look at the most advanced models. It evaluates what those models can do, how reliably and at what cost, then uses the results to design defenses against future threats. It also works with critical organizations across industries.\nA central focus is what the company calls differential defensive acceleration: improving AI’s defensive capabilities without making it stronger at offense. Irregular also builds containment and control infrastructure meant to keep systems that are more capable than their overseers reliably controllable. As autonomous agents begin to work in coordinated swarms and modify their environments with little human involvement, securing individual models will no longer be enough, the company says. Security will also have to account for how autonomous systems interact and evolve at a scale beyond direct human supervision.\n“We are rapidly approaching a point where the technology that is being built will be more capable than we are, and the foundations we establish today will shape how that technology evolves,” said Dan Lahav , co-founder and CEO of Irregular. “We need to advance our ability to defend and maintain control faster than AI advances its ability to cause harm.” Co-founder Omer Nevo serves as CTO.\nPatrick Backhouse, a partner at Greenoaks, said the economy gets the full benefit of AI only if it is defended as hard as it is built. “Irregular tests the most advanced models before the public sees them, so it knows what attackers will be able to do before they can do it,” he said. “Within a few years, we expect nearly every company will run on AI agents, and each one will need defenses built by someone who has seen the next model first.”\nIrregular will use the new capital for research and engineering hiring, compute and training infrastructure, and secure environments for work on increasingly autonomous systems, including their containment and control. It plans to keep partnering with AI labs, governments and industry leaders to protect critical systems.\nA crowded field with different approaches\nInvestors are backing a growing number of companies that secure AI systems, though each takes on a different part of the problem. Irregular works with model developers to test models before release and to research defense and control. Other companies focus on the risks that appear once businesses deploy AI.\nHiddenLayer builds AI security tools for enterprises. It raised a $100 million Series B led by Delta-v Capital in September, and its annual recurring revenue grew more than tenfold in a year. Alice , formerly ActiveFence, focuses on AI trust and safety. It raised $140 million led by Apax Digital in August, bringing its total funding to $280 million.\nRunlayer , which offers a platform for controlling AI agents inside companies, closed a $90 million Series B led by ICONIQ this month. It was the company’s third round in a year, bringing total funding to $132 million.",
+      "text_status": "ok"
+    },
+    {
+      "id": "01e81b38a321",
+      "title": "Irregular Raises $200M At A $1.5B Valuation | Greenoaks Leads",
+      "publisher": "Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE50TURwUktmTThLTlJpUU1zakN1MnF0ZVJGZFVsNkJsR3RqQjhPME44MkZYZHRKVWV3ZURN?oc=5",
+      "published_at": "2026-12-15T19:08:34.000Z",
+      "publisher_url": "https://t.co",
+      "snippet": "Irregular Raises $200M At A $1.5B Valuation | Greenoaks Leads Howl.Link",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 200000000,
+        "currency": "USD",
+        "raw": "$200M"
+      },
+      "company_guess": "Irregular",
+      "group_key": "irregular",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c98fdd97966e",
+      "title": "Irregular raises $200 million to help keep AI agents in bounds",
+      "publisher": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ORzNKSDdLTFJwdEtGSk53S3JIM2UtVFh4c0g4Z09YZk1nZHdpTml6ekZhVHV6T2ExbWhRRjJ3SnpjakxV?oc=5",
+      "published_at": "2026-12-16T00:51:04.000Z",
+      "publisher_url": "https://digg.com",
+      "snippet": "Irregular raises $200 million to help keep AI agents in bounds Digg",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 200000000,
+        "currency": "USD",
+        "raw": "$200 million"
+      },
+      "company_guess": "Irregular",
+      "group_key": "irregular",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "24debf84492c",
+      "title": "Goodfire raises $200 million to reverse-engineer a large language model",
+      "publisher": "news.lavx.hu",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWkI3ZmhsVmtTdTVLU3AwRHMyVU1VR2NRSEdXTWs1aHB1RjY2TDZVc3Q0cUV5SGZQemdxXzlVbUF3eHJOZWNSMFdlajFjT01heW9GSlJNYzdaQ2w1dm85MWc0RlVCenpUSkJaYndYanIwaGJBdkhWenVwY09xSFl0SHlFTkZrSWsxdGJZRFVXS2taVThMTUNndWczczRMcWR1?oc=5",
+      "published_at": "2026-12-15T17:45:49.000Z",
+      "publisher_url": "https://news.lavx.hu",
+      "snippet": "Goodfire raises $200 million to reverse-engineer a large language model news.lavx.hu",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 200000000,
+        "currency": "USD",
+        "raw": "$200 million"
+      },
+      "company_guess": "Goodfire",
+      "group_key": "goodfire",
+      "group_rank": 0,
+      "resolved_url": "https://news.lavx.hu/article/goodfire-raises-200-million-to-reverse-engineer-a-large-language-model",
+      "text": "Startups December 15, 2026 at 05:45 PM 3 min read\nGoodfire raises $200 million to reverse-engineer a large language model\nTomáš Novák Business & Startups Correspondent\nAI-generated illustration\nGoodfire raised $200 million at a $2.1 billion valuation to map an entire large language model, betting that mechanistic interpretability can make AI systems safer and more controllable.\nAdvertisements\nAdvertise on LavX News See options\nGoodfire raised $200 million in new funding at a $2.1 billion post-money valuation, the company said, as safety work on AI models draws more attention worldwide. NEA led the round, with backing from Juniper Ventures, Lightspeed, Salesforce, and Menlo. Goodfire plans to spend the money on more compute and hiring as it pursues its stated goal of reverse-engineering an entire large language model, a project it has called the \"Human Genome Project for AI.\"\n\"This is just more resources, more compute, more energy towards solving these problems,\" Goodfire co-founder and CEO Eric Ho said.\nUnlike traditional software, large language models built by OpenAI, Anthropic, and other frontier labs are strings of numbers that cannot currently be fully interpreted. Researchers often call them black boxes and say they are grown rather than built. Without knowing what a model learned or why it produces an output, teams cannot always predict what it will do.\nTo keep models in line, companies give them guardrails, or specific instructions meant to stop certain actions or disclosures, such as instructions for building bioweapons. Users can sometimes bypass those guardrails through jailbreaking, turning safety into a cat-and-mouse game. Researchers worry that more capable models could eventually outgrow those guardrails.\nGoodfire was founded in 2024 on the theory that building AI that operates as humans intend requires breakthroughs in understanding. The company ties model behavior to internal mechanisms, including neurons that activate while the model runs, an area called mechanistic interpretability . \"If you fully crack the science of AI, you can actually engineer them, whereas right now we're just kind of trial-and-error-ing,\" Daniel Balsam, Goodfire's co-founder and chief technology officer, said.\nAt first, the idea drew little interest. Ho said early funders were confused about why Goodfire chose the problem, and some researchers believe the effort may be impossible. Early neuron research showed seemingly random connections that made little sense.\nHo argued that the field has barely tried. He described the attitude as \"we've tried almost nothing and it didn't work.\" A common assumption held that larger models would be harder to map, but Goodfire says the opposite happened as models grew: neuron connections became more organized. Balsam said smaller models may force neurons to squeeze many concepts into a small space, while larger models let them spread out. \"I think it makes sense that as models become smarter, they're actually better at, you know, keeping their head straight about things,\" Balsam said.\nIn October, Goodfire employee and former OpenAI researcher Nick Cammarata went viral on X after saying he had become an optimist about interpretability because of that pattern. \"I co-authored early work in mechanistic interpretability at OpenAI and came away pessimistic, because neural networks appeared to fold into arbitrary tangled knots,\" he wrote. \"With modern agentic tools and a much closer look, the picture looks totally different.\" OpenAI CEO Sam Altman responded: \"Very happy to see this from Nick.\"\nX @nickcammarata\nNick Cammarata on interpretability optimism\nOpen on X ↗\nGoodfire has been working with OpenAI and other frontier labs. It will soon spend at least $10 million to fully reverse-engineer an open-weight model from Alibaba's Qwen, a project Ho said will help reveal how the model works. The company hopes its tools could eventually train models so they only learn what researchers want, even if users ask for hacks or help building biological weapons. With the right training, Ho says, the models may not want to carry out those tasks.\nGoodfire's approach remains unusual for the private sector, and its valuation signals investor appetite for safety research. The accompanying commentary argued that federal research funding for areas such as mechanistic interpretability would do more for AI safety than government review of models before public release. Academic researchers and national labs, it said, should have more compute to push the work forward.\nSource : Exclusive: Goodfire raises $200 million in bid to finally understand AI , by Reed Albergotti , semafor.com , Dec 15, 2026\n# Goodfire # Mechanistic interpretability # AI_Safety # Large Language Models # Qwen\nAdvertisement\nAdvertise on LavX News See options\nPrevious Article Siemens Private Mendix Platform affected by Java4Shell flaw CVE-2026-114938\nNext Article OpenAI adds email to ChatGPT dots and merges Chat with Work\nYou might also like\nDoppel raises $150M at $1.25B valuation to defend AI agents from phishing\nDoppel Inc. raised $150 million in a Series D round at a $1.25 billion valuation to expand its social-engineering defense platform for people and AI agents. The company says it has more than 300 customers and has raised $274 million to date.\nTapstitch Raises $42 Million Series A to Scale AI Fashion-on-Demand\nTapstitch raised $42 million in Series A funding to expand its AI fashion-on-demand platform after surpassing $150 million in annualised revenue and serving more than 50,000 businesses. The round includes Forerunner, HighPost Capital, Alpaca Ventures and others, with capital earmarked for AI development, global production infrastructure and enterprise partnerships.\nOpmed raises $30 million Series B to put AI agents into hospital operations\nIsraeli-founded Opmed raised $30 million in a Series B round led by Viola Growth, bringing total funding to $45 million. The company says its AI agents can execute approved ho",
+      "text_status": "ok"
+    },
+    {
+      "id": "85f0f98b1594",
+      "title": "Multi-Agent AI Startup All Purpose Launches With $180M in Funding Led by NEA",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxNXRyU3p0UGZFcnZwQ25CYkxNZzJNQ2hZcC1CZ1pSVzhfdThZclNMYmVvbExPQkZDVWFZbGk2T1ZHd3BXSFVqc0U4SW9SLTJHNllr?oc=5",
+      "published_at": "2026-12-15T20:48:56.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "Multi-Agent AI Startup All Purpose Launches With $180M in Funding Led by NEA Wowtale",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 180000000,
+        "currency": "USD",
+        "raw": "$180M"
+      },
+      "company_guess": "All Purpose",
+      "group_key": "all purpose",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2026/12/16/236489/?utm_source=rss&utm_medium=rss&utm_campaign=multi-agent-ai-startup-all-purpose-launches-with-180m-in-funding-led-by-nea",
+      "text": "All Purpose , an AI research and deployment company that configures teams of AI agents for enterprises and public institutions, has launched with $180 million in early-stage funding. The company did not specify a funding round.\nNEA led the round, with participation from Menlo Ventures , First Round Capital , Sequoia Capital , Juniper Ventures , Galvanize, RedBird X, AE Ventures, Stellation Capital, SineWave Ventures, Construct Capital, 645 Ventures, Ground Up Ventures, Hudson River Trading, Litquidity, Mozilla Ventures, GreatPoint Ventures, Bling Capital, Hannah Grey, Colibri Equity, Brave Capital, Fortitude Ventures, Sunflower Capital, Pace Capital, Liquid 2, SV Angel and others.\nThe problem: too many choices for putting AI to work\nAll Purpose is built around a simple question: which AI should do which job, and how? Models, harnesses (the frameworks agents use to operate models) and agent frameworks are advancing and proliferating at an unprecedented rate, the company says, and even sophisticated enterprises struggle to keep up. As organizations hand AI more consequential work, those choices matter more.\nTake a task split among several AI agents. Someone has to decide which models to use, which harnesses, memory systems and tools, which communication protocols the agents follow, and where people oversee and step in. They also have to define how agents take on roles, divide the work, share information and coordinate decisions. Those decisions have to be revisited whenever the task changes or new technology arrives.\nAll Purpose aims to find and deploy the best configuration for each task. It is developing an adaptive configuration layer that evaluates and updates these choices against an organization’s goals and constraints. The company says customers keep access to frontier capability while people stay in full control of advanced multi-agent systems, and that configuring diverse teams of agents can improve safety, capability and efficiency together.\nIndependence is part of the pitch. Organizations should retain control over their information, accumulated knowledge and decision-making, and stay free to choose among models and providers, the company says. Longer term, it wants validated knowledge, reasoning and procedures to be reused across tasks and shared where permitted, so people and agents can build on each other’s work.\nThe research follows the same line. The company studies how learning, communication, incentives and system design shape collective outcomes, with mechanism design as one pillar for understanding how rules and incentives affect participants with different interests. In controlled experiments, information that hindered agreement when disclosed directly to negotiating agents improved outcomes when given to a mediator proposing a deal. More information is not always better, the company says; who receives it, how it is represented and what role it serves all matter. It also plans to evaluate how coordination changes as agent teams grow, how failures spread and whether improvements justify their cost in computation, time and human attention.\nAn NEA partner at the helm\nAll Purpose is led by CEO Andrew Schoen , a partner at NEA who previously incubated quantum computing company IonQ. Chief Scientific Officer Furong Huang is a tenured professor at the University of Maryland who researches trustworthy AI, efficient reasoning and multi-agent learning. CTO John Dickerson is the former CEO of Mozilla AI and a co-founder of Arthur AI. Chief Product Officer Nick Weatherburn led AI product at Palantir, and Chief Deployment Officer Henry Stoke led business development there.\nThe broader team includes professors, researchers and builders from Stanford, the University of Maryland, Berkeley, Harvard, Palantir, GitHub, IonQ, IBM and Google, with advisors from Harvard, Stanford, the University of Illinois and the University of Chicago. Angel investors include AI researchers such as Scott Aaronson, Noam Brown, Ion Stoica and Thomas Wolf, industry figures such as Nikesh Arora, Jeff Immelt and Tim O’Reilly, and founders and leaders from companies including Anthropic, OpenAI, Google DeepMind, Databricks and Hugging Face.\n“We see a future where many forms of intelligence are valued for their distinct strengths and deployed in systems that are both safer and more capable than today’s monolithic, single-model paradigm,” Schoen said. “Our ambition is to make that collective intelligence safe, capable, efficient, and aligned with human purposes.”\nHuang said the scientific goal is to “push outward the Pareto frontier of performance, efficiency, and safety through better coordination, mechanism design, and learning,” adding that progress must be measurable and preserve people’s independent judgment. Dickerson said an agent team can complete a task and still fail the people it serves if it optimizes for the wrong goal, which is why the company ties agent coordination to incentive design.\nTony Florence, co-CEO of NEA, said AI is already making decisions inside companies and public institutions, and that “the hard part is making sure those systems act on the goals and values of the people who depend on them.” Matt Kraning, a partner at Menlo Ventures, said building safe, useful multi-agent AI “requires more than improving individual models,” and that his firm backed the team for pairing frontier multi-agent research with experience deploying AI inside large organizations.\nAll Purpose will use the funding to grow its research and deployment teams, expand compute capacity, advance its research with academic collaborators and work with a select group of design partners. It is co-headquartered in San Francisco and New York.\nThe agent market: who is solving which problem\nGetting many AI agents to work together has already become a big market. All Purpose is pitching infrastructure that optimizes how agents and models are combined and how they collaborate. The rest of the field splits into tools for building",
+      "text_status": "ok"
+    },
+    {
+      "id": "ece98720d435",
+      "title": "Doppel Raises $150M Series D at $1.25B Valuation to Meet Demand for Agentic Social Engineering Defense",
+      "publisher": "PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ1RlWGQ0MDJXd1hkN1FOZHYwSTE2dWNBeWZwN0o3NU02WXNBYk5oZXNhZGRhQUMxRTJmczFFeHJ5d29SU0hzMU5XV1Zvd2gzRnJuVVZlZ0N3NVR6NDVaN3RBRjFqWDljWFJEc0wyOHNyREY3S3BaR0JUb2FZTm5jY0hLN1gzSTI0YWhEc3hmNmx3c0E1c3pVRDhSbjRsbFk5Z1ZvWVpNTXUzQUxkMXo2U3lkdDMydm9nU3Jnel9RMy1mSFlLVDgyWXVvRndDMWxWLXF4M3ZTZFNoWkhhc25sUXhIajJnak1pak05dg?oc=5",
+      "published_at": "2026-12-15T14:00:00.000Z",
+      "publisher_url": "https://www.prnewswire.com",
+      "snippet": "Doppel Raises $150M Series D at $1.25B Valuation to Meet Demand for Agentic Social Engineering Defense PR Newswire",
+      "source_feed": "gnews-g3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "$150M"
+      },
+      "company_guess": "Doppel",
+      "group_key": "doppel",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/doppel-raises-150m-series-d-at-1-25b-valuation-to-meet-demand-for-agentic-social-engineering-defense-302967428.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "6e79cd9e5dd0",
+      "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+      "publisher": "SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdmszVDY1bzlUMkItckFnRjI0SzJPS09BYXVlU2hURTBhbHlDUm5PT05KR3dZb1hEX0tLNkxJa1QzUmc1R0xLMURGbmVwa2NuZzNrUkRSMG9QYkY4WEhVM2R1dWltRGUzalUxa09BOEdwanl0N0tYbWtjV0d3di1MNXRXd2NjSzF0SVZiWkc5WC1CV2lTOWVaTUlLajlYdUhkWHBfU3ZfbmVwOTVpNTBheWNGbVNZQmRtVENpLQ?oc=5",
+      "published_at": "2026-12-15T22:51:00.000Z",
+      "publisher_url": "https://siliconangle.com",
+      "snippet": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing SiliconANGLE",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "$150M"
+      },
+      "company_guess": "Doppel",
+      "group_key": "doppel",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "f032e9005682",
+      "title": "Doppel Raises $150M Series D at $1.25B to Defend Humans and AI Agents From Social Engineering",
+      "publisher": "AI Weekly",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbjNzT2dfOC11TE1kWG9ycHRSU1A1SzhFSlB4WnpvOEc5UWlub1lEdm1wVXR1ZnBCall1bTZVUFBmRUR0UTVtQzNxbUdzVFN4Mi1nUFluTWZrSmFUWmtJNW5UZ3ZLRU54aXBuS0ZROWUwcUdkTjcxVTJCa0hnV2FlZ3FoTjdQR3J6TW9WMnpMd3dhTEMxNHBOcmUzdUloTzlkWFBEdWlQbEg?oc=5",
+      "published_at": "2026-12-16T02:00:07.000Z",
+      "publisher_url": "https://aiweekly.co",
+      "snippet": "Doppel Raises $150M Series D at $1.25B to Defend Humans and AI Agents From Social Engineering AI Weekly",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "$150M"
+      },
+      "company_guess": "Doppel",
+      "group_key": "doppel",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "0a3aa6302ed1",
+      "title": "Doppel raises $150M at $1.25B valuation to defend AI agents from phishing",
+      "publisher": "news.lavx.hu",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeks3Q3B3R0xVMUF1RUdDczAyTlZ3MHpxLXpnX3d6SzV4WXVuWlJEZ21HTDUzcnBYNU1vWnd0MDdLWVZ0YnNySHpHRjFxb25RZmV1bVJ5ZzBOdjBKaWZXWldJWEw0MzkwTnNZWmdRcHFvLWRydHVSenJZNmQ2NURDdUFSMXZGLVdabE12aG9CMUNaLTd4R3dZbnM0dy1vNmlKbXc?oc=5",
+      "published_at": "2026-12-16T01:31:54.000Z",
+      "publisher_url": "https://news.lavx.hu",
+      "snippet": "Doppel raises $150M at $1.25B valuation to defend AI agents from phishing news.lavx.hu",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "$150M"
+      },
+      "company_guess": "Doppel",
+      "group_key": "doppel",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "9bdbd185d0f7",
+      "title": "Westmag raises $80M Series A to scale US robot and drone motor output",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUzB6TF9DbjhfWF9UckcyVVZqSjR2YXBIc0hkZ1BqaGU0SEZJdHVlREhESXZSQmpJU0loaWN4WEZwcVRDMDJ0ZWRrZmx5MGNYZEJrTllDWXRXeUw0LVM0MnBsVl9CNHNVcHM0RzlpZkMtSFc4aU9xdkxHLXpXNjRaSDhuMjRvYTZXUzU3WUJ2SUR5dHNKTUF2RG9QY3ZPaVRGU1h6bw?oc=5",
+      "published_at": "2026-12-15T19:19:17.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Westmag raises $80M Series A to scale US robot and drone motor output Dealroom",
+      "source_feed": "gnews-g1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 80000000,
+        "currency": "USD",
+        "raw": "$80M"
+      },
+      "company_guess": "Westmag",
+      "group_key": "westmag",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/westmag-raises-80m-series-a-to-scale-us-robot-and-drone-motor-output",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "41e3d6231a31",
+      "title": "AI Wealth Management Platform Nevis Raises $70 Million",
+      "publisher": "Orrick",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTjJEN1BpejNEV1MyOW5uX25DWTQtWkVKSlcwX0VyVHRDSzV4SHJQazR4YkhuelZUblpNM09nWFdHT05Uby1WRUVZb1VRdjFFZDhmZU5QZVQtbmYtV2NrZGU2TVBRbGtMb1BkUVdQSXlZcjJCbGhnX2pTdGpjdVhTMGJVSGtVM2E4ODlVWGwwUFJTV3VpS3FrZw?oc=5",
+      "published_at": "2026-12-16T03:04:13.000Z",
+      "publisher_url": "https://www.orrick.com",
+      "snippet": "AI Wealth Management Platform Nevis Raises $70 Million Orrick",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 70000000,
+        "currency": "USD",
+        "raw": "$70 Million"
+      },
+      "company_guess": "Nevis",
+      "group_key": "nevis",
+      "group_rank": 0,
+      "resolved_url": "https://www.orrick.com/en/News/2026/12/AI-Wealth-Management-Platform-Nevis-Raises-$70-Million",
+      "text_status": "blocked:429"
+    },
+    {
+      "id": "9c1e1c5396ea",
+      "title": "Aurascape Raises $55 Million Series B To Expand Zero Bypass AI Security Platform",
+      "publisher": "Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVjRYMGlPVGIwdHVLemRNZExFeHJ4bUdGWjJVbUZIQi1SOTZOaFVDRHFMaXlJWVBaMHlFVXdxSTNVVG1FaXFSNmQtOUo1TW9ORGxWdWpTWUJ3cE5DWnl4R1N1WU1RcGhLa3Ntd09Ua1hneHRDZXp3b2UyZmluM3ZJbDNmT3EwRU9EVjkxWmdsZnlyN1Nacy1zQUxzanlOWlRC?oc=5",
+      "published_at": "2026-12-15T20:03:33.000Z",
+      "publisher_url": "https://pulse2.com",
+      "snippet": "Aurascape Raises $55 Million Series B To Expand Zero Bypass AI Security Platform Pulse 2.0",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 55000000,
+        "currency": "USD",
+        "raw": "$55 Million"
+      },
+      "company_guess": "Aurascape",
+      "group_key": "aurascape",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/aurascape-raises-55-million-series-b-to-expand-zero-bypass-ai-security-platform/",
+      "text": "Aurascape Raises $55 Million Series B To Expand Zero Bypass AI Security Platform\nBy Amit Chowdhry\nYesterday at 3:03 PM\nAurascape Raises $55 Million Series B To Expand Zero Bypass AI Security Platform\nAurascape, an AI security company based in Santa Clara, California, has raised $55 million in Series B funding and unveiled its Zero Bypass AI Security Platform. The platform is built so that no user or AI agent can evade enterprise AI security policy. The round was co-led by new investor Seligman Ventures and existing investor Mayfield, with continued participation from Menlo Ventures, Celesta and CrossPoint Capital. It brings Aurascape’s total funding to more than $100 million. As part of the financing, Umesh Padval, Managing Partner at Seligman Ventures, has joined the company’s Board of Directors.\nThe Series B will fund expansion of Aurascape’s sales, channel and customer success teams, along with its entry into new markets worldwide.\nAurascape says AI now runs throughout the enterprise. That includes shadow AI apps that employees adopt without approval, AI embedded in sanctioned software and agents that companies deploy in the cloud. The company argues that each security tool in use today watches a single entry point and leaves a way around it. Browser-based tools miss employees who switch to a desktop AI app or a command-line tool. Endpoint tools miss agents running in the cloud. Network security built for web traffic can see that an employee reached an AI service but cannot see the AI interactions, threats and data loss inside the exchange. AI gateways see only the agents developers choose to route through them, so a rogue agent that connects directly goes unchecked.\nZero Bypass is designed to cover both ways enterprises use AI. Employees consume AI through shadow apps, sanctioned apps on personal or company accounts, and AI embedded in software they already use. Aurascape sees each session, reads the prompts and responses, and stops misuse such as pasting customer data into a prompt. Enterprises also build their own AI apps and agents in the cloud. Whether an agent is an approved cloud project or a shadow agent running elsewhere, every action it takes is subject to policy.\nThe platform enforces zero bypass from three points at once, all governed by one AI-native policy engine. An endpoint agent steers AI traffic to Aurascape for inspection and sees local AI activity that never crosses the network, including which program on a device is using AI. A network proxy decodes AI prompts, responses and tool calls and enforces policy inline. API integrations extend visibility and guardrails to cloud-hosted agents and the AI applications enterprises build.\nBecause all three share context for each AI session, security teams can set policy by application, account, agent activity and data involved, and that policy follows the activity wherever it runs. Aurascape first applied zero bypass to its MCP gateway. The new platform extends that guarantee to all AI interactions.\nFortune 500 enterprises in highly regulated industries already run Aurascape in large-scale production. They use it to bring shadow AI under control, secure AI built into approved applications and deploy commercial and in-house agents with the same protections.\nKEY QUOTES:\n“We built Aurascape’s architecture to give enterprises visibility and control over all the AI applications and agents they use and build. With the launch of our Zero Bypass AI Security Platform, we’re bringing network, endpoint and API security together so enterprises can see what happens inside AI interactions and stop risky actions before they happen. Fortune 500 customers are already running the platform in production, and this investment will help us bring it to enterprises around the world.”\n“We are thrilled to have Seligman Ventures join Aurascape and partner with Umesh Padval, whose long track record investing in cybersecurity companies and whose deep understanding of the industry are invaluable as we scale.”\nMoinul Khan, Co-Founder and Chief Executive Officer, Aurascape\n“We invested in Aurascape because we believe it has the potential to become a category-defining cybersecurity company in the AI era. The company brings together an exceptional team led by CEO Moinul Khan, a differentiated zero-bypass architecture built for the AI era and an opportunity in a $40 billion market. Its platform is designed to secure autonomous agents, enterprise applications and employees, addressing a critical need as enterprises scale AI adoption. We were particularly impressed by the company’s early large-scale deployments with Fortune 500 customers and the opportunity to expand within those accounts as they adopt additional Aurascape products.”\nUmesh Padval, Managing Partner, Seligman Ventures\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "a1f1198f07cf",
+      "title": "Aurascape Raises $55 Million to Secure Enterprise AI Applications",
+      "publisher": "www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RNFhIWFVSdHRuN0ZHR0tBcnk5U01GYlk0UDJZNVM0LTYyZk5DcDc5R3VlTzlhSFdSN3ZzSTNtMDhEWWxnM280R2NCZHM3N0JEd2taOTZ2UWNfYlk?oc=5",
+      "published_at": "2026-12-16T02:20:00.000Z",
+      "publisher_url": "https://www.tokenpost.com",
+      "snippet": "Aurascape Raises $55 Million to Secure Enterprise AI Applications www.tokenpost.com",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 55000000,
+        "currency": "USD",
+        "raw": "$55 Million"
+      },
+      "company_guess": "Aurascape",
+      "group_key": "aurascape",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "967b4f1669f5",
+      "title": "Aurascape raises $55M as Santa Clara operations expand",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0ZnTUtNLTdEUGlldTA4THdlS1ZIdy1mQV9zUlBnNmlBUWpfSHZMWWtOcEN2OW5Xb1hmWTdIaE9VQ1U1ck1yaFJQallMUjUwd0RBME5BZGEyMmFMRjZ0Vm0xSHh0dXBteTV4RUdKX0Zib0ZCNktkZHJyOUVqdG1Tdlp5eWVKb0FnLTFnUGtRNTJQS21IaW85bmw3VmJGN1RoYzBaV2hxVWd4b2M?oc=5",
+      "published_at": "2026-12-15T15:32:00.000Z",
+      "publisher_url": "https://www.bizjournals.com",
+      "snippet": "Aurascape raises $55M as Santa Clara operations expand The Business Journals",
+      "source_feed": "gnews-g2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 55000000,
+        "currency": "USD",
+        "raw": "$55M"
+      },
+      "company_guess": "Aurascape",
+      "group_key": "aurascape",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c214109a822c",
+      "title": "Shize's iPSC cell therapy maker lands $44.8M Series D",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQajUxMEd6VHhjSktuTng0ZS1rcVlFQjRadWVoNWY5Z1RUR2lJd0NUV0xLMjlJSjQtb2o4TUpLd0d2MWVoVG01MXpKQTgyRFdfTjZUOXlhZDBDN1dpeGlSRG1yMnFRQ0xHX0pGM1JWUGVKVGRsRXFTTE1UOUtueWNaY2dnLTBXWWpZQlJ5eDI0cw?oc=5",
+      "published_at": "2026-12-16T05:18:04.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Shize's iPSC cell therapy maker lands $44.8M Series D Dealroom",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 44800000,
+        "currency": "USD",
+        "raw": "$44.8M"
+      },
+      "company_guess": "Shize's iPSC cell therapy",
+      "group_key": "shizes ipsc cell therapy",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/shize-s-ipsc-cell-therapy-maker-lands-44-8m-series-d",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "bd29ed306c12",
+      "title": "Monarch Quantum Raises $40 Million From Quantinuum For Quantum Computing Photonics",
+      "publisher": "Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUlURUk1blB1X1R6Q2MxbVJOc2FyZ0JoSmloVTRxRVl1dDJHUm80MWpvMk1uWllxR0ozb2JVVktVaGRKTUh3Y3dJZnR5TUg5Y2ljdWxSRUlEWlJrQXlKZ1o3aHJVMGFrbnNmSE03MmYxajh0cnUxM05tbjZrUllZUkdJaW45Y3hBUW5VeGZ6SjRZR2w3ZUNjYTdRZGxiakE4VjhV?oc=5",
+      "published_at": "2026-12-15T16:53:42.000Z",
+      "publisher_url": "https://pulse2.com",
+      "snippet": "Monarch Quantum Raises $40 Million From Quantinuum For Quantum Computing Photonics Pulse 2.0",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 40000000,
+        "currency": "USD",
+        "raw": "$40 Million"
+      },
+      "company_guess": "Monarch Quantum",
+      "group_key": "monarch quantum",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/monarch-quantum-raises-40-million-from-quantinuum-for-quantum-computing-photonics/",
+      "text": "Monarch Quantum Raises $40 Million From Quantinuum For Quantum Computing Photonics\nBy Amit Chowdhry\nYesterday at 11:53 AM\nMonarch Quantum Raises $40 Million From Quantinuum For Quantum Computing Photonics\nMonarch Quantum, which develops and manufactures integrated photonics systems for quantum technology, has raised $40 million in convertible note financing from Quantinuum. The deal includes an option for an additional $20 million.\nThe financing brings Monarch Quantum’s total growth capital to $95 million less than a year after its public launch in January 2026. That total includes a $55 million growth round announced in March, led by Serendipity Capital with participation from 55 North and Global Innovation Labs.\nIf the additional option is used, the total would reach $115 million. The figures cover equity and convertible notes and do not include customer contracts.\nThe San Diego-based company plans to use the funding to speed up deployment of its Quantum Light Engines. These compact photonics and laser subsystems generate, shape, stabilize, and deliver light precisely for quantum operations.\nCombining those functions into a single subsystem is intended to help quantum computer manufacturers simplify integration and scale hardware production.\nQuantinuum is also a Monarch Quantum customer. In September 2026, it named the company as a U.S. partner for lasers and optical components when it announced a CHIPS research and development award of up to $100 million from the U.S. Department of Commerce.\nQuantinuum builds trapped-ion quantum computers, which rely on precision lasers and photonics to prepare, control, cool, and read ions. Its roadmap moves from its current Helios system to Sol, planned for 2027, and Apollo, planned for 2029.\nApollo is intended to be a universal, fully fault-tolerant quantum computer. Such a machine detects and corrects its own errors as it runs, allowing it to complete long computations reliably.\nThe partnership also aims to strengthen the domestic supply chain for quantum computing. A November preliminary report from the Commission on U.S. Quantum Primacy named photonics and lasers among the critical inputs for the industry and noted that many supply chains have limited domestic capacity.\nFounded in 2025, Monarch Quantum operates a headquarters of more than 55,000 square feet with research laboratories and advanced manufacturing. The facility uses robotic assembly, machine vision, and AI.\nKEY QUOTES:\n“Delivering fully fault-tolerant quantum computers requires a resilient supply chain that can be built alongside the technology roadmap. This financing expansion serves as an accelerant for scaling the photonics infrastructure that underpins Quantinuum’s quantum computing roadmap as well as the quantum ecosystem as a whole. It is a concrete step toward translating advances in quantum computing into hardware we can manufacture and scale.”\nDr. Timothy Day, Chairman And CEO Of Monarch Quantum\n“Few companies combine precision optical design with the ability to manufacture integrated photonics at scale, and even fewer specialize in quantum specifically. Our work together on Apollo has demonstrated how Monarch can help us scale one of the most critical subsystems in our architecture, giving us an industrial advantage that few others can match.”\nDr. Rajeeb Hazra, President And CEO Of Quantinuum\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "965bc27ae273",
+      "title": "Egyptian «Axis» Raises $34.5 Million in Series A Funding Round Led by EBRD",
+      "publisher": "entARABI",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYXdzNDJFSDZzckJiV3psVWdjZGtha2JUNmhqZjhwMnJYVWFfSVdTdTJranRUTEU0c3dSanpIVzc4bDBCbDg5Tlk5RGNhV2hKV3MtQVBFUnprN0VNRDlQLUcwbXlIaTZ5QjNvbFhrYThZaTZ2QmJsOEp6LThtYkd1Tld5ZVhzUk55QjlFYXRQdGUxOUtfaHkzMFB4MVRRdzVBcXg5em1n?oc=5",
+      "published_at": "2026-12-15T18:53:51.000Z",
+      "publisher_url": "https://entarabi.com",
+      "snippet": "Egyptian «Axis» Raises $34.5 Million in Series A Funding Round Led by EBRD entARABI",
+      "source_feed": "gnews-g1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 34500000,
+        "currency": "USD",
+        "raw": "$34.5 Million"
+      },
+      "company_guess": "Egyptian «Axis»",
+      "group_key": "egyptian axis",
+      "group_rank": 0,
+      "resolved_url": "https://entarabi.com/en/2026/12/axis-raises-34-5-million-dollars-in-series-a-funding-round-led-by-ebrd/",
+      "text": "Egyptian «Axis» Raises $34.5 Million in Series A Funding Round Led by EBRD\nDecember 15, 2026\nLast updated: December 16, 2026\n«Axis» achieved growth of more than 8 times in its customer base in less than two years, approaching one million customers by the end of October 2026, coinciding with the execution of more than 200 million transactions during the first ten months of this year\nEgyptian fintech company « Axis » has raised $34.5 million in a funding round of Series A, led by the European Bank for Reconstruction and Development (EBRD), bringing the company’s total funding to $42.5 million.\nThe round was co-led by «Al Mada Ventures» and «SANAD Fund for MSME», alongside «Endeavor Catalyst» and «Raba», with the aim of financing the company’s expansion plans and strengthening its technological and operational infrastructure in Egypt’s digital financial services market.\nThe company executed more than 200 million transactions during the period from January to October 2026, while its registered customers approached one million by the end of October, compared to about 116,000 customers in December 2024, achieving growth exceeding 8 times in less than two years.\n«Axis» offers mobile wallet services, instant money transfers, and payment solutions for individuals and businesses, serving around 300 companies through its platform, alongside a network of 26 branches across 17 governorates.\nThe company provides its customers with access to more than 350,000 cash-in and cash-out agents and 25,000 ATMs nationwide.\nThe company plans to nearly double its number of branches to reach 50 branches by the end of 2027, and is also preparing to launch the «Axis Acceptance» service during the first quarter of the same year, enabling merchants to accept payments via mobile wallets.\nThe new financing aims to support the development of digital financial products, expand the scope of services provided to individuals, businesses, and merchants, alongside accelerating the company’s geographical expansion within the Egyptian market.\nRead the article in\nArabic\nin Follow us on LinkedIn 𝕏 Follow us on X\nShare\nCopy link\nReport an issue\nإنت عربي\nابقَ على اطلاع دائم 🚀\nاشترك في نشرتنا البريدية لتصلك أهم الأخبار والتحليلات الخاصة بالشركات الناشئة في بريدك مباشرة.\nاشترك الآن",
+      "text_status": "ok"
+    },
+    {
+      "id": "d2582aee461a",
+      "title": "Spectral Labs Raises $27 Million For AI Agent That Passed Professional CAD Exam",
+      "publisher": "Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oSWRCNHR2SjMtem5UNnlJWi1LMTZmMnRvbHpOZ1hqMzM4ZGh2dXlNNi1DalowZjhNZWxZZ2ZtM0hud3d2WFM0Zi12QXJqdHQ2M05sa2JxYzB6Qzh3bFJHNQ?oc=5",
+      "published_at": "2026-12-15T17:58:37.000Z",
+      "publisher_url": "https://pulse2.com",
+      "snippet": "Spectral Labs Raises $27 Million For AI Agent That Passed Professional CAD Exam Pulse 2.0",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 27000000,
+        "currency": "USD",
+        "raw": "$27 Million"
+      },
+      "company_guess": "Spectral Labs",
+      "group_key": "spectral",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/spectral-labs-raises-27-million/",
+      "text": "Spectral Labs Raises $27 Million For AI Agent That Passed Professional CAD Exam\nBy Amit Chowdhry\nYesterday at 12:58 PM\nSpectral Labs Raises $27 Million For AI Agent That Passed Professional CAD Exam\nSpectral Labs, a company building AI agents for physical engineering, has raised $27 million in total funding. It has also launched Quartz, computer-aided design software that lets AI agents work on multiple parts of a design at the same time. The total includes a $20 million Series A led by Khosla Ventures and a $7 million seed round led by Pebblebed. Goldman Sachs’ Industry Ventures also invested.\nQuartz is powered by Spectral’s foundation model, SGS-Mk2. The company says its agent passed all three segments of the Certified SOLIDWORKS Professional exam without human help in a single sitting of about three hours.\nThe test requires candidates to build parts from drawings, make complex edits, and assemble a mechanism with more than 20 components. Spectral believes its system is the first AI to pass a professional CAD certification.\nDesign work remains difficult to automate because parts must fit together and be manufacturable. AI models can produce shapes that look convincing but cannot be built or edited, and a small error can go unnoticed until a physical prototype is made.\nWith Quartz, an engineer can open an existing assembly and describe the changes needed. Agents then work on each affected part in parallel, and the engineer can accept or reject every proposed change.\nApproved designs can be returned to the engineer’s original CAD software. Quartz also includes simulation tools that let agents test structural, thermal, and vibration requirements and use the results to revise a design.\nIn one demonstration, Quartz redesigned the gripping feature on a piece of factory equipment to hold a new product. When a simulation showed that the design was too weak, it found a suitable replacement in a supplier catalog and updated the design for the engineer’s approval.\nSpectral also tested leading frontier AI models in the same environment. It says only one passed reliably, at 20 to more than 40 times the cost of a human operator, and that adding SGS-Mk2 cut the cost per problem by 46% to 87% on tasks requiring geometric reasoning.\nThe San Francisco-based company was founded in 2022 by CEO Rahul Iyer and CTO and President Pranav Parthasarathy. Its team includes researchers and engineers with backgrounds at Autodesk Research, Tesla, and Meta, and companies can now join a waitlist for Quartz.\nKEY QUOTES:\n“When we first started training models on 3D content, we quickly realized that generating assets on screens is entirely different from designing manufacturable hardware. A digital asset just has to look good on a screen, but a physical part has to integrate into a complex assembly and obey the laws of physics. We built SGS [Spectral Geometry Systems] for the second problem.”\nRahul Iyer, Co-Founder And CEO Of Spectral Labs\n“A foundation model learns by practicing thousands of times at once, massively in parallel, and no CAD software was built to run that way. In solving that problem, we came to see Quartz not just as infrastructure, but as part of the intelligence itself.”\nPranav Parthasarathy, Co-Founder, CTO, And President Of Spectral Labs\n“As AI models become more capable, the environments in which they learn and work become increasingly important. Spectral is building its models and CAD infrastructure together, giving the team a powerful foundation for improving both. We’ve backed Rahul, Pranav, and their team to capture this massive market and help bring AI into some of the most demanding engineering workflows.”\nSven Strohband, Partner And Managing Director At Khosla Ventures\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "eba6833380f8",
+      "title": "BVIO Technology Raises $22M to Expand Personal AI Computing",
+      "publisher": "Ventureburn",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41Zm13YzU2d19BaDEzVHRtR3RuSlRvY2NONXVVMjh3VUlPdkFWSkVSbjg5YnIwQnZPdGtYNHhsQmV6VXRETEVrUUhRYlh5RzBIbmlscjdIR1NhUHlZcmJhcmxUZzRQQmlXRXlZbzlhbXNwXzBoUWljS1FLZHhfUdIBfkFVX3lxTE41Zm13YzU2d19BaDEzVHRtR3RuSlRvY2NONXVVMjh3VUlPdkFWSkVSbjg5YnIwQnZPdGtYNHhsQmV6VXRETEVrUUhRYlh5RzBIbmlscjdIR1NhUHlZcmJhcmxUZzRQQmlXRXlZbzlhbXNwXzBoUWljS1FLZHhfUQ?oc=5",
+      "published_at": "2026-12-15T19:05:34.000Z",
+      "publisher_url": "https://ventureburn.com",
+      "snippet": "BVIO Technology Raises $22M to Expand Personal AI Computing Ventureburn",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 22000000,
+        "currency": "USD",
+        "raw": "$22M"
+      },
+      "company_guess": "BVIO Technology",
+      "group_key": "bvio",
+      "group_rank": 0,
+      "resolved_url": "https://ventureburn.com/bvio-technology-raises-22m-personal-ai-computing/",
+      "text": "Venture Capital\n6 days ago\nTapstitch Raises $42M to Scale AI Fashion-on-Demand",
+      "text_status": "thin"
+    },
+    {
+      "id": "1066a8ec4158",
+      "title": "BVIO raises $22 million to commercialise desktop AI hardware",
+      "publisher": "n24.com.tr",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc1RCYmFVbjkxcXRiWFp1Wi1jczZFVVotRklQNWxwcDI5Z08tS1lCam9KaVRVUUl2aHpsTzlXWVZkSDlvc2pDaktzV3FkaEVGVHNPdXp4T0w4SjBUUFFoMk5FaEFlTFlhUURGU0NSaVNNODFKNjZ2VEotZnRfazlfelRXVGlHWkpUUWhvWmQzWmFUZDNEMWpn?oc=5",
+      "published_at": "2026-12-15T14:30:00.000Z",
+      "publisher_url": "https://n24.com.tr",
+      "snippet": "BVIO raises $22 million to commercialise desktop AI hardware n24.com.tr",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 22000000,
+        "currency": "USD",
+        "raw": "$22 million"
+      },
+      "company_guess": "BVIO",
+      "group_key": "bvio",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "b2512c00d0de",
+      "title": "Spectral Labs Raises $20 Million for Quartz",
+      "publisher": "Brief IA",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQTFoWUFGajNPUk00eTN0V3NpYUpPSzZpRHZSN1Y2NzFnMjF6VzFudWdBUXVlMGVGTXhuWktxUW5ObVY5RjNCaE5GN0pzaTJ0WUFqX2tiZmNrNUt3d19yZm1za0N3NkhCRHl6cWZMREJRQUU0OTRKLXlHMEt2dGRuYjln?oc=5",
+      "published_at": "2026-12-15T12:35:19.000Z",
+      "publisher_url": "https://www.briefia.fr",
+      "snippet": "Spectral Labs Raises $20 Million for Quartz Brief IA",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 20000000,
+        "currency": "USD",
+        "raw": "$20 Million"
+      },
+      "company_guess": "Spectral Labs",
+      "group_key": "spectral",
+      "group_rank": 0,
+      "resolved_url": "https://www.briefia.fr/en/article/spectral-labs-raises-20-million-for-quartz",
+      "text": "Business & Startups · Tom Levy · December 15, 2026\nSpectral Labs Raises $20 Million for Quartz\nKey Takeaways\n1 Spectral Labs raised $27 million, including $20 million in Series A.\n2 Quartz allows thousands of agents to simultaneously test design proposals.\n3 Pricing combines the number of users and usage, with a model still being adjusted.\nWhy it matters : According to Spectral Labs, agents can work on multiple components at once, while engineers approve or reject each modification.\nSpectral Labs has raised $20 million in Series A funding for its Quartz software, designed for AI agents. With this seed round, the startup has gathered a total of $27 million across two funding rounds. It aims to apply these agents to the engineering of physical hardware but must persuade companies to change their practices.\nSpectral Labs Confronts Design Habits\nFor Rahul Iyer, co-founder and CEO of Spectral Labs, competition comes notably from SolidWorks and CATIA, from Dassault Systèmes. He believes that organizations' resistance to change poses a significant obstacle: the company needs teams to reconsider their professional habits.\nAccording to him, its clientele mainly consists of well-funded, technology-focused startups. The CEO did not wish to disclose their names. The co-founders are also continuing to adjust the pricing model, which currently combines the number of users and software usage.\nFunds to Finance Hiring\nKhosla Ventures led this round, which also included participation from Pebblebed and Industry Ventures of Goldman Sachs. A previous seed funding of $7 million preceded it. According to Rahul Iyer, the new capital will allow for expanding the workforce, currently at 15 people, with a priority on research and development as well as engineering.\nBased in San Francisco, Spectral Labs was founded in 2022 by Rahul Iyer, 29, his younger brother Rohan Iyer, and Pranav Parthasarathy, a friend from high school.\nThe evening letter Free · 7 pm\nThe AI brief the pros read every evening\nThe 7 best AI stories, the essentials in 5 min. Free.\nIncluded when you join: our pick of the best AI guides & comparisons.\nChoose your rhythm\nDaily Weekly Both Get tonight's brief\nFree · No spam · Unsubscribe in 1 click\nQuartz Submits Changes to Engineers\nComputer-aided design, known by the acronym CAD, serves as the starting point for most physical engineering projects. Quartz provides an environment where thousands of agents can develop and test proposals simultaneously. The lab has also developed the AI models used by the software. Rahul Iyer describes this approach as the combination of CAD with agent platforms, featuring models and environments designed together.\nThe engineer indicates the changes to explore, then iterates from the existing drawing and received proposals. According to Spectral Labs, where a human can only modify one component at a time in CAD, agents can simultaneously intervene on multiple elements; each modification is accepted or rejected by the engineer. Quartz impacts production timelines for hardware ranging from airplanes to components for data centers. Rahul Iyer's ambition is to transition from technical requirements to the hardware itself, without stopping at its pixel representation.\nThe founders believed that the limitations of design tools could hinder the American industry and its supply chains. Rahul Iyer sees technology as a means to compete with China and asserts that many American entrepreneurs and engineers want to build high-performing physical systems. The Bureau of Labor Statistics anticipates an 11% increase in the number of mechanical engineers between 2025 and 2035. Additionally, large companies, including JPMorgan, have launched initiatives focused on American infrastructure.\nTwitter LinkedIn Slack Teams Copy\nRead on Brief AI\nBrief AI — AI news in French\nThe essentials of artificial intelligence news, decoded and explained every day.\nSee all AI news →",
+      "text_status": "ok"
+    },
+    {
+      "id": "05fff57f610a",
+      "title": "AI math startup AlmightyCampus raises Series A from Crit Ventures",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZjNERWhQTFZlRHJKaGVxTC1SMUh0dmxXTnNkTU1vejhJN0ZfY2V2NGNobmE5eW1vZWM5SGEyTHFsVjU5VzYzaDlScGZscjluTFFXWkRTMGhUR3hSemdZSVdHWWx6dDYxRHJFTmNNX3d6Wk1ETVdIbVdsRzJsejUwRTl1YklTNGJYX29ySGJTYWtwdE1nV3g5cFY4SGdVbVI4?oc=5",
+      "published_at": "2026-12-16T01:56:57.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "AI math startup AlmightyCampus raises Series A from Crit Ventures Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "AlmightyCampus",
+      "group_key": "almightycampus",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/ai-math-startup-almightycampus-raises-series-a-from-crit-ventures",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "b1bd971b3dca",
+      "title": "Aktoria Robotics raises $6 Mn seed round led by Accel",
+      "publisher": "Entrackr",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlRldW1uVVVXR2UyeWtFZThMcW1BWWFZZVRkcUFnUTZxZ2pmSUxYNTNuemNNSlVEd1NjZ0MxVjllZlc2elBTZWJvb0RYR3ZzOHhkeGFyOEdEN3hWMkN5dVRlTXVBWWtVLWtDZUNrVmZvampnV3RuaVlNMWZ1MnpPWmhlVFo4aEZUeEtEcVZ6bGFud18wNWfSAZYBQVVfeXFMT2JUZXVtblVVV0dlMnlrRWU4THFtQVlhWWVUZHFBZ1E2cWdqZklMWDUzbnpjTUpVRHdTY2dDMVY5ZWZXNnpQU2Vib29EWEd2czh4ZHhhcjhHRDd4VjJDeXVUZU11QVlrVS1rQ2VDa1Zmb2pqZ1d0bmlZTTFmdTJ6T1poZVRaOGhGVHhLRHFWemxhbndfMDVn?oc=5",
+      "published_at": "2026-12-16T05:47:06.000Z",
+      "publisher_url": "https://entrackr.com",
+      "snippet": "Aktoria Robotics raises $6 Mn seed round led by Accel Entrackr",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Aktoria Robotics",
+      "group_key": "aktoria robotics",
+      "group_rank": 0,
+      "resolved_url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627",
+      "text": "Snippets\nAktoria Robotics raises $6 Mn seed round led by Accel\nRobotics startup Aktoria Robotics has raised $6 million in a seed funding round led by Accel, with participation from Y Combinator, Pioneer Fund, Duke Capital Partners and angel investors.\nGyan Vardhan\n16 Dec 2026\n11:17\nIST\nFollow Us\nNew Update\nRobotics startup Aktoria Robotics has raised $6 million in a seed funding round led by Accel, with participation from Y Combinator, Pioneer Fund, Duke Capital Partners and angel investors.\nThe fresh capital will be used to expand the company&rsquo;s Noida facility, add more robots and operator stations, and strengthen its workforce, Aktoria Robotics said in a press release.\nFounded this year by Jaskaran Singh Walia and Shreenabh Agrawal, Aktoria Robotics provides teleoperation services and real-world training data to developers of robot foundation models. It enables human operators to remotely control robots and collects data from their interactions, including interventions to help robots recover from failures.\nThe company collects data from robots performing complex tasks in operational environments such as factories and warehouses. Its operators remotely control robotic arms, mobile manipulators and humanoid robots, generating datasets that developers use to train and fine-tune their foundation models.\nAktoria initially developed low-latency software for remote robot control before expanding into robot operations for customers. It later acquired its own robots to scale data collection.\nThe company also provides remote operation support to businesses deploying robots. It plans to expand its robot fleet and deployment sites, with a focus on mobile manipulators and humanoid robots operating in real-world environments.\nShow reader opinions\nDisclaimer:\nBareback Media has recently raised funding from a group of investors. Some of the investors may directly or indirectly be involved in a competing business or might be associated with other companies we might write about. This shall, however, not influence our reporting or coverage in any manner whatsoever. You may find a list of our investors here .\nSubscribe to our Newsletter!\nBe the first to get exclusive offers and the latest news\nSubscribe Now\nRelated Articles\nRead the Next Article",
+      "text_status": "ok"
+    }
+  ]
+}
