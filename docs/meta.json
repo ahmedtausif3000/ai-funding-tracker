@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T23:10:10.319Z",
-  "last_run": "catchup-2026-12-16-1523_2026-12-16-2100",
-  "total_rounds": 2055,
-  "in_view": 350,
+  "generated_at": "2026-12-17T14:08:04.071Z",
+  "last_run": "2026-12-17",
+  "total_rounds": 2075,
+  "in_view": 352,
   "week": {
-    "count": 29,
-    "total_usd": 7899800000,
+    "count": 24,
+    "total_usd": 7078800000,
     "largest": {
       "company": "Ramp",
       "amount_usd": 3000000000
@@ -22,166 +22,6 @@
     ]
   },
   "runs": [
-    {
-      "run_date": "2026-11-17",
-      "superseded_by": "catchup-2026-11-10_2026-11-17",
-      "note": "candidates combined into the catch-up run; not merged on their own",
-      "fetch": {
-        "feeds": [
-          {
-            "id": "gnews-1",
-            "status": 200,
-            "items": 100
-          },
-          {
-            "id": "gnews-2",
-            "status": 200,
-            "items": 51
-          },
-          {
-            "id": "gnews-3",
-            "status": 200,
-            "items": 61
-          },
-          {
-            "id": "gnews-4",
-            "status": 200,
-            "items": 30
-          },
-          {
-            "id": "gnews-5",
-            "status": 200,
-            "items": 28
-          },
-          {
-            "id": "gnews-6",
-            "status": 200,
-            "items": 18
-          },
-          {
-            "id": "gnews-7",
-            "status": 200,
-            "items": 29
-          },
-          {
-            "id": "gnews-8",
-            "status": 200,
-            "items": 8
-          },
-          {
-            "id": "gnews-g1",
-            "status": 200,
-            "items": 42
-          },
-          {
-            "id": "gnews-g2",
-            "status": 200,
-            "items": 29
-          },
-          {
-            "id": "gnews-g3",
-            "status": 200,
-            "items": 12
-          },
-          {
-            "id": "gnews-g4",
-            "status": 200,
-            "items": 29
-          },
-          {
-            "id": "gnews-g5",
-            "status": 200,
-            "items": 37
-          },
-          {
-            "id": "gnews-g6",
-            "status": 200,
-            "items": 27
-          },
-          {
-            "id": "gnews-g7",
-            "status": 200,
-            "items": 19
-          },
-          {
-            "id": "gnews-g8",
-            "status": 200,
-            "items": 19
-          },
-          {
-            "id": "gnews-g9",
-            "status": 200,
-            "items": 32
-          },
-          {
-            "id": "prnewswire-vc",
-            "status": 200,
-            "items": 20
-          },
-          {
-            "id": "alleywatch",
-            "status": 200,
-            "items": 10
-          },
-          {
-            "id": "pulse2",
-            "status": 200,
-            "items": 120
-          },
-          {
-            "id": "citybiz",
-            "status": 200,
-            "items": 60
-          },
-          {
-            "id": "techcrunch-venture",
-            "status": 200,
-            "items": 20
-          },
-          {
-            "id": "techcrunch-funding",
-            "status": 200,
-            "items": 20
-          },
-          {
-            "id": "techcrunch-ai",
-            "status": 200,
-            "items": 20
-          },
-          {
-            "id": "techfundingnews",
-            "status": 200,
-            "items": 30
-          },
-          {
-            "id": "crunchbase-news",
-            "status": 200,
-            "items": 10
-          },
-          {
-            "id": "crunchbase-news-ai",
-            "status": 200,
-            "items": 10
-          }
-        ],
-        "raw_items": 830,
-        "prefiltered": 297,
-        "dropped": {
-          "not_funding": 173,
-          "no_ai_hint": 64,
-          "below_min": 129,
-          "fund_close": 8,
-          "seen": 0,
-          "duplicate_link": 159,
-          "known_round": 9
-        },
-        "groups": 126,
-        "selected_groups": 122,
-        "candidates": 288,
-        "articles_fetched": 69,
-        "google_rate_limited": true
-      }
-    },
     {
       "run_date": "2026-11-18",
       "inserted": 5,
@@ -4952,6 +4792,171 @@
         "candidates": 136,
         "articles_fetched": 34,
         "google_rate_limited": true
+      }
+    },
+    {
+      "run_date": "2026-12-17",
+      "inserted": 20,
+      "merged": 6,
+      "excluded_on_insert": 18,
+      "corrected": 15,
+      "total_rounds": 2075,
+      "in_view": 352,
+      "fetch": {
+        "feeds": [
+          {
+            "id": "gnews-1",
+            "status": 200,
+            "items": 100
+          },
+          {
+            "id": "gnews-2",
+            "status": 200,
+            "items": 64
+          },
+          {
+            "id": "gnews-3",
+            "status": 200,
+            "items": 87
+          },
+          {
+            "id": "gnews-4",
+            "status": 200,
+            "items": 66
+          },
+          {
+            "id": "gnews-5",
+            "status": 200,
+            "items": 40
+          },
+          {
+            "id": "gnews-6",
+            "status": 200,
+            "items": 65
+          },
+          {
+            "id": "gnews-7",
+            "status": 200,
+            "items": 62
+          },
+          {
+            "id": "gnews-8",
+            "status": 200,
+            "items": 8
+          },
+          {
+            "id": "gnews-g1",
+            "status": 200,
+            "items": 89
+          },
+          {
+            "id": "gnews-g2",
+            "status": 200,
+            "items": 54
+          },
+          {
+            "id": "gnews-g3",
+            "status": 200,
+            "items": 47
+          },
+          {
+            "id": "gnews-g4",
+            "status": 200,
+            "items": 54
+          },
+          {
+            "id": "gnews-g5",
+            "status": 200,
+            "items": 78
+          },
+          {
+            "id": "gnews-g6",
+            "status": 200,
+            "items": 57
+          },
+          {
+            "id": "gnews-g7",
+            "status": 200,
+            "items": 47
+          },
+          {
+            "id": "gnews-g8",
+            "status": 200,
+            "items": 18
+          },
+          {
+            "id": "gnews-g9",
+            "status": 200,
+            "items": 76
+          },
+          {
+            "id": "prnewswire-vc",
+            "status": 200,
+            "items": 20
+          },
+          {
+            "id": "alleywatch",
+            "status": 200,
+            "items": 10
+          },
+          {
+            "id": "pulse2",
+            "status": 200,
+            "items": 120
+          },
+          {
+            "id": "citybiz",
+            "status": 200,
+            "items": 60
+          },
+          {
+            "id": "techcrunch-venture",
+            "status": 200,
+            "items": 20
+          },
+          {
+            "id": "techcrunch-funding",
+            "status": 200,
+            "items": 20
+          },
+          {
+            "id": "techcrunch-ai",
+            "status": 200,
+            "items": 20
+          },
+          {
+            "id": "techfundingnews",
+            "status": 403,
+            "items": 0
+          },
+          {
+            "id": "crunchbase-news",
+            "status": 200,
+            "items": 10
+          },
+          {
+            "id": "crunchbase-news-ai",
+            "status": 200,
+            "items": 10
+          }
+        ],
+        "raw_items": 1247,
+        "prefiltered": 153,
+        "dropped": {
+          "not_funding": 204,
+          "no_ai_hint": 193,
+          "below_min": 192,
+          "fund_close": 15,
+          "seen": 402,
+          "duplicate_link": 80,
+          "known_round": 122,
+          "noise": 8
+        },
+        "groups": 85,
+        "selected_groups": 28,
+        "candidates": 31,
+        "articles_fetched": 15,
+        "google_rate_limited": false
       }
     }
   ]
