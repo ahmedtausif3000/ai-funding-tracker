@@ -1,0 +1,1673 @@
+{
+  "run_date": "2026-12-17-1754",
+  "generated_at": "2026-12-17T17:56:03.948Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 100
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 59
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 69
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 67
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 36
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 64
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 63
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 8
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 68
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 49
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 46
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 52
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 71
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 58
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 45
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 85
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 1198,
+    "prefiltered": 178,
+    "dropped": {
+      "not_funding": 220,
+      "no_ai_hint": 188,
+      "below_min": 219,
+      "fund_close": 16,
+      "seen": 268,
+      "duplicate_link": 101,
+      "known_round": 119,
+      "noise": 8
+    },
+    "groups": 96,
+    "selected_groups": 35,
+    "candidates": 59,
+    "articles_fetched": 23,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "halter at 8b",
+      "company_guess": "Halter at $8B",
+      "amount_hint_usd": 8000000000,
+      "candidate_ids": [
+        "7be45f747972"
+      ]
+    },
+    {
+      "key": "alcazar energy",
+      "company_guess": "Alcazar Energy",
+      "amount_hint_usd": 365000000,
+      "candidate_ids": [
+        "e122d60b5c8f"
+      ]
+    },
+    {
+      "key": "ashish agrawal",
+      "company_guess": "Ashish Agrawal",
+      "amount_hint_usd": 335000000,
+      "candidate_ids": [
+        "7e36c117b54e"
+      ]
+    },
+    {
+      "key": "airfield bio",
+      "company_guess": "Airfield Bio",
+      "amount_hint_usd": 285000000,
+      "candidate_ids": [
+        "6800f744ded2"
+      ]
+    },
+    {
+      "key": "cambridge biotech",
+      "company_guess": "Cambridge biotech",
+      "amount_hint_usd": 285000000,
+      "candidate_ids": [
+        "49d219620bdf"
+      ]
+    },
+    {
+      "key": "grupo enhol",
+      "company_guess": "Grupo Enhol",
+      "amount_hint_usd": 243500000,
+      "candidate_ids": [
+        "34bd86a867a5"
+      ]
+    },
+    {
+      "key": "lithuania",
+      "company_guess": "Lithuania",
+      "amount_hint_usd": 130000000,
+      "candidate_ids": [
+        "08c48f34050a"
+      ]
+    },
+    {
+      "key": "crux",
+      "company_guess": "Crux",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "fbc5fc6899d3",
+        "51526450d034",
+        "d3f24ecf549b",
+        "c36c01f66ccb",
+        "a2abf19841ed",
+        "81c687f58b22"
+      ]
+    },
+    {
+      "key": "enmacc",
+      "company_guess": "Enmacc",
+      "amount_hint_usd": 75000000,
+      "candidate_ids": [
+        "f822f8f41225"
+      ]
+    },
+    {
+      "key": "ellipsis health",
+      "company_guess": "Ellipsis Health",
+      "amount_hint_usd": 70000000,
+      "candidate_ids": [
+        "e5f1e1a22828",
+        "ca48551cbfe4",
+        "12442957f2a3",
+        "4c153273d24d",
+        "174ce0001f55",
+        "1e91e9dec260",
+        "91dfdf3cb0af"
+      ]
+    },
+    {
+      "key": "europe as it",
+      "company_guess": "Europe as it",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "c04dd619d842",
+        "51bfaf3c63dc"
+      ]
+    },
+    {
+      "key": "gold x2",
+      "company_guess": "Gold X2",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "12921e398deb"
+      ]
+    },
+    {
+      "key": "creation investments backs avla",
+      "company_guess": "Creation Investments Backs Avla",
+      "amount_hint_usd": 47000000,
+      "candidate_ids": [
+        "502793bee73b"
+      ]
+    },
+    {
+      "key": "shinebed",
+      "company_guess": "Shinebed",
+      "amount_hint_usd": 44700000,
+      "candidate_ids": [
+        "826d0fe79e56"
+      ]
+    },
+    {
+      "key": "rewards card yonder",
+      "company_guess": "Rewards card Yonder",
+      "amount_hint_usd": 38600000,
+      "candidate_ids": [
+        "77a1bc44f145"
+      ]
+    },
+    {
+      "key": "kira",
+      "company_guess": "Kira",
+      "amount_hint_usd": 35000000,
+      "candidate_ids": [
+        "9b9b70baa783",
+        "a33596a22565"
+      ]
+    },
+    {
+      "key": "a4fa1aadbc35",
+      "company_guess": "AI",
+      "amount_hint_usd": 35000000,
+      "candidate_ids": [
+        "a4fa1aadbc35"
+      ]
+    },
+    {
+      "key": "orca computing",
+      "company_guess": "Orca Computing",
+      "amount_hint_usd": 32000000,
+      "candidate_ids": [
+        "bc8749c6930f"
+      ]
+    },
+    {
+      "key": "new round of funding",
+      "company_guess": "New round of funding",
+      "amount_hint_usd": 26500000,
+      "candidate_ids": [
+        "4bd5b28dd57a"
+      ]
+    },
+    {
+      "key": "middleburg",
+      "company_guess": "Middleburg",
+      "amount_hint_usd": 25900000,
+      "candidate_ids": [
+        "b73361906a31"
+      ]
+    },
+    {
+      "key": "recovering 99 of solar",
+      "company_guess": "Recovering 99% of solar",
+      "amount_hint_usd": 25000000,
+      "candidate_ids": [
+        "a99fdce1265f"
+      ]
+    },
+    {
+      "key": "stride",
+      "company_guess": "Stride",
+      "amount_hint_usd": 23500000,
+      "candidate_ids": [
+        "c7b6e947da49"
+      ]
+    },
+    {
+      "key": "liza health",
+      "company_guess": "Liza Health",
+      "amount_hint_usd": 21000000,
+      "candidate_ids": [
+        "a45ac90008af"
+      ]
+    },
+    {
+      "key": "o15 capital",
+      "company_guess": "o15 Capital",
+      "amount_hint_usd": 21000000,
+      "candidate_ids": [
+        "8e9ce83ae7fd"
+      ]
+    },
+    {
+      "key": "copper",
+      "company_guess": "Copper",
+      "amount_hint_usd": 20000000,
+      "candidate_ids": [
+        "fd3447179fdf",
+        "0c3d79eb524a"
+      ]
+    },
+    {
+      "key": "chinas qunxiang",
+      "company_guess": "China's Qunxiang AI",
+      "amount_hint_usd": 16400000,
+      "candidate_ids": [
+        "8c98d3df514f"
+      ]
+    },
+    {
+      "key": "terraferno",
+      "company_guess": "TerraFerno",
+      "amount_hint_usd": 15500000,
+      "candidate_ids": [
+        "2f5af2240109",
+        "e353de169989",
+        "e5351dd878d3"
+      ]
+    },
+    {
+      "key": "vertical",
+      "company_guess": "Vertical",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "979b6c73fb23",
+        "d25c0a4980ad",
+        "894f25aa7b81",
+        "7b5d4a8a317a"
+      ]
+    },
+    {
+      "key": "bean",
+      "company_guess": "Bean",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "0ab02c06bb85",
+        "6bac8e4b492f",
+        "a4e23024b491"
+      ]
+    },
+    {
+      "key": "thailands daywork",
+      "company_guess": "Thailand's Daywork",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "7e5d582de8e3"
+      ]
+    },
+    {
+      "key": "incore semiconductors",
+      "company_guess": "InCore Semiconductors",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "beb4e7de717e",
+        "367e6ed77955",
+        "72a0c408652b"
+      ]
+    },
+    {
+      "key": "plutas",
+      "company_guess": "Plutas.ai",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "ab1bf660d169",
+        "a04b412820bb"
+      ]
+    },
+    {
+      "key": "americanfortress",
+      "company_guess": "AmericanFortress",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "5930282f6b2b"
+      ]
+    },
+    {
+      "key": "d0da5de36959",
+      "company_guess": "AI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "d0da5de36959"
+      ]
+    },
+    {
+      "key": "chargze",
+      "company_guess": "Chargze",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "9cb78a85d6c2"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "7be45f747972",
+      "title": "Halter at $8B, raises AU$385M Series F to build more of what farmers ask for",
+      "publisher": "aapnews.aap.com.au",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oN2tiSVN3a0taZUFRdjI0bHZNREpkYTBpVHd4Q0hQc3VsLXY5VWVTel9CSUlxSTA1S0s0THZGU3NMWWN1UDhqcDJ4WWl1VURNOU93ZHZTeFZRdExtYTRSVG04cw?oc=5",
+      "published_at": "2026-12-15T19:02:46.000Z",
+      "publisher_url": "https://aapnews.aap.com.au",
+      "snippet": "Halter at $8B, raises AU$385M Series F to build more of what farmers ask for aapnews.aap.com.au",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 8000000000,
+        "currency": "USD",
+        "raw": "$8B"
+      },
+      "company_guess": "Halter at $8B",
+      "group_key": "halter at 8b",
+      "group_rank": 0,
+      "resolved_url": "https://aapnews.aap.com.au/news/cision20261215AE19542",
+      "text": "Factual. Independent. Impartial.\nSupport AAP with a free or paid subscription\nSubscribe to AAP News\nDownload our app\nFactual. Independent. Impartial.\nSupport AAP with a free or paid subscription\nSubscribe to AAP News\nDownload our app\nHalter at $8B, raises AU$385M Series F to build more of what farmers ask for\nBRISBANE, Australia , Dec. 16, 2026 /PRNewswire/ -- Halter, which makes the solar-powered smart collars farmers use to virtually fence, move and monitor cattle from their phone, has raised AU$385M in Series F funding at a post-money valuation of AU$8B, more than double its valuation since the start of the year.\nThe jump reflects how quickly ranchers and farmers are putting Halter to work. Halter has now sold more than 2.5 million collars, including more than 360,000 in Australia, and produced more than 1 million collars in the past quarter alone to meet growing demand. Across the world, farmers and ranchers have drawn more than 1.5 million kilometres of fence that exists only on their phones.\n\"Australian farmers have taken to Halter faster than we ever expected, and they've been really generous with their feedback,\" said Halter founder and CEO Craig Piggott. \"This funding means we can be more ambitious and make more things happen, faster. We didn't start Halter to raise money, and we don't see this as a milestone. It's a commitment to the farmers who've trusted us with their operations. The number we really care about is how many of them are growing more grass, running more cattle and getting their evenings back.\"\nNeil Farmer, who runs 1,100 Brahman cattle on Lake Learmonth Station near Rockhampton, has had Halter since March. \"Rotational grazing has enabled us to more than double our carrying capacity, and now with Halter, we look to have that doubled yet again in a much shorter period of time due to the ability now for much more intensive utilisation, rest and recovery that we didn't have cost effective access to prior,\" said Farmer. Technology like Halter is driving a mindset change, he says, \"it's about getting more from the land you already own, rather than buying more land.\"\nWhat started as virtual fencing has become how farmers run their herd day to day. Each animal wears a solar-powered collar that guides it with sound and vibration, so farmers can move cattle, plan grazing and keep an eye on health and fertility from their phone, without building or maintaining a physical fence.\nNo one is moving faster for farmers. This year, Australian farmers got new tools including Beef Pro, built for grazing and animal behaviour on beef operations; calving detection, which alerts farmers when a cow is likely calving and picks up around nine in ten calvings on dairy farms; and beef reproduction insights, which use heat detection to show farmers how their breeding season is tracking in real time.\nThe round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures.\n\"We first invested when Halter had three customers and have doubled down every round since. After beating every forecast for eight quarters in a row, with growth accelerating at scale across three continents, we are delighted to again lead this investment round,\" said Sam Wong, Partner at Blackbird. \"Halter is not just a product, it has become a movement.\"\nThe new funding goes back into the product and the people using it:\nProduct: faster development, with deeper animal health and pasture tools.\nPeople: bigger commercial, field and support teams across the US, New Zealand and Australia.\nNew markets: expansion into Argentina, Uruguay, Brazil and Canada.\nDemand from investors went beyond the AU$385M Halter raised. Separate to the raise, Halter ran its first employee share sale, where longer-term Halter employees were invited to sell a portion of vested shares to investors. Every Halter employee is granted share options.\n\"Our team backed Halter before most people had heard of it, and plenty of startups promise that'll pay off one day,\" Piggott said. \"It's good to actually deliver on that. The vast majority of the team chose to keep 100% of their shares anyway, which tells you how they feel about what's coming.\"\nHalter is hiring sales, field operations and customer support roles. See halterhq.com/careers .\n\"Farmers are the heroes of the Halter story, and they're adopting it faster than we could have ever dreamed,\" Piggott said. \"It's a privilege we don't take lightly, and we've got so much more to come.\"\n[ends]\nMedia Kit and Images here .\nView original content: https://www.prnewswire.com/apac/news-releases/halter-at-8b-raises-au385m-series-f-to-build-more-of-what-farmers-ask-for-302966456.html\nSOURCE Halter\nLicense this article\nTop stories on AAP right now\nUS House votes to overturn Trump's veto on Epstein bill\nThe US House of Representatives has voted 415-5 to override President Donald Trump's veto of a bill that would compel the release of more Jeffrey Epstein files.\n15 minutes ago\nLutnick expects indictment of key Nvidia scandal figure\nUS Commerce Secretary Howard Lutnick says he expect authorities to bring criminal charges soon against a woman with whom Nvidia boss Jensen Huang had an affair.\n1 hour ago\nForeign student visas likely driver of lower migration\nA suite of changes designed to bring down migration-driven population growth appears to be working as intended, as student visa approvals plunge.\n1 hour ago\nFactual. Independent. Impartial.\nSubscribe to AAP News\nAlready a member?\nSign in here\n'Real test': courage on anti-Semitism must spark action\nAustralia's Jewish leaders are sharing their hopes for the future as a commissioner prepares to deliver findings from an inquiry born of tragedy.\n1 hour ago\nCyber threats test 'fine line' of public trust in AI\nA wave of cyberattacks on Australian businesses comes at a delicate time for public trust in artificial intelligence as the technology is used more widely.\n1 hour ago\nNo opinion,\nno spin,",
+      "text_status": "ok"
+    },
+    {
+      "id": "e122d60b5c8f",
+      "title": "Alcazar Energy Raises $365 Million for New Renewable Energy Infrastructure Fund",
+      "publisher": "ESG Today",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUElJR2VGYVpIdEd2a2hFZFROY0pFNVFPVGNvRnpYMjNzWFlvZ1BJU1gyMUJWZXVtVDFXTXlSTXRva2pGQ2lSSTZlNktKcFFxdlJpai04STlwOVBDT3RuUm1NeVplWlhYV3lNREJyNFp3U09wSnVKVVdNLTRoX05rWUliTUlvTDFnNnpFMEpGa0hrcENxdFZWdlVJMHpVUGlhTDVJbmlQaw?oc=5",
+      "published_at": "2026-12-17T12:04:11.000Z",
+      "publisher_url": "https://www.esgtoday.com",
+      "snippet": "Alcazar Energy Raises $365 Million for New Renewable Energy Infrastructure Fund ESG Today",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 365000000,
+        "currency": "USD",
+        "raw": "$365 Million"
+      },
+      "company_guess": "Alcazar Energy",
+      "group_key": "alcazar energy",
+      "group_rank": 0,
+      "resolved_url": "https://www.esgtoday.com/alcazar-energy-raises-365-million-for-new-renewable-energy-infrastructure-fund/?utm_source=rss&utm_medium=rss&utm_campaign=alcazar-energy-raises-365-million-for-new-renewable-energy-infrastructure-fund",
+      "text": "Energy Transition / Investors\nAlcazar Energy Raises $365 Million for New Renewable Energy Infrastructure Fund\nKenny Fisher\nDecember 17, 2026\nRenewable energy infrastructure investment manager Alcazar Energy announced today that it has raised €341 million (USD$365 million) at the first close of its third renewable energy fund, Alcazar Energy Partners III (AEP-III).\nAlcazar also announced additional conditional commitments of €82 million from existing investors, which would bring the fund halfway to its €850 million fundraising target.\nFounded in 2014, Alcazar Energy Partners is an independent infrastructure fund manager focused on investing in and developing utility-scale renewable energy projects in emerging markets. The company combines investment and project development capabilities, spanning project origination, financing, construction, operations and asset management, with a focus on solar PV and onshore wind projects. Domiciled in Luxembourg and with a UAE-based advisory team, the company has built a renewable energy development pipeline of approximately 3.4 GW through a combination of greenfield development and project origination.\nAEP-III will focus on developing, constructing and operating utility-scale wind and solar projects across Eastern Europe, Türkiye, North Africa and Central Asia. Investors in the fund include European Bank for Reconstruction and Development (EBRD), the European Investment Bank (EIB), the International Finance Corporation (IFC), The Arab Energy Fund, DEG, a KfW Group subsidiary, and the Development Bank of Austria. Alcazar said that more than 90% of current commitments come from existing investors.\nDirk Werner, Managing Director, Equity Business Group, EBRD, said:\n“This investment reflects EBRD’s continued commitment to accelerating the green energy transition across its markets by scaling up renewable energy investments, mobilising private capital and supporting the diversification of financing sources for renewable energy projects.”\nAlcazar’s predecessor fund,AEP-II, closed at $490 million in 2024. In an update on AEP II, Alcazar said that in 2026 the fund reached financial close on the 131 MW Štip Wind Farm, North Macedonia’s largest wind energy project, backed by the EBRD, IFC and Erste Group, and on Egypt’s 500 MW Niat and Rasgha projects, financed by the EIB, EBRD and the DEG, with EU guarantee support under the European Fund for Sustainable Development Plus (EFSD+).\nDaniel Calderon, Co-Founder and Managing Partner, Alcazar, said:\n“Our projects are on track to deliver electricity at approximately 50–80% below average local generation costs or wholesale market prices, depending on the country and project, helping lower electricity costs while strengthening local energy security.”",
+      "text_status": "ok"
+    },
+    {
+      "id": "7e36c117b54e",
+      "title": "Ashish Agrawal, Ishaan Mittal and Tejeshwi Sharma raise $335 million for Mettle Capital’s maiden fund",
+      "publisher": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRHpmcFRqZ2NFbjVQZmMzU1RTRENGR3U4ZmgxQkxSQTdTU2QyaFl5T01FVEczU2FjN09nMnRycGpQYVA3dTljV08yejhldWo5b2JPSXloT295aE5PSF9jUGRRQnpab3ZySXd2UlZNMVhoVS1KYkZEdzlWZ1lpeFBWdTVSMnB1UzB6Zm5UWlEtc21seXRsbTZ6RnlTZ245R1VCc0lwRy0xV0hBYW9Na1BWVUNMalVXNlFldVgwTk51OWlGb2oyaU50UzFYYm1fdDZYb3Q4S0w4SDJnY3VRUTVod2ktR2JfN1lEZG85LUwzb3E3cks1dHfSAfsBQVVfeXFMTnpQSDRLZ0toUXV2UEJBdHJaRkxlaTlXQnc4TWhQa0pGLXg0dDB1MlZab1JpbEwzRzREcFcwRjlqMEx5RE1pNzlXWTYzdjJ3Smk4dkVRUzhGcjFURkNnZXFlLV8wWmI1R3N6MUkya0t1ZE9xaFJzalRWMzdhdTlfT1dJdlJ1S1NwaHZUYXlDWFB5aVhtZDRRVFNocHAwQy1nUGFhUDd1QlBWZWJPSDJnQ1hDbGZUYU0tY29FMENtNnZmR3A2b2RiNjhpVnNxRDFDRXlobUM4T2Q5SUl4bUY2emtkbVpyY2ZpUWtTYmRtUG5DUDR5SHhBWkJpdWc?oc=5",
+      "published_at": "2026-12-16T00:25:00.000Z",
+      "publisher_url": "https://www.moneycontrol.com",
+      "snippet": "Ashish Agrawal, Ishaan Mittal and Tejeshwi Sharma raise $335 million for Mettle Capital’s maiden fund Moneycontrol.com",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 335000000,
+        "currency": "USD",
+        "raw": "$335 million"
+      },
+      "company_guess": "Ashish Agrawal",
+      "group_key": "ashish agrawal",
+      "group_rank": 0,
+      "resolved_url": "https://www.moneycontrol.com/news/business/startup/ashish-agrawal-ishaan-mittal-and-tejeshwi-sharma-raise-335-million-for-mettle-capitals-maiden-fund-14104701.html",
+      "text": "Select language English\nHindi\nGujarati\nSpecials\nSearch Quotes, News, Mutual Fund NAVs\nQuotes\nMutual Funds\nETFs\nCommodities\nFutures & Options\nUnlisted Shares\nCurrency\nNews\nTopic\nCryptocurrency\nForum\nNotices\nVideos\nGlossary\nAll\nMy Alerts\nGo Ad-Free\nHello, Login\nHello, Login\nLog-in or Sign-Up\nMy Account\nMy Profile\nMy Portfolio\nMy Watchlist\nMy Alerts\nMy Messages\nPrice Alerts\nMy Profile\nMy PRO\nMy Portfolio\nMy Watchlist\nMy Alerts\nMy Messages\nPrice Alerts\nLogout\nLoans up to ₹50 LAKHS\nFixed Deposits\nCredit Cards Lifetime Free\nCredit Score\nLoan against MFs\nChat with Us\nDownload App\nFollow us on:\n->->MC_ENG_DESKTOP/MC_ENG_NEWS/MC_ENG_BUSINESS_AS/MC_ENG_ROS_NWS_BUS_AS_ATF_728\nGo PRO Now PRO\nAdvertisement\nRemove Ad\nPRO\nMarkets\nHOME\nINDIAN INDICES\nGLOBAL MARKETS\nSTOCK ACTION\nAll Stats\nTop Gainers\nTop Losers\nOnly Buyers\nOnly Sellers\n52 Week High\n52 Week Low\nPrice Shockers\nVolume Shockers\nMost Active Stocks\nTECHNICAL TRENDS\nASSET CLASS RETURNS\nOPEN INTEREST TRENDS\nTRENDING STOCKS\nTECHNICAL ANALYSIS\nUNLISTED SHARES\nCORP LENS\nECONOMIC CALENDAR\nECONOMIC INDICATORS\nSTOCK SCANNER\nFundamental Scanner\nTechnical Scanner\nEARNINGS\nSECTOR ANALYSIS\nIPO\nUS MARKETS\nINDEX CONTRIBUTION\nPRE MARKET\nMARKET ACTION\nF&O\nFII & DII Activity\nMarket Turnover\nCorporate Action\nCorporate Filings\nPRO STOCK LISTS\nSEASONALITY ANALYSIS\nETFs\nBIG SHARK PORTFOLIOS\nBUSINESS GROUPS\nSTOCK IDEAS\nBONDS\nDEALS (Bulk, Block & Intraday)\nCOMMODITY\nCURRENCY\nCRYPTOCURRENCY\nNews\nLATEST NEWS\nElections 2026\nBUSINESS\nEconomy\nCompanies\nMutual Funds\nPersonal Finance\nIPO\nStartup\nDeals & Mergers\nBank Holidays 2026\nBanking\nNATION & WORLD\nIndia\nCity\nWorld\nPolitics\nDefence\nMARKETS\nStocks\nTechnical Analysis\nEquity Research\nCommodities\nCurrency\nGold Rate\nSilver Rate\nAQI\nEarnings\nSPECIAL\nTrends\nOpinion\nExplainers\nMC Buzz\nMC Features\nTECHNOLOGY\nPersonal Tech\nAuto\nFintech\nMEDIA\nPodcast\nPhotos\nVideos\nWeb Stories\nCRYPTO DASHBOARD\nIFSC CODE FINDER\nPETROL PRICE IN INDIA\nDIESEL PRICE IN INDIA\nECO PULSE\nMC LEARN\nOTHERS\nEntertainment\nSports\nLifestyle\nHealth and Fitness\nEducation\nJobs\nScience\nAstro\nReligion\nTravel\nEditor’s Picks\nTech\nIndia\nGamechangers\nPortfolio\nWatchlist\nCommodities\nMutual Funds\nEXPLORE\nHome\nTop Rated Funds\nCategory-wise MFs\nETFs\nLoan Against Mutual Funds\nGold Loan\nNFO\nLearn\nTOOLS\nReturns Calculator\nLumpsum SIP Balancer\nDelay Cost Calculator\nDISCOVER\nLong Term Wealth Generators\nNifty Outperformers\nSIP Leaders\nMF FORUM\nTRACK\nYour MF Investment\nMF Prices\nPersonal Finance\nEXPLORE\nHome\nInvesting\nInsurance\nBanking\nFinancial Planning\nProperty\nTools\nVideo\nAsk Expert\nExplainer\nNPS\nFIXED DEPOSIT\nFDs @ 8.15% p.a.\nFixed Deposit Comparison\nFixed Deposit Interest Calculator\nCorporate Deposits\nTAX\nIncome tax Filing Guide\nIncome Tax Calculator\nLTCG Tax on Property\nBANK HOLIDAYS 2026\nLOANS & CREDIT CARDS\nLoans\nLoans up to ₹50 LAKHS\nPick your Loan Amount\n₹50K Personal Loan\n₹1L Personal Loan\n₹2L Personal Loan\n₹5L Personal Loan\n₹10L Personal Loan\n₹15L Personal Loan\nTop Loan Providers\nRING\nPREFR\nL&T Finance\nFIBE\nCASHE\nBajaj Finserv\nAditya Birla Finance\nPersonal Loan\nLoan Against Mutual Funds\nGold Loan\nInstant Loan\nEMI Calculator\nPersonal Loan Articles\nTOOLS\nProvident Fund Calculator\nAssets Allocation Planning\nDebt Reduction Planner\nDebt Evaluation Calculator\nCurrent Expense Calculator\nMore Calculators →\nCREDIT CARDS LIFETIME FREE\nCredit Score\nFINANCE TRACKER\nREAL ESTATE : TRENDS & ANALYTICS\nGOLD PRICE TODAY\nUpcoming Chat | Previous Transcripts\nAll Schedule | Previous Transcript\nForum\nEXPLORE FORUM\nHomepage\nMembership Rules\nForum Topics\nAsk the Expert\nTop Boarders\nUSER PROFILE\nFORUM TOPICS\nLatest Threads\nStocks\nIndex\nGold\nPersonal Finance\nJust Posted\nMF FORUM\nPOLLS\nLatest Polls\nHistorical Polls\nMarket Sentiments\nSUPPORT\nFAQs\nCode of Conduct\nFeedback\nWrite to us\nVideos\nVIDEOS\nHomepage\nVideo on Demand\nMarkets With Moneycontrol\nMC Specials with Nalin Mehta\nWealth Formula\nLatha and the Leaders\nPolitical Economy\nInternational\nPODCAST\nHomepage\nPodcast on Demand\nThe Week on Dalal Street\nMarket Minutes\nMC Special Podcast\nSimply Save\nPolicy Talks\nLIVE TV\nHindi\nGujarati\nInvest Now\nWealth Review\nPowered By\nYour portfolio. Reviewed by experts.\nA complementary check for gaps and risk.\nStart Free review\nInvest in U.S. Stocks & ETFs\nPowered By\nBuild a Global Portfolio. Diversify Beyond India\nInvest in Apple, Nvidia, Microsoft, Tesla and 9,000+ U.S. stocks & ETFs. Start from just ₹1.\nInvest Now\nBusiness\nMarkets\nStocks\nEconomy\nCompanies\nTrends\nIPO\nOpinion\nEV Special\nEco Pulse\n15\nHome\nNews\nBusiness\nStartup\nAshish Agrawal, Ishaan Mittal and Tejeshwi Sharma raise $335 million for Mettle Capital’s maiden fund\nTrending Topics\nSensex Today\nSagar Defence Engineering IPO\nSamvardhana Motherson Stock Outlook\nIndia EU FTA\nGold and Silver Price Today\nAshish Agrawal, Ishaan Mittal and Tejeshwi Sharma raise $335 million for Mettle Capital’s maiden fund\nThe fund, launched by former Sequoia India and Peak XV Partners managing directors, will invest between $5 million and $30 million in around 20 companies, with a focus on AI, consumer, fintech and deeptech, the partners told Moneycontrol in an interview.\nChandra R Srikanth\n&\nTushar Goenka\nDecember 16, 2026 / 05:55 IST\nMettle Capital founders (L to R): Ashish Agarwal, Ishaan Mittal and Tejeshwi Sharma\nAshish Agrawal, Ishaan Mittal and Tejeshwi Sharma, former MDs and Partner at Peak XV Partners, have come together to launch Mettle Capital, an early-stage venture capital firm with a $335 million inaugural fund (around Rs 3,200 crore), betting that the next wave of value creation in India will be driven by artificial intelligence and a broader set of technology-led businesses.\nMettle Capital will invest between $5 million and $30 million in companies at the seed to Series B stages, the three partners told Moneycontrol in an interview. While early-stage investors are plentiful, the pool of backers thins as companies mature and move into Series B – another segment where Mettle intends to be active.\n“We think this fund is appropriate for the strategy that we are pu",
+      "text_status": "ok"
+    },
+    {
+      "id": "6800f744ded2",
+      "title": "Airfield Bio launches with $285 million Series A financing",
+      "publisher": "The Pharma Letter",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWHVNbkNfZ1czY0dtS2tIUXIyeFRDdktLX2xFanlSY0VzV1ZreWdGVFUyN2dmOC1nMjc1Nk1rWk52OEsxOTVMSDY4VW5SaURQQXpuckxTR3RmTkM1TzF6cWEydVQzUW9raVNWOWtDLTk0a1pxbDhsVmNDb3NITzdRWUNGUGdTOHVxUzgxVEloaTJ4Z2dTUlBjOVhMVmZFVnJMTVF6Yg?oc=5",
+      "published_at": "2026-12-17T13:57:28.000Z",
+      "publisher_url": "https://www.thepharmaletter.com",
+      "snippet": "Airfield Bio launches with $285 million Series A financing The Pharma Letter",
+      "source_feed": "gnews-g8",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 285000000,
+        "currency": "USD",
+        "raw": "$285 million"
+      },
+      "company_guess": "Airfield Bio",
+      "group_key": "airfield bio",
+      "group_rank": 0,
+      "resolved_url": "https://www.thepharmaletter.com/biotech-news/airfield-bio-launches-with-285-million-series-a-financing",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "49d219620bdf",
+      "title": "Cambridge biotech launches with $285M after in-licensing drug from Chinese company",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbEZUT3ROTU1LY3RkRkpscmZkSHJvcVlWYVJqbE9hVmhDQk1QSWE1VmFucl9DekpJYVgweGpmZG9nYWV6ZHVrb0RKenFNSDA0eE1RMm16bmRVYnRCcV9oMFF0b0FLLTJOQ2YwZ0hoMm1CdkxHRGlUMXZwUUpUbEx2cTI2TjZ1R2JpQndiXzFQSmhQT1NUaVE?oc=5",
+      "published_at": "2026-12-17T12:00:00.000Z",
+      "publisher_url": "https://www.bizjournals.com",
+      "snippet": "Cambridge biotech launches with $285M after in-licensing drug from Chinese company The Business Journals",
+      "source_feed": "gnews-g8",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 285000000,
+        "currency": "USD",
+        "raw": "$285M"
+      },
+      "company_guess": "Cambridge biotech",
+      "group_key": "cambridge biotech",
+      "group_rank": 0,
+      "resolved_url": "https://www.bizjournals.com/boston/news/2026/12/17/airfield-bio-launches-for-copd-drug.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "34bd86a867a5",
+      "title": "Grupo Enhol closes €243.5 million renewables financing with Santander and Rabobank",
+      "publisher": "energynews.pro",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGFDRnF6ZVRTZFg0R0pEU0pSaU5NLWMyX1I5THE4RC05czRxZlZOalpkN0M4NHNSeFZsSDN5eXRDX1FxZ3BJRVdBdFNXeDgxTkYwTlN0cS0wRmhrS3pfY0lJZUNaTllSN2N4cnhVSTNmMWdXNmI1TmJJRXQwc19BaDd5a1hueUg5YmF6WkRTSGhWczJuejVXRWdBUTlUcDVIRU02TzMtNV91dw?oc=5",
+      "published_at": "2026-12-17T13:02:01.000Z",
+      "publisher_url": "https://energynews.pro",
+      "snippet": "Grupo Enhol closes €243.5 million renewables financing with Santander and Rabobank energynews.pro",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 243500000,
+        "currency": "EUR",
+        "raw": "€243.5 million"
+      },
+      "company_guess": "Grupo Enhol",
+      "group_key": "grupo enhol",
+      "group_rank": 0,
+      "resolved_url": "https://energynews.pro/en/grupo-enhol-closes-2435-million-renewables-financing-with-santander-and-rabobank",
+      "text": "Security Check\nYour browser is being verified\nConsulting the crowd...\nPowered by\nCrowdSec\nWhy am I seeing this?\nWhy am I seeing this?\nClose\nThis page runs a brief security check to confirm you are not a bot.\nThe verification is automatic and typically completes within a few seconds. No action is required on your part.\nCookies must be enabled for this site: the result of the check is stored in one.\nThis check is powered by CrowdSec , a collaborative cybersecurity platform.",
+      "text_status": "ok"
+    },
+    {
+      "id": "08c48f34050a",
+      "title": "Lithuania bets €130 million on AI factory to accelerate its national tech ecosystem - EU-Startups",
+      "publisher": "EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdFZ3T1VuOHJNOEo1b0d5dXM1Z0piU3lJNU1VX1ZIYkdUSDROcVZ4cEFaS0pCanFLZkx0R2tMcVRCeGgzNThDTXEzZnVsNmZOR2Jxb0dhOElFaE82RjR6ZFNlaEpVbGFNZm9XcjE5Si1wMEJNT0ZsNG4yTU5QSnhMUXFlRW9SYzB4QndKX0pvWEI4RmlYS09HekJOSTB3NUVfUzJQUFFhcEs2aUhHOWJLY3I3bC1ucnQ1X194OA?oc=5",
+      "published_at": "2026-12-17T15:30:44.000Z",
+      "publisher_url": "https://www.eu-startups.com",
+      "snippet": "Lithuania bets €130 million on AI factory to accelerate its national tech ecosystem EU-Startups",
+      "source_feed": "gnews-7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 130000000,
+        "currency": "EUR",
+        "raw": "€130 million"
+      },
+      "company_guess": "Lithuania",
+      "group_key": "lithuania",
+      "group_rank": 0,
+      "resolved_url": "https://www.eu-startups.com/2026/12/lithuania-bets-e130-million-on-ai-factory-to-accelerate-its-national-tech-ecosystem/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "fbc5fc6899d3",
+      "title": "Exclusive: Crux raises $100M Series C to help finance energy for the AI buildout",
+      "publisher": "TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa25hbXUzZFY1bEhBVjlOSDhVVmVqS09YU3pCT2ZTSV80RkVPQ09XaFVjNWlmUF9uYWJOSEw4Yzg3OGhkN2lFdFI3bXktcHBudXZlbmszRENwelAzazhKNmQ4NmxKcDd2X2ZZRU5Jc1h1WXBmY1pCQU9MVHQySXlYdWdrUVpfd0FlWTMtNi1wTjZvM2ZPOTE0alY3OFoxT2FZeWV6bnR3?oc=5",
+      "published_at": "2026-12-17T15:00:00.000Z",
+      "publisher_url": "https://techcrunch.com",
+      "snippet": "Exclusive: Crux raises $100M Series C to help finance energy for the AI buildout TechCrunch",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100M"
+      },
+      "company_guess": "Crux",
+      "group_key": "crux",
+      "group_rank": 0,
+      "resolved_url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+      "text": "With demand for electricity rising for the first time in a generation, it’s a good time to be in the energy business.\n“We have to build an extraordinary amount — trillions of dollars of infrastructure in order to meet rising power demand,” Alfred Johnson, co-founder and CEO of Crux , told TechCrunch.\nJohnson has something of a window into the scale of that demand. He and his co-founder, Allen Kramer, at Crux have built an energy financing platform that started dealing in transferrable tax credits but has since expanded into other parts of the capital stack.\nTo reach deeper into the capital stack, Crux has raised $100 million in a Series C, the company exclusively told TechCrunch. The round was led by G2 Venture Partners and the California State Teachers’ Retirement System (CalSTRS) with participation from Acrew Capital, Andreessen Horowitz, Ardent Venture Partners, Broadhaven Ventures, CIV, Liberty Mutual Strategic Ventures, Lowercarbon Capital, MassMutual Ventures, New System Ventures, Three Cairns Group, The Westly Group, and WovenEarth Ventures.\nThe new funding comes as tech companies fret over access to power. Demand in the U.S. was stagnant from the 2000s up until a few years ago. Then, two trends collided: the growing electrification of the economy and the AI data center construction boom.\nAs hyperscalers and other data center developers soaked up existing excess capacity, they started building their own generating sources. While much of the attention recently has focused on AI’s seemingly insatiable appetite for natural gas, plenty of wind, solar, and battery projects are being underwritten by the industry.\nJohnson doesn’t see it slowing down. If anything, carbon-free energy sources will likely diversify. “As you look out two, three, four years, categories like geothermal, nuclear, and others are going to start to come online at larger scale,” he said. “Those categories are all supported by the tax credits, all require accompanying finance.”\nCrux has built an “AI native” platform to facilitate deals between project developers and manufacturers with financiers including private lenders, later-stage venture investors, and banks. The software ingests public and proprietary data about projects, technologies, and financial instruments, and it uses agents to keep platform users up to date as they navigate deals. The company says its agents are three-times more accurate than frontier models at financial modeling and score 40% higher at diligence review.\n“We find that deals that transact on Crux close about 30% faster than industry averages,” Johnson said.\nWho transacts those deals is also changing, as is the technology that investors are backing. Technologies like geothermal have the potential to generate terawatts worth of electricity, but many investors shy away from them out of a lack of understanding. Part of Crux’s platform includes a risk score to help bring more investors to the table.\n“In terms of energy infrastructure and manufacturing, we have historically done that in the United States off of the largest balance sheets in the United States,” he said. Now, those new technologies are being kickstarted by a wider variety of financing, and investing, options.\nThose technologies have the potential to build energy infrastructure in a new, more flexible way. “We’re in a new moment,” Johnson said. “We need a system that is efficient and can allocate capital to projects and assets that are going to be foundational in order to scale the power system.”\nTopics\nClimate , energy , Exclusive , finance , Fundraising\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nTim De Chant\nSenior Reporter, Climate\nTim De Chant is a senior climate reporter at TechCrunch. He has written for a wide range of publications, including Wired magazine, the Chicago Tribune, Ars Technica, The Wire China, and NOVA Next, where he was founding editor.\nDe Chant is also a lecturer in MIT’s Graduate Program in Science Writing, and he was awarded a Knight Science Journalism Fellowship at MIT in 2018, during which time he studied climate technologies and explored new business models for journalism. He received his PhD in environmental science, policy, and management from the University of California, Berkeley, and his BA degree in environmental studies, English, and biology from St. Olaf College.\nYou can contact or verify outreach from Tim by emailing [email protected] .\nView Bio\n2027\nSan Francisco\nGet an Early Peek at the Next TechCrunch Disrupt\nDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.\nSign up for our waitlist\nRegister Now\nMost Popular\nOracle said it immediately sold Microsoft’s abandoned GPUs\nJulie Bort\nPerplexity raises at $35B valuation with participation from Nvidia\nRussell Brandom\nOpenAI’s Skydive offers high-speed voice-controlled computer use\nTim Fernholz\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams\nSarah Perez\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library\nSarah Perez\nThe quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’\nConnie Loizos\nAI agent Instinct rolls out its own app ahead of WhatsApp removal\nIvan Mehta",
+      "text_status": "ok"
+    },
+    {
+      "id": "51526450d034",
+      "title": "Crux Raises $100M Series C to Expand Its Energy Finance Platform",
+      "publisher": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOFFYeW93cDQ0LXRJa0dyY2JpVDNROURzVElhNjdxSldqX0k1d1plWWpqRDNCamgxUVNJYXF2WUlmSWxjZmU5b0twX3pOSVkzTUR0ZGFUeklLRWd0VlU0Q1k5Rkp6ZVFESDVrdVBPNFRFaHZ3eVl5Mk5Zd2NFc2NPTjFBUHcyMHVtbUlsNkp3?oc=5",
+      "published_at": "2026-12-17T16:49:08.000Z",
+      "publisher_url": "https://www.unite.ai",
+      "snippet": "Crux Raises $100M Series C to Expand Its Energy Finance Platform Unite.AI",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100M"
+      },
+      "company_guess": "Crux",
+      "group_key": "crux",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "d3f24ecf549b",
+      "title": "Energy financing platform Crux raises $100 million Series C",
+      "publisher": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbU5fdndOemdURWhIZUwwN3JqRDBxWmFncGNNR1o1dG5kT0VULWFHaGNWVzJ0ZDk3ZXJ5aDk3YXprRWhVUXFqZVdPQzVFT1hUTzV5NjhPN3hTaGZUd2huOVA0T3RPSUF6dmtGVnhtTUY1bk5pV3Y3Q1B0NWQ1M1IzRUxEc2VtTXVsajJQaFNaMV9QQVhsRmYzX1V0b1NDQQ?oc=5",
+      "published_at": "2026-12-17T15:44:57.000Z",
+      "publisher_url": "https://mlq.ai",
+      "snippet": "Energy financing platform Crux raises $100 million Series C MLQ.ai",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100 million"
+      },
+      "company_guess": "Crux",
+      "group_key": "crux",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c36c01f66ccb",
+      "title": "Crux raises $100M Series C to finance energy for the AI buildout",
+      "publisher": "Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2MGFtcVBlaS1MLXRPNzVWZnh2S1RJa3Y3VHYtTkNySGI5bEpaY0VxS1dNMFRvTVhyUDQwdXloenRWY2E0MmdHRzJ3U2RBTndDVGdIYTFHU0otWlZtOFpSQlVpMlVSMUE1LVd5YVB3TEY?oc=5",
+      "published_at": "2026-12-17T15:07:01.000Z",
+      "publisher_url": "https://cryptobriefing.com",
+      "snippet": "Crux raises $100M Series C to finance energy for the AI buildout Crypto Briefing",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100M"
+      },
+      "company_guess": "Crux",
+      "group_key": "crux",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "a2abf19841ed",
+      "title": "Crux raises $100 Million Series C to help finance energy for the AI buildout - TechCrunch",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd0hJU2JzZHF0QTN6YVpfdnQyZlBGVVhUR3ZFb0IxZ1pBdl9jZUtSZndfQ2N0WjdqeUtBbHluZnE4U0RMMHNpYlNwOGI4U1NwOEctRWx1a1lkNndNZnhUdkQxZEVVWXNxNWpuU0UwNzZoNjN5N2FMVkZXSmZ2QVpRWmVzc0h0Tkw0V2lDQmtza1VlQWdEYURORW9ObElRZG8xR0JBdFg1OGxVYzloODZnRDVVTGdSQUdyYjlwZUNFb3FhN05rb3VXOWFFOS1wYWRxRjI0WTl2eFF1T2VSXzZXWFd6SGJfSkg5QVlFUQ?oc=5",
+      "published_at": "2026-12-17T15:03:51.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Crux raises $100 Million Series C to help finance energy for the AI buildout - TechCrunch TradingView",
+      "source_feed": "gnews-g3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100 Million"
+      },
+      "company_guess": "Crux",
+      "group_key": "crux",
+      "group_rank": 4,
+      "text_status": "skipped"
+    },
+    {
+      "id": "81c687f58b22",
+      "title": "Crux raises $100 million to expand clean energy financing platform",
+      "publisher": "NewsBytes",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWtwWkF3VVNMS3dzOHZhOFZOTmdGbXVKLVRJa2NScVBrNGxublplRDF5VTlIUUtQdks1dFZVVDNUeW5ZT0JndzN1RFRnVWgyZnRKbTh2cHlNbFBubE5fd2hrQ2VkWUJtdEFTR1hRcTg4LU82c1lrY3gxTk1pU0VmZ2k4TENwRG5lMkJzYXI3NGFqaDFVTkFwMkxPRHNfYUpyelhkbE01N0NnT0hzZndsblQxOA?oc=5",
+      "published_at": "2026-12-17T15:26:13.000Z",
+      "publisher_url": "https://www.newsbytesapp.com",
+      "snippet": "Crux raises $100 million to expand clean energy financing platform NewsBytes",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100 million"
+      },
+      "company_guess": "Crux",
+      "group_key": "crux",
+      "group_rank": 5,
+      "text_status": "skipped"
+    },
+    {
+      "id": "f822f8f41225",
+      "title": "Enmacc raises €75M Series C led by Sixth Street",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeThRN2h0SzkyajN4WnYyMEwwU0VETks2a0M2NTB4YTBoczZSSW43NzhBcXVjRzhpXzBEZWp1NFhkVlcwN0MwbTU1ZzFfckt0c3J0SUtZRnJRdTNwdV9GVFlXZlAzUTE0YXdmZ3czZEtfWWJiM2ZHV19TTWVOaS16TWQzM1BiYVU?oc=5",
+      "published_at": "2026-12-17T09:37:16.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Enmacc raises €75M Series C led by Sixth Street Dealroom",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 75000000,
+        "currency": "EUR",
+        "raw": "€75M"
+      },
+      "company_guess": "Enmacc",
+      "group_key": "enmacc",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/enmacc-raises-75m-series-c-led-by-sixth-street",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "e5f1e1a22828",
+      "title": "Ellipsis Health raises $70M series B, backed by CVS, Salesforce, to expand AI care manager",
+      "publisher": "Fierce Healthcare",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUdiNnJXeG1waHJxZjFTdWdaWDltSW1NeENxWVFpbHgxTElVaVU2bURqdW0zbW13S2YxZXREQVpqdXlVajFEZHVVRHRWYldRVWxyQlpWTFVTa1Z0aWhLRjFLMmw2SC05QXV4TjhwQTQ2QkVuNU9Db3BTUnJpVUFhNmhsMVhlcHRoS1EzOVRTNnlyUVZmNFg2TGlwd0dDRnBZMHZoSk0tZ2ctVllJYjhiUDFxUl8wVmRpc0JWd1FmcUN3RlNYV2pN?oc=5",
+      "published_at": "2026-12-17T16:28:43.000Z",
+      "publisher_url": "https://www.fiercehealthcare.com",
+      "snippet": "Ellipsis Health raises $70M series B, backed by CVS, Salesforce, to expand AI care manager Fierce Healthcare",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 70000000,
+        "currency": "USD",
+        "raw": "$70M"
+      },
+      "company_guess": "Ellipsis Health",
+      "group_key": "ellipsis health",
+      "group_rank": 0,
+      "resolved_url": "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "ca48551cbfe4",
+      "title": "Ellipsis Health Raises $70M in Series B Funding",
+      "publisher": "FinSMEs",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUJGLUlKdHlIWDV3am5ZdGpLSFhOVlpXYW9ZYjZ1ZzdQcTd6RlctamtFaWxrVHBCV1ZWS2VoTVhhZzJNWW5hU2IyeDFQS2ZBLWNNTTM0NWxoM3FLVmJwNUFBd1c0Sl82VlE0VUREc0puSEg5bENIQlV2YTlCb2pPTWZMYTlXRXNOelEw?oc=5",
+      "published_at": "2026-12-17T15:36:12.000Z",
+      "publisher_url": "https://www.finsmes.com",
+      "snippet": "Ellipsis Health Raises $70M in Series B Funding FinSMEs",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 70000000,
+        "currency": "USD",
+        "raw": "$70M"
+      },
+      "company_guess": "Ellipsis Health",
+      "group_key": "ellipsis health",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "12442957f2a3",
+      "title": "Ellipsis Health raises $70M Series B to scale its AI care manager",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWZoT1NtV1ZMeWpReWdFRUJHaGpqMnByOG5IMXZCLXo5cjJBT3hqTVR2SUhyOXphVVJGSkx4RVVJSEthenV2dERyVTktUjRMYXpsWUxWZDFpUWtXRkpubUVFWnU3N1IwWk5ha0l5Q2ZaNGxmSWV6dktpR2VSVVoySEdUTWh3dm1EMzAwQ3h4NDZpWElXOVIyR2Y2UXdsbEE?oc=5",
+      "published_at": "2026-12-17T14:17:24.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Ellipsis Health raises $70M Series B to scale its AI care manager Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 70000000,
+        "currency": "USD",
+        "raw": "$70M"
+      },
+      "company_guess": "Ellipsis Health",
+      "group_key": "ellipsis health",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "4c153273d24d",
+      "title": "Ellipsis Health Raises $70 Million Series B to Build the AI Clinical Operating System for Continuous Care",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTjRjY00xZDBabUowa2JRYWphZVE0Vl93Q2dmSWFGaDdubjdId2xwcmdtZ0ZZSDNSTVpuUG10YjZOZXZQM3hOeDRjLWFIV2lMZHgzNVRCeTRYcXdJQzZwWHFNN05TQm5lOFEweVhEUzI5bk10WUxBYVpZUXctWnFEVU5zUzR3SzdHYUkyTGcyb21wWVY4YzdZejNkNi03VEd2TmdHazhyazRsWHFlR3lkR0dBeENBeDBPcUFlUTNiQWpWNS1EM3VHaEJnS2hNZ19xb0ZERnFYQk5hSzZkM29QeFdOVHFiYUVPTlNhVTRhLThrdkVDSjJPYjk3ZDR5TmpCZTF6Zg?oc=5",
+      "published_at": "2026-12-17T14:32:27.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Ellipsis Health Raises $70 Million Series B to Build the AI Clinical Operating System for Continuous Care TradingView",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 70000000,
+        "currency": "USD",
+        "raw": "$70 Million"
+      },
+      "company_guess": "Ellipsis Health",
+      "group_key": "ellipsis health",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "174ce0001f55",
+      "title": "Ellipsis Health Raises $70 Million Series B to Build the AI Clinical Operating System for Continuous Care",
+      "publisher": "TMCnet",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTEp0czhwVl9BVERjeTRUQl9IcmNJb29rU2pjMWRrOFlfTE82dXhEWGlZSDg1THRpZ21May1aYldtc3Z2cnEyTUNJNjJkd0xWYzFLRTZSeUF3RG5qRVlBLVhNMFVWZjFiM3pIU2I1emhFQ01pZ0ptdXNCb2VKZE45SkRuaWhuWWltbFhkWUhhaEdOVzlzNUM4aDdEQXJTMUNUQ0xRY2dqVmU?oc=5",
+      "published_at": "2026-12-17T15:26:35.000Z",
+      "publisher_url": "https://www.tmcnet.com",
+      "snippet": "Ellipsis Health Raises $70 Million Series B to Build the AI Clinical Operating System for Continuous Care TMCnet",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 70000000,
+        "currency": "USD",
+        "raw": "$70 Million"
+      },
+      "company_guess": "Ellipsis Health",
+      "group_key": "ellipsis health",
+      "group_rank": 4,
+      "text_status": "skipped"
+    },
+    {
+      "id": "1e91e9dec260",
+      "title": "Ellipsis Health Raises $70 Million Series B Co-Led by CVS Health Ventures and Salesforce",
+      "publisher": "citybiz",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeFZmc0stSl8za2hUdk0yMjVHYUU5WXplTUVnN3B4TmdQTno5ckZfVU9BYjF0aDlmV2drOGd6Q08zdUNXTWpCM0t2Nlh5ZEtCM3VPLWs4Ql9qZkJEUjBoaV9HRnpnQzM1Z0Q4N1hJQlhMOTA3cjlyUzUtOXNlU2NiYjJ2OEItWE5ya0hVbEZGMVpQeTUzVkpyR2FCYWthXzZ2ak0xQ3RfRjlDc3VkQi1oR2RQc3NZeWhTV1hDTzJMNE96Umh6?oc=5",
+      "published_at": "2026-12-17T15:04:39.000Z",
+      "publisher_url": "https://www.citybiz.co",
+      "snippet": "Ellipsis Health Raises $70 Million Series B Co-Led by CVS Health Ventures and Salesforce citybiz",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 70000000,
+        "currency": "USD",
+        "raw": "$70 Million"
+      },
+      "company_guess": "Ellipsis Health",
+      "group_key": "ellipsis health",
+      "group_rank": 5,
+      "text_status": "skipped"
+    },
+    {
+      "id": "91dfdf3cb0af",
+      "title": "Ellipsis Health Raises $70 Million Series B Co-Led by CVS Health Ventures and Salesforce",
+      "publisher": "Paul Bluemner",
+      "link": "https://www.citybiz.co/article/948428/ellipsis-health-raises-70-million-series-b-co-led-by-cvs-health-ventures-and-salesforce/",
+      "published_at": "2026-12-17T15:03:59.000Z",
+      "publisher_url": null,
+      "snippet": "Ellipsis Health, a San Francisco-based healthcare artificial intelligence company, has raised $70 million in Series B financing co-led by CVS... Read More\nThe post Ellipsis Health Raises $70 Million Series B Co-Led by CVS Health Ventures and Salesforce appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 70000000,
+        "currency": "USD",
+        "raw": "$70 Million"
+      },
+      "company_guess": "Ellipsis Health",
+      "group_key": "ellipsis health",
+      "group_rank": 6,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c04dd619d842",
+      "title": "Agtech’s funding model is changing, warns Yield Lab Europe as it raises €50m",
+      "publisher": "FeedNavigator.com",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ0lKMURjVEgwV3ZBRk52SVVIa09yUzhzSjhTcVpCbFJnSnZ4LURTX012T3FYWi1WUlFpZE1aQkFMVVJuRTh0XzFraHBWR3F3d1R2M05wX2wtZmdmVEpNc1o0Q1BqclFCd1E1dnNJd25hakNiNFpxRjY2b3Q2cWlGWU04NjBwZllPcUNUWUtmdm9XUEQwc2JTOF9xS0lsZEYzczBZVEpJQVU0V3I3RVF5NUV2S2hyd21KcTJ5UGVR?oc=5",
+      "published_at": "2026-12-17T15:04:59.000Z",
+      "publisher_url": "https://www.agnavigator.com",
+      "snippet": "Agtech’s funding model is changing, warns Yield Lab Europe as it raises €50m FeedNavigator.com",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "EUR",
+        "raw": "€50m"
+      },
+      "company_guess": "Europe as it",
+      "group_key": "europe as it",
+      "group_rank": 0,
+      "resolved_url": "https://www.agnavigator.com/Article/2026/12/17/agtechs-funding-model-is-changing-warns-yield-lab-europe-as-it-raises-50m/",
+      "text": "The traditional funding model for agri-food tech start-ups is becoming increasingly difficult to sustain as later-stage investors retreat, forcing venture capital firms to rethink how young companies finance their journey towards profitability.\nThat is the warning from David Bowles, partner at Yield Lab Europe, which has announced the €50 million first close of its second investment fund , bringing its total assets under management to more than €100 million.\nThe fund, which is targeting a final close of €100 million by 2027, will begin investing in the first quarter of next year, backing seed and Series A companies developing technologies to improve agricultural productivity, sustainability and food security.\nBut while Yield Lab Europe’s fundamental investment thesis remains unchanged, Bowles told AgNavigator that the expectations placed on its portfolio companies have shifted considerably.\n‘You have to have the whole journey planned out’\nHistorically, early-stage investors could reasonably expect larger venture capital firms to provide substantial follow-on funding as start-ups progressed towards commercialisation.\nThat assumption is no longer reliable, Bowles said.\nSix years ago, an investor might have committed €1 million to a promising business, expecting Series B or C investors to provide subsequent rounds of €5 million, €10 million or €20 million within a few years.\n“That’s not the case anymore. Those investors are few and far between,” he said, though adding that the funding shortage extends beyond agri-food tech.\nConsequently, Yield Lab Europe is placing greater emphasis on ensuring companies have a credible route to securing sufficient capital to reach later commercial milestones, potentially including break-even or profitability.\nThis does not necessarily mean securing firm commitments for every future funding round. Instead, investors and founders must have a realistic understanding of where additional capital might come from.\n“You have to have the whole journey planned out in advance and funded, maybe not in agreements, but at least in theory,” Bowles explained.\nThe change has important implications for agricultural innovation, where commercialisation can be particularly challenging.\nUnlike software companies, agricultural technology businesses often face lengthy development cycles dictated by growing seasons, field trials and the complexities of working with biological systems.\nFor investors, this makes understanding future capital requirements especially important.\nWhy agricultural robotics presents a venture capital dilemma\nOne consequence of these investment pressures is a sharper distinction between technologies that agriculture needs and those capable of delivering the returns venture capital investors demand.\nBowles believes agricultural robotics will play an increasingly important role in farming, particularly in addressing labour shortages and improving operational efficiency.\nHowever, he questions whether the sector is particularly well suited to conventional venture capital investment.\n“Robotics is going to have many, many winners, but they’re all going to be small winners,” he said.\nHis concern is that agricultural robotics markets could support numerous successful businesses without necessarily producing the dominant companies capable of generating exceptional investment returns.\nFor example, he expects multiple companies to develop commercially viable strawberry-picking robots rather than one business capturing the entire market.\nThis fact could limit the upside available to individual investors.\n“It’s important to be clear that our view on robotics is nothing to do with the industry. It’s purely to do with, does it suit the venture capital model?”\nUnicorn ambitions remain intact\nDespite the difficult funding environment, Bowles rejects suggestions that agri-food tech investors should abandon the pursuit of exceptional returns in favour of building portfolios of businesses delivering more modest gains.\nHe argues that the traditional venture capital model, in which a small number of outstanding investments compensate for weaker performers and failures, remains fundamentally sound.\n“We would much rather a 10% chance of 100X return than a 100% chance of a 1.1% return,” he said.\nRather than lowering expectations, the challenge is to reduce downside risk while preserving the possibility of exceptional outcomes.\nBowles believes investors should seek companies capable of generating substantial returns in the best-case scenario while improving their prospects of delivering more modest returns if growth falls short of expectations.\nHe also acknowledges that venture capital is not necessarily the right financing model for every agricultural technology business.\n“There are many successful, or future successful, agriculture tech companies that don’t fit the venture capital model,” he said.\nDavid Bowles, Managing Partner Yield Lab Europe; with Jenny Melia, CEO of Enterprise Ireland; and Peter Burke TD, Irish Government Minister for Enterprise, Tourism and Employment. (Yield Lab Europe)\nWater and genomics move up the investment agenda\nYield Lab Europe’s second fund will focus on technologies addressing the fundamental requirements of a resilient food system, including animal health, soil health, water management, precision agriculture and genetics.\nTwo areas represent particularly interesting opportunities for the investor: water management and genomics.\nBowles said the importance of water technologies has increased substantially amid growing concerns about drought and weather volatility.\nAlthough Yield Lab Europe’s first fund invested in BiOceanOr, a company using artificial intelligence in aquaculture and water quality monitoring, it has yet to back businesses specifically addressing drought and soil-water management. These are areas it intends to explore through its second fund.\nGenomics is another emerging priority, with Bowles confirming that the firm’s existing portfoli",
+      "text_status": "ok"
+    },
+    {
+      "id": "51bfaf3c63dc",
+      "title": "Irish investor Yield Lab Europe raises €50 million to back the next generation of AgriFoodTech startups - EU-Startups",
+      "publisher": "EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSVBvTmZfS0ZvdEtqbEtpeUwzeURxSjlycEVJTEVxd2gwQkZuZV9DZkF1dDRvcDF4MWdELWh1MmNMWS0xRHRDZi02ZU0xTndvajktMklBUnd1UUhiQ0VsaFJkNzM3X1dTSWpUUVJQZVhpT2R6bkhyQ0VlNER6dmliVFlxdDNIVzRVcFVDRDBYcXBlZWhENzhXa1EydlVXRnBtZXRrNjJuSmlGaFU0VzhUOUNoNDE5cEpqVlhLSDhVLURIRTFkZkVOb3Q5WUJkRUdCVHVGaml6bw?oc=5",
+      "published_at": "2026-12-17T16:37:28.000Z",
+      "publisher_url": "https://www.eu-startups.com",
+      "snippet": "Irish investor Yield Lab Europe raises €50 million to back the next generation of AgriFoodTech startups EU-Startups",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "EUR",
+        "raw": "€50 million"
+      },
+      "company_guess": "Europe",
+      "group_key": "europe as it",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "12921e398deb",
+      "title": "Gold X2 Announces US$50 Million Royalty Financing with Wheaton Precious Metals to Advance the Moss Gold Project and Appointment of Executive Director",
+      "publisher": "TMX Newsfile",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQUHJSd1c4aTNfZ0xDcUI1NUxMSExUWXdUMS1leTVSem5fUVlmQlFJcEQ1SG52TEJ4VzBfbWp2QjlQRW1OSEtLMFdtbWtkRkIxUXIwcmRhaTFlT1JuaU9DeG95MXp5a0xRVUVrX2ZrYm5WVFlxMWYzaHRzaWU3V184a21sQW9xZGt3WDBMTTJfNjNWY1JKUS1rN2ltVHR6NHhVU1RjTFQtSVNfdHpJbExXamZXTHZBU25PclRyQnRXZGRXY282U3hvX2ZScVloY3pvTWZCTTMyckRFWGgwVm41REdObmJNWjVIdm9YMUpaWC1iWXNpTXVYS3Z4aXdoWUJOSWpJdUx6LXBwb2szejZCX3E3NzJDZnowdWVIZQ?oc=5",
+      "published_at": "2026-12-17T12:00:00.000Z",
+      "publisher_url": "https://www.newsfilecorp.com",
+      "snippet": "Gold X2 Announces US$50 Million Royalty Financing with Wheaton Precious Metals to Advance the Moss Gold Project and Appointment of Executive Director TMX Newsfile",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "US$50 Million"
+      },
+      "company_guess": "Gold X2",
+      "group_key": "gold x2",
+      "group_rank": 0,
+      "resolved_url": "https://www.newsfilecorp.com/release/329127/Gold-X2-Announces-US50-Million-Royalty-Financing-with-Wheaton-Precious-Metals-to-Advance-the-Moss-Gold-Project-and-Appointment-of-Executive-Director",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "502793bee73b",
+      "title": "Creation Investments Backs Avla in Record US$47 Million Capital Raise to Accelerate SME Insurance Expansion Across Latin America and the U.S.",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/creation-investments-backs-avla-in-record-us47-million-capital-raise-to-accelerate-sme-insurance-expansion-across-latin-america-and-the-us-302970865.html",
+      "published_at": "2026-12-17T14:24:00.000Z",
+      "publisher_url": null,
+      "snippet": "Largest funding round in Avla's history; fully funded by existing institutional shareholders; will scale Property & Casualty operations in Latin America, expand U.S. footprint to 18 states, and advance proprietary underwriting technology. CHICAGO and SANTIAGO, Chile, Dec. 17, 2026...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 47000000,
+        "currency": "USD",
+        "raw": "US$47 Million"
+      },
+      "company_guess": "Creation Investments Backs Avla",
+      "group_key": "creation investments backs avla",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/creation-investments-backs-avla-in-record-us47-million-capital-raise-to-accelerate-sme-insurance-expansion-across-latin-america-and-the-us-302970865.html",
+      "text": "Creation Investments Backs Avla in Record US$47 Million Capital Raise to Accelerate SME Insurance Expansion Across Latin America and the U.S.\nNews provided by\nCreation Investments\nDec 17, 2026, 09:24 ET\nShare this article\nShare this article\nLargest funding round in Avla's history; fully funded by existing institutional shareholders; will scale Property & Casualty operations in Latin America, expand U.S. footprint to 18 states, and advance proprietary underwriting technology.\nCHICAGO and SANTIAGO, Chile , Dec. 17, 2026 /PRNewswire/ -- Creation Investments Capital Management, LLC, a leading global impact investment manager in emerging markets, today announced its participation in an additional funding round in Avla, a fast-growing business insurance group serving small, medium, and large enterprises.\nThe US$47 million round, the largest in Avla's history and nearly double its US$25 million raise in January 2024, was fully subscribed by existing shareholders, including Creation Investments, Deutsche Investitions- und Entwicklungsgesellschaft mbH (\"DEG\"), a subsidiary of German development bank KfW, and Colombia-based private equity firm Altra Investments.\nThe new capital will fuel Avla's next phase of growth across three strategic priorities:\nExpanding Latin American P&C Operations: Scaling Avla's general property and casualty insurance business across some of the region's largest insurance markets: Brazil, Mexico, Peru, and Chile.\nAccelerating U.S. Market Entry: Extending Avla's existing Texas operations into 18 states while launching tailored commercial insurance products designed for American entrepreneurs and small businesses.\nAdvancing Insurance Technology: Strengthening digital platforms that enable clients and brokers to underwrite, issue, and manage policies with greater speed and simplicity.\nAvla closed 2025 with gross written premiums of more than US$280 million, after growing more than 30% a year over the past five years. It now insures more than 100,000 small and medium-sized businesses. The company is among the four largest financial-risk insurers in Latin America, according to Ranking PASA (August 2026).\n\"We set out on an ambitious diversification and growth plan three years ago to become the preferred insurance option for small and medium-sized enterprises. Our specialization in this segment, an increasingly comprehensive offering of insurance solutions, and the use of technology to deliver a more agile, simple, and close service to our clients and brokers are the pillars of our value proposition. These new resources allow us to accelerate that strategy, strengthen our financial capacity, and capture the enormous growth opportunities we see in Latin America and the United States,\" said Ignacio Álamos, founder and CEO of Avla.\n\"We have backed Avla since 2021, achieving a history of profitable expansion into new geographies growing revenues by over 3.5x in five years. With a massive, underserved market across Latin America and the United States and a differentiated, tech-enabled platform, Avla is uniquely positioned for its next phase of growth. We are proud to deepen our commitment to a company that aligns so closely with our mission of expanding vital financial services to underserved entrepreneurs,\" said Amadeo Ibarra, Partner, Latin America, at Creation Investments.\nAbout Creation Investments\nCreation Investments Capital Management, LLC is a leading global impact investment manager in emerging markets. Creation Investments seeks out the next generation of financial services firms focused on increasing access to capital and providing financial products to the unbanked and underbanked in emerging markets. The firm aims to improve the lives of those living at the bottom of the economic pyramid, reducing poverty and its ill effects in the developing world through market-based solutions. Creation Investments is headquartered in Chicago and has offices in Bangalore, Dallas, and Mexico City. As of Sept. 30, 2026, Creation Investments has $1.5 billion in assets under management.\nTo learn more, visit www.creationinvestments.com .\nAbout Avla\nAvla is one of the four largest financial-risk insurers in Latin America, specializing in small and medium-sized businesses across Chile, Peru, Mexico, Brazil, and the United States. Founded in Chile in 2013, the group expanded into Peru (2015), Mexico and Brazil (2021), with Brazil now representing approximately 40% of its business, and entered the United States in 2024. Operating through holding company AVLA Bermuda Holding and its own reinsurer, AVLA Re.\nTo learn more, visit www.avla.com .\nMedia contact for Creation Investments:\nMargaret Kirch Cohen\nNewton Park PR +1 847-507-2229\n[email protected]\nSOURCE Creation Investments\n&times;\nModal title",
+      "text_status": "ok"
+    },
+    {
+      "id": "826d0fe79e56",
+      "title": "Shinebed raises $44.7M Series B for overseas home goods push",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYV9INHZZVzZvU0JWVGJwMXhVSVNaLUVvQnM3R1RVbkFSdWVfVE9KRUIyblZwYnBpTTVDbzNRUmZOZFRHMDNiYWZnYnlOWmdKdjRCVVdZeDBhUXlYbFJQSXJDNkM5LXYzdmRNaXBrY0dMZ05MZF9yUHo4NVpTeU1lSGdfQnBFU1J0QjBhTmlVd2trWV9ZNndYSw?oc=5",
+      "published_at": "2026-12-17T14:33:28.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Shinebed raises $44.7M Series B for overseas home goods push Dealroom",
+      "source_feed": "gnews-g2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 44700000,
+        "currency": "USD",
+        "raw": "$44.7M"
+      },
+      "company_guess": "Shinebed",
+      "group_key": "shinebed",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/shinebed-raises-44-7m-series-b-for-overseas-home-goods-push",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "77a1bc44f145",
+      "title": "Rewards card Yonder raises £38.6 million to build AI tools and add partners",
+      "publisher": "PhocusWire",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbFpHb284TWk0ZmZseVA0NGdBQk9VbHRERW1GR1dOdlRNU0Zkd1JLaXVmZDJVMmx5MkU1Z18tWmRpcW5KQ0VsNkVKV001OFFVRFpxNnpPcmR3UDZhUGdEd2FUaGVzSkNxemx1Wk14RG04VGEzdFlLYkZYVmt6SzV1NzZXUzJWTFpPQ1BMYUsycGlrWmlnZXBSWlRwT1M4MklQMk5SOW1oRWI?oc=5",
+      "published_at": "2026-12-17T15:03:18.000Z",
+      "publisher_url": "https://www.phocuswire.com",
+      "snippet": "Rewards card Yonder raises £38.6 million to build AI tools and add partners PhocusWire",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 38600000,
+        "currency": "GBP",
+        "raw": "£38.6 million"
+      },
+      "company_guess": "Rewards card Yonder",
+      "group_key": "rewards card yonder",
+      "group_rank": 0,
+      "resolved_url": "https://www.phocuswire.com/news/finance/rewards-app-yonder-raises-386-million-build-ai-tools-add-partners",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "9b9b70baa783",
+      "title": "Kira Raises $35M in New Funding, With Series B Led by NEA and Solari Capital, as AI Adoption in Education Accelerates",
+      "publisher": "Business Wire",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQN0JCVl9DZXlNbWlndEtKTU9NNnVLcTRtWGEteUVyNWtvQ2duRFB5V1c2MDBONXdMMkViUGxlR0FrOGNldXA1cW9jT2otTmU3V2otSU1JTkVvdjV2a3BONXhUTTY5SV9EU0xVR3htRERQRWFYRjM0WGVpcG91TXp2aVRqc1hSUzJzWFZKb0RlVmtFM1dmSUVxZkh5dFVPTUV6MGNBbHZweHRqM1NKYmZrMnVuU2dKTDdmeUxHcldfV0RQN2hKcjJaU1dXN0NuRjJFQTdUbWFDdmFyTGxJRE8xVVhqTUtsaEVuNF9SX3VQUFZMRlU1WWtmblNKUjcxZDJIV3d2QQ?oc=5",
+      "published_at": "2026-12-17T15:00:00.000Z",
+      "publisher_url": "https://www.businesswire.com",
+      "snippet": "Kira Raises $35M in New Funding, With Series B Led by NEA and Solari Capital, as AI Adoption in Education Accelerates Business Wire",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 35000000,
+        "currency": "USD",
+        "raw": "$35M"
+      },
+      "company_guess": "Kira",
+      "group_key": "kira",
+      "group_rank": 0,
+      "resolved_url": "https://www.businesswire.com/news/home/20261217343069/en/Kira-Raises-%2435M-in-New-Funding-With-Series-B-Led-by-NEA-and-Solari-Capital-as-AI-Adoption-in-Education-Accelerates",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "a33596a22565",
+      "title": "Andrew Ng-chaired Kira raises $35M Series B for its AI school platform",
+      "publisher": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXYzdmdXVkppN3ppV0NoOWNBVXdzcHZoVXJxaGtocjlOOGhHdktKMS1PMGFzXzRXb1pHdl82azBlb3E1b0pXQ2N0V1NjdDJOTDdOUF9RbnV0c0hVSlhETlZaaFFMWlZOb0twd2twMml0T2diQzJIdUl4bV8xZG5sZXU3MnpER2NnWkpYeG9iX2VzWlZT?oc=5",
+      "published_at": "2026-12-17T14:48:45.000Z",
+      "publisher_url": "https://mlq.ai",
+      "snippet": "Andrew Ng-chaired Kira raises $35M Series B for its AI school platform MLQ.ai",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 35000000,
+        "currency": "USD",
+        "raw": "$35M"
+      },
+      "company_guess": "Andrew Ng-chaired Kira",
+      "group_key": "kira",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "a4fa1aadbc35",
+      "title": "AI made schoolwork too easy. This CEO just raised $35 million betting he can make it hard again, but not too hard",
+      "publisher": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTI2TFQ3Tmt5VmdXX1dMa3lNNThIV1B4U0ZMaU1iUk9wZ0tiTEczSTFsSDBFTFZtR1M4R3NTa3J1Z1lwXy1vaFMtRXBZd1ZmakFMTkVzVVJLLUJMNXhNaC0zWlF5LVNCT3M5b29kOG1ZX2JmakJFUEVVbTBveENzd3RyZEk0TVJJQXFyWF9UM1pRVkRZY00yRks3MA?oc=5",
+      "published_at": "2026-12-17T14:00:00.000Z",
+      "publisher_url": "https://fortune.com",
+      "snippet": "AI made schoolwork too easy. This CEO just raised $35 million betting he can make it hard again, but not too hard Fortune",
+      "source_feed": "gnews-g2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 35000000,
+        "currency": "USD",
+        "raw": "$35 million"
+      },
+      "company_guess": "AI",
+      "group_key": "a4fa1aadbc35",
+      "group_rank": 0,
+      "resolved_url": "https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti/",
+      "text": "Andrea Pasinetti’s business runs on a riddle. Make schoolwork too easy, and students hand the thinking to AI and learn nothing. Make it too hard, and they leave the lesson and ask ChatGPT for the answer.\nRecommended Video\nPasinetti, cofounder and CEO of Kira, an AI startup that runs teaching and learning for school districts, universities and national education ministries, has raised a $35 million Series B to sell schools his answer, Fortune can exclusively report: use AI to set exactly how hard the work is, student by student.\n“Learning has always required friction, or what educators call productive struggle,” Pasinetti told Fortune . “Historically an instructor could create as much of that struggle as they wanted, and motivated students had no choice but to work through it, which was certainly my experience in school. With AI, the challenge for instructors is that if they create too little friction, students offload the thinking and don’t learn anything, and if they create too much, students go off platform and get the answer from a general-purpose chatbot.”\nInstructors now have to be far more precise about how much friction they create for each student, Pasinetti added, so that the work stays “pedagogically sound,” and he said Kira’s experience with AI has shown that it’s very good at helping them do that.\nThe first half of that riddle now has numbers behind it. In a field experiment with nearly 1,000 high school math students in Turkey , published in PNAS last year, University of Pennsylvania researchers gave one group a ChatGPT-style assistant. Those students did 48% better on practice problems, then 17% worse than students with no AI on a closed-book exam. A second group got a version built to hold back answers. Their practice scores rose 127%, and on the exam they landed about even with the students who had no AI.\nAndrew Ng, Kira’s founding board chair and the Google Brain cofounder who now runs the AI learning startup LearnVector, put it more bluntly onstage at Fortune ’s Brainstorm AI conference last week: “AI chatbots are terrible for learning.”\nPasinetti said he agreed. “Kira is not an AI tutor and it is not a chatbot,” he said in written follow-up comments. “I think Andrew is looking at this primarily through the lens of the learner, and he’s right.” He added that chatbots are “very inadequate” as a way to teach. “But it’s also reductive — really AI in education isn’t about chatbots.”\nThe Series B was led by NEA and Solari Capital, with participation from Pearson Ventures and ECMC, as well as AI Fund, Alumni Ventures and Deborah Quazzo. It brings Kira’s total funding to $57.5 million, according to the company, which also disclosed that annual recurring revenue has grown fivefold in eight months. Pasinetti said ARR is now in eight figures and net revenue retention is close to 300%, meaning existing customers are spending nearly three times what they did a year ago, and about 80% of students rostered on Kira are active on a typical weekday. Kira didn’t disclose a valuation.\nThe company says the money goes to sales and customer teams in the U.S. and abroad, more agentic products, more inference capacity and Kira Labs, a new research lab for AI and pedagogy.\nPasinetti’s model for AI in schools is the hospital. “The use of AI in education is actually not or shouldn’t be compared to our use of AI in our daily lives as retail consumers of AI,” he said. “It should be compared to the use of AI in healthcare.” The money lands in a school system that is already using AI and still losing ground. The share of English, math and science teachers who said they used AI for school doubled to 53% in the 2024–25 school year, from 25% the year before, according to RAND . Between 2022 and 2025, American 15-year-olds’ reading scores on the OECD’s PISA exam fell 14 points to 490, the lowest since the test began in 2000 .\nThe plumbing of a school\nKira began as a research project Pasinetti started as an entrepreneur in residence at AI Fund during a summer break from Stanford’s joint MBA and computer science master’s program. He and Jagriti Agrawal cofounded the company in 2022, and it first sold schools a way to teach K-12 computer science. NEA, an early backer, described the plan as reimagining K-12 publishing “starting with computer science.” Now it sells itself as an operating system for the whole institution. “We really started Kira as an AI company in the education space as distinct from an EdTech company,” Pasinetti said.\nKira cofounders Jagriti Agrawal, the company’s VP of AI, and Andrea Pasinetti, its CEO.\nCourtesy of Kira\nThe product is a stack of what Kira calls primitives: “a fully agentic learning management system, a fully agentic school information system, a fully agentic assessment product and question bank,” plus a curriculum engine that builds whole courses. A customer can move everything onto Kira or run it on top of the systems it already has. The buyers include a national ministry in El Salvador, a global education company running virtual schools, U.S. districts and state agencies. Yukon Public Schools in Oklahoma went from piloting Kira in its elementary virtual school to buying it for its entire virtual school in three months, the company said. In one state, according to the company, PE teachers and librarians with no coding background are teaching a new required computer science course on Kira.\nPasinetti’s argument for selling the whole stack is that no two schools work alike. “We view education as fractal, which means education organizations are all distinct,” he said. Generic tools miss that, and so do heavy custom builds, which schools can’t afford. “Because budgets in education are generally more constrained, extremely deployment-heavy models are also prohibitive,” he said. Kira deploys the same platform two ways: Kira Ready, a lighter-touch version for smaller organizations, and Kira Embedded, where Kira’s team works alongside the institution.\nUnderneath sits what Pasinetti",
+      "text_status": "ok"
+    },
+    {
+      "id": "bc8749c6930f",
+      "title": "Orca Computing Raises £32m Series B For Photonic Quantum Systems",
+      "publisher": "Quantum Zeitgeist",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbTVfSEF2WXZEeVBTLThQbDNVUW9CVHBVblRTdk1DLUx3azhqdlVNLURyeER1b3BNUjFUOG42bWl6aHlISmpHOWdjWUFxaWdQeVoxWUlfYWZrNm41RWduc1dVZHkyRWJwUHMyWi1KYnE2eVlPV1FydE5kaHFLNVRlSHln?oc=5",
+      "published_at": "2026-12-17T10:29:07.000Z",
+      "publisher_url": "https://quantumzeitgeist.com",
+      "snippet": "Orca Computing Raises £32m Series B For Photonic Quantum Systems Quantum Zeitgeist",
+      "source_feed": "gnews-g2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 32000000,
+        "currency": "GBP",
+        "raw": "£32m"
+      },
+      "company_guess": "Orca Computing",
+      "group_key": "orca computing",
+      "group_rank": 0,
+      "resolved_url": "https://quantumzeitgeist.com/photonic-quantum-systems-orca-computing-series/",
+      "text": "Quantum Computing Business News , Quantum Funding\nOrca Computing raises £32m Series B for photonic quantum systems\nDecember 17, 2026 by Ivy Delaney\nORCA Computing has secured £32 million in Series B funding led by Quantonation and Moulton Goodies Limited, bringing the company’s total funding to £56.3 million. The investment will accelerate commercial deployment of ORCA’s data-centre-native PT-3 systems, meeting demand from a growing base of enterprise and public sector partners. “Enterprises are seeking quantum roadmaps which align to their business strategy and goals,” says in ORCA Computing’s announcement Richard Murray, Co-founder and CEO of ORCA Computing , “That’s what ORCA delivers.” The company also announced a concurrent £11.8 million UK government contract to build the world’s first nonlinear photonic quantum computer.\n£32m Series B Fuels PT-3 System Commercial Expansion\nThe latest funding round for ORCA Computing totals £32 million, earmarked to expand commercial availability of its PT-3 photonic quantum accelerator and address growing demand from enterprise data centres. The company intends to build and deploy additional PT-3 systems, supplementing the 12 already operating globally and supporting its collaborations with over 35 enterprise and public sector partners. Alongside the financial injection, ORCA Computing secured an £11.8 million contract from the UK government under the ProQure programme .\nThe company’s focus on integrating quantum systems directly into existing data centre infrastructure distinguishes it from approaches requiring extensive infrastructure overhauls, a key factor in attracting both investment and government support. Graham Cairns joined ORCA as Chief Technology Officer, bringing nearly three decades of experience in commercializing complex optical and photonic technologies.\nCairns previously led a $60 million automotive holographic display programme at Envisics and spent 23 years at Sharp, where he oversaw revenue exceeding €500 million annually for display, camera and optoelectronic devices. “What drew me to ORCA was its focus on delivering near-term applications and real-world outcomes,” said Cairns.\n“ORCA has already shown that its systems can work alongside existing data centre infrastructure to tackle real industrial challenges. My focus now is to support the team at this pivotal stage to help scale the technology and industrialise our product engineering and enable more businesses to realise the benefits of quantum,” said Graham Cairns, Chief Technology Officer at ORCA Computing. Magnus Bengtsson, Partner at Quantonation , highlighted the practical design of the PT-3 as a key investment driver. “One of the first questions an enterprise will ask about a quantum computer is how it fits into the infrastructure it already runs,” said Bengtsson.\n“ORCA designed the PT-3 around that question. The team has deployed 12 systems worldwide and is now taking its latest accelerator into more enterprise data centres. That ability to build and deliver systems customers can use is why we’re backing ORCA’s next phase of growth,” said Magnus Bengtsson, Partner at Quantonation. The company’s strategy centres on providing performant, reliable quantum systems that integrate smoothly into existing workflows, a departure from approaches demanding significant disruption to established IT infrastructure. The company’s success in deploying functional systems and securing both private and public investment emphasises a growing shift towards practical quantum computing solutions, rather than solely focusing on theoretical advancements.\nEnterprises are seeking quantum roadmaps which align to their business strategy and goals. They need performant, reliable systems that work inside their existing technology stack and data centre, without overhauling or disrupting their current workflows.\nRichard Murray, Co-founder and CEO of ORCA Computing, in ORCA Computing’s announcement\nSource: https://orcacomputing.com/orca-computing-secures-32m-series-b-appoints-new-cto-and-wins-landmark-government-investment/\nMore like this\nQuantum Companies BTQ Technologies secures US$30mn from institutional investors\nQuantum Computing Business News Building Trusted Quantum, DAOU DATA Plan Seoul Joint Venture for Quantum Support\nQuantum Funding Mesa Quantum wins $2.1M contract for quantum-optimized VCSELs\nQuantum Computing Business News QuantumCore’s detector arrays to serve quantum computing roadmaps\nStay current\nSee today&rsquo;s quantum computing news on Quantum Zeitgeist for the latest breakthroughs in qubits, hardware, algorithms, and industry deals.\nTags:\ndata centres\nORCA\nOrca Computing\nphotonic quantum computers\nPT-3\nQuantonation\nRichard Murray\nSeries B\nUK Government\nIvy Delaney\nIvy Delaney has been working with neural networks and machine learning since the mid-nineties, back when a couple of hidden layers and a long afternoon of training counted as ambitious. She has watched the field go from academic curiosity to the thing quietly running underneath everything, and she brings that long view to quantum computing.\nFor Quantum Zeitgeist she covers the ground where the two fields meet. That means quantum machine learning and the variational algorithms it leans on, and it also means the less glamorous but more interesting story of classical machine learning already doing real work inside quantum machines, decoding error-correcting codes, calibrating noisy hardware and learning the error models that simulators depend on. She writes about the hardware those algorithms have to run on too, and about the post-quantum cryptography scramble that the same hardware has set off.\nHer stories typically start with the paper, whether that is peer-reviewed work, conference proceedings or an arXiv preprint, with the source linked so you can hold a claim up against the research it came from. She is unimpressed by benchmarks that will not say what they beat, and by demonstrations that only work in the press relea",
+      "text_status": "ok"
+    },
+    {
+      "id": "4bd5b28dd57a",
+      "title": "New round of funding for Sibill: €26.5 million for Serie B",
+      "publisher": "Startupbusiness.it",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGl4SDRzNERZTWxZSFpMcENyV0xPUlVmdW51Z3B4ZUdIVUZ4MkNtLWpHRWNSX0lhZl82bWJPLVJkOWR1cDNmcVpCUjdoTXhJUHdRVEhFQTJhVWZVNGFmS1VmTHJTeGh6c21nSTRrMzZmVUVNQmlnbjg0VGZSQ0V4Snk2cDlRdGRfajFxWnJObFRtcHlRUmNQTWtua2JaekQ2?oc=5",
+      "published_at": "2026-12-16T12:14:43.000Z",
+      "publisher_url": "https://www.startupbusiness.it",
+      "snippet": "New round of funding for Sibill: €26.5 million for Serie B Startupbusiness.it",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 26500000,
+        "currency": "EUR",
+        "raw": "€26.5 million"
+      },
+      "company_guess": "New round of funding",
+      "group_key": "new round of funding",
+      "group_rank": 0,
+      "resolved_url": "https://www.startupbusiness.it/en/new-round-of-funding-for-sibill-e26-5-million-for-serie-b/226768/",
+      "text": "Sibill, an AI platform for the financial, administrative and accounting management of SMEs and accountancy firms, has announced that it has closed a Series B funding round worth €25.6 million. The round is led by CDP Venture Capital, through its Large Ventures Fund – which has previously invested in Proxima Fusion and TrueLayer – and by Kfund, a Madrid-based venture capital firm whose portfolio includes companies such as Factorial. Long-standing investors Creandum and Keen Venture Partners are also participating in the round. The funding comes 18 months after the €12 million Series A round in June 2025 and brings the total capital raised by Sibill since its foundation in 2021 to €44.3 million.\nFounded in 2021 in Milan by Mattia Montepara (CEO), Lorenzo Liguori (CPO) and Dario Prencipe (CTO) (pictured), Sibill has more than doubled its recurring revenue year on year. At the time of its Series A funding round, it had 2,600 clients and a team of 50 people. Today, it has 6,000 clients and a team of 150 people. Created to free up time for accountants and business owners by relieving them of day-to-day operational tasks, Sibill integrates accounting, cash management, invoicing and payments into a single AI-powered platform, synchronising with hundreds of banks and the Italian Revenue Agency’s tax portal.\nOver time, the platform has expanded to include in-app payments, business accounts and cards, F24 payments, the new mobile app and Perla, the integrated AI agent that analyses business data and creates customised dashboards in real time. In September 2026, Sibill launched ‘Sibill for Accountants’, an agent-based accounting software that automates up to 95 per cent of accounting entries, manages compliance and tax returns, and will soon handle financial statements as well, helping to free up time from day-to-day operations so that it can be devoted to consultancy work.\nWith the funds raised, Sibill aims to further develop its accounting platform for accountancy firms and to enhance the automation of cash management, invoicing and payments for SMEs. The company also intends to expand the platform’s agency capabilities and strengthen the team in the areas of technology, product, sales and customer success. By 2027, the aim is to sustain growth in both segments: the acquisition of new accountancy firms and new businesses.\nIn Italy, over 4 million micro and small businesses still manage invoicing, cash flow, deadlines and bookkeeping using fragmented tools. Sibill is entering a market where AI is rapidly gaining ground. According to Istat, by 2025, 16.4 per cent of Italian businesses with at least 10 employees will be using artificial intelligence technologies – double the 8.2 per cent recorded in 2024. AI is now also widely used amongst accountants: according to research carried out by Sibill in collaboration with AstraRicerche, 71.3 per cent use it, but only 24.1 per cent of these do so via tools integrated into their accounting software.\n“Over the past few years, Sibill has carved out a place in the minds of Italian entrepreneurs: today, it is the tool that thousands of SMEs use to keep track of their cash flow, invoices and payments,” says Montepara in a statement. “The next step was to target accountants. With our agent-based accounting, we aim to become their go-to solution: less data entry, more time for consultancy. This funding round is a sign of confidence in the team’s work and in the product we have built. For us, AI is not just a slogan but a tangible catalyst. It works when it processes companies’ real data and carries out repetitive tasks on their behalf. Our roadmap will continue to be shaped by listening to entrepreneurs and accountants. 2027 will be a year of growth and consolidation.”\n“We are witnessing a structural shift: AI is no longer merely increasing the efficiency of administrative and accounting processes, but is completely rewriting the way they operate. Sibill has established itself as one of the most promising players in this space thanks to its exceptional growth and a platform that is becoming increasingly central to businesses and accountants. “We are proud to lead this round and support the company as it moves into its next phase of development,” says Mario Branciforti, head of the Large Ventures Fund at CDP Venture Capital.\n“Over the last ten years of investing in technology companies, we have seen first-hand how SMEs continue to be one of the most underserved segments of the economy. We believe there is a significant opportunity to accelerate the adoption of artificial intelligence by these businesses, whilst developing strategic partnerships in areas such as fintech, which can further strengthen their competitiveness. Sibill is uniquely positioned to lead this transformation and we are excited to support the team in realising this vision,” says Borja Santos, an investor at Kfund.\nALL RIGHTS RESERVED &copy;\nSUPPORT STARTUPBUSINESS\nWas this article useful to you?\nA small donation helps us keep producing independent content.",
+      "text_status": "ok"
+    },
+    {
+      "id": "b73361906a31",
+      "title": "Middleburg Secures $25.9 Million in Structured Equity from Waterton for Two Multifamily Developments",
+      "publisher": "Sobeida Dilone",
+      "link": "https://www.citybiz.co/article/948668/middleburg-secures-25-9-million-in-structured-equity-from-waterton-for-two-multifamily-developments/",
+      "published_at": "2026-12-17T17:50:54.000Z",
+      "publisher_url": null,
+      "snippet": "Middleburg, a Vienna, Virginia-based multifamily developer and builder, has secured $25.9 million in structured equity from Waterton, a Chicago-based real... Read More\nThe post Middleburg Secures $25.9 Million in Structured Equity from Waterton for Two Multifamily Developments appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25900000,
+        "currency": "USD",
+        "raw": "$25.9 Million"
+      },
+      "company_guess": "Middleburg",
+      "group_key": "middleburg",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/948668/middleburg-secures-25-9-million-in-structured-equity-from-waterton-for-two-multifamily-developments/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "a99fdce1265f",
+      "title": "Recovering 99% of solar panel materials, Germany’s SOLAR MATERIALS closes €25 million Series B - EU-Startups",
+      "publisher": "EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOUJFZWJxQjB6aGJpdHFUYWRUb1FZZkduTFlUTEVnbmpRUEg1eFFBTnZ5TWZTMlBEV1VOMHRuaWZKSkZ2T0JpSnhINTcyOXFZTGtPajFTcEo2TmdkSUVCNDVablJBYzJLR05MZ2xWYmROZkNpRXkySmhkT1o2UFFXQXVWeEl4SllXZGtZMEhoUU9mcDYxNWt1SE02VzB3ZzFUeUM3YTNGRkNDQW1HTWZMaDZjaG1MQUZTRV9VVDY1Y0JqZnU0YnJV?oc=5",
+      "published_at": "2026-12-17T11:10:55.000Z",
+      "publisher_url": "https://www.eu-startups.com",
+      "snippet": "Recovering 99% of solar panel materials, Germany’s SOLAR MATERIALS closes €25 million Series B EU-Startups",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "EUR",
+        "raw": "€25 million"
+      },
+      "company_guess": "Recovering 99% of solar",
+      "group_key": "recovering 99 of solar",
+      "group_rank": 0,
+      "resolved_url": "https://www.eu-startups.com/2026/12/recovering-99-of-solar-panel-materials-germanys-solar-materials-closes-e25-million-series-b/",
+      "text_status": "error:This operation was aborted"
+    },
+    {
+      "id": "c7b6e947da49",
+      "title": "Stride Raises $23.5 Million to Expand Rooftop Solar Financing in Vietnam",
+      "publisher": "Mercomindia.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORjlJaUtiQVVBM3BSMkJaZklzQVZsVWpQTVRXeG9leVNZMkdVa1JkQXoxWGpBeEd2YTdQTGk2MmdVYWlXbGhCWkVYTGhHMWl3SHhhWlVaNUxEWkswVkQ4MG9SR3p0a1Z0SHFYTXB5dG5xMHNWWjNZTFNfNl8xdzZzMml3b29uV3FNQlo1eDRKOTZ6UQ?oc=5",
+      "published_at": "2026-12-17T12:07:27.000Z",
+      "publisher_url": "https://mercomindia.com",
+      "snippet": "Stride Raises $23.5 Million to Expand Rooftop Solar Financing in Vietnam Mercomindia.com",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 23500000,
+        "currency": "USD",
+        "raw": "$23.5 Million"
+      },
+      "company_guess": "Stride",
+      "group_key": "stride",
+      "group_rank": 0,
+      "resolved_url": "https://www.mercomindia.com/stride-raises-23-5million-expand-rooftop-solar-financing-vietnam",
+      "text": "NEWS RESEARCH MERCOM view EVENTS NEWSLETTER ABOUT CONTACT\nSOLAR\nTenders & Auctions\nMarkets & Policy\nUtility Scale\nRooftop\nFinance and M&A\nOff-grid\nTechnology\nFloating Solar\nManufacturing\nModules\nInverters & BOS\nC&I\nGRID\nElectric Vehicles\nMarkets & Policy\nUtilities\nMicrogrid\nSmart Grid\nSmart City\nT&D\nAT&C\nENERGY STORAGE\nWIND\nOTHER\nVIDEO\nEvents\nWebinars\nInterviews\nMAGAZINE News Research Event Video Magazine\nLogin\nLogin\nNews\nMERCOM view\nAbout\nSolar\nMarkets & Policy\nTenders & Auctions\nSolar Projects\nLarge-Scale Projects\nRooftop\nC&I\nManufacturing\nModules\nInverters & BOS\nTechnology\nFinance and M&A\nGrid\nMarkets & Policy\nT&D\nUtilities\nSmart Grid\nMicrogrid\nEnergy Storage\nWind\nEVs\nOther\nResearch + Reports\nEvents\nWebinars\nVideo\nEvents\nWebinars\nInterviews\nMagazine\nStride Raises $23.5 Million to Expand Rooftop Solar Financing in Vietnam\nThe company secured an $8.5 million commitment in December\nDecember 17, 2026\n/ Renu\n/ Finance and M&A , Solar\nFollow Mercom India on WhatsApp for exclusive updates on clean energy news and insights\nStride , a Vietnam-based rooftop solar financing platform, raised $23.5 million in 2026 to expand its operations and customer access to clean energy systems.\nThe capital comprises $15 million in Series B equity funding raised in May 2026 and an $8.5 million funding commitment secured in December from the Lendable Transportation and Energy Fund.\nStride plans to use the capital to expand its operations, strengthen collaboration with its network of solar installation partners, and enable more households and businesses to adopt rooftop solar and battery storage systems.\nThe $8.5 million commitment from Lendable is expected to support the deployment of approximately 38.8 MW(h) of new solar and battery storage systems.\nThe company offers deferred payment plans that allow customers to spread system costs over time. Stride said businesses can use the payment structure to reduce upfront expenditure and preserve working capital. Households can combine rooftop solar and battery storage to reduce electricity expenses and increase energy independence.\nAccording to Lendable, Vietnam’s rooftop solar market is estimated at approximately $8.4 billion. However, only about 20% to 25% of small and medium-sized enterprises in the country have access to formal credit, creating financing constraints for businesses seeking to cover upfront system costs.\nVietnam’s Power Development Plan VIII targets rooftop solar systems at 50% of office buildings and 50% of households for self-produced and self-consumed electricity by 2030.\nGlobal VC funding for the solar sector in the first nine months (9M) of 2026 came to $2 billion in 60 deals, a 31% decrease YoY compared to $2.9 billion raised in 55 deals in 9M 2025, according to Mercom’s 9M and Q3 2026 Solar Funding and M&A report.\nIn December 2026, Reonic, a Germany-based software company for installers, raised €40 million (~$43.6 million) in Series B funding to expand its artificial intelligence platform and grow its operations in Germany, the U.K., and other international markets.\nRenu More articles from Renu .\nRooftop Solar Solar Stride VC Funding Vietnam\nPREV ALL POSTS NEXT\nRELATED POSTS\nGet the most relevant India solar and clean energy news.\nSIGN UP\nRECENT POSTS\nAdvertising | Editorial Team | Contact | Careers | Mercom Capital Group | Privacy | Terms\n© 2026 by Mercom Capital Group, LLC. All Rights Reserved.",
+      "text_status": "ok"
+    },
+    {
+      "id": "a45ac90008af",
+      "title": "Liza Health raises $21M for AI-assisted primary care",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDE0T3hkQlI4QkRFay16VzYxX3dKVmpjWEF6SkczZDFrZXBfV0V4MGhwcGV4MXFsVjJ3enUway1qS2ZUWFRUVzhoakF6a2Z1QWdKbnJ0bHQtSFR1UU96d3hpQnhia01KZVVTalh2Rm9KZDJQeS1hbHNKNk1jeG9VYV9taU10ZThxMlZ5LTBB?oc=5",
+      "published_at": "2026-12-17T03:52:20.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Liza Health raises $21M for AI-assisted primary care Dealroom",
+      "source_feed": "gnews-g9",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 21000000,
+        "currency": "USD",
+        "raw": "$21M"
+      },
+      "company_guess": "Liza Health",
+      "group_key": "liza health",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/liza-health-raises-21m-for-ai-assisted-primary-care",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "8e9ce83ae7fd",
+      "title": "o15 Capital Partners Provides Mezzanine Financing for Verstela, a Portfolio Company of Hastings Equity Partners",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/o15-capital-partners-provides-mezzanine-financing-for-verstela-a-portfolio-company-of-hastings-equity-partners-302970970.html",
+      "published_at": "2026-12-17T16:30:00.000Z",
+      "publisher_url": null,
+      "snippet": "ATLANTA, Dec. 17, 2026 /PRNewswire/ -- o15 Capital Partners (\"o15\"), through its Emerging America Credit Opportunities (\"EACO\") fund, is pleased to announce a $21 million mezzanine debt investment in Verstela (the \"Company\"), a portfolio company of Hastings Equity Partners (\"Hastings...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 21000000,
+        "currency": "USD",
+        "raw": "$21 million"
+      },
+      "company_guess": "o15 Capital",
+      "group_key": "o15 capital",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/o15-capital-partners-provides-mezzanine-financing-for-verstela-a-portfolio-company-of-hastings-equity-partners-302970970.html",
+      "text": "o15 Capital Partners Provides Mezzanine Financing for Verstela, a Portfolio Company of Hastings Equity Partners\nNews provided by\no15 Capital Partners\nDec 17, 2026, 11:30 ET\nShare this article\nShare this article\nATLANTA , Dec. 17, 2026 /PRNewswire/ -- o15 Capital Partners (\"o15\"), through its Emerging America Credit Opportunities (\"EACO\") fund, is pleased to announce a $21 million mezzanine debt investment in Verstela (the \"Company\"), a portfolio company of Hastings Equity Partners (\"Hastings Equity\").\nThe investment supports the refinancing of Verstela's existing credit facilities and provides financial flexibility for the Company's continued growth.\nHeadquartered in Everett, Washington, Verstela provides temporary light industrial staffing services to more than 1,000 customers across a range of industries. The Company operates 33 offices in 11 metropolitan areas across nine states.\n\"We're pleased to partner with Hastings Equity to support Verstela,\" said Brian Morris, Managing Partner at o15. \"Hastings Equity combines deep industrial services expertise with a commitment to investing in people, and we're excited to support their vision for Verstela's next phase of growth. Verstela is also a strong example of our Jobs, Access and Growth (JAG) Framework, which focuses on businesses that create jobs, expand economic access and drive growth in underserved communities.\"\n\"Verstela benefits from repeat staffing needs, long-standing customer relationships, and a broad geographic footprint,\" said Harry Savage, Principal at o15. \"We're excited to provide flexible capital to support the Company as it continues to expand.\"\nThe investment reflects o15's focus on partnering with experienced sponsors to provide flexible capital to established lower-middle-market businesses. Verstela's staffing model supports each pillar of the JAG Framework, connecting often-overlooked workers, many in rural and low- and moderate-income communities, with light industrial jobs, while helping local employers meet changing demand.\n\"o15 was a responsive partner throughout the refinancing,\" said Grant Reckhow of Hastings Equity Partners. \"The team worked closely with us to structure a financing that gives Verstela the flexibility to execute on its growth plans.\"\nAbout o15 Capital Partners\nBased in Atlanta, o15 Capital Partners is an alternative investment firm that provides growth capital to undercapitalized lower-middle-market businesses and communities in the Healthcare, Education and Business Services industries.\nTo learn more about o15 Capital Partners or discuss a new investment opportunity, follow us on LinkedIn , or reach out to a member of our investment team.\nNew Business and Media Inquiries: [email protected]\nDisclaimer : The information herein should not be construed as investment advice or a recommendation of any security, investment, or investment strategy. References to this investment are for illustrative purposes only, are not representative of all investments made by o15, and should not be construed as a recommendation of any particular investment or investment strategy. Other investments made by o15 have had, and future investments may have, different characteristics and results.\nSOURCE o15 Capital Partners\n&times;\nModal title",
+      "text_status": "ok"
+    },
+    {
+      "id": "fd3447179fdf",
+      "title": "Copper Raises Up To $20 Million To Expand U.S. Custody And ClearLoop Network",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/copper-raises-up-to-20-million-to-expand-u-s-custody-and-clearloop-network/",
+      "published_at": "2026-12-17T14:09:30.000Z",
+      "publisher_url": null,
+      "snippet": "Copper, the builder of blockchain-based infrastructure for secure and efficient collateral mobility across capital markets, has secured new investment from existing and new investors as part of a funding round of up to $20 million. The money will support the next phase of its growth, including its U.S. expansion, the growth of its ClearLoop Network and institutional access to decentralized liquidity in 2027.\nThe post Copper Raises Up To $20 Million To Expand U.S. Custody And ClearLoop Network appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 20000000,
+        "currency": "USD",
+        "raw": "$20 Million"
+      },
+      "company_guess": "Copper",
+      "group_key": "copper",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/copper-raises-up-to-20-million-to-expand-u-s-custody-and-clearloop-network/",
+      "text": "Copper Raises Up To $20 Million To Expand U.S. Custody And ClearLoop Network\nBy Amit Chowdhry\nToday at 9:09 AM\nCopper Raises Up To $20 Million To Expand U.S. Custody And ClearLoop Network\nCopper, the builder of blockchain-based infrastructure for secure and efficient collateral mobility across capital markets, has secured new investment from existing and new investors as part of a funding round of up to $20 million. The money will support the next phase of its growth, including its U.S. expansion, the growth of its ClearLoop Network and institutional access to decentralized liquidity in 2027.\nCopper’s 2027 operating priorities are to expand its Qualified Custodian operations in the United States and strengthen its Swiss operations. Its product and technology investment will focus on developing ClearLoop and expanding secure access to the growing liquidity in digital real-world asset trading and decentralized markets.\nThe priorities reflect Copper’s broader strategy to bring together independent custody, collateral mobility, settlement and institutional market connectivity within a single infrastructure platform. As traditional and digital financial markets converge, Copper aims to address the fragmentation of liquidity and collateral across centralized, decentralized and traditional markets. The goal is to let institutions access liquidity while keeping independent custody of their assets.\nClearLoop connects custodians, prime brokers and trading venues so institutions can deploy capital across markets while keeping assets in independent custody. By separating custody from execution, the network reduces counterparty exposure and improves capital efficiency. In the fourth quarter of 2026, the network surpassed $3 trillion in cumulative notional trading volume since its launch in 2020. It supported $735 billion in futures trading volume year-to-date in 2026.\nThe round follows a year of progress across regulation, product and connectivity. In August 2026, Copper’s U.S. entity, Copper Markets (US), became a member of the Financial Industry Regulatory Authority and registered with the U.S. Securities and Exchange Commission as a broker-dealer. That established Copper’s presence as a Qualified Custodian in the world’s largest capital market. It laid the foundation for the company’s U.S. offering across custody, staking, financing and collateral management.\nCopper also expanded its collateral management offerings in 2026. It extended ClearLoop to support OTC derivatives use cases and partnered with FalconX to launch ClearLoop Loans. In October, it launched a Hyperliquid trading interface, giving eligible institutions secure access to onchain perpetual futures liquidity through its security and governance controls.\nCopper has been building institutional infrastructure for digital assets since its early days. Pulse 2.0 previously covered the London-based custodian’s $8 million Series A from investors including Target Global, MMC Ventures and LocalGlobe. That round followed a $1.3 million seed round in 2018 to build its custody and prime brokerage solutions.\nIts partner and peers are also moving. FalconX, Copper’s partner on ClearLoop Loans, acquired bloXroute in July to build trading, financing and prime brokerage capabilities for tokenized markets. Marble raised an $11 million seed round for a trading platform designed to accept eligible digital and traditional assets held with participating custodians and brokerages as collateral, which reduces separate prefunding requirements. On the derivatives side, Architect Financial Technologies raised a $35 million Series A to scale AX, a perpetual futures exchange for institutions covering traditional asset classes.\nKEY QUOTES:\n“In 2027, we’re investing in the products institutions rely on to hold assets in independent custody and deploy capital across markets. As perpetual futures grow and trading moves toward 24/7, institutions need infrastructure that can keep pace. We’ve spent nearly a decade building for those needs. We’ll use this investment to strengthen those products, connect to more markets and reach more institutional clients.”\nElin Cherry, Co-Chief Executive Officer, Copper\n“From geopolitical events disrupting commodity prices to unexpected corporate developments moving equities, market-moving news does not wait for the opening bell. Longer trading hours are of limited value if institutions cannot move collateral, meet margin requirements or settle transactions when they need to. Nor should institutions have to commit more capital simply because they trade across multiple venues. Our priority in 2027 is to expand the range of markets, assets and counterparties accessible through Copper, enabling clients to make more efficient use of their capital.”\nBen Thomas, Chief Commercial Officer, Copper\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "0c3d79eb524a",
+      "title": "Copper Secures New Investment in Funding Round of Up to $20 Million",
+      "publisher": "Win Warfield",
+      "link": "https://www.citybiz.co/article/948460/copper-secures-new-investment-in-funding-round-of-up-to-20-million/",
+      "published_at": "2026-12-17T15:18:30.000Z",
+      "publisher_url": null,
+      "snippet": "Copper, a provider of blockchain-based infrastructure for institutional custody, collateral management and settlement, has secured new investment from existing and... Read More\nThe post Copper Secures New Investment in Funding Round of Up to $20 Million appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 20000000,
+        "currency": "USD",
+        "raw": "$20 Million"
+      },
+      "company_guess": "Copper",
+      "group_key": "copper",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "8c98d3df514f",
+      "title": "China's Qunxiang AI raises $16.4M Series A for compute marketplace",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1VHN0QtaW44U0daYWFVTmVaNGdCbUV4eFBsT2xsdUtvQ1ExTkdfN2QxdzR2RlYycmRLRFRfQVIxWkZFX3FrTG9pbTA4ZjlQWi00ZENIVVhrSTFnVkJWMnFZU3JrWGdGYktBcTFLQjlVVFo3RnQ0Z1BWeXNHbVAtcWJmUkRlMm9nbVVfNkZreDBpYkQtMThmSFlaVVJUNThF?oc=5",
+      "published_at": "2026-12-17T13:05:05.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "China's Qunxiang AI raises $16.4M Series A for compute marketplace Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 16400000,
+        "currency": "USD",
+        "raw": "$16.4M"
+      },
+      "company_guess": "China's Qunxiang AI",
+      "group_key": "chinas qunxiang",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/china-s-qunxiang-ai-raises-16-4m-series-a-for-compute-marketplace",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "2f5af2240109",
+      "title": "TerraFerno Raises $15.5 Million to Get More Energy From Geothermal Wells",
+      "publisher": "Calgary.Tech",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY0YwVHNibHl1b3hRbHh2UjZwY3JwalNHTkZqRnE4NS1nTEM5d3NvQXVHTnNaUWZRM1ZuRGhxeHNOVEhsVUZneDNmX1lyYXRqYVA2YUJlYktDS3ZCVVlmaVYtTXFHOHlRT3dzSDRWV2pCUUlHRkI2NEFaQnhMTE9FclBmSHFXN2EwWVpfZQ?oc=5",
+      "published_at": "2026-12-17T17:05:04.000Z",
+      "publisher_url": "https://calgary.tech",
+      "snippet": "TerraFerno Raises $15.5 Million to Get More Energy From Geothermal Wells Calgary.Tech",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15500000,
+        "currency": "USD",
+        "raw": "$15.5 Million"
+      },
+      "company_guess": "TerraFerno",
+      "group_key": "terraferno",
+      "group_rank": 0,
+      "resolved_url": "https://calgary.tech/2026/12/17/terraferno-to-get-more-energy-from-geothermal-wells/",
+      "text": "TerraFerno Raises $15.5 Million to Get More Energy From Geothermal Wells\nDecember 17, 2026 by Newsdesk Leave a Comment\nCalgary-based TerraFerno Geothermal Solutions has raised $15.5 million in seed funding to commercialize technology designed to increase the amount of energy generated by geothermal wells and extend their productive lifespans.\nThe financing round was co-led by Underground Ventures and alfa8, with participation from the Grantham Foundation for the Protection of the Environment, Susquehanna Sustainable Investments, Sunna Ventures, and Nomadic Venture Partners.\nThe capital will support field trials and the company’s first commercial deployments.\nWhile advances in drilling technology have made it increasingly possible to access geothermal resources deep underground, TerraFerno is tackling what happens after a well has been drilled.\nThe startup develops specialized equipment known as completions technology, which manages fluid circulation, maintains well integrity, and helps operators maximize energy production.\nMuch of the equipment traditionally used in the oil and gas industry is designed to withstand temperatures of approximately 200°C. TerraFerno is developing tools capable of operating at temperatures of up to 500°C, opening the door to deeper, hotter geothermal resources.\nAccording to TerraFerno founder and CEO Iain Hollan, geothermal completions technology remains at least 15 years behind its oil and gas counterpart.\n“Closing that technology gap is what TerraFerno is here to do,” Hollan said in the funding announcement .\nOne of the challenges TerraFerno is addressing is underground fluid distribution. When water travels through only a handful of fractures in a geothermal reservoir, much of the available heat can go untapped.\nTerraFerno’s autonomous flow control devices are designed to distribute fluid more evenly, allowing operators to recover more energy from each well.\nIndependent reservoir modelling by geothermal developer Birch Geothermal suggests TerraFerno’s technology could reduce the levelized cost of energy by more than 50% in particularly challenging reservoirs.\nThe financing is also expected to fuel hiring. According to BetaKit , TerraFerno plans to double its 12-person workforce by the end of 2027, with upcoming hires in engineering, procurement, and finance.\nUnderground Ventures’ Thomas Giehm and alfa8’s Sarah Black will join the company’s board of directors.\nThe investment caps off a year of growing international recognition for the Calgary startup.\nIn October, TerraFerno was named to Cleantech Group’s 2026 Cleantech 50 to Watch alongside fellow Calgary startup CURA, highlighting the city’s growing role in applying traditional energy industry expertise to emerging clean technologies.\nFiled Under: News Tagged With: TerraFerno Geothermal Solutions",
+      "text_status": "ok"
+    },
+    {
+      "id": "e353de169989",
+      "title": "TerraFerno Raises $15.5 Million CAD to Get More Energy from Every Deep Geothermal Well",
+      "publisher": "Daily American",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTkNuQ21MdWQ4QndHdTR2VlE4ZXB2WmVNUGRqUzREWTdvXy1weV9xODJOSmtSSGlocWZkYS1ENlRoUUNwMzF4eXU0bHZzaDhmTzRCcEVHWVlQS0FiVEVjWkxPSFhtLTJVQkVNZEt0RHROQ2Q1aDY5U19SY1NkZEJydnNVRzBpVmx4bnFuemVkTjhhdzluR3dqRWNNM0lUYTlKaXdSZGVsNFYzUUVnaE8za1FvQ0lOUWw3eXRfM2ZFZVRZVFFFdFVtMWFNSWc4U2hnM3JweEJVYzZ6UnM?oc=5",
+      "published_at": "2026-12-16T17:07:53.000Z",
+      "publisher_url": "https://www.dailyamerican.com",
+      "snippet": "TerraFerno Raises $15.5 Million CAD to Get More Energy from Every Deep Geothermal Well Daily American",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15500000,
+        "currency": "USD",
+        "raw": "$15.5 Million"
+      },
+      "company_guess": "TerraFerno",
+      "group_key": "terraferno",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "e5351dd878d3",
+      "title": "TerraFerno Raises $15.5 Million CAD to Get More Energy from Every Deep Geothermal Well",
+      "publisher": "EIN News",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbU5XYU4wRmhIVXh3NFpweDVaSkljVTFveUxqWlBjdmJTenh1Y2Z3ajktcm94aU9SNE9Fd1B3VXZMMHBDY2lnQ3Q0THFrMVlncWRWa3hXRGNPbGhCQnIyRU4wcXZnWHVxalZYTUloRkxleUVHakU5MERjdnlQa2Uza0hBdm4zdjJIOXh5M1YtWnY4Zl84dnJlSDhzdE9DVmt0aFRjRzhmeldmZWFnYXBQUjhQQXVfcS1FSnFPaDJwSnFoS0N0akE?oc=5",
+      "published_at": "2026-12-16T16:25:00.000Z",
+      "publisher_url": "https://www.einnews.com",
+      "snippet": "TerraFerno Raises $15.5 Million CAD to Get More Energy from Every Deep Geothermal Well EIN News",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15500000,
+        "currency": "USD",
+        "raw": "$15.5 Million"
+      },
+      "company_guess": "TerraFerno",
+      "group_key": "terraferno",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "979b6c73fb23",
+      "title": "Vertical Raises $15 Million Seed To Build First End-To-End Autonomous Engineer",
+      "publisher": "Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3N0eDBxSjUzYVpWbkR4WVZ3UVlXVHl0aXBtSk9YRlNub3FDNWoyTWdtMlpuUldiRjZOZlRWTVl5Nk5QQ2tHZUFnRXY0T3VxZF9JRTRVWktzUkJiVWJvN3p5cUJhSk1UekFCbWNjWnVPWWlVQjdFVGRsR1VrQjZvVUdnMkdJRWxVTlo3YzB6UlZuX0RnNTEzSHBEWEx1dw?oc=5",
+      "published_at": "2026-12-17T14:02:21.000Z",
+      "publisher_url": "https://pulse2.com",
+      "snippet": "Vertical Raises $15 Million Seed To Build First End-To-End Autonomous Engineer Pulse 2.0",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15 Million"
+      },
+      "company_guess": "Vertical",
+      "group_key": "vertical",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/vertical-raises-15-million-seed-to-build-first-end-to-end-autonomous-engineer/",
+      "text": "Vertical Raises $15 Million Seed To Build First End-To-End Autonomous Engineer\nBy Amit Chowdhry\nToday at 9:02 AM\nVertical Raises $15 Million Seed To Build First End-To-End Autonomous Engineer\nVertical, the AI lab building the autonomous engineer, has emerged from stealth with $15 million in seed funding led by Founders Fund and Creandum. Gigascale Capital, Hedosophia, House Capital, Liquid 2 Ventures and Seven Stars also participated.\nVertical launches with five customers across Europe and the US, including leading deep-tech companies in aerospace, defense, space, fusion and fission. Together, the five customers have a combined valuation of more than $15 billion. The company has also worked with around 200 engineering design partners across aerospace, defense, advanced energy and robotics.\nEngineers and physicists are racing to solve some of the world’s most important challenges in space, defense, next-generation fission and fusion, and robotics. In these fields, progress depends on how quickly teams can design, simulate and refine solutions. Much of that work remains manual, as teams move between disconnected software, prepare analyses and interpret results using tools built decades ago.\nAI agents can already perform individual tasks at specific points in the design process. Vertical’s cloud-based autonomous engineer can take on a complete engineering objective, from designing and setting up simulations to analyzing results and refining a design. It works inside the software teams already use, around the clock. Each result is checked against the laws of physics and can be rerun. A small team can direct a much larger group of agents, setting goals and guiding their work.\nVertical’s agents are already working with engineering teams on real-world challenges. This work includes optimizing drone aerodynamics, assessing satellite structural stability during launch, analyzing safety in advanced nuclear reactors and improving thermal performance in batteries or brakes.\nThe company was founded by Peter Dolan, a Cambridge-trained physicist who spent six years investing in deep technology at Hedosophia, including in fusion, defense and robotics. His co-founders are Gaëtan Didier, Aston Martin F1’s former head of computational fluid dynamics, with more than 15 years in Formula 1, and David Khosid, a former researcher at Google DeepMind. Around 40% of Vertical’s early team has worked in Formula 1 or with an F1 team. Other team members bring experience from Citadel, Meta, Apple and PhysicsX.\nFor Founders Fund, the round is a rare early-stage software investment in Europe. The firm has backed SpaceX, Palantir and Anduril, as well as OpenAI and Cognition, maker of the AI software engineer Devin. Vertical joins its track record with UK start-ups, from DeepMind to Fractile.\nVertical enters a field where investors are putting capital behind AI for engineering and hardware. Pulse 2.0 has covered PhysicsX’s $300 million Series C at an approximately $2.4 billion valuation, led by Temasek, for its physics AI platform. Founders Fund led Nominal’s $80 million Series B-2 , which valued the hardware data platform above $1 billion. It was also among the leads of Fractile’s $720 million Series C for AI chips. Creandum led Cerrion’s $18 million Series A for AI agents in industrial production.\nOthers are chasing the same goal. P-1 AI, co-founded by a former Airbus CTO and an ex-DeepMind researcher, emerged from stealth in 2025 with a $23 million seed round led by Radical Ventures to build engineering AI for physical systems, according to its announcement. The market that these tools target is sizable. Grand View Research estimates the computer-aided engineering market at $12.9 billion in 2025 and projects $32.9 billion by 2033.\nKEY QUOTES:\n“We’re building for engineers what J.A.R.V.I.S. is for Iron Man. The public conversation about AI has focused on chatbots and routine digital tasks, but its greater potential is to help solve the engineering challenges that shape the physical world. The autonomous engineer handles the physics and the iteration, so engineers can do what makes them exceptional: imagine, create and decide what comes next. This is about how fast humanity can build its future.”\nPeter Dolan, Co-Founder and CEO, Vertical\n“For too long, physical engineering has been underserved with fragmented design and simulation tools and consulting services, even as underlying frontier models improve at lightning speed. Vertical’s autonomous engineer is the first to go after the full loop, delivering the work to supercharge engineering teams working on everything from new reactors, robotics, and defense systems. It’s a rare combination of unique world-class talent, perfect timing, and bold ambition, and we couldn’t be more excited to back them.”\nHanel Baveja, Partner, Creandum\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "d25c0a4980ad",
+      "title": "AI Engineering Startup Vertical Secures $15M in Seed Funding",
+      "publisher": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXdGTTJwcUZzb2hZejlHS0NQd0hxTTQ4TmpabEhybWNhSEQ4QWNzZE5Qd3RiUW9ZME50NlNkZ3B3OTJpU1RLSE5Tb3RHbWFaTzlyZXFVQzR1ZWpSa0FsSWlvTm9CT2VSRDNNUFg5bF92d1lZckFockR3dmlOSEtrbHY5TjBQaWpm?oc=5",
+      "published_at": "2026-12-17T16:17:06.000Z",
+      "publisher_url": "https://www.unite.ai",
+      "snippet": "AI Engineering Startup Vertical Secures $15M in Seed Funding Unite.AI",
+      "source_feed": "gnews-g6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "Vertical",
+      "group_key": "vertical",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "894f25aa7b81",
+      "title": "Vertical Labs Launches With $15 Million Seed Round for Engineering AI",
+      "publisher": "www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MdzMxeEFITFFLNzZDanVmemdidTl4bWRYMTE3QnNZa0dsRUNoYXI4T0hRR0NZSGtVSnBvc1VqQWhIRWNrTFNtVlQyMmQ3S3ZoQ0E3bzdvN3Q?oc=5",
+      "published_at": "2026-12-17T16:39:53.000Z",
+      "publisher_url": "https://www.tokenpost.com",
+      "snippet": "Vertical Labs Launches With $15 Million Seed Round for Engineering AI www.tokenpost.com",
+      "source_feed": "gnews-g8",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15 Million"
+      },
+      "company_guess": "Vertical Labs",
+      "group_key": "vertical",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "7b5d4a8a317a",
+      "title": "Vertical Raises $15 Million Seed To Build First End-To-End Autonomous Engineer",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/vertical-raises-15-million-seed-to-build-first-end-to-end-autonomous-engineer/",
+      "published_at": "2026-12-17T14:02:21.000Z",
+      "publisher_url": null,
+      "snippet": "Vertical, the AI lab building the autonomous engineer, has emerged from stealth with $15 million in seed funding led by Founders Fund and Creandum. Gigascale Capital, Hedosophia, House Capital, Liquid 2 Ventures and Seven Stars also participated.\nThe post Vertical Raises $15 Million Seed To Build First End-To-End Autonomous Engineer appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15 Million"
+      },
+      "company_guess": "Vertical",
+      "group_key": "vertical",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "0ab02c06bb85",
+      "title": "Bean Raises $15M to Close the Care Gap for 15 Million Children Living With Obesity",
+      "publisher": "AlleyWatch",
+      "link": "https://www.alleywatch.com/2026/12/bean-pediatric-obesity-care-childhood-treatment-virtual-insurance-weight-management-franca-ziervogel-anna-trepekli/",
+      "published_at": "2026-12-17T15:27:39.000Z",
+      "publisher_url": null,
+      "snippet": "Some kids finish an entire obesity program without ever talking about their weight, and that is exactly the point. Bean, a virtual clinic that insurance covers, builds care around goals children pick themselves, such as energy, confidence, and strength, and families in 31 states are signing up faster than one investor has seen in consumer health. Cofounders Franca Ziervogel and Anna Trepekli explain why advice to eat more vegetables misses the mark and what they built instead of a series of appointments. Read the full story to see how they did it.",
+      "source_feed": "alleywatch",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "Bean",
+      "group_key": "bean",
+      "group_rank": 0,
+      "resolved_url": "https://www.alleywatch.com/2026/12/bean-pediatric-obesity-care-childhood-treatment-virtual-insurance-weight-management-franca-ziervogel-anna-trepekli/",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "6bac8e4b492f",
+      "title": "Bean Raises $15 Million Seed To Expand Insurance-Covered Childhood Obesity Care",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/bean-raises-15-million-seed-round/",
+      "published_at": "2026-12-17T14:00:04.000Z",
+      "publisher_url": null,
+      "snippet": "Bean, a virtual, insurance-covered obesity clinic built for children and teens, has raised an oversubscribed $15 million seed round led by Headline. SpringTide Ventures, Mother Ventures and others also participated. The round brings Bean's total funding to $17 million.\nThe post Bean Raises $15 Million Seed To Expand Insurance-Covered Childhood Obesity Care appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15 Million"
+      },
+      "company_guess": "Bean",
+      "group_key": "bean",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "a4e23024b491",
+      "title": "Bean Raises $15 Million in Seed Funding Led by Headline",
+      "publisher": "Paul Bluemner",
+      "link": "https://www.citybiz.co/article/948478/bean-raises-15-million-in-seed-funding-led-by-headline/",
+      "published_at": "2026-12-17T15:26:00.000Z",
+      "publisher_url": null,
+      "snippet": "Bean, a virtual, insurance-covered obesity clinic serving children and adolescents, has raised $15 million in an oversubscribed seed financing round... Read More\nThe post Bean Raises $15 Million in Seed Funding Led by Headline appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15 Million"
+      },
+      "company_guess": "Bean",
+      "group_key": "bean",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "7e5d582de8e3",
+      "title": "Thailand's Daywork raises Pre-Series A to build AI workforce tools",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVFVrLXdzRGtIcHJZZi1uUXlmd0FqRUFzS04xamZtOWdMUFlaLTVjVzdST1M3dnBUQ3J3S3h1QlNIeExlSGxBUU9hLTVSTjRkMGdHaFFvdTlPelFkek5uYmNnUnJtX0VsVWNxRHpLSllZMGpKOGxjTkU1VGtGUF9TUkVQNnRqeEU2eHkzY25GMEdlakN1OExGYkxKM2VDbGNBd2c?oc=5",
+      "published_at": "2026-12-17T16:30:07.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Thailand's Daywork raises Pre-Series A to build AI workforce tools Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Thailand's Daywork",
+      "group_key": "thailands daywork",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/thailand-s-daywork-raises-pre-series-a-to-build-ai-workforce-tools",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "beb4e7de717e",
+      "title": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
+      "publisher": "Entrackr",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdEpaMXNQZ1NzTFk4WXNQdlN4U1NCcTJUZVh1Z2I2SFF0X1l3UUZxaEFldVlxajhLa0xGTVhVQWV3UExXTzRuaFJOcy1VS3Z2VzF5V1d1VGY1WTF5d3Y2YVA0ZVVUQkZpM0d5QUlURm96bVdYNnE2bWNPd0JLNEM3NXRzbWgyT3hmV3NEbVZ1TzNTel9hM2JON04tY2thOTdLTGVJcV9VSHQ2QWZRMDB2SE5BVVY0X202M1k40gG7AUFVX3lxTFB0Sloxc1BnU3NMWThZc1B2U3hTU0JxMlRlWHVnYjZIUXRfWXdRRnFoQWV1WXFqOEtrTEZNWFVBZXdQTFdPNG5oUk5zLVVLdnZXMXlXV3VUZjVZMXl3djZhUDRlVVRCRmkzR3lBSVRGb3ptV1g2cTZtY093Qks0Qzc1dHNtaDJPeGZXc0RtVnVPM1N6X2EzYk43Ti1ja2E5N0tMZUlxX1VIdDZBZlEwMHZITkFVVjRfbTYzWTg?oc=5",
+      "published_at": "2026-12-17T06:11:12.000Z",
+      "publisher_url": "https://entrackr.com",
+      "snippet": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV Entrackr",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "InCore Semiconductors",
+      "group_key": "incore semiconductors",
+      "group_rank": 0,
+      "resolved_url": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399",
+      "text": "Snippets\nInCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV\nSemiconductor processor design startup InCore Semiconductors has raised funding in its Series A round, with ENRISSION INDIA CAPITAL joining the round as a new investor. Existing investor Peak XV Partners also participated.\nGyan Vardhan\n17 Dec 2026\n11:41\nIST\nFollow Us\nNew Update\nSemiconductor processor design startup InCore Semiconductors has raised funding in its Series A round, with ENRISSION INDIA CAPITAL joining the round as a new investor. Existing investor Peak XV Partners also participated.\nThe Chennai-based company had earlier secured $3 million in its seed funding round from Sequoia Capital India in May 2023.\nThe proceeds will be utilized to expand beyond its existing RISC-V core IP business and develop a full-stack portfolio of RISC-V and AI IP solutions, InCore Semiconductor said in a press release.\nCo-founded in 2018 by G.S. Madhusudan, Neel Gala, Gautam Doshi and Arjun Menon, InCore develops reusable RISC-V processor intellectual property (IP) and a proprietary System-on-Chip (SoC) Generator platform. The platform enables companies to develop customised semiconductor chips with shorter design and development cycles.\nInCore's SoC Generator automates several stages of chip development, including IP integration, logic circuit design and verification environment generation. According to the company, the platform can reduce chip design timelines to as little as four weeks, compared to six to eight months through conventional processes.\nThe company plans to expand its capabilities across chip design and manufacturing coordination, while developing more AI IP blocks for edge AI applications. These solutions will target applications such as computer vision and Advanced Driver Assistance Systems (ADAS), where demand for specialised semiconductor solutions is growing.\nWith the adoption of AI and EVs gaining pace, demand for specialised silicon and application-specific integrated circuits (ASICs) is increasing. InCore aims to address this demand through its semiconductor design platform for domestic and international customers.\nSeveral Indian startups are also developing homegrown microprocessors, ASICs, SoCs and RISC-V-based processors for applications across AI, automotive, defence, aerospace and industrial automation.\nIn this space, C2i Semiconductors raised $15 million in a Series A round led by Peak XV Partners in February 2026 to develop power-management chips for high-performance computing systems. Vervesemi Microelectronics secured $10 million in Series A funding led by Ashish Kacholia and Unicorn India Ventures to commercialise its chip portfolio.\nBigEndian Semiconductors raised $6 million in pre-Series A funding led by IAN Alpha Fund in May 2026 to commercialise its first SoC. Meanwhile, Netrasemi, which develops AI-powered chips for edge devices, raised $12.5 million in a Series A round led by Zoho Corporation and Unicorn India Ventures in December 2025.\nInCore\nShow reader opinions\nDisclaimer:\nBareback Media has recently raised funding from a group of investors. Some of the investors may directly or indirectly be involved in a competing business or might be associated with other companies we might write about. This shall, however, not influence our reporting or coverage in any manner whatsoever. You may find a list of our investors here .\nSubscribe to our Newsletter!\nBe the first to get exclusive offers and the latest news\nSubscribe Now\nRelated Articles\nRead the Next Article",
+      "text_status": "ok"
+    },
+    {
+      "id": "367e6ed77955",
+      "title": "InCore Semiconductors Raises Series A Funding from ENRISSION India Capital and Peak XV",
+      "publisher": "ascendants.in",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYU1aSG03S2hYZUxyWEcxMTU5bHJ5YzducmN5eV95ZkppbUdPYlZkM1l4UzR5RGhCNnY5aVF0TV80QWRIeGM1RXJKOHBVcUxoQko0SkJxcWdNTFhfWGpyeTVSamI4dWFvTlBZc0M3M0swaXJGY0g2NFVXX21yamJCMDlfMU9tSDNEQTB6TkNMOHcwclQzSm5xU2VWZjdxOEtyV0g2YUJ6ZmUyZ0szakVUbEZDdnVwVk9tQjJOaEJLTE1NQ3Rpc2FkRkFkM0I1M0ZVSWt6ODV1UQ?oc=5",
+      "published_at": "2026-12-17T12:39:33.000Z",
+      "publisher_url": "https://ascendants.in",
+      "snippet": "InCore Semiconductors Raises Series A Funding from ENRISSION India Capital and Peak XV ascendants.in",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "InCore Semiconductors",
+      "group_key": "incore semiconductors",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "72a0c408652b",
+      "title": "Chennai-based InCore Semiconductors raises funding to build full-stack RISC-V and AI chip IP",
+      "publisher": "Indian Startup News",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRk1ETjlWekU3UkF1TUZXV1NyN2doaVd5ektZc0dsSlVsRzl3Z3F5T2Z5MVZYTWF2M3p3M1B4YVBiSW00ZW5Rb1M2OVV3TlZfeUUxMUk3MjZ0S3Q1c19qLTBBd21oN05XMzRncXJfTWpFNjhOSUlzZWtYUklINEJwZWJnTUo5X2FoRTdUX3pSMEsyNkRPdU1RazV0Qk8tSlZES2s3UGxhQlNfdGJ2Zk1QdExuRU51cnB5UW9aZmxKTjJ5djlvMUlHSkhkT0diTmI1NGE2WVZR0gHWAUFVX3lxTE1GTUROOVZ6RTdSQXVNRldXU3I3Z2hpV3l6S1lzR2xKVWxHOXdncXlPZnkxVlhNYXYzenczUHhhUGJJbTRlblFvUzY5VXdOVl95RTExSTcyNnRLdDVzX2otMEF3bWg3TlczNGdxcl9NakU2OE5JSXNla1hSSUg0QnBlYmdNSjlfYWhFN1RfelIwSzI2RE91TVFrNXRCTy1KVkRLazdQbGFCU190YnZmTVB0TG5FTnVycHlRb1pmbEpOMnl2OW8xSUdKSGRPR2JOYjU0YTZZVlE?oc=5",
+      "published_at": "2026-12-17T11:31:28.000Z",
+      "publisher_url": "https://indianstartupnews.com",
+      "snippet": "Chennai-based InCore Semiconductors raises funding to build full-stack RISC-V and AI chip IP Indian Startup News",
+      "source_feed": "gnews-7",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Chennai-based InCore Semiconductors",
+      "group_key": "incore semiconductors",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "ab1bf660d169",
+      "title": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures",
+      "publisher": "Entrackr",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWFPUG50MmpsaWFRM1NkT1VOSTdLdU1vcWNTTTVOSWxUTnplaUgxdnRSUV9BT2lTVEloakt2bVp4eGtRMHVTemJTQWhoYlFuV01hc2NDZ2lHLVNxcWRRTDF5RHhNa0tTTDlvMjN3SmVSOWZJelp5REdCc1Mxb1VwT2p2RHA4UWt0UkVSLXFReXpOVlRtM3EzcXE2QzZZQ0RubE5sZVVkLVFuQdIBqgFBVV95cUxPRWFPUG50MmpsaWFRM1NkT1VOSTdLdU1vcWNTTTVOSWxUTnplaUgxdnRSUV9BT2lTVEloakt2bVp4eGtRMHVTemJTQWhoYlFuV01hc2NDZ2lHLVNxcWRRTDF5RHhNa0tTTDlvMjN3SmVSOWZJelp5REdCc1Mxb1VwT2p2RHA4UWt0UkVSLXFReXpOVlRtM3EzcXE2QzZZQ0RubE5sZVVkLVFuQQ?oc=5",
+      "published_at": "2026-12-17T11:19:16.000Z",
+      "publisher_url": "https://entrackr.com",
+      "snippet": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures Entrackr",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Plutas.ai",
+      "group_key": "plutas",
+      "group_rank": 0,
+      "resolved_url": "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659",
+      "text": "Snippets\nPlutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures\nHyderabad-based climate-risk intelligence and insurance technology startup Plutas.ai has raised Rs 12.5 crore in a seed funding round led by Next Bharat Ventures (NBV).\nGyan Vardhan\n17 Dec 2026\n16:49\nIST\nFollow Us\nNew Update\nHyderabad-based climate-risk intelligence and insurance technology startup Plutas.ai has raised Rs 12.5 crore in a seed funding round led by Next Bharat Ventures (NBV).\nThe company will use the fresh capital to develop new parametric insurance products, strengthen its climate-risk intelligence capabilities and expand its business through partnerships with insurers, lenders, state governments, employers and CSR organisations.\nHeadquartered at T-Hub in Hyderabad, Plutas.ai is developing technology-led insurance solutions to address financial risks arising from extreme weather events. Its flagship platform, Plutas Insure, uses artificial intelligence (AI) and over 30 years of weather data to help insurers design, price and settle climate insurance products at the PIN code level.\nIts parametric insurance model enables automated payouts based on predefined weather thresholds, eliminating the need for manual loss assessments. The startup currently focuses on customised insurance products for farmers exposed to climate-related risks such as drought, excessive rainfall and extreme heat.\nThrough its partnership with Bajaj General Insurance, Plutas.ai has facilitated more than 44,000 weather-triggered insurance policies and over 5,800 automated claim settlements. Its insurance products are currently available across more than 19,000 PIN codes in India.\nThe company plans to expand its offerings beyond farmers to include gig workers, small businesses and other customer segments vulnerable to weather-related disruptions.\nCommenting on the development, Anupam Shrey, Founder and CEO of Plutas.ai, said the company is building technology infrastructure to make climate insurance more precise and accessible. The fresh investment will support product development, institutional partnerships and its plans to build a climate insurance platform from India.\nVipul Nath Jindal, Founder and CEO of Next Bharat Ventures, said climate risk represents a financial protection gap for farmers and informal workers in India. He added that Plutas.ai's approach combines commercial scalability with livelihood impact by expanding access to financial protection.\nFounded in 2024, Next Bharat Ventures is an impact-focused venture capital firm managing over $250 million across two funds. The firm invests in early-stage businesses focused on improving farmer incomes, enhancing livelihoods and expanding access to healthcare in rural India. Its portfolio comprises 25 companies that have collectively impacted over two million lives.\nPlutas.ai uses more than 30 years of weather data from the India Meteorological Department (IMD) and ERA5 to develop its climate insurance solutions. The company received the India Insurtech Association's 'Tech for Bharat: Inclusive Insurance' award and was a finalist at the Tokyo Financial Innovation Award in 2025.\nShow reader opinions\nDisclaimer:\nBareback Media has recently raised funding from a group of investors. Some of the investors may directly or indirectly be involved in a competing business or might be associated with other companies we might write about. This shall, however, not influence our reporting or coverage in any manner whatsoever. You may find a list of our investors here .\nSubscribe to our Newsletter!\nBe the first to get exclusive offers and the latest news\nSubscribe Now\nRelated Articles\nRead the Next Article",
+      "text_status": "ok"
+    },
+    {
+      "id": "a04b412820bb",
+      "title": "Plutas.ai Raises Rs 12.5 Crore Seed Funding Led by Next Bharat Ventures",
+      "publisher": "https://ascendants.in/",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaWV4bWU3X05fejVyd1Qyc0JienVzd2pzcGkwOTFPUVZiR0stWHJ2UFJKMFU3WjBIeVlfMW9HTDA0cnhFdXJpSWJpc3BIWDlFVTRTNkx2cUx1ZTljTE16TUFhOWgzNDZTYlB6ZUVUSUhjV3lLeWlVWlZRb3dpN2Q3UW5VNjM2ZUdFYWZkOVYtYS03YWxlc29DaUl6NGVLU3h6NlBWZDFWZVBWVW5nTVRPX2xuTXduZEdJc2c?oc=5",
+      "published_at": "2026-12-17T11:58:43.000Z",
+      "publisher_url": "https://ascendants.in",
+      "snippet": "Plutas.ai Raises Rs 12.5 Crore Seed Funding Led by Next Bharat Ventures https://ascendants.in/",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Plutas.ai",
+      "group_key": "plutas",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "5930282f6b2b",
+      "title": "AmericanFortress raises funding to address quantum encryption threats in cryptocurrency",
+      "publisher": "SC Media",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0ZqSVltLTU5amtOMk9pQUF0dDVMWXRIY2d0WnByMUxNc0F3RmdQZUtId09qMC1SUE1zMmpoUGNiZUFGWEh1RWdPRzk4UlpnZkx0Vi1tV2lobEZXODIwbF9RamtfbWcxdVFfUzhnemtuUkZZTTJGZ1NlLXBVdFhBUU1EWTc5SXJBZmpKbnI5S19ZV0lLRF9fcFBHdUV3c2lwcWN1MUpNc25OVkM1SFRGV2ZRb3o2V1At?oc=5",
+      "published_at": "2026-12-17T16:53:48.000Z",
+      "publisher_url": "https://www.scworld.com",
+      "snippet": "AmericanFortress raises funding to address quantum encryption threats in cryptocurrency SC Media",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "AmericanFortress",
+      "group_key": "americanfortress",
+      "group_rank": 0,
+      "resolved_url": "https://www.scworld.com/brief/americanfortress-raises-funding-to-address-quantum-encryption-threats-in-cryptocurrency",
+      "text": "Reported by Silicon Angle. The cryptocurrency industry is facing significant instability due to concerns that future quantum computing capabilities could compromise existing encryption protocols.\nThe sector recently experienced a sharp decline in value following speculation that artificial intelligence labs might be capable of breaking standard blockchain encryption. The National Security Agency has urged organizations to accelerate the adoption of post-quantum cryptography, noting that many current algorithms are vulnerable. Security researchers warn that quantum computers could potentially derive private keys from exposed public wallet addresses, putting millions of bitcoin at risk. Additionally, public keys facilitate address poisoning scams, which have contributed to substantial financial losses. To address these vulnerabilities, the startup MatterFi Inc., operating as AmericanFortress, has secured funding at a $150 million valuation. Founded by former hacker Michał Pospieszalski, the company aims to replace public addresses with human-readable identifiers. It utilizes a technique called zero-knowledge proof-of-seed-provenance to secure wallets through quantum-resistant mathematical proofs. This approach allows for integration across 13 blockchains via firmware updates, potentially eliminating the need for users to migrate funds. The company plans to submit its protocol for an independent audit before releasing a software development kit for wallet developers by the first quarter of next year.\nSource: Silicon Angle",
+      "text_status": "ok"
+    },
+    {
+      "id": "d0da5de36959",
+      "title": "AI robotics for manufacturing draws record capital",
+      "publisher": "PEI Private Equity",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTRzb1RMMnV3MllpUjV1Qks3ZThoaHRoSm1QcTNsb2JGcmJFb2swbzdKenF1OWtPVTBkeExWR3FyMnVKZDlKRk5ZdXUtT19ZVzZZSnQxSkhBaTRTVnJqN1pzaXFtSGVrZEpUMm9fMnF0U05ieF9LRDZkdUh2M1FrbjNPenNvZXpqWTNiWmpDQ3cweDlkeEp5LVdR?oc=5",
+      "published_at": "2026-12-17T11:00:36.000Z",
+      "publisher_url": "https://www.privateequityinternational.com",
+      "snippet": "AI robotics for manufacturing draws record capital PEI Private Equity",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "AI",
+      "group_key": "d0da5de36959",
+      "group_rank": 0,
+      "resolved_url": "https://www.privateequityinternational.com/ai-robotics-for-manufacturing-draws-record-capital/",
+      "text": "Deals\nAI robotics for manufacturing draws record capital\nRecent deals include a $300m Series E round for Path Robotics, whose AI welding systems are moving into US Navy and defense shipyards.\nBy Luna Zhu\n7 hours ago • 5 mins read\nDeals Managers Canada North America US Manufacturing Venture capital General Partners\nKey mentions\nFirm\nAddition\nFirm\nDrive Capital\nFirm\nGeorgian\nFirm\nMatter Venture Partners\nFirm\nNAVER Corporation\nFirm\nThe D. E. Shaw Group\nFirm\nTiger Global Management\nLatest news\nNews & Analysis\nSequoia eyes big CV for $16bn Stripe exposure 15 December 2026 · 2 mins read\nNews & Analysis\nBlack founders confident about fundraising in 2027: Black Ops VC survey 14 December 2026 · 5 mins read\nFundraising\nDry cleaning magnate turned VC focuses on businesses other VCs ignore 10 December 2026 · 4 mins read\nView all",
+      "text_status": "ok"
+    },
+    {
+      "id": "9cb78a85d6c2",
+      "title": "Chargze Raises Pre-Seed Funding Round to Accelerate EV Charging Expansion Across India",
+      "publisher": "Indian Startup Times",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN3JVaE51TjhraXh0OVlycTN3QUpYSkw5OU93OGU4YzBkQkFsblNzanFZRmRUaUhQUGVMSFV0SmZrRmpGNDVWS0RheV9jUloyeUxYTFphejhDSWVhM2ZjN05SN2dpNGo0TWlkYWV4S0M0b1E3cFFyNGlyWkRBa29RQVVmQ2JlbTVmTmZrV0tPcUZ5YXdRNXlTeGdkcDlCZmQ5ajFQaHRkMGJPRmpycF9oSGs2NTRPVzZzTUhOR2EtSU9fdWhlOGNmWVlJUTdmdw?oc=5",
+      "published_at": "2026-12-16T13:19:12.000Z",
+      "publisher_url": "https://www.indianstartuptimes.com",
+      "snippet": "Chargze Raises Pre-Seed Funding Round to Accelerate EV Charging Expansion Across India Indian Startup Times",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Chargze",
+      "group_key": "chargze",
+      "group_rank": 0,
+      "resolved_url": "https://www.indianstartuptimes.com/investment/chargze-raises-pre-seed-funding-round-to-accelerate-ev-charging-expansion-across-india/",
+      "text": "Aditya Vuchi on Patient Capital, Founder-Led Growth and the Future of India’s Startup Ecosystem\nDecember 17, 2026",
+      "text_status": "thin"
+    }
+  ]
+}
