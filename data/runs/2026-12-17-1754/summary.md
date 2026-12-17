@@ -1,0 +1,14 @@
+# Run 2026-12-17-1754
+- Feed health: 26 of 27 feeds returned 200; techfundingnews returned 403. 1198 raw items, 96 groups, 35 selected, 59 candidates, 23 articles fetched. Google was not rate limited.
+- Counts: 59 candidates, 33 rows extracted, 26 inserted, 7 merged, 22 excluded on insert, 356 in view (2101 total).
+- In-scope rounds added:
+  - Crux: $100M Series C, led by G2 Venture Partners and CalSTRS
+  - Ellipsis Health: $70M Series B, co-led by CVS Health Ventures and Salesforce
+  - Kira: $35M Series B, led by NEA and Solari Capital
+  - Liza Health: $21M Seed, no lead named
+- Suspicious:
+  - Liza Health's amount is uncertain: Just Raised says $21M seed, while MassLive reports about $27M. HQ Cambridge, MA came from web search.
+  - Kira's HQ (New York) comes from one secondary source.
+  - Sibill's title says EUR 26.5M but the body says EUR 25.6M. It is out of scope (Italy).
+  - Path Robotics ($300M Series E) was announced 2026-11-10 and merged into an existing record.
+  - Halter's HQ is not stated in the text. It is out of scope (NZ/AU).
