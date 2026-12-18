@@ -1,0 +1,1367 @@
+{
+  "run_date": "2026-12-18",
+  "generated_at": "2026-12-18T10:34:32.113Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 100
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 61
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 68
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 44
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 63
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 61
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 9
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 87
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 41
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 40
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 54
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 63
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 57
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 43
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 39
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 81
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 0
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 1145,
+    "prefiltered": 203,
+    "dropped": {
+      "not_funding": 180,
+      "no_ai_hint": 196,
+      "below_min": 183,
+      "fund_close": 23,
+      "seen": 225,
+      "duplicate_link": 131,
+      "known_round": 158,
+      "noise": 4
+    },
+    "groups": 113,
+    "selected_groups": 34,
+    "candidates": 45,
+    "articles_fetched": 27,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "advent",
+      "company_guess": "Advent",
+      "amount_hint_usd": 3500000000,
+      "candidate_ids": [
+        "0d8732c0f02f"
+      ]
+    },
+    {
+      "key": "deep tech funding rises",
+      "company_guess": "Deep Tech Funding Rises",
+      "amount_hint_usd": 3100000000,
+      "candidate_ids": [
+        "3bc459f3702d"
+      ]
+    },
+    {
+      "key": "physical intelligence",
+      "company_guess": "Physical Intelligence",
+      "amount_hint_usd": 2300000000,
+      "candidate_ids": [
+        "d42c7c4fff7d"
+      ]
+    },
+    {
+      "key": "perceptive advisors",
+      "company_guess": "Perceptive Advisors",
+      "amount_hint_usd": 1900000000,
+      "candidate_ids": [
+        "885ca95eb005"
+      ]
+    },
+    {
+      "key": "payward",
+      "company_guess": "Payward",
+      "amount_hint_usd": 1000000000,
+      "candidate_ids": [
+        "fe1ac2de7e76"
+      ]
+    },
+    {
+      "key": "robinhood chain leads 2026",
+      "company_guess": "Robinhood Chain leads 2026",
+      "amount_hint_usd": 946000000,
+      "candidate_ids": [
+        "75beef603b5e"
+      ]
+    },
+    {
+      "key": "chartwell",
+      "company_guess": "Chartwell",
+      "amount_hint_usd": 862500000,
+      "candidate_ids": [
+        "f29d1af65e92"
+      ]
+    },
+    {
+      "key": "powerlaw highlights groq holding",
+      "company_guess": "Powerlaw highlights Groq holding",
+      "amount_hint_usd": 650000000,
+      "candidate_ids": [
+        "9ebe628fd145"
+      ]
+    },
+    {
+      "key": "colovore",
+      "company_guess": "Colovore",
+      "amount_hint_usd": 600000000,
+      "candidate_ids": [
+        "dd3c0f8a5ba4"
+      ]
+    },
+    {
+      "key": "seven aussie startups that",
+      "company_guess": "Seven Aussie startups that",
+      "amount_hint_usd": 424500000,
+      "candidate_ids": [
+        "ebcd6ad6b4f9"
+      ]
+    },
+    {
+      "key": "teamworks",
+      "company_guess": "Teamworks",
+      "amount_hint_usd": 390000000,
+      "candidate_ids": [
+        "26cd9a52b54d",
+        "3f5ed6e21fce",
+        "60db3c2be1da"
+      ]
+    },
+    {
+      "key": "asia startup",
+      "company_guess": "Asia Startup",
+      "amount_hint_usd": 304700000,
+      "candidate_ids": [
+        "c20a15d2cfd7"
+      ]
+    },
+    {
+      "key": "alcoa accepts 267 4 million",
+      "company_guess": "Alcoa Accepts $267.4 Million",
+      "amount_hint_usd": 267400000,
+      "candidate_ids": [
+        "bca14b79f153"
+      ]
+    },
+    {
+      "key": "mistral",
+      "company_guess": "Mistral AI",
+      "amount_hint_usd": 229000000,
+      "candidate_ids": [
+        "efb34f44feb8"
+      ]
+    },
+    {
+      "key": "barings provides 223 6 million",
+      "company_guess": "Barings Provides $223.6 Million",
+      "amount_hint_usd": 223600000,
+      "candidate_ids": [
+        "19510a38d894"
+      ]
+    },
+    {
+      "key": "maven robotics",
+      "company_guess": "Maven Robotics",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "5aca9e74f537"
+      ]
+    },
+    {
+      "key": "surf internet",
+      "company_guess": "Surf Internet",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "9116b7fa144d"
+      ]
+    },
+    {
+      "key": "edison scientific",
+      "company_guess": "Edison Scientific",
+      "amount_hint_usd": 70000000,
+      "candidate_ids": [
+        "fd07ce9bce98"
+      ]
+    },
+    {
+      "key": "deepseeks first bet on",
+      "company_guess": "DeepSeek's First Bet on",
+      "amount_hint_usd": 70000000,
+      "candidate_ids": [
+        "ef60d23678a7"
+      ]
+    },
+    {
+      "key": "opticore",
+      "company_guess": "OptiCore",
+      "amount_hint_usd": 65000000,
+      "candidate_ids": [
+        "1c0d64667c71"
+      ]
+    },
+    {
+      "key": "top tech news",
+      "company_guess": "Top Tech News",
+      "amount_hint_usd": 60000000,
+      "candidate_ids": [
+        "c359fce8df19"
+      ]
+    },
+    {
+      "key": "pai pharma",
+      "company_guess": "PAI Pharma",
+      "amount_hint_usd": 44700000,
+      "candidate_ids": [
+        "c41bdcb03e1e"
+      ]
+    },
+    {
+      "key": "bites",
+      "company_guess": "Bites",
+      "amount_hint_usd": 40000000,
+      "candidate_ids": [
+        "59053bcea968"
+      ]
+    },
+    {
+      "key": "prozo",
+      "company_guess": "Prozo",
+      "amount_hint_usd": 35800000,
+      "candidate_ids": [
+        "a03a670e3885",
+        "b943c67d3f6d",
+        "3a82babe1b86"
+      ]
+    },
+    {
+      "key": "orca computing",
+      "company_guess": "Orca Computing",
+      "amount_hint_usd": 32000000,
+      "candidate_ids": [
+        "e0eaae540da6"
+      ]
+    },
+    {
+      "key": "sugar fit",
+      "company_guess": "Sugar.fit",
+      "amount_hint_usd": 17000000,
+      "candidate_ids": [
+        "692e5691ea45",
+        "29b8c954a860",
+        "7f0177fd7952",
+        "d7549192e325",
+        "05e7cbf1990e",
+        "7e431efdd356",
+        "ef8de184a264"
+      ]
+    },
+    {
+      "key": "five australian startups",
+      "company_guess": "Five Australian startups",
+      "amount_hint_usd": 16300000,
+      "candidate_ids": [
+        "aa3a208e779a"
+      ]
+    },
+    {
+      "key": "flyte aviation",
+      "company_guess": "Flyte Aviation",
+      "amount_hint_usd": 16000000,
+      "candidate_ids": [
+        "36e13ec5e045",
+        "674acfd5d8b0"
+      ]
+    },
+    {
+      "key": "terraferno",
+      "company_guess": "TerraFerno",
+      "amount_hint_usd": 15500000,
+      "candidate_ids": [
+        "3eb3add9f882"
+      ]
+    },
+    {
+      "key": "destro",
+      "company_guess": "Destro AI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "4ef16f2c85ef"
+      ]
+    },
+    {
+      "key": "takt",
+      "company_guess": "Takt",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "87c6048036b2"
+      ]
+    },
+    {
+      "key": "shopperai",
+      "company_guess": "ShopperAI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "3d5f58482cd2"
+      ]
+    },
+    {
+      "key": "wealthq",
+      "company_guess": "WealthQ",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "49f9ea1f6738"
+      ]
+    },
+    {
+      "key": "core rate",
+      "company_guess": "Core Rate",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "e24b5b998f3d"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "0d8732c0f02f",
+      "title": "Advent Raises $3.5 Billion For Its First Dedicated Mid-Market Fund",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/advent-raises-3-5-billion-for-its-first-dedicated-mid-market-fund/",
+      "published_at": "2026-12-17T17:55:07.000Z",
+      "publisher_url": null,
+      "snippet": "Advent, a global private equity investor, has completed fundraising for Advent Mid-Market Private Equity, its first dedicated vehicle focused on smaller buyouts, with total commitments of $3.5 billion. The fund broadens Advent's private equity platform across the deal size spectrum and deepens the firm's commitment to a single asset class.\nThe post Advent Raises $3.5 Billion For Its First Dedicated Mid-Market Fund appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 3500000000,
+        "currency": "USD",
+        "raw": "$3.5 Billion"
+      },
+      "company_guess": "Advent",
+      "group_key": "advent",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/advent-raises-3-5-billion-for-its-first-dedicated-mid-market-fund/",
+      "text": "Advent Raises $3.5 Billion For Its First Dedicated Mid-Market Fund\nBy Amit Chowdhry\nToday at 12:55 PM\nAdvent Raises $3.5 Billion For Its First Dedicated Mid-Market Fund\nAdvent, a global private equity investor, has completed fundraising for Advent Mid-Market Private Equity, its first dedicated vehicle focused on smaller buyouts, with total commitments of $3.5 billion. The fund broadens Advent’s private equity platform across the deal size spectrum and deepens the firm’s commitment to a single asset class.\nThe fund extends Advent’s sector-led, operationally intensive model to companies with enterprise values of up to $1.25 billion. It will invest $100 million to $350 million in equity per company, primarily in North America and Europe. Advent said its deal teams have already completed 45 mid-market transactions in line with the strategy. The fund complements the firm’s flagship strategy and operates with the same deal teams and resources.\nThe fund launched in March 2026 and drew commitments from more than 75 investors. They include public and private pensions, sovereign wealth funds, endowments and foundations, institutional fund managers and family offices across North America, Europe, Asia Pacific and the Middle East. Most of the commitments came from limited partners in prior Advent funds.\nPortfolio companies will have access to Advent’s global resources, including its 290-plus investment professionals, its Portfolio Support Group, and its network of Operating Partners and Operations Advisors.\nThe close brings Advent’s total raised across its global fund complex to more than $30 billion. That follows the nearly $27 billion raised for Advent International GPE XI, announced in October. Pulse 2.0 reported that raise at the time. Advent said GPE XI exceeded its $26 billion target and is the largest buyout fund to complete fundraising in 2026 so far. The October announcement also cited more than $3 billion for the new mid-market strategy, which has now reached its final size.\nAdvent has been active on the deal side as well. A consortium of Advent, FedEx, A&R Investments and PPF Group recently completed its acquisition of InPost , the European parcel-delivery company, taking it private. Advent and FedEx each hold a 37% interest. Earlier this year, the firm also committed to invest up to $1 billion in next-generation defense technology companies.\nAdvent is not the only firm putting dedicated capital behind smaller deals. HighVista Strategies recently closed a $350 million Small Buyout Opportunities fund to target lower middle market businesses.\nKEY QUOTES:\n“We see significant opportunity to apply our disciplined, sector-focused approach to companies across a wider spectrum of the market. Across 45 prior mid-market transactions, we have learned what it takes to scale companies of this size, and this fund will enable us to direct that experience with dedicated focus. We’re thankful to our investors for their confidence in our approach and for backing this new strategy.”\nJohn Maldonado, Managing Partner, Advent\n“What excites us most is bringing together Advent’s local market knowledge, international reach, and operational resources to support ambitious founders and management teams as they build category leaders. Our expertise and hands-on approach can be transformative for companies at this stage, and we look forward to partnering with them on the next steps of their growth journey.”\nShonnel Malani, Managing Partner, Advent\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "3bc459f3702d",
+      "title": "Deep Tech Funding Rises 38% To $3.1 Bn In 2026, Funding Rounds Drop 42%",
+      "publisher": "BW Businessworld",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEF4NGRfT1lfa1lra1VuYW1hbEZqcmxfTUd1SHNfYnpXcUcwNFdTZ003d2tMMnRQSkZNTXpyU3Vkbjd1VG1hcjFTbkxsQ3J1WFlaa2RCZTVLdkFiUVNvZEd5S2JkeFN4anhic1BtYzlvZWV6c0ZaZnMtbjlNZGpuNEloc1FMUW5FSU9tNm9QLTZGV0FTNHFNclFhLVdVQ0NyVEE3czhwRElXcUxMTkxHNg?oc=5",
+      "published_at": "2026-12-17T21:23:12.000Z",
+      "publisher_url": "https://www.businessworld.in",
+      "snippet": "Deep Tech Funding Rises 38% To $3.1 Bn In 2026, Funding Rounds Drop 42% BW Businessworld",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 3100000000,
+        "currency": "USD",
+        "raw": "$3.1 Bn"
+      },
+      "company_guess": "Deep Tech Funding Rises",
+      "group_key": "deep tech funding rises",
+      "group_rank": 0,
+      "resolved_url": "https://www.businessworld.in/article/deep-tech-funding-rises-38-to-3-1-bn-in-2026-funding-rounds-drop-42-638735",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "d42c7c4fff7d",
+      "title": "Robot brain startup Physical Intelligence raises $2.3 billion at a $32 billion valuation",
+      "publisher": "Forbes Australia",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3RVdmdGejlTVWNjZHlUQ1V2T3RsT1ViT2Z5UGJCYVE4NTNIUm85QlNBWk9ncHp6ckpvRjgtaXRzalhDeENJdFpMa0lYcWROXzVrazh6cUstamExRXJiTERnQTVQbmhIcURoejBaOVlVa2xFRTI5Xy0yQ2RsTlhyeDEydklNN3NLOFVleVNmSTVkUUZhdEZIVzFvTG1mR2pJLXBjN0JGS3NxNHJWMUJtR0Z1ODAyNGpoOE81NE5n?oc=5",
+      "published_at": "2026-12-16T19:04:46.000Z",
+      "publisher_url": "https://www.forbes.com.au",
+      "snippet": "Robot brain startup Physical Intelligence raises $2.3 billion at a $32 billion valuation Forbes Australia",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 2300000000,
+        "currency": "USD",
+        "raw": "$2.3 billion"
+      },
+      "company_guess": "Physical Intelligence",
+      "group_key": "physical intelligence",
+      "group_rank": 0,
+      "resolved_url": "https://www.forbes.com.au/news/innovation/robot-startup-physical-intelligence-raises-2-3-billion-at-32-billion-valuation/",
+      "text": "Robot brain startup Physical Intelligence raises $2.3 billion at a $32 billion valuation\nInnovation\nBy Anna Tong\nPublished on\nDecember 17, 2026\nIts financing comes amid a robotics investment surge, as it unveils a new AI ‘robot brain’ that can perform increasingly complex and long physical tasks.\nPhysical Intelligence\nInvestors are pouring billions into the race to give robots something they’ve long lacked: brains capable of handling the messy, unpredictable physical world. The latest beneficiary is Physical Intelligence, a San Francisco startup thathas closed a A$2.3 billion funding round at a A$32 billion valuation, according to a person familiar with the matter.\nThe round was led by existing investors Avenir and Lux Capital.\nBloomberg first reported in October that the company was in talks to raise at a valuation of roughly A$31.1 billion. Prior to the current funding round, Physical Intelligence previously raised about A$3.1 billion from investors including Jeff Bezos, Thrive Capital and CapitalG. Earlier this year, the startup was valued at A$17.9 billion.\nThe new financing comes amid a flood of venture capital into robotics startups as investors bet that AI advances will enable robots to navigate the real world. That’s long been a challenge because the real world is unpredictable and there’s no corpus of readily-available training data to improve machine dexterity to anything close to human-level.\nIn January, rival robotics AI startup Skild AI raised A$2.2 billion at a valuation of more than A$21.7 billion. In October, Bedrock Robotics raised A$931.6 million at a A$6.4 billion valuation to develop autonomous construction equipment, while Genesis AI raised A$776.4 million at a A$5.4 billion valuation in November.\nRobotics and so-called physical AI startups attracted A$78.3 billion in funding through the first nine months of 2026, nearly twice the total for all of 2025, according to PitchBook .\nFounded in 2024 by former Google DeepMind researchers and academics from Stanford University and UC Berkeley, Physical Intelligence is developing an AI ‘brain’ that can control all types of off-the-shelf robots, rather than building its own specialised robotics hardware.\nThe company on Wednesday unveiled its latest model, π1 , which it says can perform tasks lasting up to 30 minutes and recover gracefully from mistakes, when it makes them. Unlike previous models, which relied on existing AI models, the eight billion parameter π1 was trained from scratch using a combination of text, images, videos and data collected from teleoperating real robots.\nIn demonstrations, robots powered by π1 chopped zucchinis, pulled espresso shots and assembled electrical wiring.\nPhysical Intelligence remains focused primarily on research rather than commercialisation, using deployments with partners to collect data and identify where its models fall short. While many of its current applications are industrial, the company’s longer-term ambition is to develop software that could power everything from warehouse robots to agricultural machinery and household assistants.\nWant to see more Forbes articles on your feed? Tap here to make Forbes Australia a preferred source on Google.\nLook back on the week that was with hand-picked articles from Australia and around the world. Sign up to the Forbes Australia newsletter here or become a member here .\nMore from Forbes Australia\nPsiQuantum investors split on valuation amid quantum rout\nBy Daniel Van Boom\nBusiness Journalist",
+      "text_status": "ok"
+    },
+    {
+      "id": "885ca95eb005",
+      "title": "Perceptive Advisors Raises Over $1.9 Billion For Fifth Private Credit Fund",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/perceptive-advisors-raises-over-1-9-billion-for-fifth-private-credit-fund/",
+      "published_at": "2026-12-17T17:59:04.000Z",
+      "publisher_url": null,
+      "snippet": "Perceptive Advisors, a life sciences-focused investment firm, has closed its fifth flagship private credit vehicle, Perceptive Credit Opportunities Fund V. The fund and its parallel and feeder funds (collectively, PCOF V) secured more than $1.9 billion in total capital commitments, above the $1.5 billion target. The raise was significantly oversubscribed, with demand from returning institutional limited partners and new investors globally.\nThe post Perceptive Advisors Raises Over $1.9 Billion For Fifth Private Credit Fund appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1900000000,
+        "currency": "USD",
+        "raw": "$1.9 Billion"
+      },
+      "company_guess": "Perceptive Advisors",
+      "group_key": "perceptive advisors",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/perceptive-advisors-raises-over-1-9-billion-for-fifth-private-credit-fund/",
+      "text": "Perceptive Advisors Raises Over $1.9 Billion For Fifth Private Credit Fund\nBy Amit Chowdhry\nToday at 12:59 PM\nPerceptive Advisors Raises Over $1.9 Billion For Fifth Private Credit Fund\nPerceptive Advisors, a life sciences-focused investment firm, has closed its fifth flagship private credit vehicle, Perceptive Credit Opportunities Fund V. The fund and its parallel and feeder funds (collectively, PCOF V) secured more than $1.9 billion in total capital commitments, above the $1.5 billion target. The raise was significantly oversubscribed, with demand from returning institutional limited partners and new investors globally.\nPCOF V continues Perceptive’s core credit strategy of tailored senior secured direct lending, growth capital debt and royalty-backed financings for healthcare companies. The fund expects to provide financings of $20 million to $300 million per investment. It will serve public and private companies across therapeutics, medical devices, diagnostics, life science tools and healthcare technology.\nPerceptive typically acts as the sole lender, working with management teams to structure debt that lets companies grow commercial operations, pursue acquisitions and expand R&D. PCOF V has begun deploying capital with companies across the life sciences ecosystem.\nPerceptive launched its dedicated private credit platform in 2014. Since then, it has raised approximately $5.4 billion for its credit opportunities fund strategies and invested approximately $4.4 billion in close to 80 companies.\nPerceptive’s credit funds are active across the sector. Neuronetics recently prepaid $20 million of its Perceptive credit facility , cutting the balance to $45 million. Bridge to Life used part of a $110 million financing to refinance its existing credit facility with Perceptive Credit Funds . Perceptive also led a $240 million PIPE in Freenome’s $330 million SPAC deal with Perceptive Capital Solutions, alongside RA Capital.\nOther healthcare investors are also raising capital for non-dilutive financing. OrbiMed raised $1.86 billion for its Royalty and Credit Opportunities Fund V , which provides credit and royalty-based financing to growth-oriented healthcare companies.\nKEY QUOTE:\n“The close of PCOF V reflects the continued trust of our returning limited partners, and the confidence new investors have placed in our disciplined approach to minimally dilutive life sciences financings. Fund V builds on our longstanding commitment to investing in promising healthcare innovations. By structuring capital around key development and commercial milestones, we help companies bring meaningful advances in patient care to market.”\nSam Chawla, Portfolio Manager and Head of the Credit Opportunities Funds, Perceptive Advisors\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "fe1ac2de7e76",
+      "title": "Payward Launches xPO To Bring Private Company Capital Raising And Trading Onchain",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/payward-launches-xpo-to-bring-private-company-capital-raising-and-trading-onchain/",
+      "published_at": "2026-12-17T19:34:01.000Z",
+      "publisher_url": null,
+      "snippet": "Payward, an integrated financial services and market infrastructure platform, has launched xPO, an offering that lets private companies raise capital onchain by tokenizing their shares for investors around the world. xPO launches first on Solana, alongside other blockchain networks. The first three private companies are lined up to begin issuances in January 2027 through Kraken and participating xStocks Alliance partners. Payward is targeting more than $1 billion in aggregate capital raised through the initial round of sales.\nThe post Payward Launches xPO To Bring Private Company Capital Raisi",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1000000000,
+        "currency": "USD",
+        "raw": "$1 billion"
+      },
+      "company_guess": "Payward",
+      "group_key": "payward",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/payward-launches-xpo-to-bring-private-company-capital-raising-and-trading-onchain/",
+      "text": "Payward Launches xPO To Bring Private Company Capital Raising And Trading Onchain\nBy Amit Chowdhry\nToday at 2:34 PM\nPayward Launches xPO To Bring Private Company Capital Raising And Trading Onchain\nPayward, an integrated financial services and market infrastructure platform, has launched xPO, an offering that lets private companies raise capital onchain by tokenizing their shares for investors around the world. xPO launches first on Solana, alongside other blockchain networks. The first three private companies are lined up to begin issuances in January 2027 through Kraken and participating xStocks Alliance partners. Payward is targeting more than $1 billion in aggregate capital raised through the initial round of sales.\nxPO is built on xStocks, Payward’s tokenized equities framework, and extends that infrastructure into private capital markets. It unifies the issuance, distribution and secondary trading of tokenized private company shares. Payward said companies in the program can reach global pools of capital beyond traditional institutional channels while keeping control over whether and when to go public.\nPayward framed xPO as a response to structural limits in private markets. They remain fragmented and concentrated among institutions, companies are staying private longer and at higher valuations, and individual investors have few ways to participate. Employees and early investors often wait years for an IPO or acquisition.\nFor each offering, the underlying shares will be held in a ring-fenced account of a Bermuda special purpose vehicle, with tokens minted and backed 1:1 by those shares. Each issuance will be limited to the size of the offering. Distribution will run through participating xStocks Alliance members, including Kraken through its token launchpad, Kraken Launch. Eligible investors worldwide can submit indications of interest during a defined offering window. If an offering is oversubscribed, they may receive a full, partial or no allocation, and unallocated funds are returned. Indications of interest for the first offerings are expected to open in the coming weeks.\nAfter issuance, tokens will trade on Kraken and through participating xStocks Alliance partners. They will also trade without permission onchain, subject to applicable regulatory requirements. Tokens will initially be issued on Solana, Ethereum, Ink and X Layer, with more networks coming.\nPayward stressed that an xPO is not an initial public offering. The tokens give economic exposure to private company shares but no direct share ownership, voting or governance rights. They are not redeemable while the company remains private. If the company goes public or is acquired by a listed company, the tokens will be exchangeable into xStocks, subject to lock-up periods and offering terms. Participating companies will commit to varying levels of public disclosure, and Payward will make those commitments, and how well they are met, publicly visible. xPOs are not available in the U.S. or to U.S. persons.\nThe launch builds on a run of deals at Payward. Kraken agreed to acquire Backed , the issuer of xStocks, which had passed $10 billion in combined exchange and onchain trading volume. Nasdaq agreed to invest $100 million in Payward to advance tokenized equities and always-on markets. Payward also agreed to acquire Reap in a deal valued at up to $600 million, expanding its B2B infrastructure into cards and stablecoin payments.\nNasdaq has said it plans to launch the Latitude ATS tokenized equities trading venue in the second quarter of 2027, subject to regulatory approval. It is working with BNY and Payward on settlement infrastructure for same-day settlement of tokenized equity trades.\nKEY QUOTES:\n“I thought the private markets would make capital easier for companies to reach as they scale. I was wrong. I thought the public markets would evolve. I was wrong again. More than $5 trillion of equity is now locked inside private companies all over the world, out of reach for most people and investors. xPO is one of our first steps toward a global capital market, where a company can reach people around the world and they can trade around the clock.”\nArjun Sethi, Co-CEO, Payward\n“Bringing private company shares onchain opens up access that has been out of reach for most investors. Solana is purpose built for this kind of global, always-on market activity, and we’re eager to see what xPO unlocks for builders and users.”\nAmelia Daly, Head of Partnerships, Solana Foundation\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "75beef603b5e",
+      "title": "Robinhood Chain leads 2026 blockchain launches with $946M in TVL",
+      "publisher": "Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Tb0hzRkFNOE5uaG5OUTVWNXFiY2NXRjU4V2JrTXE1cWprSmRHZ19lb01Edm05RXU3X0dCNTBUVGxFU3B0T2xlbUZ1TGNJVWwzcHpZWERJaU1STTVQVmQ4eGYyS3I2ODBRbkxZRFJJRXk2cVU3RHc?oc=5",
+      "published_at": "2026-12-17T14:23:11.000Z",
+      "publisher_url": "https://cryptobriefing.com",
+      "snippet": "Robinhood Chain leads 2026 blockchain launches with $946M in TVL Crypto Briefing",
+      "source_feed": "gnews-g8",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 946000000,
+        "currency": "USD",
+        "raw": "$946M"
+      },
+      "company_guess": "Robinhood Chain leads 2026",
+      "group_key": "robinhood chain leads 2026",
+      "group_rank": 0,
+      "resolved_url": "https://cryptobriefing.com/robinhood-chain-leads-2026-launches-tvl/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "f29d1af65e92",
+      "title": "Chartwell closes trust unit financing worth $862.5 million",
+      "publisher": "Rich Picks Daily",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV2JTdnNZQzBKRjNyQURZdV9aUTdmUWsxMEFrRDI0ODQwc1hCNFZmTS1sTThMSnd4VWJOcW45TkM2UXA2M2RZOWo2MXpaVHl6blpNWFlxMkxCUHpvcjJvenFZamtGdktVeXlDNVFhSFZUd0JPRzZzek52a0dRelBrVXpBbldGQQ?oc=5",
+      "published_at": "2026-12-17T22:00:00.000Z",
+      "publisher_url": "https://richtv.io",
+      "snippet": "Chartwell closes trust unit financing worth $862.5 million Rich Picks Daily",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 862500000,
+        "currency": "USD",
+        "raw": "$862.5 million"
+      },
+      "company_guess": "Chartwell",
+      "group_key": "chartwell",
+      "group_rank": 0,
+      "resolved_url": "https://richtv.io/news/chartwell-closes-trust-unit-financing-worth-8625-million",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "9ebe628fd145",
+      "title": "Powerlaw highlights Groq holding after $650M funding round",
+      "publisher": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX0d6eUdQZ1JUeTJWb0tTbVNmVXY2UEhfVHMzekg2aXVHLUo5SWtTcWNPRHFyMDNva1pYcmlIZlU4VUZnN1BORG8wSVdzUE5CdHlEalhJSmVwVmpxaEdPZnF5c1hDYm5uUkdsQ2ZGUFZMaWJRUFAyRTlrd3lybmRvVUplWkVYdS15UGVXSzZBTkxUMjVGcVRMWjktZzVXUk5BVGN6NGpYR21PZkhmcFhfeXlxMW8xeTJpY0F4bQ?oc=5",
+      "published_at": "2026-12-17T18:22:21.000Z",
+      "publisher_url": "https://scanx.trade",
+      "snippet": "Powerlaw highlights Groq holding after $650M funding round scanx.trade",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 650000000,
+        "currency": "USD",
+        "raw": "$650M"
+      },
+      "company_guess": "Powerlaw highlights Groq holding",
+      "group_key": "powerlaw highlights groq holding",
+      "group_rank": 0,
+      "resolved_url": "https://scanx.trade/stock-market-news/companies/powerlaw-corp-highlights-kalshi-holding-after-2b-revenue-report/43842987",
+      "text": "ScanX News Powerlaw highlights Groq holding after $650M funding round\nPowerlaw highlights Groq holding after $650M funding round\n2 min read | Published on 24 Jun 2026, 04:06 PM | Updated on 30 Jun 2026, 03:41 PM\nReviewed by\nRiya D ScanX News Team\nAdd as a preferred\nsource on Google\nKey Highlights\nPowerlaw Corp. (Nasdaq: PWRL) emphasized its exposure to Groq following the company's $650 million funding round led by Disruptive and Infinitum. Groq, valued at $6.9 billion, plans to use the capital to expand its AI inference cloud capacity to 200 megawatts by the end of 2027. The fund holds 18 private technology companies, including SpaceX, OpenAI, and Stripe, and is advised by Powerlaw Fund Adviser, LLC.\npowered by\n*this image is generated using AI for illustrative purposes only.\nPowerlaw Corp. (Nasdaq: PWRL) highlighted its investment exposure to Groq after the artificial intelligence infrastructure company secured a $650 million funding round on June 22, 2026. The capital raise, led by Disruptive and Infinitum, aims to expand Groq's AI inference cloud business and scale capacity toward 200 megawatts by the end of 2027. This development provides Powerlaw investors with access to the growth of a leading private technology company through a single, Nasdaq-listed security.\nBen Black, Chief Investment Officer of PWRL, noted that Groq signed a non-exclusive licensing agreement with NVIDIA for its inference technology, a deal valued at roughly $20 billion. Following this agreement, Groq distributed approximately $7.6 billion to shareholders, or about $64 per share. Black stated that Powerlaw held Groq through this liquidity event and remains invested as the company focuses on building the world's leading AI inference cloud.\nGroq operates a global cloud platform designed to deliver high-speed AI performance for developers and enterprises. The platform specializes in inference, the process of generating responses from trained AI models in real time. The financing follows a period of transformation for Groq after its strategic licensing agreement with NVIDIA in late 2025.\nPowerlaw Corp. is a publicly traded closed-end fund advised by Powerlaw Fund Adviser, LLC. The fund began trading on Nasdaq following a direct listing on May 27, 2026. It invests across sectors driving technological innovation, including artificial intelligence, next-generation software, aerospace and defense, and consumer technology platforms.\nPortfolio Holdings\nCompany Name\nSector\nSpaceX\nAerospace and Defense\nOpenAI\nArtificial Intelligence\nDeel\nFintech\nStripe\nFintech\nKalshi\nFintech\nKraken\nFintech\nVast Data\nEnterprise Software\nTether\nFintech\nColossal Biosciences\nConsumer Technology\nMercor.io\nEnterprise Software\nPerplexity\nArtificial Intelligence\nCanva\nConsumer Technology\nGroq\nArtificial Intelligence\nRippling\nEnterprise Software\nSaronic\nAerospace and Defense\nFigma\nEnterprise Software\nWaymo\nConsumer Technology\nPowerlaw Capital Group is backed by Akkadian Ventures, LLC, a venture secondary investment firm. As of March 31, 2026, Akkadian managed approximately $1.36 billion in assets and had completed more than 875 primary and secondary transactions across 134 portfolio companies since 2010. Powerlaw Corp. is registered under the Investment Company Act of 1940 and intends to qualify as a Regulated Investment Company for U.S. federal income tax purposes beginning with its taxable year ending September 30, 2026.\nDisclaimer: This article is AI-generated using data from ViewTrade. ScanX is not liable for any inaccuracies.\nHow will the $7.6 billion distribution from Groq impact Powerlaw's ability to deploy capital into new late-stage private companies? fuzz it\nWhat is the likelihood of other Powerlaw portfolio holdings pursuing similar strategic licensing agreements or liquidity events? fuzz it\nHow might the competitive landscape for AI inference evolve as Groq scales capacity toward 200 megawatts by late 2027? fuzz it\n16\nRead Next Article",
+      "text_status": "ok"
+    },
+    {
+      "id": "dd3c0f8a5ba4",
+      "title": "Colovore Raises Up To $600 Million Preferred Equity Commitment From Morgan Stanley Infrastructure Partners",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/colovore-raises-up-to-600-million-preferred-equity-commitment-from-morgan-stanley-infrastructure-partners/",
+      "published_at": "2026-12-17T19:26:02.000Z",
+      "publisher_url": null,
+      "snippet": "Colovore, a developer and operator of high-density, liquid-cooled data centers for enterprise AI, has announced a preferred equity commitment of up to $600 million from funds managed by Morgan Stanley Infrastructure Partners (MSIP). Colovore can draw the capital in stages to expand its U.S. data center portfolio. King Street Capital Management, its majority owner, continues to back the company.\nThe post Colovore Raises Up To $600 Million Preferred Equity Commitment From Morgan Stanley Infrastructure Partners appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 600000000,
+        "currency": "USD",
+        "raw": "$600 Million"
+      },
+      "company_guess": "Colovore",
+      "group_key": "colovore",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/colovore-raises-up-to-600-million-preferred-equity-commitment-from-morgan-stanley-infrastructure-partners/",
+      "text": "Colovore Raises Up To $600 Million Preferred Equity Commitment From Morgan Stanley Infrastructure Partners\nBy Amit Chowdhry\nToday at 2:26 PM\nColovore Raises Up To $600 Million Preferred Equity Commitment From Morgan Stanley Infrastructure Partners\nColovore, a developer and operator of high-density, liquid-cooled data centers for enterprise AI, has announced a preferred equity commitment of up to $600 million from funds managed by Morgan Stanley Infrastructure Partners (MSIP). Colovore can draw the capital in stages to expand its U.S. data center portfolio. King Street Capital Management, its majority owner, continues to back the company.\nThe capital will help fund land acquisition, power infrastructure and construction for planned data center developments in key U.S. markets, including Reno, Chicago, Austin and Dallas-Fort Worth.\nColovore focuses on enterprises that run AI on premises so they can keep sensitive data on systems they control. Those customers decide who can access their data and where it is stored and processed, which supports data sovereignty requirements. Colovore supplies the power and liquid cooling so customers can run their own servers close to existing systems and users. That proximity helps reduce latency for applications such as real-time inference and robotics.\nThe company develops and operates facilities for investment-grade customers seeking dedicated data halls or build-to-suit sites designed around their power and cooling needs. Its capabilities span land acquisition, power procurement, design, permitting, construction and ongoing operations. Colovore opened its first liquid-cooled data center in Santa Clara in 2014. It has since provided high-density colocation to customers including Fortune 500 companies.\nColovore’s planned facilities are designed to support rack densities above 600 kW. They offer flexible power and cooling infrastructure that can accommodate racks of different densities and multiple processor and accelerator architectures within the same data hall. The design uses closed-loop, non-evaporative cooling to minimize water consumption.\nThe commitment builds on earlier financing. Colovore previously closed a $925 million debt facility with Blackstone funds . That deal followed King Street affiliates’ acquisition of the company to speed development of AI data centers in metro edge markets.\nFor MSIP, the investment adds to a data center record that includes its strategic investment in Flexential , where it invested as a co-control investor alongside GI Partners. MSIP is the private infrastructure team within Morgan Stanley Investment Management, which raised $4.1 billion for North Haven Infrastructure Partners IV .\nOther investors are also backing metro edge AI capacity. I Squared Capital committed $1 billion to an AI inference and edge colocation data center platform.\nSupport: J.P. Morgan Securities served as exclusive placement agent to Colovore, and Greenberg Traurig served as Colovore’s legal counsel. PJT Partners served as financial advisor to MSIP, and Kirkland & Ellis served as MSIP’s legal counsel.\nKEY QUOTES:\n“We’re seeing strong demand from enterprises that need high-density capacity close to their data and users. A data center lease can outlast several generations of hardware. We design our halls so customers can bring in new equipment alongside the systems they already run. With MSIP’s backing, we can build more of these halls.”\nJeff Springborn, Chief Executive Officer, Colovore\n“Colovore combines more than a decade of liquid-native design and operating experience with the ability to acquire land, secure power, and build and operate data centers for the most demanding enterprise deployments. That execution capability, together with its focus on high-density infrastructure for enterprise AI at the metro edge, is what we believe differentiates Colovore in the marketplace and positions it to meet growing demand for data center capacity. We look forward to supporting its expansion alongside King Street.”\nJohn Ghirardelli, Executive Director, Morgan Stanley Infrastructure Partners\n“Enterprises in regulated industries are moving AI into production, and they need secure, high-density capacity close to their data. King Street is investing additional capital to help Colovore build that capacity. We have great confidence in Colovore’s leadership and are pleased to welcome Morgan Stanley Infrastructure Partners as a partner.”\nBrian Higgins, Founder and Managing Partner, King Street\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "ebcd6ad6b4f9",
+      "title": "Seven Aussie startups that raised $424.5 million this week",
+      "publisher": "SmartCompany",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWnp3Znp5ekEyY0I1Y2VEVXR2U2ZJOF9YV1psSEFaQUNIaVlIc0EyY0Exb2djRWl5LUFmb3BMRjVOZ1lRSzVIVHduTGw4YUlPOHB5V2NLQVZOVFU4ekFheFFjWVJTMWN3MWgxWHhJZV9HbkY2ZHRWZS1POXM4bnR1bWpxRmRwVkhubThGWDNxUk1JaXNQLWNNRG9HVGJSRVk?oc=5",
+      "published_at": "2026-12-18T00:46:30.000Z",
+      "publisher_url": "https://www.smartcompany.com.au",
+      "snippet": "Seven Aussie startups that raised $424.5 million this week SmartCompany",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 424500000,
+        "currency": "USD",
+        "raw": "$424.5 million"
+      },
+      "company_guess": "Seven Aussie startups that",
+      "group_key": "seven aussie startups that",
+      "group_rank": 0,
+      "resolved_url": "https://www.smartcompany.com.au/startupsmart/seven-aussie-startups-raised-424-5-million-this-week/",
+      "text": "Share this article\nIf you like this article, share it with your friends.\nFacebook\nX\nLinkedIn\nBluesky\nCopy to Clipboard\nCopy\nStartups\nSeven Aussie startups that raised $424.5 million this week\nFrom Halter’s $385 million mega-raise to fresh capital for robotics, fintech, legaltech and quantum computing startups, here are the companies that secured millions in funding this week.\nSimon Thomsen\nMrinaal Datt\nDec 18, 2026\n6 min read\nShare\n0\nPrefer SmartCompany\nHalter founder Craig Piggott. Source: Supplied\nAs the year draws to a close, our final funding round-up is here, with some big deals across the Australian and New Zealand startup scene.\nFrom Halter’s $385 million mega-raise to fresh capital for robotics, fintech, legaltech and quantum computing startups, here are the companies that secured millions in funding this week.\nHalter: $385 million\nHalter makes solar-powered livestock collars. Image: Supplied\nNew Zealand agtech Halter has raised nearly $700 million in just nine months for its solar-powered livestock collars so farmers can muster cattle on their phones.\nRelated Article Block Placeholder\nArticle ID: 341344\nKiwi startup Halter expands local footprint as farmers flock to virtual fencing\nStephanie Gardiner",
+      "text_status": "ok"
+    },
+    {
+      "id": "26cd9a52b54d",
+      "title": "Teamworks raises $390 million and adds Synergy Sports to its AI playbook",
+      "publisher": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5EdzViaXBNN0xoSTZJalJSamUwX1AydVdSMXJLSEVGVTlPalBzaWVWY21kU19kYmQ3NjA2TWpyeHphTXVn?oc=5",
+      "published_at": "2026-12-16T18:34:14.000Z",
+      "publisher_url": "https://digg.com",
+      "snippet": "Teamworks raises $390 million and adds Synergy Sports to its AI playbook Digg",
+      "source_feed": "gnews-5",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 390000000,
+        "currency": "USD",
+        "raw": "$390 million"
+      },
+      "company_guess": "Teamworks",
+      "group_key": "teamworks",
+      "group_rank": 0,
+      "resolved_url": "https://digg.com/tech/l3b5a2nj",
+      "text": "Technology\nReport\nTeamworks raises $390 million and adds Synergy Sports to its AI playbook\nThe sports-software company says it’s valued above $2.1 billion, but the round isn’t all fresh operating cash.\ndigg it 37 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9\nLS\nEM\nRP\n5 Sources , ,\nTLDR\nTeamworks announced a $390 million investment led by Hg, with Sixth Street participating, and closed its Synergy Sports acquisition. The company says its valuation is above $2.1 billion. The round includes existing-share sales, so it isn’t all fresh operating cash. Synergy adds baseball and basketball scouting tools to Teamworks’ plan to connect athlete data across systems: one athlete, fewer database identities.\nCombined views\n6.3K\n5 Sources , first seen 1d ago\nCombined views\n6.3K\n5 Sources , first seen 1d ago\n23 likes",
+      "text_status": "ok"
+    },
+    {
+      "id": "3f5ed6e21fce",
+      "title": "Teamworks raises $390M at a valuation above $2.1B, closes Synergy deal",
+      "publisher": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdHpreXZ3NEV5Q3lkdnVtOVZHLTR3NmRESjhaN29sMUJETjBBZThFXzdJRl9YUUM4T3hSZXhQSS15dnQ0c21hZVJFNVVSYlgtVVQ4S2RWMy1ybU1PQ2JrLUFicGdQM2puczd6ZmR3bXpLV2xwUFU3VjVWTFg5VVlxME40THR1NkJELVZQZnItakU?oc=5",
+      "published_at": "2026-12-17T10:54:51.000Z",
+      "publisher_url": "https://mlq.ai",
+      "snippet": "Teamworks raises $390M at a valuation above $2.1B, closes Synergy deal MLQ.ai",
+      "source_feed": "gnews-g6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 390000000,
+        "currency": "USD",
+        "raw": "$390M"
+      },
+      "company_guess": "Teamworks",
+      "group_key": "teamworks",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "60db3c2be1da",
+      "title": "Teamworks Raises $390 Million and Closes Synergy Sports Unit Purchase",
+      "publisher": "Securities.io",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbGZCa0tsdnRJeWdMUzJJa0Z6dTBsUTVVSFlGTGNQa0ktRTNRVGlScUliZlF0VXJibnVGNzhhbTBPaS1pM1I2SFpDZDBrU0RiVUtQQUtVNF84QzZNemExNkgxYzBUVS1WZWZ0NV9WZURtQWtiLWZsS2ZDQm41b1lUdmd5bEd2aGlzUm9jSUdlQmJmX3hXYjZQQlY4UQ?oc=5",
+      "published_at": "2026-12-17T09:35:02.000Z",
+      "publisher_url": "https://www.securities.io",
+      "snippet": "Teamworks Raises $390 Million and Closes Synergy Sports Unit Purchase Securities.io",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 390000000,
+        "currency": "USD",
+        "raw": "$390 Million"
+      },
+      "company_guess": "Teamworks",
+      "group_key": "teamworks",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c20a15d2cfd7",
+      "title": "Asia Startup Funding in Week 51: 21 Deals Raise $304.7M",
+      "publisher": "Techloy",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pb2RLT2VKZC13NldxZW5qTkU2UUUtVkxQRmxydmhGMGNvUGFPS0o0QVZfZ2d4X08tTEFJbGRQYmZoS3Z3c1lFbzJTWnRKbXZYU2xwcjhQZlYwQmtKa01zRzZDQy1OZGtrX0E?oc=5",
+      "published_at": "2026-12-18T09:32:06.000Z",
+      "publisher_url": "https://www.techloy.com",
+      "snippet": "Asia Startup Funding in Week 51: 21 Deals Raise $304.7M Techloy",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 304700000,
+        "currency": "USD",
+        "raw": "$304.7M"
+      },
+      "company_guess": "Asia Startup",
+      "group_key": "asia startup",
+      "group_rank": 0,
+      "resolved_url": "https://www.techloy.com/asia-startup-funding-week-51-2026/",
+      "text": "/ Startups\n/ Startups\nTech in Asia\nTech in Asia\nWeek 51: Asian Startups Raise $304.7M in Funding Led by LionsBot\nSingapore’s LionsBot raised $84.4 million, while India’s Constl secured $60 million. Across 21 deals, capital also flowed into defence, space technology, AI, healthcare and clean energy.\nOnly for members\nDec 18, 2026\nby\nOgbonda Chivumnovu\nAsian startups raised approximately $304.7 million in funding and financing, led by major deals in robotics, digital infrastructure and fintech. India accounted for several of the largest rounds, while companies in Singapore, Hong Kong, Japan and Vietnam also attracted significant investment.\nThe Week’s Biggest Startup Funding Rounds\nHere are the biggest disclosed startup funding rounds across Asia this week:\n1. LionsBot, $84.4 Million, Robotics, Singapore\nSingapore-based robotics company LionsBot has raised $84.4 million in a Series B2 funding round, with backing from Germany’s Freudenberg Group. The company plans to use the capital to expand its robotics product portfolio, strengthen research and engineering, and enter new industry segments.\nSubscribe for free to continue reading this article\nSubscribe\nSubscribe\nAlready have an account?\nLog in\n&times;\nBy subscribing, you agree to receive emails from Techloy. You can unsubscribe at any time.\n/ Startups\n/ Startups\nTech in Asia\nTech in Asia\nOnly for members\nDec 18, 2026\nby\nOgbonda Chivumnovu\nDid you enjoy this story?\nShare it with others and make quality stories reach more people.\nBy signing up, I agree to the terms of service and community guidelines .\nRead Next\nIs Pay-As-You-Drive Insurance Suitable for a Car You Use Only on Weekends?",
+      "text_status": "ok"
+    },
+    {
+      "id": "bca14b79f153",
+      "title": "Alcoa Accepts $267.4 Million Of 2029 Notes In Debt Tender, Raising Cap To $259.7 Million",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/alcoa-accepts-267-4-million-of-2029-notes-in-debt-tender-raising-cap-to-259-7-million/",
+      "published_at": "2026-12-17T19:35:00.000Z",
+      "publisher_url": null,
+      "snippet": "Alcoa has announced the expiration results of cash offers by two wholly owned subsidiaries, Alcoa Nederland Holding B.V. (ANHBV) and Alumina Pty, to buy back outstanding senior unsecured notes. The offers expired at 5:00 p.m. New York City time on December 16, 2026. They were made under an Offer to Purchase dated December 10, 2026.\nThe post Alcoa Accepts $267.4 Million Of 2029 Notes In Debt Tender, Raising Cap To $259.7 Million appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 267400000,
+        "currency": "USD",
+        "raw": "$267.4 Million"
+      },
+      "company_guess": "Alcoa Accepts $267.4 Million",
+      "group_key": "alcoa accepts 267 4 million",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/alcoa-accepts-267-4-million-of-2029-notes-in-debt-tender-raising-cap-to-259-7-million/",
+      "text": "Alcoa Accepts $267.4 Million Of 2029 Notes In Debt Tender, Raising Cap To $259.7 Million\nBy Amit Chowdhry\nToday at 2:35 PM\nAlcoa Accepts $267.4 Million Of 2029 Notes In Debt Tender, Raising Cap To $259.7 Million\nAlcoa has announced the expiration results of cash offers by two wholly owned subsidiaries, Alcoa Nederland Holding B.V. (ANHBV) and Alumina Pty, to buy back outstanding senior unsecured notes. The offers expired at 5:00 p.m. New York City time on December 16, 2026. They were made under an Offer to Purchase dated December 10, 2026.\nANHBV’s offer covered its 4.125% senior notes due 2029, and Alumina’s covered its 6.125% senior notes due 2030. Both series are fully and unconditionally guaranteed on a senior unsecured basis by Alcoa and certain subsidiaries. Each series had $500 million outstanding.\nHolders tendered $390.182 million of the 2029 notes. ANHBV accepted $267.352 million, leaving $232.648 million outstanding after settlement. The total consideration was $971.43 per $1,000 principal amount, plus accrued and unpaid interest.\nThe offers were first subject to a $250 million cap on aggregate total consideration, excluding accrued interest. Citing strong holder interest, ANHBV exercised its right to accept an additional $10 million of 2029 notes, or 2% of the amount outstanding, without extending the offer. That raised the cap to $259,714,300, and the aggregate consideration for the accepted 2029 notes totaled $259,713,753.36. The 2029 notes tendered were subject to a proration factor of 65.10169614%, adjusted for authorized denominations.\nAlumina accepted none of the 2030 notes. Holders tendered $302.898 million of them. Under the offers’ acceptance priority procedures, the 2029 notes had priority, and tendered 2029 notes alone exceeded the cap. The 2030 offer also carried its own $50 million cap. Alumina will promptly return all tendered 2030 notes, leaving $500 million outstanding.\nAll conditions required to be satisfied by the expiration date were satisfied or waived. Withdrawal rights expired with the offers. Settlement is expected on December 18, 2026.\nThe tender follows Alcoa’s recent financing activity around its proposed acquisition of South32’s bauxite, alumina and aluminum assets. Alcoa priced a $2.6 billion senior notes offering made up of 6.625% notes due 2034 issued by Alumina Pty and 6.875% notes due 2036 issued by ANHBV. The proceeds were meant to help fund the roughly $3.1 billion cash portion of the $4.1 billion South32 deal , which also includes about 17 million new Alcoa shares. The same deal is backed by a Goldman Sachs bridge commitment that Alcoa planned to replace with permanent financing. Alcoa had earlier agreed to buy Australia-based Alumina Limited in an all-stock $2.2 billion deal.\nSupport: Citigroup Global Markets served as dealer manager, and D.F. King & Co. served as tender and information agent.\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "efb34f44feb8",
+      "title": "Mistral AI secures €229m in state-backed debt funding",
+      "publisher": "BeBeez International",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNkh2OXNEeHY0dHBvOC1zSUl0dW9HWHIzemliVmJIWVlPVzA0cy1UZUxON2Z0eGVvaXFtWmVQQ0VDS0tTRmpvbnJ1cVVIeWo4YV9TTThndDlDdE5XR1VCWUpvUFltbjNtRklpMkpzOWc5UVE0cnpDX21NUm9pTG5BbnpPYzU1YnhvVVhj?oc=5",
+      "published_at": "2026-12-17T18:10:39.000Z",
+      "publisher_url": "https://bebeez.eu",
+      "snippet": "Mistral AI secures €229m in state-backed debt funding BeBeez International",
+      "source_feed": "gnews-g6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 229000000,
+        "currency": "EUR",
+        "raw": "€229m"
+      },
+      "company_guess": "Mistral AI",
+      "group_key": "mistral",
+      "group_rank": 0,
+      "resolved_url": "https://bebeez.eu/2026/12/17/mistral-ai-secures-e229m-in-state-backed-debt-funding/",
+      "text": "14 Nov 2026\nHumain raises $667m for AI buildout in Saudi Arabia",
+      "text_status": "thin"
+    },
+    {
+      "id": "19510a38d894",
+      "title": "Barings Provides $223.6 Million Financing To AEW And Growth Capital Partners For Sunbelt Industrial Portfolio",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/barings-provides-223-6-million-financing-to-aew-and-growth-capital-partners-for-sunbelt-industrial-portfolio/",
+      "published_at": "2026-12-17T19:23:49.000Z",
+      "publisher_url": null,
+      "snippet": "Barings, a global alternative asset manager, has provided $223.6 million in first mortgage financing to refinance a 10-property, 13-building industrial portfolio of about 3.9 million square feet. The properties span Nashville, Houston, Atlanta, Charlotte, San Antonio and Jacksonville. The financing went to a joint venture between AEW Capital Management and Growth Capital Partners.\nThe post Barings Provides $223.6 Million Financing To AEW And Growth Capital Partners For Sunbelt Industrial Portfolio appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 223600000,
+        "currency": "USD",
+        "raw": "$223.6 Million"
+      },
+      "company_guess": "Barings Provides $223.6 Million",
+      "group_key": "barings provides 223 6 million",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/barings-provides-223-6-million-financing-to-aew-and-growth-capital-partners-for-sunbelt-industrial-portfolio/",
+      "text": "Barings Provides $223.6 Million Financing To AEW And Growth Capital Partners For Sunbelt Industrial Portfolio\nBy Amit Chowdhry\nToday at 2:23 PM\nBarings Provides $223.6 Million Financing To AEW And Growth Capital Partners For Sunbelt Industrial Portfolio\nBarings, a global alternative asset manager, has provided $223.6 million in first mortgage financing to refinance a 10-property, 13-building industrial portfolio of about 3.9 million square feet. The properties span Nashville, Houston, Atlanta, Charlotte, San Antonio and Jacksonville. The financing was provided by a joint venture between AEW Capital Management and Growth Capital Partners.\nThe portfolio consists mostly of newer warehouse and distribution facilities, and seven of the ten properties were delivered in 2023 or 2024. The assets have clear heights of 30 to 39 feet, ESFR fire suppression, functional loading configurations and ample trailer and vehicle parking.\nLeasing has been active this year. Two full-building leases totaling more than 320,000 square feet were signed at the portfolio’s Houston-area properties.\nThe properties sit along major interstate corridors, including I-10, I-35, I-65, I-75, I-77, I-85 and I-95. That gives them connectivity to key consumption centers across the Southeast and Texas, in markets with strong population growth and demand for logistics facilities. Barings said the six-market diversification and the modern asset base made the deal a compelling financing opportunity. The deal expands the firm’s relationship with the sponsorship team.\nThe loan adds to Barings’ industrial lending. The firm provided $138.6 million in first mortgage financing to Hillwood to refinance Speedway Commerce Center, a two-building Class A property of about 656,000 square feet in California’s Inland Empire. It also provided $85.8 million to Hillwood to refinance Richwood Commerce Center, a 1.27-million-square-foot Kentucky property.\nBarings has also lent in two of the new portfolio’s markets before. It provided a $96.96 million loan in Houston and a $39.5 million loan in the Atlanta area to refinance newly built industrial properties. It also provided a $70.2 million loan to refinance Tracy 205 Logistics Center, a 606,000-square-foot building in Northern California. In Nashville, it provided a $130 million loan to AJ Capital Partners to refinance part of the Wedgewood Village mixed-use development.\nInstitutional demand for Sunbelt logistics space is also visible on the equity side. Brookfield and CPP Investments completed their $5.2 billion acquisition of LXP Industrial Trust , whose portfolio of about 52 million square feet is concentrated in the Sunbelt and Midwest. KKR bought six Class A industrial warehouses for about $377 million across Gateway and Sunbelt markets. Stonelake Capital Partners closed a $1 billion opportunity fund and owns 37 million square feet of industrial warehouses across Sunbelt markets. Similar portfolio refinancings are also getting done. Faropoint secured a $223 million refinancing from Blackstone Real Estate Debt Strategies for 26 industrial buildings, with concentrations in Atlanta and Florida.\nKEY QUOTES:\n“The portfolio’s modern, highly functional industrial assets, along with its geographic diversification across six key Sunbelt logistics markets, make this a compelling financing opportunity for Barings. We’re pleased to expand our relationship with the experienced sponsorship team and look forward to supporting this next phase of the portfolio’s business plan.”\nJonathan Neff, Managing Director, Barings\n“We greatly value our partnership with Barings and appreciate their team’s thoughtful, seamless execution on this transaction. This financing positions a high-quality portfolio of modern industrial assets well for the next phase of our business plan, and we look forward to working alongside Barings and AEW as we execute our strategy across these key Sunbelt markets.”\nJohn P. Dobbins, Partner and Chief Financial Officer, Growth Capital Partners\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "5aca9e74f537",
+      "title": "Maven Robotics raises $100M to build general-purpose logistics robots",
+      "publisher": "The Robot Report",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWpmRmlsdklRcTkzcFNGemttNW45Mk9LWTlLbkVkTDRObzZENU9DSWpCUi01c2E4WkVkUC1TMVlRNUp3WGlzVE9oNm1VMHZnSVFzaHh5bGRhNmluX2puVzZaX0ZOQlptNDhpeGNRLWxVSWZKcEx5YS03WEdyTFR3ZzdnSVhQdHh2OHpBcXRpSlY3b29KNEEzLVBVY0RVcjU1aEE?oc=5",
+      "published_at": "2026-12-18T04:31:07.000Z",
+      "publisher_url": "https://www.therobotreport.com",
+      "snippet": "Maven Robotics raises $100M to build general-purpose logistics robots The Robot Report",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100M"
+      },
+      "company_guess": "Maven Robotics",
+      "group_key": "maven robotics",
+      "group_rank": 0,
+      "resolved_url": "https://www.therobotreport.com/maven-robotics-raises-100m-to-build-general-purpose-logistics-robots/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "9116b7fa144d",
+      "title": "Surf Internet Closes $100 Million Follow-On Fiber Financing",
+      "publisher": "Broadband Breakfast",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSUpuQ0w2cXM1Vkp0Y3NzSzQ4WDFxc0ozU1YwM2RKcWpOcWwtQlJWdlhacDF5UlBRR3VyNjh1UG1tbDZ6dXNyRmJySE1HR2pDUWs3eWpNM1dWd25OYTFqWk1GRW9ZOHFtY2dYeXhxa0Z4cW1QTHlsbFRvTDFZbDZsSF9Vc1JiZE8zUU1YOFVhNGNRUGlo?oc=5",
+      "published_at": "2026-12-18T03:55:05.000Z",
+      "publisher_url": "https://broadbandbreakfast.com",
+      "snippet": "Surf Internet Closes $100 Million Follow-On Fiber Financing Broadband Breakfast",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100 Million"
+      },
+      "company_guess": "Surf Internet",
+      "group_key": "surf internet",
+      "group_rank": 0,
+      "resolved_url": "https://broadbandbreakfast.com/surf-internet-closes-100-million-follow-on-fiber-financing/",
+      "text": "Briefs\nSurf Internet Closes $100 Million Follow-On Fiber Financing\nProceeds will refinance debt and support Great Lakes network growth\nBroadband Breakfast\nDec 17, 2026\n— 2 min read\nPhoto of Surf Internet Chief Financial Officer Ryan Delack from the company\nDec. 17, 2026 – Surf Internet has closed a $100 million fiber asset-backed securitization, returning to a financing structure it established earlier this year to support its Great Lakes broadband network.\nThe Elkhart, Indiana-based provider announced the transaction Wednesday. Surf said proceeds would primarily refinance existing debt and support growth, rather than committing the entire amount to new network construction.\nThere's a whole community behind your FREE membership...\nThere's a whole community behind your FREE membership...\nThe financing follows Surf’s inaugural $407 million securitization in March. As Broadband Breakfast reported , that earlier transaction included $332 million in secured fiber network revenue term notes and a $75 million variable funding note facility.\nThe latest issuance, designated Series 2026-2, uses Surf ABS Issuer LLC and the master trust structure created for the first transaction. The company said it issued multiple classes of notes, including rated senior classes and an unrated Class C tranche.\nChief Financial Officer Ryan Delack said the follow-on transaction demonstrated Surf’s ability to add maturing network assets to its securitization platform and replenish capacity for future investment.\nSurf serves communities across Illinois, Indiana and Michigan, including underserved rural areas. Bain Capital is its majority investor.\nGoldman Sachs acted as sole structuring and placement agent. Surf did not disclose the financing’s interest rates or the division of proceeds between debt refinancing and growth spending.\nPost tagged in\nBriefs\nFiber\nSurf Internet\nRyan Delack\nGoldman Sachs\nIllinois\nIndiana\nMichigan\nSign up for a FREE Broadband Breakfast account to read 5 stories/month outside Pro Hours\nSubscribe now\nAlready have an account? Sign in\nTo read more, Join Breakfast Club or Breakfast Club Plus\nSubscribe now\nAlready have an account? Sign in",
+      "text_status": "ok"
+    },
+    {
+      "id": "fd07ce9bce98",
+      "title": "Edison Scientific Raises $70M Seed to Build AI Scientists for Drug Discovery",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tQTZpRG1kcnkzZnBKcXBTeVVOc0d0cWM1THFpQUd0bVpvZW1kYnRHTjNKd3pBd2JYQkE1Mk5mcGlua3NlZWtDSlBORzNvU0p4UXY4?oc=5",
+      "published_at": "2026-12-18T04:46:01.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "Edison Scientific Raises $70M Seed to Build AI Scientists for Drug Discovery Wowtale",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 70000000,
+        "currency": "USD",
+        "raw": "$70M"
+      },
+      "company_guess": "Edison Scientific",
+      "group_key": "edison scientific",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2026/12/18/236550/?utm_source=rss&utm_medium=rss&utm_campaign=edison-scientific-raises-70m-seed-to-build-ai-scientists-for-drug-discovery",
+      "text": "Bringing a single drug to market can take more than a decade, largely because people still have to read the papers, form the hypotheses and analyze the experimental data by hand. A startup that wants to hand much of that work to AI agents has now raised $70 million at the seed stage.\nSan Francisco-based Edison Scientific announced the $70 million seed round in December 2025. Triatomic Capital, Spark Capital and a major U.S. institutional biotech investor, which the company did not name, led the round. Existing backers Pillar VC and Susa Ventures, who invested at the company’s founding, joined along with Striker Venture Partners, Hawktail VC and Olive VC. Prominent AI researchers, the CEOs of several frontier AI labs and senior leaders at biotech and pharma companies also participated as angels.\nEdison Scientific was spun out of the nonprofit AI lab FutureHouse in November 2025. FutureHouse launched in 2023 with the goal of building an AI Scientist. After it opened its platform in May 2025, executives at six of the world’s top ten pharmaceutical companies reached out. Building a product, handling payments and sales, and supporting customers was not something philanthropic funding could cover, so the team set up a separate commercial company.\nIts flagship product is Kosmos, billed as an “AI Scientist.” It reads thousands of papers, runs complex analyses and produces a fully cited report in a single automated run. Multiple AI agents work in parallel while keeping a structured “world model” of the research up to date. The company says this compresses work that would take people months into hours or days, and it applies the tool to drug discovery, genetics and materials science.\nEdison plans to use the new capital to hire AI researchers, biology and pharma specialists, and go-to-market staff, and to put its tools in the hands of pharmaceutical companies. Co-founders Sam Rodriques and Andrew White wrote that “science is too slow” and set a goal of cures for all diseases by mid-century. Rodriques, the CEO, previously ran an applied biotechnology lab at the Francis Crick Institute in London. White, the CTO, is a former chemical engineering professor at the University of Rochester.\nThe company also changed how it prices access. Academics and students keep 650 credits a month, and paid users get its standard agents, such as analysis and literature search, for free in the interface. A Kosmos run costs 200 credits. Edison also shipped a major update to PaperQA, its open-source literature agent.\nCommercial traction has followed. Edison announced a partnership with the pharmaceutical company Incyte this year, and in June it was reported to have struck a deal with Population Health Partners, the team behind Metsera, to use its AI agents to create new biotech companies.\nCompetitors\nBacking for AI scientists has already reached large sums. Lila Sciences started with a $200 million seed round and raised a total of $350 million in a Series A last October at a valuation reported to be above $1.3 billion. It pairs AI with automated labs in pursuit of what it calls scientific superintelligence. Periodic Labs raised $300 million at the seed stage to build AI scientists for physics and materials.\nOthers focus squarely on biology. Phylo packages more than 300 research tools into Biomni Lab, built on the open-source Biomni agent from Stanford, and raised a $13.5 million seed round in February. France’s Owkin pairs its K Pro AI Scientist with a multi-year collaboration with Sanofi that includes a five-year license. Japan’s Sakana AI is known for its work on an “AI Scientist” that automates even paper writing.\nThe field also overlaps with AI drug design. Isomorphic Labs , the DeepMind spinout, raised a $5 billion Series C last month, and Chai Discovery raised $400 million in July. Those companies lean toward molecular design models, while Edison is betting on agents that handle the whole research process, from literature review to analysis and hypothesis generation.",
+      "text_status": "ok"
+    },
+    {
+      "id": "ef60d23678a7",
+      "title": "DeepSeek's First Bet on a Post-95 Founder: China's Grid Robotics Raises Angel Round One Month After Founding at $70 Million Valuation",
+      "publisher": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ba0ZCRFlKUFY4eW1HY2tMcElpRndmVDQ2dlZXRVJLUFpMNVlmYk5IbTQtbk53UV9yZGpVczRGWGVueGpFVUhsRGh5WVk2WTBYQk1xYzUtRVlteUdfQjlYLTRKLUJjUHR6NV9Ba2J1R1BkZlpQQWc?oc=5",
+      "published_at": "2026-12-17T14:05:00.000Z",
+      "publisher_url": "https://finance.biggo.com",
+      "snippet": "DeepSeek's First Bet on a Post-95 Founder: China's Grid Robotics Raises Angel Round One Month After Founding at $70 Million Valuation BigGo Finance",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 70000000,
+        "currency": "USD",
+        "raw": "$70 Million"
+      },
+      "company_guess": "DeepSeek's First Bet on",
+      "group_key": "deepseeks first bet on",
+      "group_rank": 0,
+      "resolved_url": "https://finance.biggo.com/news/479071c5-799b-4c50-a040-1d6ff09b0692",
+      "text": "DeepSeek's First Bet on a Post-95 Founder: China's Grid Robotics Raises Angel Round One Month After Founding at $70 Million Valuation\nAdd preferred source\nChina's National Enterprise Credit Information Publicity System shows that general-purpose embodied intelligence company Grid Robotics has completed a business registration change, with a first round of investors including Monolith Capital, DeepSeek, HSG and LimX Dynamics, at an angel-round post-money valuation of about $70 million. Founded in Beijing in September this year by Yu Tao, born in 1997, the company was only one month old when DeepSeek took a stake — the AI startup's first investment in a post-95 entrepreneur. Yu focused on reinforcement learning through his bachelor's, master's and doctoral studies, worked at Microsoft Research Asia and Tencent, and led the building of the System 0 motion-control layer at LimX Dynamics. Grid Robotics is focused on embodied-native foundation models and agent systems centered on System 2, with a team that includes researchers from Kimi, Qwen and Tencent Hunyuan.\nKey Elements\nGrid Robotics DeepSeek Yu Tao Liang Wenfeng Monolith Capital HSG LimX Dynamics Unitree Robotics Winverse AI Tencent Microsoft Research Asia University of Science and Technology of China\nChina's National Enterprise Credit Information Publicity System shows that general-purpose embodied intelligence company Grid Robotics has completed a business registration change, revealing its first-round investor list: Monolith Capital, founded by Cao Xi, led the round, with DeepSeek, HSG and LimX Dynamics participating. The company was founded in Beijing in September this year, at an angel-round post-money valuation of about $70 million.\nWhat drew the most attention in this round was not the valuation but the presence of DeepSeek. The company has made very few external investments, yet it took a stake in a startup only one month old — its first investment in a post-95 entrepreneur. According to Leiphone, Liang Wenfeng initiated this \"friends-and-family round\"; after Yu Tao was introduced to him and the two talked, he quickly decided to \"support a younger colleague,\" and then brought in HSG.\nYu Tao was born in 1997. He studied electronic information engineering at Anhui University as an undergraduate, was recommended for graduate study at the University of Science and Technology of China, and completed his doctorate in 2023, with core research in reinforcement learning (RL) and multimodal models. As early as 2017, during his undergraduate years, he began research in deep learning and reinforcement learning; after entering USTC, his main research line remained focused on RL. In July 2020, he interned at Microsoft Research Asia working on dynamics models, and after the internship he went to the National University of Singapore as a visiting scholar, shifting to vision-language models (VLM).\nAfter completing his doctorate in 2023, Yu joined Tencent through its \"technical expert\" program (now the \"Qingyun Plan\"), serving as a senior researcher on the AI Lab Juewu team, responsible for large-scale reinforcement learning and game agents. In early 2025, he left the big tech company to join LimX Dynamics, then just three years old, entering embodied intelligence from the motion-control layer. At LimX Dynamics, he led the building of the humanoid robot whole-body motion tracking system LimX-WBT and was a key figure in taking System 0 (low-level motion control) from zero to one, later rising to head of humanoid robot foundation models.\nThe industry typically divides embodied systems into three layers: System 2 handles understanding and task planning, System 1 handles motion generation and task execution, and System 0 handles low-level motion control. Motion control touches hardware, actuation and the sim-to-real gap below, and connects to motion models and vision-language-action models above. An investor long deeply involved in the sector once said: \"Physical AI has many engineering problems, many dirty and hard jobs; entrepreneurs who touch these more fundamental things have a deeper reverence for the industry.\"\nGrid Robotics positions itself as \"large language models + embodied intelligence,\" with the direction of a \"general embodied brain,\" committed to developing embodied-native foundation models and agent systems centered on System 2. Its team includes a number of foundation-model researchers from Moonshot AI's Kimi, Alibaba's Qwen and Tencent Hunyuan.\nThis summer, when world models and the VLA route were at their hottest, Yu had already discussed System 2 with a number of researchers and founders in the embodied field. He judged that the embodied paradigm would shift from a route centered on System 1 policies to a System 2-centered \"Agentic Robotics\" paradigm. In November, the Grid Robotics team published a paper on arXiv that turned this judgment into a framework: reliability in the physical world requires a closed system loop of \"foundation model + embodied Harness + System 1 skills (optional, not required) + System 0 motion control,\" with Embodied System 2 as the decision-making core of the loop. The agent is responsible not only for planning but can also dispatch System 1 skills, or skip System 1 and connect directly to System 0 to control the body; in some scenarios it can even complete control by writing code.\nIn terms of investment layout, DeepSeek has made three consecutive bets in embodied intelligence in the second half of this year, covering both the \"body\" and the \"brain\":\nDate Target Method and stake Positioning\nAugust Unitree Robotics Spent about CNY 141 million (approximately $21.1 million) to participate in the IPO strategic placement, holding 0.2308% after issuance Robot body\nOctober Winverse AI (Shanghai Wenyu Wali Technology) Led the seed round, holding 1.2512% after the December 3 business registration change Embodied brain\nDecember Grid Robotics Participated in the angel round, post-money valuation $70 million Embodied ",
+      "text_status": "ok"
+    },
+    {
+      "id": "1c0d64667c71",
+      "title": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips",
+      "publisher": "EE Times",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRi1jMWFLcklKeVZDQ3NlQ041b09IeW9YcXdLX01SZ29RZG5VamtBSjZzTWxBcktwVmVyZEp1bnVuSjN3MzZiZTQ5NVlEUElTM05DVzhYQkxSNWxmbFlXSGtSRzlwTW5IRkhrcWJseDBCNTRrdVhwT0YxN0RGNzI2MmtaeXVVRklwR3RvYU1hMEFxUUU?oc=5",
+      "published_at": "2026-12-17T17:27:05.000Z",
+      "publisher_url": "https://www.eetimes.com",
+      "snippet": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips EE Times",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 65000000,
+        "currency": "USD",
+        "raw": "$65M"
+      },
+      "company_guess": "OptiCore",
+      "group_key": "opticore",
+      "group_rank": 0,
+      "resolved_url": "https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/",
+      "text_status": "error:This operation was aborted"
+    },
+    {
+      "id": "c359fce8df19",
+      "title": "Top Tech News: Qualcomm’s 3 Snapdragon Chips and US$60M Funding",
+      "publisher": "Analytics Insight",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODlkUUNpX0E4ZFZMWmdfMm5uaFZrY3R4cnNER0t2TlBsMGpvSXFaVk5ZQjQxMGVNY3JXLUR0d3h5cmI2RGhDRWF0MFlEM2YwWjQ2ZlNod0VTVmtlSzdrbm85QWJPdmd6N1BiWDBNMXdoOXVNRnFNc2M3ZTBlWGNMRk9xMHlhak5sYzE4VHc0OVVCOUhZcnpWbzdKWkJmV2pSbEhiblBB0gGzAUFVX3lxTE1rVHR6VHdnMk9JWmxGc1psZURlZ2t6am5IYUJUckpqZ1Z6QldRTXNidHlUV2lGVDYtMXExOTl4bWU2SDdXYnN3UXBIVDlaREdLU3h2UGdMa0JURU8ySzA3ejlPR2l2cl9UdmhVajRtcnh1akNaLVBRMmg2RW5jVWV1XzIyV1BlYUtRS3ZtLUh4aVVZY2dXM1JudWFKbU54NlpyMTk0b1ZpTG94LXFkSklONXZj?oc=5",
+      "published_at": "2026-12-18T06:58:18.000Z",
+      "publisher_url": "https://www.analyticsinsight.net",
+      "snippet": "Top Tech News: Qualcomm’s 3 Snapdragon Chips and US$60M Funding Analytics Insight",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 60000000,
+        "currency": "USD",
+        "raw": "US$60M"
+      },
+      "company_guess": "Top Tech News",
+      "group_key": "top tech news",
+      "group_rank": 0,
+      "resolved_url": "https://www.analyticsinsight.net/tech-news/top-tech-news-qualcomms-3-snapdragon-chips-and-us60m-funding",
+      "text": "About Us\nTeam\nTrending\nContact Us\nAdvertise\nPromote\nUAE Edition\nUK Edition\nहिन्‍दी\nBooks\nePaper\nRankings\nInsights\nCryptocurrencies\nGadgets\nStocks\nMagazines\nIndustry\nGeography\nMedia\nNews\nMore\nReviews\nInsights\nCryptocurrencies\nGadgets\nStocks\nMagazines\nIndustry\nGeography\nMedia\nNews\nMore\nReviews\nTech News\nTop Tech News: Qualcomm’s 3 Snapdragon Chips and US$60M Funding\nQualcomm may launch three new Snapdragon processors in 2027, while Slip Robotics has raised US$60 million in Series C funding to expand its autonomous material-handling technology.\nWritten By:\nAkshita Pidiha\nReviewed By:\nVijay Laxmi\nPublished on :\n18 Dec 2026, 6:58 am\nUpdated on :\n18 Dec 2026, 6:58 am\nCopied\nGood morning, tech fam! Here are some quick tech updates to keep you informed about the latest developments in technology, AI, funding and the crypto industry.\nWhat’s New Today: Qualcomm may be developing three new Snapdragon processors, codenamed Coast, Arth and Artl, for upcoming smartphones in 2027.\nFast-Track Insights: Robotics startup Slip Robotics has secured $60 million in Series C funding to expand its autonomous material-handling solutions and support growing industrial demand.\nHere’s a quick rundown of today's biggest tech headlines, from Qualcomm's upcoming Snapdragon processors and Slip Robotics' latest funding round to GCC fresher hiring plans, Anthropic's Claude AI updates and AI-powered crypto security developments. Let's dive in!\nQualcomm Readies Three Snapdragon Chips for 2027\nQualcomm may be preparing three new Snapdragon processors for 2027, according to a recent firmware discovery. Codenamed Coast, Arth and Artl, the chips could target upper mid-range and flagship smartphones.\nThe reported processors may power future Samsung Galaxy devices and strengthen Qualcomm's competition in the premium smartphone market.\nRead More\nSlip Robotics Raises US$60 Million\nSlip Robotics has raised US$60 million in Series C funding to expand its autonomous material-handling technology. The company will use the investment to increase production, grow its teams and develop robots for heavier industrial loads.\nIts robots help companies move goods faster and more safely, with customers including John Deere, Nissan and GE Appliances.\nRead More\nGCCs May Hire Up to 1.7 Lakh Freshers in FY27, Surpassing IT Giants\nGlobal Capability Centres (GCCs) in India are expected to hire 1.5 lakh to 1.7 lakh freshers in FY27, creating new opportunities for engineering graduates.\nThis could exceed hiring by traditional IT companies like TCS, Infosys and Wipro. Freshers with AI, cloud computing and cybersecurity skills may get better opportunities, with salaries ranging from Rs 6 lakh to Rs 15 lakh annually.\nRead More\nAnthropic Expands Claude AI with Voice, Live Translation and 60 Languages\nAnthropic has introduced new voice features for its Claude AI assistant, making it easier to communicate and complete tasks.\nThe update adds Quick Write for desktop dictation, live voice translation on mobile phones and support for 60 languages for dictation. Claude can also create presentations, documents and spreadsheets using voice commands.\nRead More\nBinance Co-CEO Warns AI Creates New Crypto Security Risks\nBinance Co-CEO Richard Teng says artificial intelligence is creating new security risks for the cryptocurrency industry but can also help prevent cyberattacks.\nBinance is strengthening its security systems using AI-powered monitoring and preparing for future quantum computing threats. Teng also highlighted the growing potential of blockchain technology and tokenized assets in the financial sector.\nRead More\nJoin our WhatsApp Channel to get the latest news, exclusives and videos on WhatsApp\nTop Tech News Today\nRelated Stories\nTop Tech News: US Expands Chip Curbs, Green Tech Gets US$9.6M\nAkshita Pidiha\n14 Dec 2026\nTop News Today: Qualcomm’s Auto Chip Rival, HCLTech’s AI Fund, IT Hiring Push, OpenAI Lawsuits, Bitcoin Recovery\nAntara\n08 Dec 2026\nQualcomm SM8A75 May Drop LPDDR6 Support, Limiting Next Snapdragon Flagship to LPDDR5X\nSantosh Kadali\n30 Nov 2026\nTop News Today: Agrani AI Chip, Europe’s Tech Fund, Graduate Jobs Crisis, AI Tools and Ripple’s XRP Lending Update\nHumpy Adepu\n30 Nov 2026\nFollow Us\nDisruptive Tech ⌄\nAI News\nBig Data\nData Science\nProgramming\nGadgets ⌄\nBest Laptops\nBest Smartphones\nBest Smartwatch\nBest in Tablets\nBusiness ⌄\nStocks\nIPO\nFintech\nGold\nTrending ⌄\nGenerative AI\nLLMs\nChatGPT\nBitcoin\nTop 10 ⌄\nHigh Salary Jobs in 2027\nGaming Headsets\nIMDB OTT Series\nSmartwatches for Men\nCryptocurrencies ⌄\nBitcoin\nEthereum\nXRP\nSolana\nCrypto News\nPrice Analysis\nBest Products ⌄\nBest Smartphones\nBest TVs\nBest Projectors\nBest Routers\nBest Soundbars\nBest Tablets\nReviews ⌄\nChatGPT Reddit Reputation\nReddit AI Search\nAndroid Time Machine\nReddit Google Search\nTrack Mobile Number Location\nDreame AirPursue PM20\nEntertainment ⌄\nOTT Reviews\nEntertainment News\nGaming News\nWordle\nQuordle\nNYT Connections\nTrending Topics ⌄\nBest Dolby Atmos Soundbars to Buy\nBest Performance Phone Under 25K\nPlayStation Plus Adds New Perks\nThe Rise of Canadian Mobile Apps\nTop-Rated TVs of 2026\nMust-Try Android Tools\nAnalytics Insight is an award-winning tech news publication that delivers in-depth insights into the major technology trends that impact the markets. The content produced on this website is for educational purposes only and does not constitute investment advice or recommendation. Always conduct your own research or check with certified experts before investing, and be prepared for potential losses. Opinions expressed herein are those of the authors and not necessarily those of Analytics Insight, or any of its affiliates, officers or directors. © Analytics Insight 2026. All rights reserved.",
+      "text_status": "ok"
+    },
+    {
+      "id": "c41bdcb03e1e",
+      "title": "PAI Pharma Announces $44.7 Million Investment to Expand Domestic Pharmaceutical Manufacturing in Greenville County, South Carolina",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/pai-pharma-announces-44-7-million-investment-to-expand-domestic-pharmaceutical-manufacturing-in-greenville-county-south-carolina-302971143.html",
+      "published_at": "2026-12-17T19:00:00.000Z",
+      "publisher_url": null,
+      "snippet": "Investment will more than double prescription bottle capacity, expand unit-dose production and strengthen the U.S. pharmaceutical supply chain GREENVILLE, S.C., Dec. 17, 2026 /PRNewswire/ -- PAI Pharma, a leading U.S.-based pharmaceutical company, today announced a planned $44.7 million...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 44700000,
+        "currency": "USD",
+        "raw": "$44.7 Million"
+      },
+      "company_guess": "PAI Pharma",
+      "group_key": "pai pharma",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/pai-pharma-announces-44-7-million-investment-to-expand-domestic-pharmaceutical-manufacturing-in-greenville-county-south-carolina-302971143.html",
+      "text": "PAI Pharma Announces $44.7 Million Investment to Expand Domestic Pharmaceutical Manufacturing in Greenville County, South Carolina\nNews provided by\nPAI Pharma\nDec 17, 2026, 14:00 ET\nShare this article\nShare this article\nInvestment will more than double prescription bottle capacity, expand unit-dose production and strengthen the U.S. pharmaceutical supply chain\nGREENVILLE, S.C. , Dec. 17, 2026 /PRNewswire/ -- PAI Pharma, a leading U.S.-based pharmaceutical company, today announced a planned $44.7 million capital investment in its Greenville County, South Carolina manufacturing operations from 2026 to 2030. The investment will expand and modernize the company's flagship oral liquid manufacturing facility, increasing domestic production capacity and strengthening the supply of essential prescription medicines.\nThe investment will expand unit-dose manufacturing capacity, more than double prescription bottle production capacity, and introduce advanced manufacturing and packaging technologies designed to improve efficiency, quality and operational reliability. Upon completion of the capacity expansion, PAI projects that its Greenville facility will have the capability to produce approximately 50% of the oral liquid prescription bottles supplied to the U.S. market.\n\"As PAI continues to grow and diversify across oral liquids, sterile injectables and other differentiated pharmaceutical products, Greenville remains a cornerstone of our domestic manufacturing strategy,\" said Brandon Rockwell, President & COO of PAI Pharma. \"This investment builds on more than 55 years of manufacturing in the United States and reinforces our commitment to providing patients with reliable access to high-quality, affordable medicines.\"\nPAI's investment aligns with broader national and state efforts to reshore pharmaceutical manufacturing, reduce reliance on overseas supply chains, and strengthen U.S. leadership in the production of essential medicines. Greenville remains central to PAI's oral liquid business as the company builds a broader U.S. manufacturing and pharmaceutical platform.\nCongressman William Timmons (SC-04) commented: \" PAI Pharma's investment in Greenville demonstrates the critical role domestic manufacturers play in protecting America's health security. Expanding pharmaceutical production here in South Carolina strengthens this country's supply chain resilience, supports high-quality jobs, and ensures patients can rely on medicines made in the United States. I commend PAI for continuing to invest in our community and in American manufacturing.\"\n\"PAI Pharma's decision to expand its operations in the Upstate is great news for South Carolina. Our state is proud to be a leader in the manufacturing industry, and we look forward to the company's continued success in Greenville County,\" said South Carolina Governor Henry McMaster.\n\"Life sciences is a critical economic sector for South Carolina, driving innovation and strengthening our economy and workforce, and PAI Pharma's $44.7 million investment will create exciting new opportunities for our people. We congratulate the company on its decision to expand in Greenville County, supporting the state's ongoing role as a hub for bioscience innovation,\" said Secretary of Commerce Harry M. Lightsey III.\n\"Greenville County's history is steeped in manufacturing excellence. We are proud that PAI Pharma chose to expand its facilities here to significantly increase the number of patients they serve who require oral liquid prescriptions with products made by our citizens,\" said Benton Blount, Chair of Greenville County Council.\nWith this expansion, PAI further solidifies Greenville's position as a key hub for advanced pharmaceutical manufacturing, supporting both patient access and long-term supply chain stability.\nAbout PAI Pharma\nPAI Pharma is a U.S.-based pharmaceutical company with a diversified portfolio of oral liquid and sterile injectable medicines, as well as 503B outsourcing capabilities. With domestic manufacturing operations in Greenville, South Carolina, and Sacramento, California, PAI is committed to expanding access to high-quality, affordable medicines and strengthening the resilience of the U.S. pharmaceutical supply chain. PAI brings more than five decades of pharmaceutical manufacturing experience to the patients and healthcare providers it serves.\nSOURCE PAI Pharma\n&times;\nModal title",
+      "text_status": "ok"
+    },
+    {
+      "id": "59053bcea968",
+      "title": "Bites raises $40 million Series A for AI-powered frontline training",
+      "publisher": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0tRmxRZUdTUnkxNUgwZnlHdzMxUXpsaFJTeXpraU9ZZy10NWx3bmJiUHpoTk1yTTJfQXJ1LWphbzRDNk9K?oc=5",
+      "published_at": "2026-12-17T16:27:21.000Z",
+      "publisher_url": "https://digg.com",
+      "snippet": "Bites raises $40 million Series A for AI-powered frontline training Digg",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 40000000,
+        "currency": "USD",
+        "raw": "$40 million"
+      },
+      "company_guess": "Bites",
+      "group_key": "bites",
+      "group_rank": 0,
+      "resolved_url": "https://digg.com/tech/gkxbztxx",
+      "text": "Technology\nAnnouncement\nBites raises $40 million Series A for AI-powered frontline training\nBites turns company procedures into short, branded training videos delivered through WhatsApp, Microsoft Teams and other familiar channels.\ndigg it 19 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9\n46d ago first seen 46d ago\nTLDR\nLed by PeakSpan Capital, the round brings Bites’ total funding to $55 million. Its AI Studio converts documents and procedures into branded videos, with lessons lasting up to 90 seconds. Bites plans to use the funding to expand in the U.S., develop its platform and grow its sales and customer success teams.\nCombined views\n—\nFirst seen 46d ago\nCombined views\n—\nFirst seen 46d ago\n— likes",
+      "text_status": "ok"
+    },
+    {
+      "id": "a03a670e3885",
+      "title": "Logistics startup Prozo raises Rs 330 crore in funding round led by L Catterton",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaHVBMkRIV2NNcEtGMmRCbFVrYndLZ0lDV2g0OGF5blNSTEFtYnhvVWNUanJTV293UzFtSF9ZRkFJSEx5RDdYRFF4blRHTzd1dEZIWnhkUnRjQnZyWWZBdTNxYjRFclJxdUtPcXl3TEswcHZvc3RjVktuUG1pS0o4eGxheWJGVUlXMWx0REIxRVI5RTQwaUdUdjNlUHpjdUQ5cFUzdFBXUTFIMGhQWEdHTEF1eEFqZWFrX1dlT29Fcmx1YllqMHBZWFZYLTFyUXdFVV9peVVRRkJGUkxHdmlENjNHeUdOd9IB5gFBVV95cUxNaHVBMkRIV2NNcEtGMmRCbFVrYndLZ0lDV2g0OGF5blNSTEFtYnhvVWNUanJTV293UzFtSF9ZRkFJSEx5RDdYRFF4blRHTzd1dEZIWnhkUnRjQnZyWWZBdTNxYjRFclJxdUtPcXl3TEswcHZvc3RjVktuUG1pS0o4eGxheWJGVUlXMWx0REIxRVI5RTQwaUdUdjNlUHpjdUQ5cFUzdFBXUTFIMGhQWEdHTEF1eEFqZWFrX1dlT29Fcmx1YllqMHBZWFZYLTFyUXdFVV9peVVRRkJGUkxHdmlENjNHeUdOdw?oc=5",
+      "published_at": "2026-12-18T08:05:00.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "Logistics startup Prozo raises Rs 330 crore in funding round led by L Catterton The Economic Times",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Prozo",
+      "group_key": "prozo",
+      "group_rank": 0,
+      "resolved_url": "https://m.economictimes.com/tech/startups/logistics-startup-prozo-raises-rs-330-crore-in-funding-round-led-by-l-catterton/amp_articleshow/136844130.cms",
+      "text": "Logistics startup Prozo raises Rs 330 crore in funding round led by L Catterton\nETtech\nProzo founder and chief executive officer Ashvini Jakhar\nSynopsis\nFounded by Ashvini Jakhar, Prozo provides warehousing, logistics and order fulfilment services to brands selling through online and offline channels. Its platform allows businesses to manage inventory and fulfill orders across multiple sales channels through a single network.\nBy ETtech\nDec 18, 2026, 01:35:00 PM IST\nFollow us\nSupply chain and fulfillment services provider Prozo has raised Rs 330 crore (about $35.7 million) in a funding round led by consumer-focused investment firm L Catterton, with participation from Oister Global.\nADVERTISEMENT\nFounded by Ashvini Jakhar, Prozo provides warehousing, logistics and order fulfilment services to brands selling through online and offline channels. Its platform allows businesses to manage inventory and fulfill orders across multiple sales channels through a single network.\nThe Gurugram-based company will use the funds to expand its operations and meet growing demand from brands in the retail sector. Currently, it operates a network of over 70 warehouses across India and also provides tech-enabled supply chain services to consumer brands.\n“We built Prozo to give every consumer brand in India, from a first-year direct-to-consumer (D2C) label to a decades-old household name, one partner and one inventory pool serving every channel, anywhere in the country,” Jakhar said.\nPrior to this round, Prozo had raised about $18 million from Sixth Sense Ventures, Earlsfield Capital, Bollywood actor Ranbir Kapoor and others.\nCommenting on the funding, Vikram Kumaraswamy, partner, L Catterton said, “Prozo is powering the ascent of new-age consumer businesses as well as the next stage of omnichannel retail in India. Our investment represents an attractive risk-adjusted way to broadly capitalize on the country’s vibrant consumption story.” L Catterton's investments in India include Jio, Sugar Cosmetics, Drools, Farmley, Haldiram's, Healing Hands Clinic and Nandhana Foods.\nADVERTISEMENT\nThe investment comes as brands increasingly look to outsource warehousing and logistics operations to manage inventory and deliveries across ecommerce marketplaces, D2C and offline retail channels.\nLast month, logistics company Shadowfax Technologies said it will acquire WeFast (Borzo India) for Rs 23.3 crore, marking its entry into on-demand intra-city goods transportation.\nVenture capitalists have been funding third-party logistics providers as quick commerce demand picks up among brands. Quick commerce enablement platform Inamo raised $8 million in a round led by Prime Venture Partners this March. Quickshift raised $2.4 million from Atomic Capital and others last November.\nContinue Reading",
+      "text_status": "ok"
+    },
+    {
+      "id": "b943c67d3f6d",
+      "title": "Logistics startup Prozo raises Rs 330 crore in funding round led by L Catterton",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRWoydVIydUVmZzJDZS1qTVUxVE9mNDlDLTBOSzMzYkpSTWh3S1RuN2d4RTBURjB3QnJOOHdjNjF4NDA0UlJKQmJSY1U4VEtCNjloY1ljWHh5UWRmWXJPMzRwWWRuUE1BQklKOXhueDVrY2FDeDdaOENGaVBlYVdwaS1rWG9jbWg3ZWRCTnkwQzZnNHRqRzJaNG5ZazRqREdqWkl3QmVDS1VrU0FJb3N2UGNPbDg0NkxiRXZKaEtjUUlKZDBMUXJUVnA4dTJNSGZJOS1oMFBTV2RCSmltSFJJNtIB5gFBVV95cUxNaHVBMkRIV2NNcEtGMmRCbFVrYndLZ0lDV2g0OGF5blNSTEFtYnhvVWNUanJTV293UzFtSF9ZRkFJSEx5RDdYRFF4blRHTzd1dEZIWnhkUnRjQnZyWWZBdTNxYjRFclJxdUtPcXl3TEswcHZvc3RjVktuUG1pS0o4eGxheWJGVUlXMWx0REIxRVI5RTQwaUdUdjNlUHpjdUQ5cFUzdFBXUTFIMGhQWEdHTEF1eEFqZWFrX1dlT29Fcmx1YllqMHBZWFZYLTFyUXdFVV9peVVRRkJGUkxHdmlENjNHeUdOdw?oc=5",
+      "published_at": "2026-12-18T08:05:56.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "Logistics startup Prozo raises Rs 330 crore in funding round led by L Catterton The Economic Times",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Prozo",
+      "group_key": "prozo",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "3a82babe1b86",
+      "title": "Prozo raises $35.8M Series C to grow its fulfilment network",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcENPeGxvdFdEWVd4UUkxMTBQTzNiaGpybk12MkJveTVMOTMxOW9RTjNhbWpNU3Q1RVRPTFNkemlaaUt5UndvaEhhR2o0RWQ0blhHU1R0Y2VZS2ozNURENU9RWmo3MWdOZ0t1d2dvRkZIRmxSWmtQR2s5bUtzT2JOSXlhQ0RDNzhXbWZJbVlPY3FqRGZwVjhB?oc=5",
+      "published_at": "2026-12-18T05:35:51.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Prozo raises $35.8M Series C to grow its fulfilment network Dealroom",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 35800000,
+        "currency": "USD",
+        "raw": "$35.8M"
+      },
+      "company_guess": "Prozo",
+      "group_key": "prozo",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "e0eaae540da6",
+      "title": "Quantum firm Orca Computing raises £32m in Series B round, appoints new CTO",
+      "publisher": "BeBeez International",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLUJValNweWxSQThHS1c2cWhaRTZzaVlNel80cGpzVjQtUUhubE5KNEVSZHUtaGJVWDJKeUZUWGtmRVNMcTItWG1DRFJmcHBKLXFkdmNhYl9DbkNUSTdYRUo5S1doSXUzbjFvcVJvTEY3Tm5STUFNa2pzWDZSSy1EVVl6QmVhR3BodXM0a2dHRkctNlkwRnZ6MEhQbFdSQVc0Y0EzZWhR?oc=5",
+      "published_at": "2026-12-17T13:14:38.000Z",
+      "publisher_url": "https://bebeez.eu",
+      "snippet": "Quantum firm Orca Computing raises £32m in Series B round, appoints new CTO BeBeez International",
+      "source_feed": "gnews-g2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 32000000,
+        "currency": "GBP",
+        "raw": "£32m"
+      },
+      "company_guess": "Orca Computing",
+      "group_key": "orca computing",
+      "group_rank": 0,
+      "resolved_url": "https://bebeez.eu/2026/12/17/quantum-firm-orca-computing-raises-32m-in-series-b-round-appoints-new-cto/",
+      "text": "25 Aug 2026\nIBM mainframe chip to run Arm and Z workloads on the same cores",
+      "text_status": "thin"
+    },
+    {
+      "id": "692e5691ea45",
+      "title": "Sugar.fit Raises $17 Mn in Funding Led by Bertelsmann India Investments to Scale AI Clinic",
+      "publisher": "Digital Health News",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRDk0S3NVbnMtLTNaVmhYN1o2OF91a1hIUVR5eDVRWjUwMU9lWEhrRUs0aEVkdFVCS3hDS0dDNFVrc1J2X0s3dUVaUjU1cDBmMXgtc0FsSXlDUVRFaEQ2dThPZXNoNTd1ekhXRlZVNzRKdFFRNy13bVNiT1lsYmdITXpJZGxMTzNwNW4zeTR0akNWQjZIbnhqQm9QS05oT1phcmFDQkxvU1puRVRwTEtVTXJPOWF5Szl3c0lWczhUeEE?oc=5",
+      "published_at": "2026-12-18T09:36:00.000Z",
+      "publisher_url": "https://www.digitalhealthnews.com",
+      "snippet": "Sugar.fit Raises $17 Mn in Funding Led by Bertelsmann India Investments to Scale AI Clinic Digital Health News",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Sugar.fit",
+      "group_key": "sugar fit",
+      "group_rank": 0,
+      "resolved_url": "https://www.digitalhealthnews.com/sugar-fit-raises-17-mn-in-funding-led-by-bertelsmann-india-investments-to-scale-ai-clinic",
+      "text": "Sugar.fit Raises $17 Mn in Funding Led by Bertelsmann India Investments to Scale AI Clinic\nDigital Health Start-up\nStory By DHN Bureau\n•\n58 minutes ago\n•\n3 Mins Read\n•\nLast Updated On : 18 Dec 2026\nThe newly raised capital will be used to strengthen the startup's technology and artificial intelligence capabilities, expand its clinical network and physical healthcare infrastructure, and broaden its integrated care offerings.\nBengaluru-based healthtech startup Sugar.fit has raised $17 million in a Series B funding round led by Bertelsmann India Investments (BII), with participation from existing investors, including B Capital and Tanglin Venture Partners.\nThe newly raised capital will be used to strengthen the startup's technology and artificial intelligence capabilities, expand its clinical network and physical healthcare infrastructure, and broaden its integrated care offerings.\nFounded in 2021 by Madan Somasundaram and Shivtosh Kumar, Sugar.fit operates a technology-enabled metabolic healthcare platform focused on diabetes and obesity management. Its services combine continuous glucose monitoring (CGM), personalised nutrition and fitness programmes, medical consultations and health coaching.\nCommenting on the latest funding, Madan Somasundaram, Co-founder and CEO, Sugar.fit, said, “We are excited to partner with Bertelsmann India Investments, whose long-term approach and experience in healthcare make it the right partner as we enter our next phase of growth and work to make high-quality metabolic healthcare accessible to millions of Indians.”\nThe platform uses data-driven care pathways to support continuous glucose tracking, personalised coaching, and clinical decision support for type 2 diabetes and obesity management.\nThe startup also plans to expand its geographical presence across India.\nAs part of its expansion plans, Sugar.fit intends to scale its physical clinic network from five to approximately 75 by mid-2027, with a longer-term target of 200–300 clinics over the following three years.\nPankaj Makkar, Managing Director at Bertelsmann India Investments, said, “India's metabolic challenge is vast: over 100 million adults live with diabetes and over 250 million with generalised obesity. Effective metabolic care depends on consistent support that patients can sustain over time. Sugar.fit is our fourth healthcare investment, after CureBay, Inito and Orange Health Labs, and as with every company we back, our role goes beyond capital. We look forward to working alongside Madan, Shivtosh and the team as they scale.”\nStay tuned for more such updates on Digital Health News\nFollow us",
+      "text_status": "ok"
+    },
+    {
+      "id": "29b8c954a860",
+      "title": "Cult.fit-backed Sugar.fit raises $17 million led by Bertelsmann India Investments",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdjQ2V2ZIZHdVQktyMHZ2bHVfOXFWb3JjSlZyM3NUdTNFUDZBRm9fUkY1ZjZCUnprcVY2QTNZZ28xcThZb3lCNy1zcG1RZG1EVDRBalplRTF2bjBNRHJrWWkxel9OekE2Zm1xN29ZZGkwTHdhU3JTR2V1M2JNRXk2bGdjVTNDZjVjeVlCZmN5S0NlRkZLbmczT09iODFsbGRIb1FiODNEVk9WV250V1laenRWNnl4Z3luLXBFSWdNcy1kd0lpaFV3cXVpa3Jva3loU0pLQjhYakI2QklvaUpXN9IB5gFBVV95cUxNS01PQTlRYmFYNFprTjkzVlR1QW51XzN6TW5nNGdOckprTTdoWExZT1RRTDFMMjFBcHdYYXBYSG93U25nd2h4RHBTUGxLYnQxR1ZkVnRYQlMtZDZXQXYzRERSNG9GRlpJZDJnUFR4b0lGTzJab09nVlUxRzNrSjFEcUduanpPY3dIU202d0dNQWdZNVJOVWdjclJ5OTdQd2NhaGlJRG9Dc2NmZWFqRVBrNjI5dGRRLURkRENnSlJ6bmJRb1F2U1NIVk81bzEwY2tXMGUyN2U3T3owSHB1dXQzTEZqaFpJUQ?oc=5",
+      "published_at": "2026-12-18T00:30:00.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "Cult.fit-backed Sugar.fit raises $17 million led by Bertelsmann India Investments The Economic Times",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 17000000,
+        "currency": "USD",
+        "raw": "$17 million"
+      },
+      "company_guess": "Cult.fit-backed Sugar.fit",
+      "group_key": "sugar fit",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "7f0177fd7952",
+      "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+      "publisher": "YourStory.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWZvbEdKS1hCa3NDYUViSHZzT05xSzVDaUJOblRHd3hMV0Vhb3RkOGJCN3pYZGpVTGpyZWg1TGVtRVA4XzllOFExSHV6NjIwRzRmUlVidHlxTHQ2cUxmSnRFQ0QwOGxFTEc3UktSZDBLbEx3Nmp3OUdTbHY3WFJzdXZkWjAyZUk?oc=5",
+      "published_at": "2026-12-18T08:18:35.000Z",
+      "publisher_url": "https://yourstory.com",
+      "snippet": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments YourStory.com",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 17000000,
+        "currency": "USD",
+        "raw": "$17M"
+      },
+      "company_guess": "Sugar.fit",
+      "group_key": "sugar fit",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "d7549192e325",
+      "title": "Sugar.fit Raises $17 Million Led By Bertelsmann India Investments",
+      "publisher": "Bharat Fast",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcTFveEpDQl80blJZdXJQblhjaFlObDdueFJUMXFZN2FwRGJwSC1jLXBIUTJVaTlJcGNHVEltcTdKX0ZINWRwc3NSUHd3X1gySW1CZ2VRaXFxNENDZTN1aFRiakpWX0U4OGpOcS14V2NVc3dpamt1Ri0tSjdWNS1SQjRReTBVelBXenF0cnFNYU9OVnR2dGhjTA?oc=5",
+      "published_at": "2026-12-18T05:04:08.000Z",
+      "publisher_url": "https://bharatfast.com",
+      "snippet": "Sugar.fit Raises $17 Million Led By Bertelsmann India Investments Bharat Fast",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 17000000,
+        "currency": "USD",
+        "raw": "$17 Million"
+      },
+      "company_guess": "Sugar.fit",
+      "group_key": "sugar fit",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "05e7cbf1990e",
+      "title": "Sugar.fit raises $17 mn series B funding led by Bertelsmann India Investments",
+      "publisher": "ET Entrepreneur",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX3VrTXhwSkhKNDU0VjFPSkFoS2FvNk5HOUhhS1AwS1NJaHRpOXVNZElkUFVSSEZiay1kbXhpeEVYaUFQZEZBQnk3dTc2YzhJeWhWNVpjQXk3a25wUl9CT2o0TWU0aG5fV1pzdkFzYzFmRm14TWZYcEdGMFM0UEFlUFNlOWtvOFd1THlacEh4MGVRbllnb0RlNVI2UXJLSW9RXy0zRTF0SzV6dWkzaG44VURLeGNoMEw1dC1samNyTFFaMEVFN29Ra0MxeGd1cXN3MW9YbEZURnVVTE81RmZsZlJxd9IB6AFBVV95cUxOeUI5WEEtU1FVRF9wRUVsdHBVd2JuWDZhRnZVaGREOEhoV2hGVVVYTTNteTBfLVRGQzhYNmthUU1BaHhSLWVubFJrYWRFTWFHM1BLUnVJUUhPZmsySlgtdVBUQmJEMHVZUWtSNXZJTHhueTBoTEpkeDNnNl9qRTc5LXI4aWw4RmQyQ2tMdEVVN0pqOTdQNTJTX1ROVVJsNzRJYlo5RW9mZjZnOUFyelkxd19SLU9zLTFMQ3djcXo5Q1FidGxQT3ZudjdYNGRjS09LOHpMX0lLR1RFbmlVb2VxdHlHUjU2Y1Vj?oc=5",
+      "published_at": "2026-12-18T06:28:37.000Z",
+      "publisher_url": "https://entrepreneur.economictimes.indiatimes.com",
+      "snippet": "Sugar.fit raises $17 mn series B funding led by Bertelsmann India Investments ET Entrepreneur",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Sugar.fit",
+      "group_key": "sugar fit",
+      "group_rank": 4,
+      "text_status": "skipped"
+    },
+    {
+      "id": "7e431efdd356",
+      "title": "Sugar.fit Raises $17 Mn In Series B Led By BII",
+      "publisher": "BW Disrupt",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXMwU0o0Qlg0cnlETXVkUDN1V0stZzR4UW5oZjI1UU9NRllxVlZsNDlzb1BBVUpvR0psa1dKazM4M0xDd0s1bG5rQVpJelRGWGdGd1p0d2tWVXJqRXRtNHh4QXk2d2hUZzQzc0dzbkgzSHRJeThMUE4ydmJ3aG8xU1JGVk12SExrc2w0OVE3dEVmLVN6WEdhMnhB?oc=5",
+      "published_at": "2026-12-18T04:37:55.000Z",
+      "publisher_url": "https://www.bwdisrupt.com",
+      "snippet": "Sugar.fit Raises $17 Mn In Series B Led By BII BW Disrupt",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Sugar.fit",
+      "group_key": "sugar fit",
+      "group_rank": 5,
+      "text_status": "skipped"
+    },
+    {
+      "id": "ef8de184a264",
+      "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
+      "publisher": "Entrackr",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXFhVWxjNnJGYmZ6OGNoNE95MmZTMUtibkY2TnEtN1hWNklidElQNjhRdU5uaFdQV1VtTWhLM3MxcDNXZmVqLWNpaGhUMFB6YjBWa1I4S09PLUdVWkdJQzBjTlRvSXNEbzNPZUhWcXZkQjFyMjV6WWZsOTQ0RC1Jcm1NUUM3Nko3b1hET2xXVF9keUo4a09xNUNxa3VKQXNF0gGgAUFVX3lxTE1hcWFVbGM2ckZiZno4Y2g0T3kyZlMxS2JuRjZOcS03WFY2SWJ0SVA2OFF1Tm5oV1BXVW1NaEszczFwM1dmZWotY2loaFQwUHpiMFZrUjhLT08tR1VaR0lDMGNOVG9Jc0RvM09lSFZxdmRCMXIyNXpZZmw5NDRELUlybU1RQzc2SjdvWERPbFdUX2R5SjhrT3E1Q3FrdUpBc0U?oc=5",
+      "published_at": "2026-12-18T05:08:41.000Z",
+      "publisher_url": "https://entrackr.com",
+      "snippet": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India Entrackr",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Sugar.fit",
+      "group_key": "sugar fit",
+      "group_rank": 6,
+      "text_status": "skipped"
+    },
+    {
+      "id": "aa3a208e779a",
+      "title": "Five Australian startups raised about $16.3 million",
+      "publisher": "Dynamic Business",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOODdaVi1jWVAxTk5GNVlFbkRaMjF2VlNaUHVXYXNIbzVuMVkzU2tvd1NIcHNDUkZhVGM1LThqdllzUVlROHdWN05Ya2lVX0EtdHZNZGZQV2FNZC1paFhPY3djdW01ZF8wQmN3NVZMcFBpZGszbkhKRG9hRFBudllNQmpQYWI1WGZ0YlhxR3RBYUJLZnBXSTEyS21YVUNEZmdCODVn?oc=5",
+      "published_at": "2026-12-18T04:00:47.000Z",
+      "publisher_url": "https://dynamicbusiness.com",
+      "snippet": "Five Australian startups raised about $16.3 million Dynamic Business",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 16300000,
+        "currency": "USD",
+        "raw": "$16.3 million"
+      },
+      "company_guess": "Five Australian startups",
+      "group_key": "five australian startups",
+      "group_rank": 0,
+      "resolved_url": "https://dynamicbusiness.com/funding-and-investment/five-australian-startups-raised-about-16-3-million",
+      "text": "Home\n/ Funding | Investment\nFive Australian startups raised about $16.3 million\nFive Australian businesses announced new funding recently, spanning AI software, legal services, insurtech, biotech and a drinks brand.\nYajush Gupta\nFunding | Investment · 18 Dec 2026 · 2 min read\n☆ Save\nAbove Five Australian startups raised about $16.3 million . Dynamic Business\nFive Australian businesses announced new funding recently, spanning AI software, legal services, insurtech, biotech and a drinks brand. The rounds ranged from $1.8 million to $7.6 million.\nGeneral Inference raised $7.6 million\nThe Sydney company announced an oversubscribed $7.6 million seed round on 7 December, led by Blackbird, with participation from Side Stage Ventures and Hivemind. It is developing technology that links computers people and teams already own, so they can run AI that no single machine could run alone.\nBonsai Legal raised $2 million\nBonsai Legal is a Sydney law firm that uses AI to draft contracts for a flat fee, with a lawyer reviewing each document. It raised more than $2 million in a seed round, and the funds will go towards product development, sales, marketing and hiring.\nKonkrd raised $2.9 million\nThe Melbourne insurtech, founded by former iSelect executives, raised $2.935 million at a $20 million pre money valuation for its AI health insurance broker. Backers include the Thompson and Meredith families and Blackmores managing director Alastair Symington.\nAltr raised $2 million\nAltr is a functional soda brand cofounded by former West Coast Eagles player Nic Naitanui, with Jack Redden and Darcy Wilkosz. It raised $2 million to expand its national retail presence.\nPreview Health raised $1.8 million\nThe Sydney life sciences company announced a AU$1.8 million pre seed round led by Archangel Ventures, with Scale Venture Fund, biotech private investors and high net worth individuals. The total includes AU$500,000 in grant funding. Its Brain Health Atlas gives biopharma companies access to a molecular database in neurodegenerative disease.\nTags\n# funding\n✦ Ask DB about this story\n\"What does this mean for my business?\"\nAsk the desk a follow-up and every answer comes grounded in 27 years of Dynamic Business reporting — with citations to the stories that back it up.\nAsk AI\nAsk\nYajush Gupta\nYajush Gupta is the Editorial Lead and a business journalist for Dynamic Business, an Australian media platform focused on small and medium enterprises (SMEs) and startups.\nFrom the floor\nCloser to this story than we are?\nIf you're building in this space — or watching it reshape your market — pitch us. We edit it; you get the byline. Pitch a story →",
+      "text_status": "ok"
+    },
+    {
+      "id": "36e13ec5e045",
+      "title": "Flyte Aviation Announces $16 Million Financing and Capital Restructuring",
+      "publisher": "PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR0hqM3hFX3FmdUNiTG95b1VvUThGUXNNYkptNTdxOVRTeEctd2tTem93VkVQa2EzeGUxLXprZ1NDMW9fc1oySmZQNm9KenBXSTM1bllqQW9fbVBqYkNjS1hNQWhlQmV2RjdMWGdWdHM0djZzT0g2eXh2cmlnaUhRNHBiNWJaOUR6MUJNMWlja3RBal9BbFAwZTVmcDlEa1V5dmhHUlRPYnBhU29tLTlUV3JHM0tBY3RMUUxqUzVVNkV0b09Oamc?oc=5",
+      "published_at": "2026-12-17T21:05:00.000Z",
+      "publisher_url": "https://www.prnewswire.com",
+      "snippet": "Flyte Aviation Announces $16 Million Financing and Capital Restructuring PR Newswire",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 16000000,
+        "currency": "USD",
+        "raw": "$16 Million"
+      },
+      "company_guess": "Flyte Aviation",
+      "group_key": "flyte aviation",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/flyte-aviation-announces-16-million-financing-and-capital-restructuring-302971204.html",
+      "text": "Flyte Aviation Announces $16 Million Financing and Capital Restructuring\nNews provided by\nFlyte Aviation, Inc.\nDec 17, 2026, 16:05 ET\nShare this article\nShare this article\nTransformational Transaction Simplifies the Capital Structure and, Upon Stockholder Approval, Eliminates $67 Million of Additional Investment Rights\nFixed-Price Financing Above Market Supports Business Plan Into 2028 and Targets Positive Cash Flow and Profitability\nNew Capital to Accelerate Flyte's Technology-Driven Aviation Platform, Fueling Growth Through Digital Booking, Data Analytics and Scalable Customer Acquisition\nNEW YORK , Dec. 17, 2026 /PRNewswire/ -- Flyte Aviation, Inc. (NYSE American: VJET ) (\"Flyte\" or the \"Company\"), a technology-enabled private aviation company focused on modernizing how consumers access private air travel, today announced that it has entered into an agreement with institutional investors for a financing of up to $16 million in gross proceeds, to be funded in three closings, the first of which, for gross proceeds of approximately $5.3 million, closed today, and a comprehensive capital restructuring that provides for the conversion of the Company's preferred stock into common and common equivalents and, upon stockholder approval, the elimination of $67 million of Additional Investment Rights (\"AIRs\").\nThe transaction marks a transformational milestone for Flyte, providing for the removal of $97 million in legacy preferred stock and Additional Investment Rights while providing up to $16 million in new capital. With a simplified capital structure and strengthened financial foundation, the Company is positioned to enter its next phase of growth with a singular focus on scaling its technology-driven private aviation business.\nThe financing and associated restructuring represent a significant milestone in Flyte's corporate transformation, providing for the elimination of outstanding preferred stock and AIRs, subject to stockholder approval, and resolving the legacy capital overhang associated with those instruments. The new financing is priced above market at $0.40 per share with a fixed price providing greater clarity around its equity conversion terms.\nManagement believes the financing, together with existing resources and anticipated operating performance, provides Flyte with the financial runway to execute its growth strategy into 2028, with a defined objective of achieving positive cash flow and profitability through increased aircraft utilization, revenue growth and operating leverage.\nThe Company intends to use its strengthened financial position to expand aircraft availability, broaden market coverage, accelerate customer acquisition, advance its proprietary technology platform and establish Flyte as a nationally recognized private aviation brand.\n\"This transaction represents a fundamental reset of Flyte's capital structure and a defining moment in the Company's evolution,\" said David Jenkins, Chief Executive Officer of Flyte Aviation. \"With the restructuring of our legacy preferred stock and AIRs, up to $16 million in new financing and a business plan supported into 2028, our focus is on execution. We have demonstrated strong revenue growth, established a scalable operating foundation and developed the technology to modernize an industry that has historically been slow to innovate. We believe we now have the financial foundation to accelerate that strategy and build a significant aviation company in the public markets.\"\nA Simplified Capital Structure Built for Long-Term Growth\nThe capital restructuring addresses legacy financing instruments and establishes a simpler, more transparent capital structure aligned with Flyte's long-term strategic objectives.\nKey elements of the financing and restructuring include:\nUp to $16 million in financing to support working capital and execution of the Company's aviation growth strategy.\nRestructuring of preferred stock through conversion at $0.40 per share into common or common equivalents.\nElimination of $67 million of AIRs through cancellation and exchange.\nResolution of legacy capital overhang associated with the preferred stock and AIRs.\nNew financing priced at a fixed $0.40 per share.\nAdditional financial resources to support execution of the Company's business plan into 2028.\nThe restructuring brings existing preferred holders into a common equity structure and, upon stockholder approval, removes the outstanding AIR obligations. Common stock issuances remain subject to applicable ownership limits, with common stock equivalents used where appropriate.\nManagement believes the simplified capital structure will allow the Company to concentrate its financial and operational resources on executing its aviation strategy while providing greater clarity to existing and prospective shareholders.\nThe restructuring represents another important step in Flyte's transition toward becoming a pure-play, technology-enabled private aviation company, with capital allocation increasingly focused on aircraft availability, technology development, customer acquisition and operating performance.\nFollowing the restructuring, Flyte enters its next chapter focused on executing its operating plan, building customer relationships and pursuing long-term shareholder value.\nTechnology as the Foundation for Scalable Growth\nFlyte is not simply building a fleet of private aircraft. The Company is building the technology and distribution infrastructure behind a scalable private aviation business.\nWhile traditional private aviation operators have historically relied on fragmented distribution networks, manual booking processes and broker-driven customer acquisition, Flyte is developing a digitally integrated ecosystem designed to connect customer demand directly with aircraft availability.\nBy combining proprietary booking technology, customer intelligence, digital payments and operational infrastructure, Flyte believes it can acquire customers more efficiently, increase aircraft",
+      "text_status": "ok"
+    },
+    {
+      "id": "674acfd5d8b0",
+      "title": "Flyte Aviation Raises Up to $16 Million Through Discounted Convertible Note Financing",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM1ZNcmtuYVE3SmU5SmhLcHFfN1ZzYzh0dnRPRmtFYlZZNFNYeGtUV1RBYnU0eThpU1kyeVRCU3FhNWwwSHhXOTBpaVBsOElhcnJyRk9kOVV1SGhYc1BwRTU4UUNmbEMyRndlakRIVUM3bnhLRDE5WWFZT2szVXE2NGtIempCZ3pTdmtGQVFDdHpVYzZzc1ljR05GVWk1VWh3anRYY2U5R211eldwUWZucmZ5OXgxQ056UWFqSVE3emxsSTlwVmZ3cWFmdXAzMEhSM002VkVCNURRbmJ0Tno0?oc=5",
+      "published_at": "2026-12-17T21:35:15.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Flyte Aviation Raises Up to $16 Million Through Discounted Convertible Note Financing TradingView",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 16000000,
+        "currency": "USD",
+        "raw": "$16 Million"
+      },
+      "company_guess": "Flyte Aviation",
+      "group_key": "flyte aviation",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "3eb3add9f882",
+      "title": "TerraFerno Raises $15.5 Million CAD to Get More Energy from Every Deep Geothermal Well",
+      "publisher": "EIN Presswire",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUEZoZVJGM2V3WVFaa29ZX3RmUGZDaE1DTWdOMzVTbkdhWkJ5eXhvMFBiajgyYTZFUXRlUkdRc2t5eUNqbUlsZnRCREZ5dXY3Y3g0X2VjOW9LUlA3enJwWWdDTkVxNGxVZ3FTanRDb2xfOW50RmtEUlhMa1lQdDhMNUtzQWZDNmNvU0ZQRVEyenhWYkV4WUM0WlZzTEdVcEI3dldza3NtNHVqc2pxRGRKeEdaczJRNkdtcFNqbG9oS04wUHJYWUZOTDFKdko?oc=5",
+      "published_at": "2026-12-16T16:25:00.000Z",
+      "publisher_url": "https://www.einpresswire.com",
+      "snippet": "TerraFerno Raises $15.5 Million CAD to Get More Energy from Every Deep Geothermal Well EIN Presswire",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15500000,
+        "currency": "USD",
+        "raw": "$15.5 Million"
+      },
+      "company_guess": "TerraFerno",
+      "group_key": "terraferno",
+      "group_rank": 0,
+      "resolved_url": "https://www.einpresswire.com/article/962803523/terraferno-raises-15-5-million-cad-to-get-more-energy-from-every-deep-geothermal-well",
+      "text": "About\nEIN Presswire overview\nAbout EIN Presswire\nHow it works\nCompare PR services\nCustomer testimonials\nCompany ethos\nEIN Presswire in the news\nEIN Presswire on Substack\nEIN Presswire on Trustpilot\nGet in touch\nPricing\nDistribution\nDistribution overview\nSample distribution report\nPress Releases\nAll\nFeatured\nBy Industry\nBy Country\nBy U.S. State\nArchive\nNewswires\nU.S. & International Newswires\nNewswires by Industry\nNewswires by Country\nAfghanistan\nAlabama (US)\nAlaska (US)\nAlbania\nAlgeria\nAndorra\nAngola\nArgentina\nArizona (US)\nArkansas (US)\nArmenia\nAustralia\nAustria\nAzerbaijan\nBahamas\nBahrain\nBangladesh\nBarbados\nBelarus\nBelgium\nBelize\nBenin\nBermuda\nBhutan\nBolivia\nBosnia and Herzegovina\nBotswana\nBrazil\nBrunei\nBulgaria\nBurkina Faso\nBurundi\nCalifornia (US)\nCambodia\nCameroon\nCanada\nCape Verde\nCayman Islands\nCentral African Republic\nChad\nChile\nChina\nColombia\nColorado (US)\nComoros\nCongo-Brazzaville\nCongo-Kinshasa\nConnecticut (US)\nCosta Rica\nCroatia\nCuba\nCyprus\nCzech Republic\nDelaware (US)\nDenmark\nDistrict of Columbia (US)\nDjibouti\nDominican Republic\nEast Timor\nEcuador\nEgypt\nEl Salvador\nEquatorial Guinea\nEritrea\nEstonia\nEthiopia\nFalkland Islands\nFiji\nFinland\nFlorida (US)\nFrance\nGabon\nGambia\nGeorgia\nGeorgia (US)\nGermany\nGhana\nGibraltar\nGreece\nGuam\nGuatemala\nGuinea\nGuinea-Bissau\nGuyana\nHaiti\nHawaii (US)\nHonduras\nHong Kong\nHungary\nIceland\nIdaho (US)\nIllinois (US)\nIndia\nIndiana (US)\nIndonesia\nIowa (US)\nIran\nIraq\nIreland\nIsrael\nItaly\nIvory Coast\nJamaica\nJapan\nJordan\nKansas (US)\nKazakhstan\nKentucky (US)\nKenya\nKosovo\nKuwait\nKyrgyzstan\nLaos\nLatvia\nLebanon\nLesotho\nLiberia\nLibya\nLiechtenstein\nLithuania\nLouisiana (US)\nLuxembourg\nMadagascar\nMaine (US)\nMalawi\nMalaysia\nMali\nMalta\nMaryland (US)\nMassachusetts (US)\nMauritania\nMauritius\nMexico\nMichigan (US)\nMinnesota (US)\nMississippi (US)\nMissouri (US)\nMoldova\nMonaco\nMongolia\nMontana (US)\nMontenegro\nMorocco\nMozambique\nMyanmar\nNamibia\nNebraska (US)\nNepal\nNetherlands\nNevada (US)\nNew Hampshire (US)\nNew Jersey (US)\nNew Mexico (US)\nNew York (US)\nNew Zealand\nNicaragua\nNiger\nNigeria\nNorth Carolina (US)\nNorth Dakota (US)\nNorth Korea\nNorth Macedonia\nNorway\nOhio (US)\nOklahoma (US)\nOman\nOregon (US)\nPakistan\nPalestine\nPanama\nPapua New Guinea\nParaguay\nPennsylvania (US)\nPeru\nPhilippines\nPoland\nPortugal\nPuerto Rico\nQatar\nReunion\nRhode Island (US)\nRomania\nRussia\nRwanda\nSan Marino\nSao Tome and Principe\nSaudi Arabia\nSenegal\nSerbia\nSeychelles\nSierra Leone\nSingapore\nSlovakia\nSlovenia\nSomalia\nSouth Africa\nSouth Carolina (US)\nSouth Dakota (US)\nSouth Korea\nSouth Sudan\nSpain\nSri Lanka\nSudan\nSuriname\nSwaziland\nSweden\nSwitzerland\nSyria\nTaiwan\nTajikistan\nTanzania\nTennessee (US)\nTexas (US)\nThailand\nTogo\nTunisia\nTurkey\nTurkmenistan\nUganda\nUkraine\nUnited Arab Emirates\nUnited Kingdom\nUnited States\nUruguay\nUtah (US)\nUzbekistan\nVanuatu\nVatican City\nVenezuela\nVermont (US)\nVietnam\nVirginia (US)\nWashington (US)\nWest Virginia (US)\nWestern Sahara\nWisconsin (US)\nWyoming (US)\nYemen\nZambia\nZimbabwe\nNewswires by US State\nAlabama\nAlaska\nArizona\nArkansas\nCalifornia\nColorado\nConnecticut\nDelaware\nDistrict of Columbia\nFlorida\nGeorgia\nHawaii\nIdaho\nIllinois\nIndiana\nIowa\nKansas\nKentucky\nLouisiana\nMaine\nMaryland\nMassachusetts\nMichigan\nMinnesota\nMississippi\nMissouri\nMontana\nNebraska\nNevada\nNew Hampshire\nNew Jersey\nNew Mexico\nNew York\nNorth Carolina\nNorth Dakota\nOhio\nOklahoma\nOregon\nPennsylvania\nRhode Island\nSouth Carolina\nSouth Dakota\nTennessee\nTexas\nUtah\nVermont\nVirginia\nWashington\nWest Virginia\nWisconsin\nWyoming\nLive Feed\nKnowledge Base\nEditorial Guidelines\nGetting Started Guide (PDF)\nPricing Overview (PDF)\nMy Newsroom Set Up & Use Guide (PDF)\nToolkit for AI-Driven Communications (PDF)\nWhat Journalists Want in 2026 (PDF)\nImprove SEO and AI Reach (PDF)\nMaster the Press Release (PDF)\nGet Your Brand Discovered by AI\nVideo Tutorials\nAI Press Release Generator\nHow to Write Great Press Release\nEIN Presswire Blog\nFAQs\nRSS Feeds\nEmail Newsletters\nNews Alert Maker\nAffiliate Program\nQuestions?\n+1 (202) 335-3939\nPricing\n& Comparison Chart\nContact\nLog In\nSubmit Release\nNews Search\nSearch\nWorld Media Directory\n&middot;\nRSS\n&middot;\nEmail Newsletters\nThere were 2,327 press releases posted in the last 24 hours and 509,904 in the last 365 days.\nTerraFerno Raises $15.5 Million CAD to Get More Energy from Every Deep Geothermal Well\nNews Provided By\nTerraFerno Geothermal Solutions\nDecember 16, 2026, 16:25 GMT\nShare This Article\nIain Hollan, CEO of TerraFerno, at the company's first of its kind testing facility where proprietary downhole technologies are tested in temperatures reaching 500°C\nClosing geothermal's 15-year completions gap: new stimulation, flow control and well integrity tools to boost output and extend well life at up to 500°C.\n&ldquo;When the geothermal industry achieves its target economics, it is projected to be bigger than oil & gas.&rdquo;\n&mdash; Iain Hollan, Founder and Chief Executive Officer CALGARY, ALBERTA, CANADA, December 16, 2026 / EINPresswire.com / -- TerraFerno Geothermal Solutions Inc. today announced the close of a $15.5 million CAD Seed financing round co-led by Underground Ventures and alfa8 . The funding will take the company's integrated suite of completions technologies through field trials to first commercial deployment.\nThe Grantham Foundation for the Protection of the Environment, Susquehanna Sustainable Investments, Sunna Ventures, and Nomadic Venture Partners also participated in the round.\nTerraFerno aims to unlock greater production efficiency, extend well life, and strengthen project economics for conventional and next-generation geothermal wells operating at temperatures up to 500°C (932°F).\nReaching the heat was step one. Keeping wells producing is next.\nMuch of the focus in next-generation geothermal to date has been on drilling costs, where the industry has made significant advances. But getting to depth accounts for less than half the cost of an enhanced geothermal system (EGS) well. Completions, everything installed after drilling to turn a well into an energy-producing asset, contr",
+      "text_status": "ok"
+    },
+    {
+      "id": "4ef16f2c85ef",
+      "title": "Destro AI raises seed funding for robot-agnostic warehouse workflow platform",
+      "publisher": "The Robot Report",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYzBGQm5zaFk5djlYdC1xU0FORzNnMERJb1Z6ZlhXTC1HRVM1dkJqeEltXy1XUmhHU3ozakNiRF9XZGRJS2J0Zkd5a3R0bXIxWFpQVTdVUUtqOWdHcy1KMzZrSnFIUUFQMVYybFpZaktvZ19MMHZIYk1LXzljSTFqVGF3UGEwUHVRLTV3NVpXT2hpVjhZV200UXczLWZ0S0VJLTlnRGJEUQ?oc=5",
+      "published_at": "2026-12-17T19:29:03.000Z",
+      "publisher_url": "https://www.therobotreport.com",
+      "snippet": "Destro AI raises seed funding for robot-agnostic warehouse workflow platform The Robot Report",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Destro AI",
+      "group_key": "destro",
+      "group_rank": 0,
+      "resolved_url": "https://www.therobotreport.com/destro-ai-raises-seed-funding-robot-agnostic-warehouse-workflow-platform/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "87c6048036b2",
+      "title": "Takt raises Series A for warehouse data management platform",
+      "publisher": "The Robot Report",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNXBEVi1DNGZ2LVh0U3pxdElpTlE1SWZFNi1MeVFXcTI1LWU2cFh4Tl9kdE1sd2dyaVg1VEtHeXR4Nk51NTk5Q1RJTmxodXhVNTlWSHhkV0VENUdkakgzUXYtLTZ2YmJwOXgwTnExLXM4VnYtUFlCLWhFWVkyTlVieGlObHVfOFpNeFhMek9Ja2JBdWJQNVE?oc=5",
+      "published_at": "2026-12-18T08:59:16.000Z",
+      "publisher_url": "https://www.therobotreport.com",
+      "snippet": "Takt raises Series A for warehouse data management platform The Robot Report",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Takt",
+      "group_key": "takt",
+      "group_rank": 0,
+      "resolved_url": "https://www.therobotreport.com/takt-raises-series-a-for-warehouse-data-management-platform/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "3d5f58482cd2",
+      "title": "ShopperAI bags funding as the next AI revolution takes place in the physical world",
+      "publisher": "Retail Technology Innovation Hub",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ3RwcTl6M1BMVzFzZWI2R19Mb05xLWdoYm1ScTBUOF9OTkRHaDV2dmM4cWRkUldvaHZaei1WLWR2THBFcXF1M0V3OHJfTXQtUjR5YVRBblBIMHVsS2t3T0JpVWVTMFdhZFNDQi1XX3JYS0k4UnBYbVNzTVA1Xy1HU1dxZ3ZVN1hESFAtdlBNNlVLN2dxRlozTGlIY3dhR0pBOGpqSlRreFdNQUotWkE4bVhlbm1IN2czTHVqVWg4X3FTdEtXaXZtUThCUVBwY00?oc=5",
+      "published_at": "2026-12-17T05:55:39.000Z",
+      "publisher_url": "https://retailtechinnovationhub.com",
+      "snippet": "ShopperAI bags funding as the next AI revolution takes place in the physical world Retail Technology Innovation Hub",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "ShopperAI",
+      "group_key": "shopperai",
+      "group_rank": 0,
+      "resolved_url": "https://retailtechinnovationhub.com/home/2026/12/17/shopperai-bags-funding-as-the-next-ai-revolution-takes-place-in-the-physical-world",
+      "text": "Home\nFunding news\nShopperAI bags funding as the next AI revolution...\nFunding news\nShopperAI bags funding as the next AI revolution takes place in the physical world\nScott Thompson\n|\n17 Dec 2026\nIsraeli startup ShopperAI has raised $9 million in a funding round led by BRM, with participation from Sapir Group, Victory, and Eyal Segal. This brings total funding to date to $18 million.\nIn a LinkedIn post, Lanor Daniel, Founder at CEO at ShopperAI , said: \" I believe the next AI revolution will take place in the physical world. We're building the infrastructure that connects AI agents to physical retail, enabling them to understand what's happening in stores and act on it in real-time.\"\nShe added: \"As we enter a significant phase of global expansion, this investment will accelerate our technological development, international growth, and vision for the future of agentic commerce. A huge thank you to our investors, retail partners, and the incredible ShopperAI team for believing in this vision and working relentlessly to make it a reality.\"\n2027 RTIH AI in Retail Awards\nThe 2027 RTIH AI in Retail Awards are now open for entries, with our winners being announced during an evening event in Central London on Thursday, 6th May 2027.\nThe awards celebrate AI innovation in a fast moving omnichannel retail world. It's free to enter and you can do so across multiple categories.\nView our 2027 categories and entry forms here .\nKey dates for 2026/27\nNovember 2026: Awards open for entries\nFriday, 2nd April 2027: Awards entry deadline\nTuesday, 6th April: 2027 finalists revealed\nWednesday, 7th April - 21st April : Judging days\nThursday, 6th May: Winners announced at the 2027 RTIH AI in Retail Awards Ceremony, taking place at De Vere Grand Connaught Rooms in Central London\nTags:\nStartups\nAI\nFunding rounds\nFunding news\nShopperAI\n2027 RTIH AI in Retail Awards\nShare:\nComments (0)\nNo comments yet.\nName\nEmail (optional, never shown)\nComment\nPost comment\nComments are checked before they appear.\nPrevious\nWarburtons taps ControlUp ONE for IT operations and...\nNext\nJon van Terry exits Infosys as he lands Director of...\nRelated Articles\nFunding news\nGina Tricot, Ganni Co-founder and Our Legacy Chair sign up for eComID seed funding round\nScott Thompson\n18 Dec 2026\nFunding news\nMentiora raises €12 million in seed funding from OneTarget as it hooks Holland & Barrett as customer\nScott Thompson\n16 Dec 2026\nFunding news\nSpanish FoodTech startup Burger Index bags $4 million in funding to build answer engine for online food and grocery data\nScott Thompson\n09 Dec 2026\nUpcoming Events\n10\nJan\nNRF 2027: Retail's Big Show\n10 – 12 Jan 2027\nView Event\n17\nFeb\nE-commerce Berlin Expo\n17 – 18 Feb 2027\nView Event\n26\nFeb\nETIH EdTech Innovation Awards\n26 Feb 2027\nView Event\nView All Events\nStay Informed\nGet the latest retail tech news delivered to your inbox daily\nSubscribe Now\nJoin 45,000+ retail professionals\nTrending Stories\n01\nCustomer details exposed as UK hotel chain Premier Inn is hit by online...\n6 days ago\n02\nDebenhams Group shakes hands on multi-year AI technology powered...\n2 days ago\n03\nUK fashion retailer Odd Muse warns customers about data breach connected to...\n4 days ago\n04\nStateside first for Pop Mart as retailer reaches over 100 stores in US...\n4 days ago\n05\nTesco preps Wing powered drone grocery delivery trial in Chorley, ...\n2 days ago",
+      "text_status": "ok"
+    },
+    {
+      "id": "49f9ea1f6738",
+      "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
+      "publisher": "Entrackr",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzd2eFJhX3ZneEsxVWNjckkxaHlTWFhpZWFsVW9kLWhjSWlpRFdOeTV6VE9xekF2Z1BBZXFCM1F5N0d1dG54Rjg2ek9obEpGdmZEQXl1WGFRRC1ES19kbFBOc29rOWJKMGlkZERUOTd6MThzSXpzRkdfU0kxRl9VbFJOZmdULUdMRkFlODZRRVBXc0NZdzR2RW1MNkc3bEJobWNScnE2aWlINXF6OXhHUi1B0gGyAUFVX3lxTE1jN3Z4UmFfdmd4SzFVY2NySTFoeVNYWGllYWxVb2QtaGNJaWlEV055NXpUT3F6QXZnUEFlcUIzUXk3R3V0bnhGODZ6T2hsSkZ2ZkRBeXVYYVFELURLX2RsUE5zb2s5YkowaWRkRFQ5N3oxOHNJenNGR19TSTFGX1VsUk5mZ1QtR0xGQWU4NlFFUFdzQ1l3NHZFbUw2RzdsQmhtY1JycTZpaUg1cXo5eEdSLUE?oc=5",
+      "published_at": "2026-12-18T09:23:12.000Z",
+      "publisher_url": "https://entrackr.com",
+      "snippet": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures Entrackr",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "WealthQ",
+      "group_key": "wealthq",
+      "group_rank": 0,
+      "resolved_url": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
+      "text": "Exclusive\nAll Stories\nExclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures\nAI-powered wealthtech platform WealthQ has raised Rs 22 crore (approximately $2.4 million) in its maiden funding round, led by Chiratae Ventures, with participation from Zeropearl VC.\nMukul Manchanda\n18 Dec 2026\n14:53\nIST\nFollow Us\nNew Update\nAI-powered wealthtech platform WealthQ has raised Rs 22 crore (approximately $2.4 million) in its maiden funding round, led by Chiratae Ventures, with participation from Zeropearl VC.\nThe board of WealthQ AI Pvt Ltd, the platform's parent entity, has approved the issuance of 33,930 seed compulsory convertible preference shares (CCPS) at Rs 6,430 apiece to raise Rs 21.81 crore, according to its filing with the Registrar of Companies (RoC) .\nChiratae Ventures led the round with an investment of Rs 16 crore (approximately $1.73 million) through its two funds, while Zeropearl VC invested Rs 5.81 crore.\nAccording to Entrackr&rsquo;s estimates, the Bengaluru-based company&rsquo;s post money valuation stands at around Rs 96 crore or $10.4 million.\nFounded in 2026 by Shivam Chandak and Anmol Sinha, WealthQ is building an AI-powered personal finance platform designed to help individuals and families make better financial decisions. The platform aims to provide personalised financial guidance based on users' household needs, investments and long-term goals, with a focus on making financial advice more accessible.\nFollowing the allotment, Chiratae Ventures holds a 16.69% stake in the company, while Zeropearl VC owns 6.07%. Co-founders Shivam Chandak and Anmol Sinha collectively retain a 67.1% stake in the company.\nIndia&rsquo;s wealthtech ecosystem has attracted growing investor interest in 2026, with funding increasingly flowing into platforms looking to expand beyond traditional broking and trading. According to a recent Entrackr report, wealthtech startups raised around $320 million as of September 2026. Recent deals include PowerUp Money&rsquo;s $10 million round led by Flourish Ventures, Mumbai-based Ionic Wealth&rsquo;s Rs 177 crore fundraise from Angel One and marquee families, and Gurugram-based ZFunds&rsquo; Rs 50 crore Series A round led by Elevation Capital.\nWealthQ\nShow reader opinions\nDisclaimer:\nBareback Media has recently raised funding from a group of investors. Some of the investors may directly or indirectly be involved in a competing business or might be associated with other companies we might write about. This shall, however, not influence our reporting or coverage in any manner whatsoever. You may find a list of our investors here .\nSubscribe to our Newsletter!\nBe the first to get exclusive offers and the latest news\nSubscribe Now\nRelated Articles\nRead the Next Article",
+      "text_status": "ok"
+    },
+    {
+      "id": "e24b5b998f3d",
+      "title": "Chip-yield AI firm Core Rate raises tens of millions of yuan in B++ round",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRlQ1N1BxNnRQNVV4MlZnSWpONVJ1cUp3Zkh5WXVjZTV2WUFIRXNUcVV4YmgzYjlkMUdoYWJJMnpfTUdxQU0xc01tdzNhUDNyOGk0SFctblR0QktadlpVcVdmeTNlY2JOazhqV21jVGxBWnpGR292andoNjA4M3EyWURCNHRRTFFqTzU1dFBmTFkwQXZuN2VOUzJ4TGx1M1hRanNLTjYwdWc?oc=5",
+      "published_at": "2026-12-17T11:12:41.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Chip-yield AI firm Core Rate raises tens of millions of yuan in B++ round Dealroom",
+      "source_feed": "gnews-g3",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Core Rate",
+      "group_key": "core rate",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/chip-yield-ai-firm-core-rate-raises-tens-of-millions-of-yuan-in-b-round",
+      "text_status": "blocked:403"
+    }
+  ]
+}
