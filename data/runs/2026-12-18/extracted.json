@@ -1,0 +1,1210 @@
+{
+ "run_date": "2026-12-18",
+ "extractor": "parallel agents",
+ "notes": "[extracted.part-01.json] Colovore preferred equity treated as non-venture. Forbes AU amounts are A$. Groq row dropped: June 2026 round (stale republish).\n[extracted.part-02.json] Edison article says announced December 2025 but published 2026-12-18; date uncertain. Maven (Sept 2026) and Ceres (Dec 8) are older rounds found via lookups; investors omitted for lack of verbatim evidence.\n[extracted.part-03.json] Slip (Dec 10) and Bites (Oct 29) are older rounds with dates from lookups; Slip leads omitted for lack of verbatim evidence.\n[extracted.part-04.json] Takt: only title seen (403), amount not found, no lookup budget spent (hint null).",
+ "rows": [
+  {
+   "group_key": "advent",
+   "candidate_ids": [
+    "0d8732c0f02f"
+   ],
+   "company": "Advent",
+   "website": null,
+   "amount_usd": 3500000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "PE fund close.",
+   "description": "Global private equity investor; closed first dedicated mid-market fund.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "total commitments of $3.5 billion",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/advent-raises-3-5-billion-for-its-first-dedicated-mid-market-fund/"
+   ],
+   "exclude_reason": "fund",
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "deep tech funding rises",
+   "candidate_ids": [
+    "3bc459f3702d"
+   ],
+   "company": "Deep Tech Funding (aggregate report)",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Aggregate statistics, not a round.",
+   "description": "Market report on deep tech funding totals.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "Deep Tech Funding Rises 38% To $3.1 Bn In 2026",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.businessworld.in/article/deep-tech-funding-rises-38-to-3-1-bn-in-2026-funding-rounds-drop-42-638735"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "physical intelligence",
+   "candidate_ids": [
+    "d42c7c4fff7d"
+   ],
+   "company": "Physical Intelligence",
+   "website": null,
+   "amount_usd": 1500000000,
+   "amount_disclosed": true,
+   "currency_note": "Forbes Australia reports A$2.3 billion (headline shows \"$2.3 billion\"); converted to ~US$1.5B at ~0.65",
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-16",
+   "lead_investors": [
+    "Avenir",
+    "Lux Capital"
+   ],
+   "investors": [
+    "Avenir",
+    "Lux Capital"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Develops AI foundation models for robots.",
+   "description": "Develops an AI \"brain\" that can control off-the-shelf robots.",
+   "confidence": 0.75,
+   "evidence": {
+    "amount": "closed a A$2.3 billion funding round",
+    "round": null,
+    "lead": "The round was led by existing investors Avenir and Lux Capital.",
+    "investors": "The round was led by existing investors Avenir and Lux Capital."
+   },
+   "source_urls": [
+    "https://www.forbes.com.au/news/innovation/robot-startup-physical-intelligence-raises-2-3-billion-at-32-billion-valuation/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "perceptive advisors",
+   "candidate_ids": [
+    "885ca95eb005"
+   ],
+   "company": "Perceptive Advisors",
+   "website": null,
+   "amount_usd": 1900000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Life sciences credit fund.",
+   "description": "Life sciences investment firm closing its fifth private credit fund.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "secured more than $1.9 billion in total capital commitments",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/perceptive-advisors-raises-over-1-9-billion-for-fifth-private-credit-fund/"
+   ],
+   "exclude_reason": "fund",
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "payward",
+   "candidate_ids": [
+    "fe1ac2de7e76"
+   ],
+   "company": "Payward",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Product launch, not a round.",
+   "description": "Financial services platform launching xPO for onchain private company raises.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "targeting more than $1 billion in aggregate capital raised",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/payward-launches-xpo-to-bring-private-company-capital-raising-and-trading-onchain/"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "robinhood chain leads 2026",
+   "candidate_ids": [
+    "75beef603b5e"
+   ],
+   "company": "Robinhood Chain",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "TVL stat, not funding.",
+   "description": "Blockchain TVL news.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "$946M in TVL",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://cryptobriefing.com/robinhood-chain-leads-2026-launches-tvl/"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "chartwell",
+   "candidate_ids": [
+    "f29d1af65e92"
+   ],
+   "company": "Chartwell",
+   "website": null,
+   "amount_usd": 862500000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Trust unit financing; no AI claim.",
+   "description": "Closes trust unit financing.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "Chartwell closes trust unit financing worth $862.5 million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://richtv.io/news/chartwell-closes-trust-unit-financing-worth-8625-million"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "colovore",
+   "candidate_ids": [
+    "dd3c0f8a5ba4"
+   ],
+   "company": "Colovore",
+   "website": null,
+   "amount_usd": 600000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [
+    "Morgan Stanley Infrastructure Partners",
+    "King Street Capital Management"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Liquid-cooled data centers for enterprise AI.",
+   "description": "Developer and operator of high-density liquid-cooled data centers for enterprise AI.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "preferred equity commitment of up to $600 million",
+    "round": "preferred equity commitment",
+    "lead": null,
+    "investors": "funds managed by Morgan Stanley Infrastructure Partners (MSIP)"
+   },
+   "source_urls": [
+    "https://pulse2.com/colovore-raises-up-to-600-million-preferred-equity-commitment-from-morgan-stanley-infrastructure-partners/"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "seven aussie startups that",
+   "candidate_ids": [
+    "ebcd6ad6b4f9"
+   ],
+   "company": "Halter",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": true,
+   "currency_note": "NZ/AU$385 million per article; not converted",
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-18",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "NZ",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Solar livestock collars; non-US.",
+   "description": "New Zealand agtech maker of solar-powered livestock collars.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Halter: $385 million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.smartcompany.com.au/startupsmart/seven-aussie-startups-raised-424-5-million-this-week/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "teamworks",
+   "candidate_ids": [
+    "26cd9a52b54d",
+    "3f5ed6e21fce",
+    "60db3c2be1da"
+   ],
+   "company": "Teamworks",
+   "website": "teamworks.com",
+   "amount_usd": 390000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Growth",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-16",
+   "lead_investors": [
+    "Hg"
+   ],
+   "investors": [
+    "Hg",
+    "Sixth Street"
+   ],
+   "hq_city": "Durham",
+   "hq_state": "NC",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Sports software positioned as AI infrastructure for athlete data.",
+   "description": "Sports software company connecting athlete data across systems; acquired Synergy Sports.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Teamworks announced a $390 million investment led by Hg, with Sixth Street participating",
+    "round": null,
+    "lead": "led by Hg, with Sixth Street participating",
+    "investors": "led by Hg, with Sixth Street participating"
+   },
+   "source_urls": [
+    "https://digg.com/tech/l3b5a2nj",
+    "https://techstartups.com/2026/12/16/teamworks-raises-390m-at-over-2-1b-valuation-acquires-synergy-sports-to-build-ai-infrastructure-for-sports/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "asia startup",
+   "candidate_ids": [
+    "c20a15d2cfd7"
+   ],
+   "company": "LionsBot",
+   "website": null,
+   "amount_usd": 84400000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-18",
+   "lead_investors": [],
+   "investors": [
+    "Freudenberg Group"
+   ],
+   "hq_city": "Singapore",
+   "hq_state": null,
+   "hq_country": "SG",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Robotics company; non-US.",
+   "description": "Singapore-based robotics company.",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "LionsBot has raised $84.4 million in a Series B2 funding round",
+    "round": "Series B2",
+    "lead": null,
+    "investors": "with backing from Germany’s Freudenberg Group"
+   },
+   "source_urls": [
+    "https://www.techloy.com/asia-startup-funding-week-51-2026/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "alcoa accepts 267 4 million",
+   "candidate_ids": [
+    "bca14b79f153"
+   ],
+   "company": "Alcoa",
+   "website": null,
+   "amount_usd": 267400000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Public company debt tender.",
+   "description": "Aluminum producer; debt tender result.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "Alcoa Accepts $267.4 Million Of 2029 Notes",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/alcoa-accepts-267-4-million-of-2029-notes-in-debt-tender-raising-cap-to-259-7-million/"
+   ],
+   "exclude_reason": "public-company",
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "mistral",
+   "candidate_ids": [
+    "efb34f44feb8"
+   ],
+   "company": "Mistral AI",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": true,
+   "currency_note": "EUR 229M, not converted",
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "FR",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI model developer; non-US debt.",
+   "description": "French AI model developer.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Mistral AI secures €229m in state-backed debt funding",
+    "round": "debt funding",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://bebeez.eu/2026/12/17/mistral-ai-secures-e229m-in-state-backed-debt-funding/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "barings provides 223 6 million",
+   "candidate_ids": [
+    "19510a38d894"
+   ],
+   "company": "Barings",
+   "website": null,
+   "amount_usd": 223600000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Real estate mortgage financing.",
+   "description": "Asset manager providing first mortgage financing for an industrial portfolio.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "has provided $223.6 million in first mortgage financing",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/barings-provides-223-6-million-financing-to-aew-and-growth-capital-partners-for-sunbelt-industrial-portfolio/"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "maven robotics",
+   "candidate_ids": [
+    "5aca9e74f537"
+   ],
+   "company": "Maven Robotics",
+   "website": null,
+   "amount_usd": 100000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-09-10",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Santa Clara",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "General-purpose AI robotics for logistics/industrial work.",
+   "description": "Industrial general-purpose robotics company building logistics robots.",
+   "confidence": 0.75,
+   "evidence": {
+    "amount": "Maven Robotics raises $100M to build general-purpose logistics robots",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.therobotreport.com/maven-robotics-raises-100m-to-build-general-purpose-logistics-robots/",
+    "https://theaiinsider.tech/2026/09/10/maven-robotics-raises-100m-in-series-a-funding-to-develop-industrial-general-purpose-robotics-platform/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "surf internet",
+   "candidate_ids": [
+    "9116b7fa144d"
+   ],
+   "company": "Surf Internet",
+   "website": null,
+   "amount_usd": 100000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Elkhart",
+   "hq_state": "IN",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Fiber ISP securitization; no AI claim.",
+   "description": "Fiber broadband provider; closed asset-backed securitization.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "has closed a $100 million fiber asset-backed securitization",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://broadbandbreakfast.com/surf-internet-closes-100-million-follow-on-fiber-financing/"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "edison scientific",
+   "candidate_ids": [
+    "fd07ce9bce98"
+   ],
+   "company": "Edison Scientific",
+   "website": null,
+   "amount_usd": 70000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-18",
+   "lead_investors": [
+    "Triatomic Capital",
+    "Spark Capital"
+   ],
+   "investors": [
+    "Triatomic Capital",
+    "Spark Capital",
+    "Pillar VC",
+    "Susa Ventures",
+    "Striker Venture Partners",
+    "Hawktail VC",
+    "Olive VC"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Builds AI Scientist agents for drug discovery.",
+   "description": "AI agents (\"AI Scientist\" Kosmos) that read papers and run analyses for drug discovery and science.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "raised $70 million at the seed stage",
+    "round": "$70 million seed round",
+    "lead": "Triatomic Capital, Spark Capital and a major U.S. institutional biotech investor, which the company did not name, led the round",
+    "investors": "Existing backers Pillar VC and Susa Ventures, who invested at the company’s founding, joined along with Striker Venture Partners, Hawktail VC and Olive VC"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/18/236550/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "deepseeks first bet on",
+   "candidate_ids": [
+    "ef60d23678a7"
+   ],
+   "company": "Grid Robotics",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Pre-Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [
+    "Monolith Capital",
+    "DeepSeek",
+    "HSG",
+    "LimX Dynamics"
+   ],
+   "hq_city": "Beijing",
+   "hq_state": null,
+   "hq_country": "CN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Embodied intelligence foundation models; non-US.",
+   "description": "Beijing embodied-intelligence startup; angel round at ~$70M post-money valuation.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "angel-round post-money valuation of about $70 million",
+    "round": "angel-round",
+    "lead": null,
+    "investors": "a first round of investors including Monolith Capital, DeepSeek, HSG and LimX Dynamics"
+   },
+   "source_urls": [
+    "https://finance.biggo.com/news/479071c5-799b-4c50-a040-1d6ff09b0692"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "opticore",
+   "candidate_ids": [
+    "1c0d64667c71"
+   ],
+   "company": "Ceres",
+   "website": null,
+   "amount_usd": 65000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-08",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Berkeley",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Photonic chips for AI inference.",
+   "description": "Formerly OptiCore; builds photonic compute chips for AI inference.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/",
+    "https://techfundingnews.com/ceres-emerges-from-stealth-with-65m-from-sequoia-and-micron-to-build-photonic-ai-chips/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "top tech news",
+   "candidate_ids": [
+    "c359fce8df19"
+   ],
+   "company": "Slip Robotics",
+   "website": null,
+   "amount_usd": 60000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series C",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-10",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Atlanta",
+   "hq_state": "GA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Autonomous material-handling robots.",
+   "description": "Autonomous robots for loading and moving heavy freight at docks and warehouses.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Slip Robotics has secured $60 million in Series C funding",
+    "round": "Series C funding",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.analyticsinsight.net/tech-news/top-tech-news-qualcomms-3-snapdragon-chips-and-us60m-funding",
+    "https://theaiinsider.tech/2026/12/11/slip-robotics-raises-60m-series-c-to-expand-heavy-load-automation/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "pai pharma",
+   "candidate_ids": [
+    "c41bdcb03e1e"
+   ],
+   "company": "PAI Pharma",
+   "website": null,
+   "amount_usd": 44700000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Greenville",
+   "hq_state": "SC",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Capex plan; not venture funding.",
+   "description": "Pharmaceutical manufacturer announcing a capital investment in its own facility.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "a planned $44.7 million capital investment",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/pai-pharma-announces-44-7-million-investment-to-expand-domestic-pharmaceutical-manufacturing-in-greenville-county-south-carolina-302971143.html"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "bites",
+   "candidate_ids": [
+    "59053bcea968"
+   ],
+   "company": "Bites",
+   "website": null,
+   "amount_usd": 40000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-10-29",
+   "lead_investors": [
+    "PeakSpan Capital"
+   ],
+   "investors": [
+    "PeakSpan Capital"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI Studio converts documents into training videos.",
+   "description": "AI-powered frontline training platform turning procedures into short branded videos.",
+   "confidence": 0.75,
+   "evidence": {
+    "amount": "Bites raises $40 million Series A",
+    "round": "Series A",
+    "lead": "Led by PeakSpan Capital",
+    "investors": "Led by PeakSpan Capital"
+   },
+   "source_urls": [
+    "https://digg.com/tech/gkxbztxx",
+    "https://finance.yahoo.com/small-business/articles/bites-raises-40m-series-turn-110000565.html"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "prozo",
+   "candidate_ids": [
+    "a03a670e3885",
+    "b943c67d3f6d",
+    "3a82babe1b86"
+   ],
+   "company": "Prozo",
+   "website": null,
+   "amount_usd": 35700000,
+   "amount_disclosed": true,
+   "currency_note": "Rs 330 crore (about $35.7 million) per article",
+   "round_type": "Series C",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-18",
+   "lead_investors": [
+    "L Catterton"
+   ],
+   "investors": [
+    "L Catterton",
+    "Oister Global"
+   ],
+   "hq_city": "Gurugram",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Logistics services; non-US.",
+   "description": "Indian supply chain and fulfilment services provider.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "raised Rs 330 crore (about $35.7 million)",
+    "round": null,
+    "lead": "led by consumer-focused investment firm L Catterton, with participation from Oister Global",
+    "investors": "led by consumer-focused investment firm L Catterton, with participation from Oister Global"
+   },
+   "source_urls": [
+    "https://m.economictimes.com/tech/startups/logistics-startup-prozo-raises-rs-330-crore-in-funding-round-led-by-l-catterton/amp_articleshow/136844130.cms"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "orca computing",
+   "candidate_ids": [
+    "e0eaae540da6"
+   ],
+   "company": "Orca Computing",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": true,
+   "currency_note": "GBP 32M, not converted",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "GB",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Quantum firm, non-US.",
+   "description": "UK photonic quantum computing company.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Quantum firm Orca Computing raises £32m in Series B round",
+    "round": "Series B round",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://bebeez.eu/2026/12/17/quantum-firm-orca-computing-raises-32m-in-series-b-round-appoints-new-cto/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "sugar fit",
+   "candidate_ids": [
+    "692e5691ea45",
+    "29b8c954a860",
+    "7f0177fd7952",
+    "d7549192e325",
+    "05e7cbf1990e",
+    "7e431efdd356",
+    "ef8de184a264"
+   ],
+   "company": "Sugar.fit",
+   "website": null,
+   "amount_usd": 17000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-18",
+   "lead_investors": [
+    "Bertelsmann India Investments"
+   ],
+   "investors": [
+    "Bertelsmann India Investments",
+    "B Capital",
+    "Tanglin Venture Partners"
+   ],
+   "hq_city": "Bengaluru",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI clinic; non-US.",
+   "description": "Technology-enabled metabolic healthcare platform for diabetes and obesity.",
+   "confidence": 0.85,
+   "evidence": {
+    "amount": "has raised $17 million in a Series B funding round",
+    "round": "Series B funding round",
+    "lead": "led by Bertelsmann India Investments (BII)",
+    "investors": "with participation from existing investors, including B Capital and Tanglin Venture Partners"
+   },
+   "source_urls": [
+    "https://www.digitalhealthnews.com/sugar-fit-raises-17-mn-in-funding-led-by-bertelsmann-india-investments-to-scale-ai-clinic"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "five australian startups",
+   "candidate_ids": [
+    "aa3a208e779a"
+   ],
+   "company": "General Inference",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": true,
+   "currency_note": "$7.6 million, currency unstated (AUD likely); not converted",
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-07",
+   "lead_investors": [
+    "Blackbird"
+   ],
+   "investors": [
+    "Blackbird",
+    "Side Stage Ventures",
+    "Hivemind"
+   ],
+   "hq_city": "Sydney",
+   "hq_state": null,
+   "hq_country": "AU",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Distributed AI compute; below threshold, non-US.",
+   "description": "Sydney company linking existing computers to run AI across machines.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "oversubscribed $7.6 million seed round",
+    "round": "seed round",
+    "lead": "led by Blackbird",
+    "investors": "led by Blackbird, with participation from Side Stage Ventures and Hivemind"
+   },
+   "source_urls": [
+    "https://dynamicbusiness.com/funding-and-investment/five-australian-startups-raised-about-16-3-million"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "flyte aviation",
+   "candidate_ids": [
+    "36e13ec5e045",
+    "674acfd5d8b0"
+   ],
+   "company": "Flyte Aviation",
+   "website": null,
+   "amount_usd": 16000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Public company (NYSE American) financing.",
+   "description": "Technology-enabled private aviation company.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "a financing of up to $16 million in gross proceeds",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/flyte-aviation-announces-16-million-financing-and-capital-restructuring-302971204.html"
+   ],
+   "exclude_reason": "public-company",
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "terraferno",
+   "candidate_ids": [
+    "3eb3add9f882"
+   ],
+   "company": "TerraFerno",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": true,
+   "currency_note": "CAD 15.5M, not converted",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-16",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Geothermal; no AI claim seen.",
+   "description": "Deep geothermal technology company.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "TerraFerno Raises $15.5 Million CAD",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.einpresswire.com/article/962803523/terraferno-raises-15-5-million-cad-to-get-more-energy-from-every-deep-geothermal-well"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "destro",
+   "candidate_ids": [
+    "4ef16f2c85ef"
+   ],
+   "company": "Destro AI",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI warehouse workflow platform; amount undisclosed in title.",
+   "description": "Robot-agnostic warehouse workflow platform.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "Destro AI raises seed funding",
+    "round": "seed funding",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.therobotreport.com/destro-ai-raises-seed-funding-robot-agnostic-warehouse-workflow-platform/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "takt",
+   "candidate_ids": [
+    "87c6048036b2"
+   ],
+   "company": "Takt",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-18",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Amount and details not available; title only.",
+   "description": "Warehouse data management platform.",
+   "confidence": 0.4,
+   "evidence": {
+    "amount": "Takt raises Series A for warehouse data management platform",
+    "round": "Series A",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.therobotreport.com/takt-raises-series-a-for-warehouse-data-management-platform/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "shopperai",
+   "candidate_ids": [
+    "3d5f58482cd2"
+   ],
+   "company": "ShopperAI",
+   "website": null,
+   "amount_usd": 9000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [
+    "BRM"
+   ],
+   "investors": [
+    "BRM",
+    "Sapir Group",
+    "Victory",
+    "Eyal Segal"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IL",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI agents for physical retail; below threshold, non-US.",
+   "description": "Israeli startup connecting AI agents to physical retail.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "has raised $9 million in a funding round led by BRM",
+    "round": null,
+    "lead": "led by BRM, with participation from Sapir Group, Victory, and Eyal Segal",
+    "investors": "led by BRM, with participation from Sapir Group, Victory, and Eyal Segal"
+   },
+   "source_urls": [
+    "https://retailtechinnovationhub.com/home/2026/12/17/shopperai-bags-funding-as-the-next-ai-revolution-takes-place-in-the-physical-world"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "wealthq",
+   "candidate_ids": [
+    "49f9ea1f6738"
+   ],
+   "company": "WealthQ",
+   "website": null,
+   "amount_usd": 2400000,
+   "amount_disclosed": true,
+   "currency_note": "Rs 22 crore (approximately $2.4 million) per article",
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-18",
+   "lead_investors": [
+    "Chiratae Ventures"
+   ],
+   "investors": [
+    "Chiratae Ventures",
+    "Zeropearl VC"
+   ],
+   "hq_city": "Bengaluru",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI-powered personal finance platform; below threshold, non-US.",
+   "description": "AI-powered personal finance platform.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "raised Rs 22 crore (approximately $2.4 million)",
+    "round": "seed round",
+    "lead": "led by Chiratae Ventures, with participation from Zeropearl VC",
+    "investors": "led by Chiratae Ventures, with participation from Zeropearl VC"
+   },
+   "source_urls": [
+    "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  },
+  {
+   "group_key": "core rate",
+   "candidate_ids": [
+    "e24b5b998f3d"
+   ],
+   "company": "Core Rate",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Chip-yield AI firm; non-US, undisclosed amount.",
+   "description": "Chinese chip-yield AI firm.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "raises tens of millions of yuan in B++ round",
+    "round": "B++ round",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://app.dealroom.co/news/note/chip-yield-ai-firm-core-rate-raises-tens-of-millions-of-yuan-in-b-round"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-18"
+  }
+ ]
+}

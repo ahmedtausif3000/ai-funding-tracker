@@ -1,0 +1,11 @@
+# Run 2026-12-18
+- Feed health: all fetched feeds returned HTTP 200 (see candidates.json stats); several publisher pages blocked (403) or thin.
+- Counts: 34 groups, 33 rows extracted (1 stale row dropped), 25 inserted, 8 merged, 22 excluded on insert, 359 in view.
+- In-scope rounds added:
+  - Teamworks: $390M, Growth, led by Hg
+  - Maven Robotics: $100M, Series A (announced 2026-09-10; lead not verifiable in fetched text)
+  - Edison Scientific: $70M, Seed, led by Triatomic Capital / Spark Capital
+- Suspicious: Forbes AU reports Physical Intelligence in A$ (headline "$2.3 billion"); recorded as ~US$1.5B, matching the existing record.
+- Groq ($650M, June 2026) dropped: validator rejects rounds older than 120 days.
+- Edison Scientific article says announced "December 2025" but is dated 2026-12-18; date uncertain.
+- Several rows (Slip Robotics, Bites, Maven, Ceres) are older rounds surfaced by lookups; web lookups used: 5.
