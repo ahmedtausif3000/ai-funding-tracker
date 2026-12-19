@@ -1,0 +1,639 @@
+{
+  "run_date": "2026-12-19",
+  "generated_at": "2026-12-19T10:02:41.971Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 95
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-4",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 41
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 63
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 58
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 8
+      },
+      {
+        "id": "gnews-g1",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-g2",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 28
+      },
+      {
+        "id": "gnews-g4",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 54
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 36
+      },
+      {
+        "id": "gnews-g8",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 63
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 0
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 790,
+    "prefiltered": 134,
+    "dropped": {
+      "not_funding": 191,
+      "no_ai_hint": 77,
+      "below_min": 107,
+      "fund_close": 30,
+      "seen": 156,
+      "duplicate_link": 89,
+      "known_round": 117,
+      "noise": 6
+    },
+    "groups": 74,
+    "selected_groups": 15,
+    "candidates": 17,
+    "articles_fetched": 11,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "jabil",
+      "company_guess": "Jabil",
+      "amount_hint_usd": 27600000000,
+      "candidate_ids": [
+        "c7edb700fcc5"
+      ]
+    },
+    {
+      "key": "physical",
+      "company_guess": "Physical AI",
+      "amount_hint_usd": 13900000000,
+      "candidate_ids": [
+        "0e3b585018bc"
+      ]
+    },
+    {
+      "key": "san francisco robot startup",
+      "company_guess": "San Francisco Robot Startup",
+      "amount_hint_usd": 1500000000,
+      "candidate_ids": [
+        "4b52a14eeb31",
+        "5687c3552dfc",
+        "74c936077a1f"
+      ]
+    },
+    {
+      "key": "weeks 10 biggest funding",
+      "company_guess": "Week’s 10 Biggest Funding",
+      "amount_hint_usd": 1000000000,
+      "candidate_ids": [
+        "516ca33a03f3"
+      ]
+    },
+    {
+      "key": "arcline",
+      "company_guess": "Arcline",
+      "amount_hint_usd": 670000000,
+      "candidate_ids": [
+        "b2b155ad877a"
+      ]
+    },
+    {
+      "key": "indias 368 million funding",
+      "company_guess": "India's $368 Million Funding",
+      "amount_hint_usd": 368000000,
+      "candidate_ids": [
+        "6c861bd82ca4"
+      ]
+    },
+    {
+      "key": "t1 energy",
+      "company_guess": "T1 Energy",
+      "amount_hint_usd": 80000000,
+      "candidate_ids": [
+        "74c14d914d3b"
+      ]
+    },
+    {
+      "key": "7cea460efc40",
+      "company_guess": "AI",
+      "amount_hint_usd": 70000000,
+      "candidate_ids": [
+        "7cea460efc40"
+      ]
+    },
+    {
+      "key": "nobel laureate dr steve",
+      "company_guess": "Nobel Laureate Dr. Steve",
+      "amount_hint_usd": 68000000,
+      "candidate_ids": [
+        "ff5957662ef4"
+      ]
+    },
+    {
+      "key": "starship",
+      "company_guess": "Starship Technologies",
+      "amount_hint_usd": 56000000,
+      "candidate_ids": [
+        "474b8af55546"
+      ]
+    },
+    {
+      "key": "zero bypass inline",
+      "company_guess": "Zero-bypass inline AI",
+      "amount_hint_usd": 55000000,
+      "candidate_ids": [
+        "cad329d0ed97"
+      ]
+    },
+    {
+      "key": "sherritt completes 50 million",
+      "company_guess": "Sherritt Completes $50 Million",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "23893f514d2c"
+      ]
+    },
+    {
+      "key": "1dbf2066bd2d",
+      "company_guess": "AI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "1dbf2066bd2d"
+      ]
+    },
+    {
+      "key": "sustainable tech funding rebounds",
+      "company_guess": "Sustainable tech funding rebounds",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "1cf49c420442"
+      ]
+    },
+    {
+      "key": "jacob tsimermans",
+      "company_guess": "Jacob Tsimerman’s AI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "65cb9cc46a81"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "c7edb700fcc5",
+      "title": "Jabil Raises AI Revenue Outlook to $27.6 Billion: Can Capacity Keep Up?",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQkVhaTRBZ1hrMmFJcmlyMElzQjZLR3R2WTZ2akNhVTdJSVBZYUhXMWVvTlRPSXl1THIxeWJWNk5HeThheWxkYlJHWGlXUl94THhBWHBiUDNwc181TVB6M2Ntd2dlckxKVmJDVUU5a21qTkVwWXN6U3VmM0FoZkNVOVIwRGJFcW8zcUNUS0hMSnpKUFZ1QWlvckl1d243ZVllTEhObV8xRmhhNFBfZTJwN09waUhrZWdndktZa0NBdHRWdw?oc=5",
+      "published_at": "2026-12-17T15:41:00.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Jabil Raises AI Revenue Outlook to $27.6 Billion: Can Capacity Keep Up? TradingView",
+      "source_feed": "gnews-7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 27600000000,
+        "currency": "USD",
+        "raw": "$27.6 Billion"
+      },
+      "company_guess": "Jabil",
+      "group_key": "jabil",
+      "group_rank": 0,
+      "resolved_url": "https://www.tradingview.com/news/zacks:7cf94abca094b:0-jabil-raises-ai-revenue-outlook-to-27-6-billion-can-capacity-keep-up/",
+      "text": "News\n/ Zacks\n/ Jabil Raises AI Revenue Outlook to $27.6 Billion: Can Capacity Keep Up?\nJabil Raises AI Revenue Outlook to $27.6 Billion: Can Capacity Keep Up?\n3 min read\nJBL\nJabil Inc. JBL raised its fiscal 2027 AI-related revenue outlook to approximately $27.6 billion from $22.1 billion after reporting first-quarter results. The new forecast places a larger delivery requirement on its manufacturing network and supply chain.\nThe upgrade reflects a concrete change in expected business volumes. Whether those volumes generate the planned profitability depends on component availability, capacity utilization and the cash committed to customer programs.\nJabil's AI Upgrade Expands the Revenue Opportunity\nThe new AI outlook implies 92% growth from approximately $14.4 billion in fiscal 2026. Intelligent Infrastructure revenues are expected to reach $30.7 billion, including $21.3 billion from cloud and data center infrastructure. AI-related sales span portions of the segment's end markets.\nThe breadth extends beyond servers. Celestica Inc. CLS supplies compute, storage and networking systems for cloud applications. Flex Ltd. FLEX combines power, cooling and compute in modular AI infrastructure designs. Those portfolios illustrate the wider systems opportunity behind Jabil's expanded engineering and manufacturing role.\nJabil, Inc. Price and Consensus\nJabil, Inc. price-consensus-chart | Jabil, Inc. Quote\nJBL's Capacity Plan Supports Faster Production\nJabil has described four million square feet of added capacity, with deployment continuing through fiscal 2027 and space available for fiscal 2028. Its multiyear $500 million U.S. manufacturing investment, announced in June 2025, supports cloud and AI infrastructure.\nManagement expects fiscal 2027 net capital expenditures near the lower end of its 1.5%-2% revenue range. That plan supports expansion without proportionate increases in capital intensity. Its effectiveness still depends on bringing facilities into productive use as customer volumes increase.\nJabil's Margin Targets Depend on Utilization\nFirst-quarter gross margin was approximately 8.6%, compared with 8.9% a year earlier, as new programs and facilities incurred start-up costs. Higher revenues therefore did not immediately produce improvement at every level of profitability.\nThe fiscal 2027 plan anticipates core operating margin near 6.1% in the first half and 6.9% in the second half. Better utilization and fixed-cost absorption underpin that progression. Component shortages remain an active constraint, making procurement as important as installed manufacturing space.\nJBL's Funding and Customer Exposure Need Watching\nManagement expects seven Intelligent Infrastructure customers to generate more than $1 billion each in fiscal 2027. The larger customer base broadens participation, but sizeable programs still expose capacity utilization to deployment delays and sourcing decisions. Many customers provide no firm production schedules beyond a quarter.\nCustomer inventory deposits reached $2.7 billion, helping fund production. Even net of those deposits, inventory days stood at 69, above the 55-60-day target. Funding support helps, but inventory normalization remains relevant as Jabil commits resources to faster growth.\nJabil's AI Opportunity Still Requires Delivery\nThe AI upgrade increases Jabil's revenue opportunity and the operational burden of meeting it. The most useful evidence will be the conversion of added capacity into deliveries and higher margins while inventory funding remains controlled. A larger forecast alone does not complete that process.\nJabil currently carries a Zacks Rank #3 (Hold), with a Growth Score of A and VGM Score of A. You can see the complete list of today’s Zacks #1 Rank (Strong Buy) stocks here . The scores identify favorable growth and combined style characteristics as complements to the Rank. They frame the investment profile without guaranteeing successful execution of the expanded AI plan.\nResearch Chief Names \"Single Best Pick to Double\"\nFrom thousands of stocks, 5 Zacks experts each have chosen their favorite to skyrocket +100% or more in months to come. From those 5, Director of Research Sheraz Mian hand-picks one to have the most explosive upside of all.\nThis company targets millennial and Gen Z audiences, generating nearly $1 billion in revenue last quarter alone. A recent pullback makes now an ideal time to jump aboard. Of course, all our elite picks aren’t winners but this one could far surpass earlier Zacks’ Stocks Set to Double like Nano-X Imaging which shot up +129.6% in little more than 9 months.Free: See Our Top Stock And 4 Runners Up\nWant the latest recommendations from Zacks Investment Research? Today, you can download 7 Best Stocks for the Next 30 Days. Click to get this free report\nJabil, Inc. (JBL): Free Stock Analysis Report\nFlex Ltd. (FLEX): Free Stock Analysis Report\nCelestica, Inc. (CLS): Free Stock Analysis Report\nThis article originally published on Zacks Investment Research (zacks.com).\nZacks Investment Research\nStrategy, business, and products US stocks Zacks\nRead more from Zacks\nJBL chart\nAnalyze on Supercharts\nLatest news\nMore news from Zacks",
+      "text_status": "ok"
+    },
+    {
+      "id": "0e3b585018bc",
+      "title": "Physical AI Companies Have Raised $13.9 Billion In 2026, But There Are 3 Problems",
+      "publisher": "Forbes",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOVhkWndzTGdKQTBCVUV4akI5VkNHYzhwMUFsTlJnN2ZnUXg0RFlvUHQ1Nno1M0hOdW9CR3FBTWR0VTRmX1o2QVdmWFpvenlmVTNTMXVISkh0a1JEeEJpOXIwMndZSXo5cEJTQV9JVE9hMkc0cnJyUjlmc3lmam0wcWFzV2h3SVpBeW5sLW9Rc1JSRm8yWC00RVd2N0VEaEJsTDVPcUFQMnkxRTJvQW56U2VpUXZXN3RWdW9vdDJ6VVl2ZXRDLU5xT2dpZlM?oc=5",
+      "published_at": "2026-12-18T02:53:30.000Z",
+      "publisher_url": "https://www.forbes.com",
+      "snippet": "Physical AI Companies Have Raised $13.9 Billion In 2026, But There Are 3 Problems Forbes",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 13900000000,
+        "currency": "USD",
+        "raw": "$13.9 Billion"
+      },
+      "company_guess": "Physical AI",
+      "group_key": "physical",
+      "group_rank": 0,
+      "resolved_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/17/physical-ai-companies-have-raised-139-billion-in-2026-but-there-are-3-problems/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "4b52a14eeb31",
+      "title": "San Francisco Robot Startup Raises $1.5B At $20.6B Valuation",
+      "publisher": "Forbes Middle East",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRkJISHV0c3U0SzcxUXhVYmh1NXRfS2RUS1ZheVN2TXBkQWRoOG8zVHcweWZ5VlprakhMNlVNWlNJYkxHMndZeEk2TWhQTm5WVW9ISkNNaE92SHZCRHYzN3RMemdFZC1peG5NZ05fUU12R3pLSlY4SU91ZFVNU1R4R2dUcGtfSy1HaXN1QmxnRWxUUkhZMEExb2xYemtWdnFKTHptT2dqUTBOd1NfYXluUW10ckVCVjh4aFYtaE5udWJ4NWJkcjNueQ?oc=5",
+      "published_at": "2026-12-19T05:02:11.000Z",
+      "publisher_url": "https://forbesmiddleeast.com",
+      "snippet": "San Francisco Robot Startup Raises $1.5B At $20.6B Valuation Forbes Middle East",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 1500000000,
+        "currency": "USD",
+        "raw": "$1.5B"
+      },
+      "company_guess": "San Francisco Robot Startup",
+      "group_key": "san francisco robot startup",
+      "group_rank": 0,
+      "resolved_url": "https://forbesmiddleeast.com/innovation/startups/robot-startup-physical-intelligence-raises-$15-billion-at-$206-billion-valuation",
+      "text": "Forbes Middle East /",
+      "text_status": "thin"
+    },
+    {
+      "id": "5687c3552dfc",
+      "title": "San Francisco Robot Startup Raises $1.5B At $20.6B Valuation",
+      "publisher": "Forbes Middle East",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT2JhR0x6UC1meHc1cG83MUFpeVg2RGVUeTlmb2xUWF9LSEZBc0doZ29YemNUekpfcEJ1N2lUM1pVUmZsU1JKMHVwLXYxTDZ5LXoxQUVaWDUzWG1QNV9FY0loLUxfcjAteWRwZmdUbkw5MzJheDlDVjRIX1VTNzFhNnNJTHdyeDVuZkFXWGZiVUVuQ0FEOEdQOWZKY1ZZQXBvWEE4M0o4TkN3ek1faTZZWUZxejE2cElzanJDaEFMbk0tSXN1b3hMczBSR25BQQ?oc=5",
+      "published_at": "2026-12-19T05:02:28.000Z",
+      "publisher_url": "https://www.forbesmiddleeast.com",
+      "snippet": "San Francisco Robot Startup Raises $1.5B At $20.6B Valuation Forbes Middle East",
+      "source_feed": "gnews-5",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 1500000000,
+        "currency": "USD",
+        "raw": "$1.5B"
+      },
+      "company_guess": "San Francisco Robot Startup",
+      "group_key": "san francisco robot startup",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "74c936077a1f",
+      "title": "Startup Funding Roundup: Cyera, ClickHouse, Halter Raise Millions This Week",
+      "publisher": "Analytics Insight",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUNfMTNPQ2pmbENaaGNtMjBvUnFUNzROYmdQOHRvN1NCZmhfc2Z2WlNOQ1RXRWk0aE1WSG5JaWwyckpnZHpMSXFDWW0tT2ltS2NKbEdEczM5VWZrRFVVT2RJOGh3UW1pY0EyZWRabXpNNWg2cUJYemhIcmZpTnFJbnFRVWdfZlNzS0lQTnpFSmNSYlgweXBjMU8xdnFVYW5OTlAtUzdMLWZUazQyZmhR0gG8AUFVX3lxTE85YWgxTFZJaGVOT1drM1pHWnkyS0pOOVkyOEh5eUlTX0lvMnhYS1YxTFU5ZGVNdVNJWldUNXV0ZDkxbXdkRnhvaVc4UDk4YWFPSmdDWGRtQ0M1bi1zWnhkbWdJaENJazFYcFJ1Ylh6Z2JtSDJWcFJZbDFHZ3Ewc2VYbl9sZ3B5bUViRks2dTNrdDhubEVld3NzNzNBZ2JveEdxbVJoTWpWNmlsOVVmT1hKWWlvSkoyLXhQQjJK?oc=5",
+      "published_at": "2026-12-18T10:03:19.000Z",
+      "publisher_url": "https://www.analyticsinsight.net",
+      "snippet": "Startup Funding Roundup: Cyera, ClickHouse, Halter Raise Millions This Week Analytics Insight",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Startup",
+      "group_key": "san francisco robot startup",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "516ca33a03f3",
+      "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+      "publisher": "Joanna Glasner",
+      "link": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+      "published_at": "2026-12-18T20:53:14.000Z",
+      "publisher_url": null,
+      "snippet": "This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more.",
+      "source_feed": "crunchbase-news",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1000000000,
+        "currency": "USD",
+        "raw": "$1 billion"
+      },
+      "company_guess": "Week’s 10 Biggest Funding",
+      "group_key": "weeks 10 biggest funding",
+      "group_rank": 0,
+      "resolved_url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+      "text": "Artificial intelligence &bull; Cybersecurity &bull; Health, Wellness & Biotech &bull; Robotics &bull; Startups &bull; Venture\nThe Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup\nJoanna Glasner\nDecember 18, 2026\nJoanna Glasner\njglasner\n1\nShares\nEmail\nFacebook\nX\nLinkedIn\nWant to keep track of the largest startup funding deals in 2026 with our curated list of $100 million-plus venture deals to U.S.-based companies? Check out The Crunchbase Megadeals Board .\nThis is a weekly feature that runs down the week’s Top 10 announced funding rounds in the U.S. Check out last week’s biggest funding deal roundup here .\nThis is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate. Four companies announced rounds of $1 billion or more, led by Databricks , a regular on this list, and fintech unicorn Ramp . As usual, AI-focused financings dominated the ranks, though we did have a fairly varied assortment of sectors, including cybersecurity, robotics, biotech and energy.\n1. Databricks , $4B, AI and data platform : San Francisco-based Databricks scooped up $4 billion in fresh funding at a $236 billion valuation, led by TPG , Clearlake , J.P. Morgan Asset Management and T. Rowe Price . Databricks also said that it surpassed $8 billion in annual revenue, growing more than 70% year-over-year.\n2. Ramp , $3B, fintech : Financial automation provider Ramp announced a $3 billion financing, bringing total funding to date to around $8 billion. Coatue , Thrive Capital , Founders Fund and TPG led the round, which set a $78 billion valuation for the New York-based company.\n3. Physical Intelligence , $1.5B, robotics : Physical Intelligence, a San Francisco-based developer of AI technology for robotics, reportedly secured $1.5 billion in fresh funding led by Avenir and Lux Capital at a $20.6 billion valuation.\n4. Cyera , $1B, cybersecurity : Cybersecurity provider Cyera raised $1 billion in Series H funding. Cyberstarts led the round, which set a $20 billion valuation for the New York-headquartered company.\n5. ClickHouse , $500M, AI for data : ClickHouse, an AI platform for data warehousing, data security, and other functions, closed on $500 million in Series E funding led by Goldman Sachs Growth Equity . The round sets a $25 billion valuation for the company, up from $15 billion in January.\n6. Antares , $465M, nuclear power : Torrance, California-based Antares, a developer of nuclear microreactors, secured $465 million in what it described as a Series D round comprising a mix of equity and debt funding. Paradigm led the equity financing part, which set a $4 billion valuation for Antares.\n7. Teamworks , $390M, sports software : Teamworks, a provider of software for professional and collegiate sports, picked up $390 million in a growth financing led by Hg . The investment sets a $2.1 billion valuation for Durham, North Carolina-based Teamworks.\n8. Shine Technologies , $300M, fusion : Janesville, Wisconsin-based Shine Technologies, a developer of commercial fusion technologies, said it raised more than $300 million in its latest round, which included a mix of Series F equity funding and debt financing.\n9. Airfield Bio , $285M, biotech : Cambridge, Massachusetts-based Airfield Bio, a startup working on biologic therapies in immunology and inflammation, emerged from stealth and announced a $285 million Series A financing co-led by RA Capital Management and Forbion . Its lead candidate is a treatment for chronic obstructive pulmonary disease and asthma.\n10. Goodfire , $200M, foundational AI : Goodfire, a startup focused on AI interpretability in model training, picked up $200 million in Series C funding. NEA led the round for the San Francisco-based company.\nMethodology\nWe tracked the largest announced rounds in the Crunchbase database that were raised by U.S.-based companies for the period of Dec. 12-18, 2026. Although most announced rounds are in the database, there may be a small time lag, as some rounds are reported late in the week.\nRelated Crunchbase query:\nGlobal Venture Funding In 2026\nIllustration: Dom Guzman\nTags unicorn\nStay up to date with recent funding rounds, acquisitions, and more with the\nCrunchbase Daily.\nYou may also like\nArtificial intelligence &bull; Business &bull; Startups &bull; Venture\nWhy This VC Plans His Exit Before He Even Invests\nMary Ann Azevedo\nDecember 17, 2026\nHere's why Navigate Ventures typically invests $1 million to $2 million in enterprise software startups, then helps those companies find a growth...",
+      "text_status": "ok"
+    },
+    {
+      "id": "b2b155ad877a",
+      "title": "Arcline Closes $670 Million ICONIQ-Led Continuation Vehicle For Kings III Emergency Communications",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/arcline-closes-670-million-iconiq-led-continuation-vehicle-for-kings-iii-emergency-communications/",
+      "published_at": "2026-12-18T23:05:47.000Z",
+      "publisher_url": null,
+      "snippet": "Arcline Investment Management has closed a $670 million single-asset continuation vehicle for Kings III, a provider of emergency communication and remote monitoring solutions across North America. Affiliates of ICONIQ led the vehicle, which values Kings III at an enterprise value of $1.25 billion. Arcline describes the transaction as a successful realization for its investors. It also sets up a long-term ownership structure to support the company's continued growth.\nThe post Arcline Closes $670 Million ICONIQ-Led Continuation Vehicle For Kings III Emergency Communications appeared first on Pul",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 670000000,
+        "currency": "USD",
+        "raw": "$670 Million"
+      },
+      "company_guess": "Arcline",
+      "group_key": "arcline",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/arcline-closes-670-million-iconiq-led-continuation-vehicle-for-kings-iii-emergency-communications/",
+      "text": "Arcline Closes $670 Million ICONIQ-Led Continuation Vehicle For Kings III Emergency Communications\nBy Amit Chowdhry\nToday at 6:05 PM\nArcline Closes $670 Million ICONIQ-Led Continuation Vehicle For Kings III Emergency Communications\nArcline Investment Management has closed a $670 million single-asset continuation vehicle for Kings III, a provider of emergency communication and remote monitoring solutions across North America. Affiliates of ICONIQ led the vehicle, which values Kings III at an enterprise value of $1.25 billion. Arcline describes the transaction as a successful realization for its investors. It also sets up a long-term ownership structure to support the company’s continued growth.\nArcline first invested in Kings III in 2022. Since then, it says the company has delivered significant growth in line with its original investment thesis. Kings III has expanded its installed base, strengthened its market leadership and broadened its capabilities. Arcline says the company now has a significant opportunity to compound earnings over the next decade and beyond.\nHeadquartered near Dallas, Texas, Kings III has operated for more than 37 years. It offers turnkey hardware, installation, 24/7 monitoring and maintenance, protecting millions of elevator and pool users across North America. It also supports property managers with risk reduction and code compliance. Arcline will continue to partner with the Kings III management team.\nArcline manages more than $30 billion in assets. The firm focuses on building what it calls Industrial Compounders, which are market-leading, mission-critical industrial platforms designed to compound earnings over decades.\nSingle-asset continuation vehicles have become a common way for sponsors to give investors liquidity while keeping control of a top-performing company. Pulse 2.0 reported that AE Industrial Partners closed an approximately $850 million vehicle for Blue Raven , led by Lexington Partners. It also reported that Energy Capital Partners closed an $834 million vehicle for Next Wave Energy Partners , giving existing investors a liquidity option while bringing new capital into the company.\nArcline has been an active acquirer across industrial markets. It agreed to buy Novaria Group from KKR in a deal valued at $2.2 billion , and it completed the take-private of AstroNova , a provider of mission-critical identification and marking technologies.\nSupport: Raymond James served as industry advisor, William Blair served as secondary advisor, and Kirkland & Ellis served as legal advisor to Arcline in connection with the transaction.\nKEY QUOTES:\n“Kings III exemplifies the type of enduring business we seek to own and build. Over the past four years, the Company has executed exceptionally well against our original investment thesis, deepening our conviction in the business. This transaction establishes an ownership structure deliberately designed around the Company’s long-term compounding potential. We are excited to continue our partnership with the Kings III management team, with whom we share an ambition to build upon the Company’s market leadership for decades to come.”\nArcline Investment Management\n“Our partnership with Arcline has been instrumental in expanding our capabilities and strengthening our position in the emergency communications market. We continue to see significant opportunities to expand our customer base and enhance our monitoring and communications solutions. Together with Arcline, we remain focused on delivering the mission-critical services our customers depend on every day.”\nNorm Nelson, CEO, Kings III\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "6c861bd82ca4",
+      "title": "India's $368 Million Funding Week Reveals a VC Shift",
+      "publisher": "TICE News",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYVpLQTBLdFJKTmFWNGdCak1KSTFqMS0zenJ5elBvTUEwaVRmTFg1ZUc2ZWFnSkFXT3BkeXFMT1N3bEs4UXBodWlhYVFaeGJjVGl6WE5GLUNNQXYtajlxc05zZm9TSEJjZE5SNXFHV0ZXZjQ5c2RJZlhKS3BFdnNhTTNVVVpLLW00Tk44ODJZQk9wV3RvUndFLTR2NUZBdWt3dDlXLQ?oc=5",
+      "published_at": "2026-12-19T01:30:37.000Z",
+      "publisher_url": "https://www.tice.news",
+      "snippet": "India's $368 Million Funding Week Reveals a VC Shift TICE News",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 368000000,
+        "currency": "USD",
+        "raw": "$368 Million"
+      },
+      "company_guess": "India's $368 Million Funding",
+      "group_key": "indias 368 million funding",
+      "group_rank": 0,
+      "resolved_url": "https://www.tice.news/tice-trending/indian-startup-funding-venture-capital-bets-december-2026-12924495",
+      "text": "Startup Story\nIndian Startup Funding: $368 Million Week Shows Where Venture Capital Is Placing Bigger Bets\nThe latest TICE Funding Index tracks $368 million in Indian startup funding across 30 deals during December 12–18, examining where venture capital is placing its bigger bets.\nTeam TICE\n19 Dec 2026\n07:00\nIST\nFollow Us\nNew Update\nIndia's $368 Million Funding Week Reveals a Shift in VC Priorities\nFrom consumer brands and logistics to defence AI, robotics and space technology, the week's funding activity reveals investors' growing interest in scale, differentiated technology and businesses with long-term potential.\nIndia's startup funding market is ending 2026 with a telling pattern: investors are continuing to write large cheques, but an increasingly concentrated share of capital is going to companies with established operations, differentiated products or the potential to build sizeable businesses.\nIndian startups raised $368 million across 30 transactions during December 12–18. The five largest deals accounted for $220.6 million, or nearly 60% of the total. The concentration suggests that a relatively small group of companies continues to attract a substantial share of available capital.\nThe week's biggest transactions included educational games brand Skillmatics' $65.2 million round, digital infrastructure company Constl's $60 million equity raise and logistics startup Prozo's ₹330 crore Series C. Pharma packaging company Trefoil Packaging raised ₹300 crore, while consumer appliances brand SOLARA secured ₹250 crore in growth capital.\nSkillmatics' round was led by Premji Invest, with participation from existing investors Asiana Fund and Sofina. Constl, a subsidiary of Space World Group, secured its investment from 360 ONE Asset to expand its pan-India, AI-ready fibre network. Prozo brought in L Catterton as lead investor, alongside Oister Global.\nBut the week's more revealing story lies beyond the largest transactions. Capital flowed into businesses spanning consumer products, healthcare, defence technology, aerospace and robotics, reflecting an investment landscape that is broadening beyond the conventional software and consumer internet playbook.\nFrom Consumer Brands to Deeptech: Where Investors Are Putting Money\nConsumer businesses continued to attract significant growth capital. Alongside SOLARA's ₹250 crore raise, Country Delight secured $25 million from Temasek, while diabetes-care platform Sugar.fit raised $17 million from Bertelsmann India Investments. Bakery brand Creme Castle also brought in $5 million.\nAt the same time, investors backed companies developing technologies for more specialised markets. Spacetech startup VyomIC raised $11.5 million, while defence AI company ASTRM Intelligence Labs secured $8.3 million in a round led by Elevation Capital. Robotics startup Aktoria Robotics raised $6 million, with Accel leading the investment. Aerospace company Nabhdrishti Aerospace and electronics design firm Dynolt also secured fresh capital.\nThe contrast is significant. Investors are backing businesses serving established consumer demand while also committing money to companies developing intellectual property and technology for emerging industrial markets. The latter often require longer product-development cycles, specialised capabilities and patient capital before reaching commercial scale.\nBroader market data reinforces this trend. India's deeptech sector attracted a record $3.1 billion in 2026 through mid-December, up 38% year-on-year. Yet the number of funding rounds declined 42% to 348, pushing the average round size from $3.8 million to $8.9 million.\nThe concentration was even sharper among the largest transactions. The 10 biggest rounds accounted for $1.6 billion, or 51% of deeptech funding during the period. Major investments included AI infrastructure platform Neysa's $325 million Series B, sovereign AI developer Sarvam's $255 million Series B and AI processor company NUVACORE's $200 million Series A.\nThe numbers point to a deeptech market attracting more capital even as the number of transactions falls. Investors appear increasingly willing to back larger opportunities, but the ability to develop commercially viable technology and execute at scale remains central.\nNew VC Funds Signal Where the Next Capital Is Headed\nThe changing investment thesis is also visible in the funds being raised by venture capital firms .\nBlume Ventures closed its fifth flagship fund at ₹2,400 crore, with investments expected across areas including deeptech and artificial intelligence. YourNest Venture Capital, meanwhile, launched its fourth fund with a ₹1,500 crore corpus, targeting early-stage, IP-led deeptech and hardware startups.\nThese fundraises matter because they indicate where institutional investors are preparing to deploy capital over the coming years. Deeptech and hardware businesses typically require investment in research, product development, testing and commercialisation before they can generate meaningful revenues. Dedicated funds can provide a more suitable investment pool for companies with these longer development cycles.\nFor founders, this creates potential funding avenues beyond conventional software and consumer internet businesses, particularly in aerospace, defence, advanced manufacturing and emerging technologies.\nA More Selective Venture Capital Market\nThe latest weekly numbers suggest a venture market that remains active but is becoming more concentrated. A relatively small group of companies is absorbing a substantial share of available capital, while investors are looking for businesses with established operations, differentiated technology or a credible path to scale.\nThat does not mean early-stage or consumer startups are losing investor interest. Rather, the investment landscape is broadening even as the bar for attracting significant capital rises. Consumer brands continue to draw growth investments, while deeptech companies are securing larger rounds to d",
+      "text_status": "ok"
+    },
+    {
+      "id": "74c14d914d3b",
+      "title": "T1 Energy Raises About $80 Million in Stock-and-Warrant Offering",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVm04Y29RcENFQ1BaMEV3Y0c0WmFmZXlCTzgxSHlqYzhfLTJMUlBYR1M0UTE5dzhNanZtLUtKSlJYMWVTcnZhbnpBM1Zpa3VsVlRzbklzZ1BwR1M4M0xfeGVfcWdZSmNmbFk1a3p5NGJUbDNfMTZjWGpZeE5ZdnVIQmR6S283TjdjQS0yWXlkT2JmYlNJTmlvdHRkdHdEa2pGQUlxdHozWkowN2JJcG5aMkxZYUFTcnprRG5GLTVab283Q3M?oc=5",
+      "published_at": "2026-12-18T22:15:40.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "T1 Energy Raises About $80 Million in Stock-and-Warrant Offering TradingView",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 80000000,
+        "currency": "USD",
+        "raw": "$80 Million"
+      },
+      "company_guess": "T1 Energy",
+      "group_key": "t1 energy",
+      "group_rank": 0,
+      "resolved_url": "https://www.tradingview.com/news/tradingview:9145f81c82b4d:0-t1-energy-raises-about-80-million-in-stock-and-warrant-offering/",
+      "text": "News\n/ TradingView\n/ T1 Energy Raises About $80 Million in Stock-and-Warrant Offering\nT1 Energy Raises About $80 Million in Stock-and-Warrant Offering\nLess than 1 min read\nTE\nT1 Energy completed an offering of common shares and pre-funded warrants, each accompanied by warrants to purchase additional shares, for approximately $80 million in gross proceeds. The company expects approximately $74 million in net proceeds for working capital, general corporate purposes, and development of its G2_Austin solar cell fab. D. Boral Capital acted as exclusive placement agent on a best-efforts basis, earning a 7% commission on gross proceeds and reimbursement of up to $150,000 in expenses.\nAgreement 1: T1 Energy Raises About $80 Million in Stock-and-Warrant Offering\nAgreement type : Securities purchase agreement for a common stock and warrant offering\nCounterparty : Participating purchasers\nSigned / Effective : Dec 16 2026 / Dec 18 2026\nDuration / Termination : One-time offering; closed Dec 18 2026\nReason : Fund working capital, general corporate needs, and G2_Austin development\nAgreement 2: T1 Energy Appoints D. Boral Capital as Placement Agent for $80 Million Offering\nAgreement type : Best-efforts placement agency agreement\nCounterparty : D. Boral Capital\nSigned / Effective : Dec 16 2026 / Dec 18 2026\nDuration / Termination : One-time offering; closed Dec 18 2026\nReason : Arrange placement of securities to fund corporate needs and G2_Austin development\nOriginal SEC Filing: T1 Energy Inc. [ TE ] - 8-K - Dec. 18, 2026\nDisclaimer\nThis is an AI-powered summary. It may contain inaccuracies. Consider verifying important information with the source. Please note this summary is solely based on documents filed with the SEC.\nStrategy, business, and products TradingView US stocks\nTE chart\nAnalyze on Supercharts\nLatest news\nMore news from TradingView",
+      "text_status": "ok"
+    },
+    {
+      "id": "7cea460efc40",
+      "title": "AI Tracker: Ellipsis Health lands $70M",
+      "publisher": "Modern Healthcare",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5",
+      "published_at": "2026-12-19T04:02:06.000Z",
+      "publisher_url": "https://www.modernhealthcare.com",
+      "snippet": "AI Tracker: Ellipsis Health lands $70M Modern Healthcare",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 70000000,
+        "currency": "USD",
+        "raw": "$70M"
+      },
+      "company_guess": "AI",
+      "group_key": "7cea460efc40",
+      "group_rank": 0,
+      "resolved_url": "https://www.modernhealthcare.com/health-tech/ai/mh-tracking-ai-healthcare-live-updates/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "ff5957662ef4",
+      "title": "Nobel Laureate Dr. Steve Chu’s Catharos Raises $68 Million and Acquires Flux XII to Engineer Carbon Capture for Commercial Deployment",
+      "publisher": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPbzNKNy1Ianl1Nm9wdHpRR2lqMzJmQzZHZVQxSld2ZVBRVURPeXpwYVZrSTJIOFM1YlNQYjNuTlhFSEYzR0ZJYVl5S0FkVmdua0dIX2xLSUp5R2xnbUxJZnk4NlJyQ1l4amxCUUlpSVVOdTZ4RDk4bjJvR193c1REbG9LRFdadkkzUWIxekFieDBQVzlhdFA3VWt1MWhFOHBsVmNfc2IxcGtLZmk3XzNXeExDUHJiUWhTRnp3ZGl0WDJ5c3Fpek1RUnRkbm5wR0lpQ0JYd0l2SllDUWdmZ2FXdnFFXzFVcHRvQ2lwTVpFWVNBTHN0YUxuN0F4RGVzS2JzR21QRDZpcDUxNGZfUW5xZmNrdVl4cV9YSFl6cURnVzhzQTlTNXVCVlJWONIBsAJBVV95cUxQclZ2UG94ckhaU3p3Y3FvMTBqMmFlUlhCYkc0UnNLa2xURXVBQ2l4Q2ZsdUN6ZVhfRXIxalN6Wl9QQzdfMVdFWDQxSjF6VHJqVkYyWFY1Z2Z3RXJMaER3WFNiYnF1MUZuMmdpQTJhdS1ESGQ5LWZjdU9TQjNXck1RS3kwWnNVdzhKRUVOck5vNlpQalk4T3dYTS1mNm43QWZQVTF0cjAya3Mxd2RzcnlZWl9vZ21IUXpHWHJFbnJtNEExR2RXa2prMmlEeVIxNndsanoxcURqcm1fa1REd1JHQkROM2tWdVBrYk9MNWozdjlBanU0am9hRzJBbllvb1NyMVRkbGtWMWpUNzQ5WVJTLWF0aHR3VC1FZWNXOS1RRDBhMjRIbXVvZWU1TllaRlVD?oc=5",
+      "published_at": "2026-12-18T13:11:53.000Z",
+      "publisher_url": "https://www.manilatimes.net",
+      "snippet": "Nobel Laureate Dr. Steve Chu’s Catharos Raises $68 Million and Acquires Flux XII to Engineer Carbon Capture for Commercial Deployment The Manila Times",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 68000000,
+        "currency": "USD",
+        "raw": "$68 Million"
+      },
+      "company_guess": "Nobel Laureate Dr. Steve",
+      "group_key": "nobel laureate dr steve",
+      "group_rank": 0,
+      "resolved_url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/nobel-laureate-dr-steve-chus-catharos-raises-68million-and-acquires-flux-xii-to-engineer-carbon-capture-for-commercial-deployment/2494327",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "474b8af55546",
+      "title": "Starship Technologies raises $56M for delivery robots",
+      "publisher": "The Robot Report",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSm9NQW4yT1lRTmhMWTM1cHR3NEpkalVmOWpJUUktQlkzVlk2VWtqcGlpLW5XaEdCMV9udWo3MGk5WDd0eUdnT0hDU1F2WFppMW9UQ3VUR213b1FCc3lPTnZESUtFZ3VsVXp5dTQ1bEJCUHZzeXRRMXRWNDU1ZGd1WlV1YlVyaUU?oc=5",
+      "published_at": "2026-12-17T20:13:20.000Z",
+      "publisher_url": "https://www.therobotreport.com",
+      "snippet": "Starship Technologies raises $56M for delivery robots The Robot Report",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 56000000,
+        "currency": "USD",
+        "raw": "$56M"
+      },
+      "company_guess": "Starship Technologies",
+      "group_key": "starship",
+      "group_rank": 0,
+      "resolved_url": "https://www.therobotreport.com/starship-technologies-raises-56m-delivery-robots/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "cad329d0ed97",
+      "title": "Zero-bypass inline AI security: Aurascape raises $55m Series B as Fortune 500 deployments hit 61,000 users",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY0pmVGdIdzZ6NnlYOG4yM1NOMEVQNDNyckNSUDRaSUpmZmpJVTRzd1FuN3VySnNmNWRjYi0tVnVVcGIzeDRBaVpOcjhMbUZPZzFwUGxzNk1IQTZVZHFudW44dmlEYTI1R0NCV0Y4SFhqTVBJVjFVaFRjcmRHYzczU29HbFFkbFZvQkRNU2phNXV4aHE4ckhjWHEwcFpaanpFTDd3MklvczZiaHF0bnRhVDlYN0lOQ1VDVXh5YkhOMF9JN0hlLWM2bDVZUUFSZ3p6Y0RucA?oc=5",
+      "published_at": "2026-12-19T07:10:40.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Zero-bypass inline AI security: Aurascape raises $55m Series B as Fortune 500 deployments hit 61,000 users Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 55000000,
+        "currency": "USD",
+        "raw": "$55m"
+      },
+      "company_guess": "Zero-bypass inline AI",
+      "group_key": "zero bypass inline",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/zero-bypass-inline-ai-security-aurascape-raises-55m-series-b-as-fortune-500-deployments-hit-61-000-users",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "23893f514d2c",
+      "title": "Sherritt Completes $50 Million Interim Financing With Ad Hoc Noteholder Group Through New 1.5 Lien Notes",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/sherritt-completes-50-million-interim-financing-with-ad-hoc-noteholder-group-through-new-1-5-lien-notes/",
+      "published_at": "2026-12-19T01:05:51.000Z",
+      "publisher_url": null,
+      "snippet": "Sherritt International has completed its previously announced financing with an ad hoc group of holders of its 9.25% senior second lien secured notes due November 30, 2031. The financing was done under a purchase and exchange agreement and a backstop commitment letter, each dated December 3, 2026.\nThe post Sherritt Completes $50 Million Interim Financing With Ad Hoc Noteholder Group Through New 1.5 Lien Notes appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "$50 Million"
+      },
+      "company_guess": "Sherritt Completes $50 Million",
+      "group_key": "sherritt completes 50 million",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/sherritt-completes-50-million-interim-financing-with-ad-hoc-noteholder-group-through-new-1-5-lien-notes/",
+      "text": "Sherritt Completes $50 Million Interim Financing With Ad Hoc Noteholder Group Through New 1.5 Lien Notes\nBy Amit Chowdhry\nToday at 8:05 PM\nSherritt Completes $50 Million Interim Financing With Ad Hoc Noteholder Group Through New 1.5 Lien Notes\nSherritt International has completed its previously announced financing with an ad hoc group of holders of its 9.25% senior second lien secured notes due November 30, 2031. The financing was done under a purchase and exchange agreement and a backstop commitment letter, each dated December 3, 2026.\nAt closing, Sherritt issued approximately $52.6 million in aggregate principal amount of new senior secured 1.5 lien notes at 95% of principal, for gross cash proceeds of about $50 million. Holders of approximately $7.8 million of the existing notes took part in the pro rata offer, which expired at 5:00 p.m. Toronto time on December 14, 2026. The ad hoc group members that provided backstop commitments bought the new notes that were not subscribed for in that offer. Separately, approximately $123.7 million principal amount of existing notes will be exchanged for an equal principal amount of new 1.5 lien notes under the roll-up and backstop roll-up.\nIn connection with closing, Sherritt and the trustee for the existing notes entered into a supplemental indenture effecting previously disclosed amendments, which now bind all holders of the existing notes. Sherritt also entered into a forbearance agreement and an intercreditor agreement with its first-lien lenders and the trustee.\nSherritt issued warrants to the backstop parties that funded their commitments. Based on 703,967,424 common shares and options to acquire 6,432,495 common shares outstanding, the warrants would initially be exercisable for approximately 78,933,324 common shares, or about 11.21% of the outstanding common shares. The warrants will not be listed on the Toronto Stock Exchange.\nNet proceeds will be used under an approved budget for Sherritt’s wholly owned Canadian operations, care and maintenance, working capital, and transaction costs. Subject to certain Cuban activity conditions, they will also fund certain Moa Nickel restart costs.\nSherritt said the financing provides essential interim capital while it deals with the impact of the U.S. Executive Order of May 1, 2026, which expanded sanctions on persons and companies doing business in Cuba, and while it advances a comprehensive recapitalization and pursues government support. Together with existing cash on hand, the financing is expected to provide liquidity until March 2027. Sherritt said it still operates under constrained liquidity and faces a material uncertainty that may cast significant doubt on its ability to continue as a going concern.\nAfter the Executive Order, Sherritt suspended its direct participation in joint venture activities in Cuba on May 7, 2026, and ceased metals refining operations at its Fort Saskatchewan, Alberta facility on June 22, 2026. Restarting depends on securing substantial restart capital, estimated at more than $500 million and above the proceeds of this financing, and on required authorizations from the U.S. Treasury’s Office of Foreign Assets Control (OFAC). Sherritt said it continues to evaluate other financing options, with no assurance that additional capital will be obtained.\nSherritt previously received a specific OFAC license authorizing the purchase and delivery of fuel, fuel oil, and sulphur to Moa Nickel, which is part of the Moa Joint Venture. It is the first of a series of OFAC emergency licenses Sherritt expects it will need to restart mining and processing at Moa Nickel and further refining in Canada. Sherritt is hopeful it will receive an emergency restart license in the first quarter of 2027, though there is no guarantee. Under an interim consent agreement dated September 23, 2026, Moa Bay Mining, the holder of a certified claim relating to Moa Nickel under Title III of the LIBERTAD Act, consented to interim fuel shipments. Moa Bay, Gillon Capital, and Sherritt are in advanced discussions to settle that claim.\nThe TSX accepted Sherritt’s reliance on the financial hardship exemption in section 604(e) of the TSX Company Manual, which waives the securityholder approval requirement for issuing the warrants. Sherritt expects the TSX to place it under remedial delisting review, which is normal practice when the exemption is used.\nKyma Capital Opportunities Master Fund and its affiliates are related parties of Sherritt because they own or control more than 10% of its common shares, so their participation is a related party transaction under MI 61-101. Sherritt relied on the financial hardship exemptions from the formal valuation and minority approval requirements. After closing, Kyma holds 94,562,842 common shares, about 13.4%, and warrants exercisable for approximately 57,470,564 common shares.\nPulse 2.0 has covered other efforts to build North American nickel and cobalt supply. Westwin Elements reached $100 million in cumulative financing as it plans a commercial nickel refinery. Nth Cycle agreed to list on the NYSE through a business combination, and it operates a refinery producing nickel-cobalt mixed hydroxide from recycled batteries.\nOn the capital structure side, Innovative Chemical Products Group agreed to eliminate $970 million in debt through a recapitalization backed by an ad hoc creditor group. Core Scientific disclosed plans for a restructuring support agreement with an ad hoc noteholder group.\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "1dbf2066bd2d",
+      "title": "AI Interpretability Goodfire Raises 200 Million",
+      "publisher": "App Developer Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQckp5VWtNRVBTQWJuOG1jQjV3Mlc1dnRwTVJQbzZsb2d6OFVkREw4QWZ3elhJcWZkUTZXOVAwWlhYVDliV1pxQk9JTmhjMnhyb0l0OFdxYURLOS1zdEpuNHZaX0xxOWltMUZ2dUg2SGx0dGFHSXRuS2N0NmphZlFTQ0x5c0pkNHMx?oc=5",
+      "published_at": "2026-12-18T23:00:26.000Z",
+      "publisher_url": "https://appdevelopermagazine.com",
+      "snippet": "AI Interpretability Goodfire Raises 200 Million App Developer Magazine",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "AI",
+      "group_key": "1dbf2066bd2d",
+      "group_rank": 0,
+      "resolved_url": "https://appdevelopermagazine.com/AI-Interpretability-Goodfire-Raises-200-Million/",
+      "text": "Home\nArtificial Intelligence\nAI Interpretability Goodfire Raises 200 Million\nArtificial Intelligence\nAI Interpretability Goodfire Raises 200 Million\nAI interpretability company Goodfire has raised a 200 million dollar Series C led by NEA to grow its research teams and try to reverse engineer an entire large language model, as frontier labs lean on it to debug training runs.\nBy Austin Harris\nFriday, December 18, 2026\n6 min read\nAI interpretability, the science of figuring out what is actually happening inside a neural network, just landed one of the largest funding rounds the field has seen. Goodfire, a San Francisco research company that studies how AI models work internally, announced on December 15, 2026 that it has raised a 200 million dollar Series C led by NEA. The company says it will use the money to grow its research and engineering teams and to pursue fundamental work such as reverse engineering an entire large language model.\nNew investors Battery Ventures, Sound Ventures and Zanbato joined the round, along with returning investor Juniper Ventures and a long list of earlier backers that Goodfire names as B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital and Work-Bench. The round has been reported at a 2.1 billion dollar valuation, up from the 1.25 billion dollar valuation attached to the 150 million dollar round Goodfire announced in February.\nFor a company founded in 2024, that is a fast climb. It also says something about where the AI industry thinks its next bottleneck is.\nWhy AI interpretability is getting funded\nGoodfire co-founder and CEO Eric Ho laid out the thesis in a post announcing the round. Models are still trained largely by trial and error, he wrote, chain of thought reasoning is increasingly opaque, and losing control of AI systems has become a practical, present day concern rather than a thought experiment. In Goodfire's view, understanding AI is the bottleneck to making it safe.\n\"Assuming our research continues to go well, solving interpretability will let us monitor for undesired behavior by reading a model's internal signals, comprehensively debug misalignment at its source during training, and intentionally design models that are aligned with our values,\" Ho wrote.\nLila Tretikov, partner and head of AI strategy at NEA, put the investor case plainly in Goodfire's release. \"We cannot align intelligence we don't understand,\" she said, adding that NEA believes Goodfire has taken interpretability from theory to a deployed capability that frontier labs already rely on.\nSafety has become a recurring theme in ADM coverage this month, from the AI safety plan from Microsoft to the Anthropic risk report that delayed frontier training . What sets interpretability apart is that it tries to answer the question from the inside, by reading the model itself rather than only grading its outputs.\nInside the frontier labs\nGoodfire is not just a research shop writing papers. In November, the company announced an embedded assessment with OpenAI , with Goodfire researchers working inside OpenAI and using the company's interpretability platform to monitor training runs, debug undesired behavior and improve alignment. Goodfire calls this work model forensics. It said its researchers would have deep access to OpenAI's internal models and systems, and that OpenAI researchers would be the primary audience for the findings.\nGoodfire's funding release says it also works with Nvidia and Microsoft, and describes the company as founded by pioneers of the field from OpenAI and DeepMind. Its company page describes a public benefit corporation headquartered in San Francisco, with researchers who helped pioneer interpretability at OpenAI, Google DeepMind, Stanford and Harvard.\nThe commercial offering reads like a debugging toolkit for training runs. Goodfire says it helps teams detect anomalous and emergent behavior in every rollout, predict which behaviors training will amplify, pinpoint the data, environment or reward responsible for a behavior, and intervene by filtering data or patching environments. It specifically calls out reward hacking, where a model games its grader, and sandbox exfiltration, where an agent probes for a way out of its environment.\nThat last point lands differently for developers who have watched labs publish more of their internal training telemetry, as when Anthropic shared its loss curve . Interpretability promises a deeper view than any loss curve can offer.\nFrom research to monitors developers can use\nGoodfire has also started moving its work toward production systems. In October, it announced Project Beacon with Baseten , combining Goodfire's safety stack with Baseten's inference platform so teams deploying open weight models can detect unsafe or unwanted agent behavior in real time. Baseten itself recently made headlines when it raised three billion dollars .\nThe core idea is activation monitors, which Goodfire describes as small classifiers trained to detect undesired behaviors from signals inside a model. Because they reuse computations the model already performs, the company says they are scalable, very low latency and able to run on every forward pass. Paired with an LLM judge in a cascade, they are meant to cut the cost of reviewing long agent sessions.\nGoodfire shared one example from production cyber monitors it built for Kimi K3. In its evaluation, the stack detected approximately 93 percent of harmful sessions while flagging 5.5 percent of benign sessions for review, and reduced judge costs by up to roughly 50 times compared with reviewing every turn, with no measurable reduction in inference throughput, according to the company. Baseten customers can pick monitors for prompt injection, sensitive data exposure, cyber misuse, chemical, biological, radiological, nuclear and explosive misuse, and reward hacking.\nGoodfire also points to a case from its reward hacking research i",
+      "text_status": "ok"
+    },
+    {
+      "id": "1cf49c420442",
+      "title": "Sustainable tech funding rebounds as investors make fewer, bigger bets",
+      "publisher": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZDIwVVBnVG1sZDdod1FhOU9lZldOdm5aZUJEVVdiREhZRk9tZGNVSXJUR1BqMGJONnl6X2JuSlZ1ZHFScEJ2YWtSTDJBWTNVUm9rM3hMeGJpMXp0UmtPRUFQRkpEWmV1U0pkeXJZdFBTYUluMGw2YzRlNndPdzhvYXRkVW9NclhnYkhLNXFJaHZ0allLaUR6TVZyd1BFZm1zczJmNDdETjdPV090XzZyZEtHbEN0X1QtWlo1ZDUzZmZWX0HSAcgBQVVfeXFMTjhDN25lMWJTSzVYWVJ4ZThFQlR5SlNBSUxtZEljNEFZS3VsMmhnUERYQWphUk0tcm9yUGx1RFNZUENKalk2SkVWVFFkaVd1Q1QtWXYyZHlHZFhXVktKbTVydklKLUpEOGxNeDVOaGhMU1lFT0pKRnU5Z21qTHJvT3VERDhMWW9MR2ZJVU4zU212Wm1DQ1pkMGJHX1NYdG80Qm81QTRsbFV1VWRiaWtucEVHWTZsRmJ6QWh0VTlqdVE1clBUeXRGM18?oc=5",
+      "published_at": "2026-12-17T11:07:06.000Z",
+      "publisher_url": "https://www.livemint.com",
+      "snippet": "Sustainable tech funding rebounds as investors make fewer, bigger bets Livemint",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Sustainable tech funding rebounds",
+      "group_key": "sustainable tech funding rebounds",
+      "group_rank": 0,
+      "resolved_url": "https://www.livemint.com/technology/sustainable-tech-funding-rebounds-as-investors-make-fewer-bigger-bets-11797505626950.html",
+      "text": "Subscribe Sign in\nView Market Dashboard\nHome\nMarkets\nMarket News\nStock Markets\nIPO\nMint Portfolio\nUS Markets\nMark to Market\nBonds\nCommodities\nCryptocurrency\nMarket Data\nStock Pages\nIndex pages\nCommodities\nGold Price Today\nSilver Price Today\nFuel\nPetrol price today\nDiesel price today\nNews\nIndia\nWorld\nWSJ\nEconomist\nUS News\nTrends\nMint Portfolio\nMoney\nPersonal Finance\nInsurance\nAsk Mint Money\nMutual Funds\nMyMint\nLatest news\nPremium\ne-paper\nGlobal Partners\nWSJ\nEconomist\nBarron's\nMint Specials\nMint Explainers\nMark to Market\nLong Story\nPlain Facts\nSnapview\nSections\nCompanies\nTechnology\nMarkets\nPersonal Finance\nMutual Funds\nInsurance\nAuto\nIndustry\nLounge\nOpinion\nGames\nCompanies\nStart-ups\nCompany Results\nPeople\nTechnology\nMint Hindi\nMore\nTechnology\nGadgets\nTech Reviews\nSports\nCricket News\nFootball News\nScience\nHealth\nEntertainment\nTools\nIFSC Code Finder\nIncome Tax Calculator\nGold Rate Today\nGold Rate in Delhi\nGold Rate Hyderabad\nSilver Rate Today\nSilver Rate in Delhi\nSilver Rate in Bangalore\nUS\nUS Trending\nHollywood\nBusiness\nUS Stock Market\nExplore Mint\nAbout us\nPrint subscription\nSubscriber terms of use\nPrivacy Policy\nTerms of Use\nDisclaimer\nMint code\nCookie Policy\nCode of ethics\nSitemap\nContact Us\nHindustan Times\nLive Hindustan\nHT US News\nNifty 50\nAuto News\nSeasoned Views 2026\nSustainable tech funding rebounds as investors make fewer, bigger bets\nTECH-SUSTAINABLE/FINANCE (GRAPHIC):GRAPHIC-Sustainable tech funding rebounds as investors make fewer, bigger bets\nReuters\nPublished 17 Dec 2026, 04:37 PM IST\nPrefer Livemint on Google\nSustainable tech funding rebounds as investors make fewer, bigger bets\n* Sustainable-tech funding up 68% to $47.6 billion\n* Funding rounds down 32% to multi-year low\n* US firms dominate biggest deals, led by Waymo\nBy Simon Jessop\nLONDON, Dec 17 (Reuters) - Global investment in sustainable technology rebounded in 2026 but the number of funding rounds fell to its lowest level in at least five years as the 10 biggest deals secured more than half of the money.\nThe rebound was dominated by Alphabet-owned self-driving taxi firm Waymo, which raised $16 billion in February, accounting for about a third of total funding and more than 80% of the year-on-year increase.\nEquity funding surged 68% to $47.6 billion across 1,370 rounds in the year to December 15, data from industry tracker Tracxn showed, compared with $28.4 billion raised across 2,008 rounds in 2025, a 32% decline in deal numbers.\n\"Capital is concentrating into larger, later-stage and infrastructure-heavy checks, likely driven by AI data center load growth, grid constraints, and baseload energy needs,\" said Amy Duffuor, co-founder and general partner, Azolla Ventures.\nThe 10 biggest deals attracted $26.2 billion, or 55% of total funding, while the average amount raised per round more than doubled to $34.7 million from $14.1 million.\nBrian Walsh, head of Copec Wind Ventures, said the trend likely reflected investors doubling down on established companies.\nWaymo's Series D funding round valued the company at $126 billion, Tracxn's data showed.\nInvestors also see opportunities in power generation and infrastructure as electricity demand grows, particularly from AI, said Magnus Grimeland, CEO and co-founder of Singapore-based Antler.\n\"Power — renewable energy generation, energy efficiency, transmission — stands out as a sector that will continue to grow fast, driven both by rising baseline demand and the AI platform shift.\"\nLate-stage funding more than doubled to $37 billion, accounting for 78% of total investment, up from 56% in 2025.\nBy contrast, combined seed and early-stage investment fell 15% to $10.3 billion.\n\"The shift could indicate a more disciplined phase where bigger capital flows into proven winners while early-stage teams face tougher headwinds,\" said Neha Singh, co-founder of Tracxn.\nFunding for US companies more than doubled to $36.2 billion from $15.5 billion, accounting for 76% of global investment. Nine of the 10 biggest funding rounds went to US-based firms, even as the number of US rounds fell 30% to 425.\nFinland's ICEYE, which uses satellite technology to monitor floods and wildfires, was the only European company among the 10 biggest deals, raising $520 million.\n(Reporting by Simon Jessop. Editing by Mark Potter)\nCatch all the Technology News and Updates on Live Mint. Download The Mint News App to get Daily Market Updates & Live Business News .\nHome Technology Sustainable tech funding rebounds as investors make fewer, bigger bets More\nDownload App\nDownload the Mint app and read premium stories\nTrending Stories\nIPL Auction 2027 LIVE Livemint Hindi Mint Money Bank Holidays in Gujarat Bank Holidays in Delhi Income Tax Calculator 2026 Bank Holidays in Jammu And Kashmir Gold Rate in Bangalore Gold Rate Today Gold Rate in Hyderabad Gold Rate in Chennai Gold Rate in Mumbai\nNifty 50 companies\nADANI ENTERPRISES share price ADANI PORTS share price APOLLO HOSPITALS share price ASIAN PAINTS share price AXIS BANK share price BAJAJ AUTO share price BAJAJ FINANCE share price BAJAJ FINSERVE share price BPCL share price BHARTI AIRTEL share price BRITANNIA share price CIPLA share price COAL INDIA share price DIVIS LABORATORIES share price DR REDDYS LABORATORIES share price EICHER MOTORS share price GRASIM INDUSTRIES share price HCL TECHNOLOGIES share price HDFC BANK share price HDFC LIFE share price HERO MOTOCORP share price HINDALCO INDUSTRIES share price HINDUSTAN UNILEVER share price ICICI BANK share price ITC share price INDUSIND BANK share price INFOSYS share price JSW STEEL share price KOTAK BANK share price LARSEN & TOURBO share price MAHINDRA & MAHINDRA share price MARUTI SUZUKI share price NTPC share price NESTLE INDIA share price ONGC share price POWER GRID share price RELIANCE INDUSTRIES share price SBI LIFE share price SBI share price SUN PHARMA share price TCS share price TATA MOTORS share price TATA STEEL share price TATA CONSUMER share price TECH MAHINDRA share price TITAN share price UPL share price ULTR",
+      "text_status": "ok"
+    },
+    {
+      "id": "65cb9cc46a81",
+      "title": "Jacob Tsimerman’s AI safety institute lands $50-million grant from Coefficient Giving",
+      "publisher": "BetaKit",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkZXeUh4dl9BdU82NzFmVk9GblRWNms1UDktYi11emh2X1RfUlpMTXdLS0dzQnJyMjhER3Z2TUE1YS1aQ1JJdjBvNlQ1UE5MM3F3T2s3SmxoeTFCSVEtdFhfdTQ5dTZkQi0yZFM1RnZJbGMyT0VNMnRhMnRfTmFuM2RWQnBRQ2hydHZyajBYeXhLdVRLM1ZjTjFHb0NMVmpHUF9kODdJOA?oc=5",
+      "published_at": "2026-12-18T22:04:06.000Z",
+      "publisher_url": "https://betakit.com",
+      "snippet": "Jacob Tsimerman’s AI safety institute lands $50-million grant from Coefficient Giving BetaKit",
+      "source_feed": "gnews-g6",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Jacob Tsimerman’s AI",
+      "group_key": "jacob tsimermans",
+      "group_rank": 0,
+      "resolved_url": "https://betakit.com/jacob-tsimermans-ai-safety-institute-lands-50-million-grant-from-coefficient-giving/",
+      "text": "Award-winning Canadian mathematician Jacob Tsimerman’s new AI safety research institute has secured $50 million USD ($72 million CAD) in funding and hired more than 40 faculty members.\nThe news: Tsimerman’s planned Emeryville, California-based Mathematical AI Safety Institute (MAISI) announced both milestones on Friday as it gears up for its first semester next year. The donation-backed, independent, non-profit research institute revealed today that it has secured a $50-million grant from Facebook co-founder Dustin Moskovitz’s Coefficient Giving (formerly Open Philanthropy) and recruited more than 40 other researchers from around the globe to support its mission.\nThe group has been tasked with solving “as many AI safety problems as possible, as quickly as possible, within a mathematically clear ontology.” That work will begin on Jan. 4, 2027.\nFrom the source: “Right now, we do not have a mathematically rigorous definition of what it means for a powerful AI system to be safe, never mind the tools to guarantee it,” Tsimerman, MAISI’s co-founder and scientific director, said in a statement. “As these systems get more powerful by the day, that should be deeply concerning to us all. In January, we will begin our first semester with an initial faculty the size of an entire mathematics department … our job is now to turn that dedication into significant mathematical progress on AI safety as fast as we can.”\nThe context: This summer, Tsimerman became the second-ever Canadian to take home math’s highest prize when he won the Fields Medal. In July, the University of Toronto (U of T) professor revealed plans to take a leave of absence from U of T and join leading Silicon Valley-based AI developer OpenAI. At the time, he told the Toronto Star that he believed AI safety is the most important question of our time and saw a chance to contribute by joining a frontier lab. In September, Tsimerman unveiled plans to launch MAISI instead.\nRelated\nU of T professor Jacob Tsimerman, who won math’s highest prize, to join OpenAI\nFinal thought: As fellow AI safety researcher Paul Christiano—who is advising MAISI— recently noted , 10 years ago, AI could not string together a sentence. In recent months, advanced systems have executed a decade’s worth of progress in math and demonstrated alarming potential to carry out major, sophisticated cyber attacks . That pace of progress spurred Tsimerman to team up with fellow Canadian mathematician, executive director Andrew Critch, to co-launch MAISI, which hopes to move faster than standard academic mathematics in an effort to better contend with rising AI safety concerns.",
+      "text_status": "ok"
+    }
+  ]
+}
