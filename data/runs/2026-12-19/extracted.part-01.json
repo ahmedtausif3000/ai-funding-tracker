@@ -1,0 +1,605 @@
+{
+ "run_date": "2026-12-19",
+ "extractor": "claude-code routine",
+ "notes": "Roundup rows from Crunchbase weekly article (10th item not in fetched text). Ellipsis Health researched via web search (publisher page blocked). Starship item is a stale 2022 story. Physical Intelligence group also covers Analytics Insight roundup. Starship $56M item dropped: stale Jan 2022 story.",
+ "rows": [
+  {
+   "website": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "confidence": 0.95,
+   "exclude_reason": "public-company",
+   "round_type": "Other",
+   "announced_date": "2026-12-17",
+   "group_key": "jabil",
+   "candidate_ids": [
+    "c7edb700fcc5"
+   ],
+   "company": "Jabil",
+   "amount_usd": null,
+   "stage_bucket": "Other",
+   "ai_ml_rationale": "Public company; article is about an earnings outlook.",
+   "description": "Public contract manufacturer raising its AI-related revenue outlook; not a funding round.",
+   "evidence": {
+    "amount": "Jabil Raises AI Revenue Outlook to $27.6 Billion",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.tradingview.com/news/zacks:7cf94abca094b:0-jabil-raises-ai-revenue-outlook-to-27-6-billion-can-capacity-keep-up/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "confidence": 0.95,
+   "exclude_reason": "not-funding",
+   "round_type": "Other",
+   "announced_date": "2026-12-17",
+   "group_key": "physical",
+   "candidate_ids": [
+    "0e3b585018bc"
+   ],
+   "company": "Physical AI companies (aggregate)",
+   "amount_usd": null,
+   "stage_bucket": "Other",
+   "ai_ml_rationale": "Aggregate market article, not a single company.",
+   "description": "Forbes analysis of total 2026 physical AI funding; not a funding round.",
+   "evidence": {
+    "amount": "Physical AI Companies Have Raised $13.9 Billion In 2026",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.forbes.com/sites/johnkoetsier/2026/12/17/physical-ai-companies-have-raised-139-billion-in-2026-but-there-are-3-problems/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "Avenir",
+    "Lux Capital"
+   ],
+   "investors": [
+    "Avenir",
+    "Lux Capital"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.8,
+   "exclude_reason": null,
+   "round_type": "Venture - Unspecified",
+   "announced_date": "2026-12-19",
+   "group_key": "san francisco robot startup",
+   "candidate_ids": [
+    "4b52a14eeb31",
+    "5687c3552dfc",
+    "516ca33a03f3"
+   ],
+   "company": "Physical Intelligence",
+   "amount_usd": 1500000000,
+   "stage_bucket": "Late Stage Venture",
+   "ai_ml_rationale": "Develops AI technology for robotics.",
+   "description": "Developer of AI technology for robotics; reportedly raised $1.5B at a $20.6B valuation.",
+   "evidence": {
+    "amount": "Physical Intelligence, a San Francisco-based developer of AI technology for robotics, reportedly secured $1.5 billion in fresh funding led by Avenir and Lux Capital at a $20.6 billion valuation",
+    "round": null,
+    "lead": "led by Avenir and Lux Capital",
+    "investors": "led by Avenir and Lux Capital"
+   },
+   "source_urls": [
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+    "https://forbesmiddleeast.com/innovation/startups/robot-startup-physical-intelligence-raises-$15-billion-at-$206-billion-valuation"
+   ]
+  },
+  {
+   "website": "databricks.com",
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "TPG",
+    "Clearlake",
+    "J.P. Morgan Asset Management",
+    "T. Rowe Price"
+   ],
+   "investors": [
+    "TPG",
+    "Clearlake",
+    "J.P. Morgan Asset Management",
+    "T. Rowe Price"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.9,
+   "exclude_reason": null,
+   "round_type": "Venture - Unspecified",
+   "announced_date": "2026-12-18",
+   "group_key": "weeks 10 biggest funding",
+   "candidate_ids": [
+    "516ca33a03f3"
+   ],
+   "company": "Databricks",
+   "amount_usd": 4000000000,
+   "stage_bucket": "Late Stage Venture",
+   "ai_ml_rationale": "AI and data platform.",
+   "description": "AI and data platform; raised $4B at a $236B valuation.",
+   "evidence": {
+    "amount": "Databricks scooped up $4 billion in fresh funding at a $236 billion valuation",
+    "round": null,
+    "lead": "led by TPG , Clearlake , J.P. Morgan Asset Management and T. Rowe Price",
+    "investors": "led by TPG , Clearlake , J.P. Morgan Asset Management and T. Rowe Price"
+   },
+   "source_urls": [
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   ]
+  },
+  {
+   "website": "ramp.com",
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "Coatue",
+    "Thrive Capital",
+    "Founders Fund",
+    "TPG"
+   ],
+   "investors": [
+    "Coatue",
+    "Thrive Capital",
+    "Founders Fund",
+    "TPG"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.6,
+   "exclude_reason": null,
+   "round_type": "Venture - Unspecified",
+   "announced_date": "2026-12-18",
+   "group_key": "weeks 10 biggest funding",
+   "candidate_ids": [
+    "516ca33a03f3"
+   ],
+   "company": "Ramp",
+   "amount_usd": 3000000000,
+   "stage_bucket": "Late Stage Venture",
+   "ai_ml_rationale": "Financial automation platform; AI-driven per Crunchbase-style broad tagging (article calls it fintech, AI claim not in text).",
+   "description": "Financial automation provider; $3B financing at a $78B valuation.",
+   "evidence": {
+    "amount": "Ramp announced a $3 billion financing",
+    "round": null,
+    "lead": "Coatue , Thrive Capital , Founders Fund and TPG led the round",
+    "investors": "Coatue , Thrive Capital , Founders Fund and TPG led the round"
+   },
+   "source_urls": [
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   ]
+  },
+  {
+   "website": "cyera.com",
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "Cyberstarts"
+   ],
+   "investors": [
+    "Cyberstarts"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.65,
+   "exclude_reason": null,
+   "round_type": "Series H",
+   "announced_date": "2026-12-18",
+   "group_key": "weeks 10 biggest funding",
+   "candidate_ids": [
+    "516ca33a03f3"
+   ],
+   "company": "Cyera",
+   "amount_usd": 1000000000,
+   "stage_bucket": "Late Stage Venture",
+   "ai_ml_rationale": "Data security provider; roundup groups it with AI-focused financings.",
+   "description": "Cybersecurity provider; $1B Series H at a $20B valuation.",
+   "evidence": {
+    "amount": "Cyera raised $1 billion in Series H funding",
+    "round": "Series H funding",
+    "lead": "Cyberstarts led the round",
+    "investors": "Cyberstarts led the round"
+   },
+   "source_urls": [
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   ]
+  },
+  {
+   "website": "clickhouse.com",
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "Goldman Sachs Growth Equity"
+   ],
+   "investors": [
+    "Goldman Sachs Growth Equity"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.7,
+   "exclude_reason": null,
+   "round_type": "Series E",
+   "announced_date": "2026-12-18",
+   "group_key": "weeks 10 biggest funding",
+   "candidate_ids": [
+    "516ca33a03f3"
+   ],
+   "company": "ClickHouse",
+   "amount_usd": 500000000,
+   "stage_bucket": "Late Stage Venture",
+   "ai_ml_rationale": "Described as an AI platform for data warehousing and data security.",
+   "description": "AI platform for data warehousing and data security; $500M Series E at a $25B valuation.",
+   "evidence": {
+    "amount": "closed on $500 million in Series E funding",
+    "round": "Series E funding",
+    "lead": "led by Goldman Sachs Growth Equity",
+    "investors": "led by Goldman Sachs Growth Equity"
+   },
+   "source_urls": [
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "Paradigm"
+   ],
+   "investors": [
+    "Paradigm"
+   ],
+   "hq_city": "Torrance",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": null,
+   "round_type": "Series D",
+   "announced_date": "2026-12-18",
+   "group_key": "weeks 10 biggest funding",
+   "candidate_ids": [
+    "516ca33a03f3"
+   ],
+   "company": "Antares",
+   "amount_usd": 465000000,
+   "stage_bucket": "Late Stage Venture",
+   "ai_ml_rationale": "Nuclear microreactor developer; no AI claim in text.",
+   "description": "Developer of nuclear microreactors; $465M Series D mixing equity and debt.",
+   "evidence": {
+    "amount": "secured $465 million in what it described as a Series D round",
+    "round": "Series D round",
+    "lead": "Paradigm led the equity financing part",
+    "investors": "Paradigm led the equity financing part"
+   },
+   "source_urls": [
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "Hg"
+   ],
+   "investors": [
+    "Hg"
+   ],
+   "hq_city": "Durham",
+   "hq_state": "NC",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": null,
+   "round_type": "Growth",
+   "announced_date": "2026-12-18",
+   "group_key": "weeks 10 biggest funding",
+   "candidate_ids": [
+    "516ca33a03f3"
+   ],
+   "company": "Teamworks",
+   "amount_usd": 390000000,
+   "stage_bucket": "Late Stage Venture",
+   "ai_ml_rationale": "Sports software; no AI claim in text.",
+   "description": "Software for professional and collegiate sports; $390M growth financing at $2.1B valuation.",
+   "evidence": {
+    "amount": "picked up $390 million in a growth financing",
+    "round": "growth financing",
+    "lead": "led by Hg",
+    "investors": "led by Hg"
+   },
+   "source_urls": [
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Janesville",
+   "hq_state": "WI",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "confidence": 0.7,
+   "exclude_reason": null,
+   "round_type": "Series F",
+   "announced_date": "2026-12-18",
+   "group_key": "weeks 10 biggest funding",
+   "candidate_ids": [
+    "516ca33a03f3"
+   ],
+   "company": "Shine Technologies",
+   "amount_usd": 300000000,
+   "stage_bucket": "Late Stage Venture",
+   "ai_ml_rationale": "Fusion technology developer; no AI claim in text.",
+   "description": "Developer of commercial fusion technologies; raised more than $300M in Series F equity plus debt.",
+   "evidence": {
+    "amount": "raised more than $300 million in its latest round",
+    "round": "Series F equity funding",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "RA Capital Management",
+    "Forbion"
+   ],
+   "investors": [
+    "RA Capital Management",
+    "Forbion"
+   ],
+   "hq_city": "Cambridge",
+   "hq_state": "MA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": null,
+   "round_type": "Series A",
+   "announced_date": "2026-12-18",
+   "group_key": "weeks 10 biggest funding",
+   "candidate_ids": [
+    "516ca33a03f3"
+   ],
+   "company": "Airfield Bio",
+   "amount_usd": 285000000,
+   "stage_bucket": "Early Stage Venture",
+   "ai_ml_rationale": "Biologic therapies startup; no AI claim in text.",
+   "description": "Biotech working on biologic therapies in immunology and inflammation; $285M Series A.",
+   "evidence": {
+    "amount": "a $285 million Series A financing",
+    "round": "Series A financing",
+    "lead": "co-led by RA Capital Management and Forbion",
+    "investors": "co-led by RA Capital Management and Forbion"
+   },
+   "source_urls": [
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "ICONIQ"
+   ],
+   "investors": [
+    "ICONIQ",
+    "Arcline"
+   ],
+   "hq_city": null,
+   "hq_state": "TX",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "confidence": 0.9,
+   "exclude_reason": "fund",
+   "round_type": "Other",
+   "announced_date": "2026-12-18",
+   "group_key": "arcline",
+   "candidate_ids": [
+    "b2b155ad877a"
+   ],
+   "company": "Kings III Emergency Communications",
+   "amount_usd": 670000000,
+   "stage_bucket": "Other",
+   "ai_ml_rationale": "Continuation vehicle for an emergency communications provider; no AI claim.",
+   "description": "Arcline closed a $670M ICONIQ-led single-asset continuation vehicle for Kings III.",
+   "evidence": {
+    "amount": "closed a $670 million single-asset continuation vehicle",
+    "round": null,
+    "lead": "Affiliates of ICONIQ led the vehicle",
+    "investors": "Affiliates of ICONIQ led the vehicle"
+   },
+   "source_urls": [
+    "https://pulse2.com/arcline-closes-670-million-iconiq-led-continuation-vehicle-for-kings-iii-emergency-communications/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "confidence": 0.95,
+   "exclude_reason": "not-funding",
+   "round_type": "Other",
+   "announced_date": "2026-12-19",
+   "group_key": "indias 368 million funding",
+   "candidate_ids": [
+    "6c861bd82ca4"
+   ],
+   "company": "Indian startup funding week (aggregate)",
+   "amount_usd": null,
+   "stage_bucket": "Other",
+   "ai_ml_rationale": "Weekly aggregate of Indian deals; not a US round.",
+   "description": "Weekly roundup of Indian startup funding; not a single round.",
+   "evidence": {
+    "amount": "Indian startups raised $368 million across 30 transactions",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.tice.news/tice-trending/indian-startup-funding-venture-capital-bets-december-2026-12924495"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "confidence": 0.95,
+   "exclude_reason": "public-company",
+   "round_type": "Other",
+   "announced_date": "2026-12-18",
+   "group_key": "t1 energy",
+   "candidate_ids": [
+    "74c14d914d3b"
+   ],
+   "company": "T1 Energy",
+   "amount_usd": 80000000,
+   "stage_bucket": "Other",
+   "ai_ml_rationale": "Public solar manufacturer; stock offering.",
+   "description": "Public company completing a stock-and-warrant offering for its solar cell fab.",
+   "evidence": {
+    "amount": "for approximately $80 million in gross proceeds",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.tradingview.com/news/tradingview:9145f81c82b4d:0-t1-energy-raises-about-80-million-in-stock-and-warrant-offering/"
+   ]
+  },
+  {
+   "website": "ellipsishealth.com",
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "CVS Health Ventures",
+    "Salesforce"
+   ],
+   "investors": [
+    "CVS Health Ventures",
+    "Salesforce",
+    "Khosla Ventures",
+    "Greensands Equity",
+    "AME Cloud Ventures",
+    "E12",
+    "Mitsui",
+    "Nemours Children's Hospital"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.8,
+   "exclude_reason": null,
+   "round_type": "Series B",
+   "announced_date": "2026-12-17",
+   "group_key": "7cea460efc40",
+   "candidate_ids": [
+    "7cea460efc40"
+   ],
+   "company": "Ellipsis Health",
+   "amount_usd": 70000000,
+   "stage_bucket": "Early Stage Venture",
+   "ai_ml_rationale": "Builds Sage, an AI care manager.",
+   "description": "Healthcare AI company whose Sage AI care manager supports care management and post-discharge follow-up.",
+   "evidence": {
+    "amount": "Ellipsis Health Raises $70 Million Series B",
+    "round": "Series B",
+    "lead": "co-led by CVS Health Ventures and Salesforce",
+    "investors": "Khosla Ventures, Greensands Equity, AME Cloud Ventures, E12, Mitsui, and Nemours Children's Hospital"
+   },
+   "source_urls": [
+    "https://www.modernhealthcare.com/health-tech/ai/mh-tracking-ai-healthcare-live-updates/",
+    "https://www.morningstar.com/news/business-wire/20261217064709/ellipsis-health-raises-70-million-series-b-to-build-the-ai-clinical-operating-system-for-continuous-care",
+    "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "confidence": 0.5,
+   "exclude_reason": null,
+   "round_type": "Venture - Unspecified",
+   "announced_date": "2026-12-18",
+   "group_key": "nobel laureate dr steve",
+   "candidate_ids": [
+    "ff5957662ef4"
+   ],
+   "company": "Catharos",
+   "amount_usd": 68000000,
+   "stage_bucket": "Early Stage Venture",
+   "ai_ml_rationale": "Carbon capture engineering; no AI claim in title.",
+   "description": "Carbon capture company founded by Nobel laureate Steve Chu; raised $68M and acquired Flux XII.",
+   "evidence": {
+    "amount": "Catharos Raises $68 Million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/nobel-laureate-dr-steve-chus-catharos-raises-68million-and-acquires-flux-xii-to-engineer-carbon-capture-for-commercial-deployment/2494327"
+   ]
+  }
+ ]
+}
