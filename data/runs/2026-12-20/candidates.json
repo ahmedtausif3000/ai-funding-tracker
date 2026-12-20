@@ -1,0 +1,918 @@
+{
+  "run_date": "2026-12-20",
+  "generated_at": "2026-12-20T10:09:44.886Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 55
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 55
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 22
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 41
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 17
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 14
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 27
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 50
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 50
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 48
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 26
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 100
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 825,
+    "prefiltered": 100,
+    "dropped": {
+      "not_funding": 308,
+      "no_ai_hint": 77,
+      "below_min": 68,
+      "fund_close": 34,
+      "seen": 84,
+      "duplicate_link": 149,
+      "known_round": 73,
+      "noise": 5
+    },
+    "groups": 67,
+    "selected_groups": 24,
+    "candidates": 27,
+    "articles_fetched": 16,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "new zealand startup",
+      "company_guess": "New Zealand Startup",
+      "amount_hint_usd": 128000000000,
+      "candidate_ids": [
+        "30043d4c37c4"
+      ]
+    },
+    {
+      "key": "indias deep tech firms",
+      "company_guess": "India's deep tech firms",
+      "amount_hint_usd": 3100000000,
+      "candidate_ids": [
+        "743c16ba088b",
+        "bd77506ddc45"
+      ]
+    },
+    {
+      "key": "wowtale global weekly 9",
+      "company_guess": "[WOWTALE Global Weekly #9]",
+      "amount_hint_usd": 3000000000,
+      "candidate_ids": [
+        "836ef102071f"
+      ]
+    },
+    {
+      "key": "adabas & natural",
+      "company_guess": "Adabas & Natural",
+      "amount_hint_usd": 2000000000,
+      "candidate_ids": [
+        "a02a9b6483d8"
+      ]
+    },
+    {
+      "key": "ninjaone",
+      "company_guess": "NinjaOne",
+      "amount_hint_usd": 500000000,
+      "candidate_ids": [
+        "9a9a28af506d"
+      ]
+    },
+    {
+      "key": "where is india startup",
+      "company_guess": "Where Is India Startup",
+      "amount_hint_usd": 398600000,
+      "candidate_ids": [
+        "63a7a7f9b27b"
+      ]
+    },
+    {
+      "key": "fulcrum therapeutics",
+      "company_guess": "Fulcrum Therapeutics",
+      "amount_hint_usd": 245000000,
+      "candidate_ids": [
+        "fb709b646dfd"
+      ]
+    },
+    {
+      "key": "nc life sciences news",
+      "company_guess": "NC Life Sciences News",
+      "amount_hint_usd": 245000000,
+      "candidate_ids": [
+        "69f15f2fb4ad"
+      ]
+    },
+    {
+      "key": "j2 ventures",
+      "company_guess": "J2 Ventures",
+      "amount_hint_usd": 150000000,
+      "candidate_ids": [
+        "15d19a6833e5"
+      ]
+    },
+    {
+      "key": "zenatech",
+      "company_guess": "ZenaTech",
+      "amount_hint_usd": 120000000,
+      "candidate_ids": [
+        "34165f4a2dfc"
+      ]
+    },
+    {
+      "key": "motai",
+      "company_guess": "Motai",
+      "amount_hint_usd": 110000000,
+      "candidate_ids": [
+        "b0b2576fe770"
+      ]
+    },
+    {
+      "key": "b c vacancy tax",
+      "company_guess": "B.C. vacancy tax",
+      "amount_hint_usd": 77000000,
+      "candidate_ids": [
+        "e11a224928ce"
+      ]
+    },
+    {
+      "key": "us dac developer",
+      "company_guess": "US DAC developer",
+      "amount_hint_usd": 68000000,
+      "candidate_ids": [
+        "cb59f17e0b44"
+      ]
+    },
+    {
+      "key": "serbia",
+      "company_guess": "Serbia",
+      "amount_hint_usd": 60000000,
+      "candidate_ids": [
+        "c9b11339bfa7",
+        "9257b721fcbf"
+      ]
+    },
+    {
+      "key": "tanzania ranks 5th in",
+      "company_guess": "Tanzania Ranks 5th in",
+      "amount_hint_usd": 52000000,
+      "candidate_ids": [
+        "0e444ae9f630"
+      ]
+    },
+    {
+      "key": "scale asia ventures",
+      "company_guess": "Scale Asia Ventures",
+      "amount_hint_usd": 45000000,
+      "candidate_ids": [
+        "1101a6f18740"
+      ]
+    },
+    {
+      "key": "beat chicago fintech",
+      "company_guess": "Beat: Chicago fintech",
+      "amount_hint_usd": 42000000,
+      "candidate_ids": [
+        "7fbebe7fd0d4"
+      ]
+    },
+    {
+      "key": "sterling",
+      "company_guess": "Sterling",
+      "amount_hint_usd": 30000000,
+      "candidate_ids": [
+        "2f6ebd13e0f3",
+        "88a9cb1cbb34"
+      ]
+    },
+    {
+      "key": "virtual pediatric obesity clinic",
+      "company_guess": "Virtual Pediatric Obesity Clinic",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "918915fa5420"
+      ]
+    },
+    {
+      "key": "moneymoon",
+      "company_guess": "Moneymoon",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "8b9757c2db82"
+      ]
+    },
+    {
+      "key": "pretty things online",
+      "company_guess": "Pretty Things Online",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "06ed9e88a372"
+      ]
+    },
+    {
+      "key": "bangladesh",
+      "company_guess": "Bangladesh-",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "b6e2af27e92d"
+      ]
+    },
+    {
+      "key": "psls big money raid on",
+      "company_guess": "PSL's big-money raid on",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "a60174c7c874"
+      ]
+    },
+    {
+      "key": "seeds",
+      "company_guess": "Seeds",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "558c707fdc60"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "30043d4c37c4",
+      "title": "New Zealand Startup Lands Safety Technology Deal for Dubai’s $128 Billion Airport",
+      "publisher": "Aviation A2Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMUlHMERwaFV3SDdsRno5bmpTenFSXzZNMzZqZTBKbGNGNWxYZFU0WWwySDVYcHQxWl9jc0RuUXpDSzZ5R2M3Z3ZTX2lvU0UyRVFfMG9hZzl0N1c3N1Bia2lGaUlPdnVuZWpXUHJKYkFQdWtid3lma084aGVPaUdfTWJydmVaOWpuZGFfQnUxWHgzVVVoZ1hfUDBTc0N0eHh4SGNwaS1UZGc1bDI4eHU0cmx0OEVaY0N0YU1HWmgydFRYODA?oc=5",
+      "published_at": "2026-12-20T00:37:00.000Z",
+      "publisher_url": "https://aviationa2z.com",
+      "snippet": "New Zealand Startup Lands Safety Technology Deal for Dubai’s $128 Billion Airport Aviation A2Z",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 128000000000,
+        "currency": "USD",
+        "raw": "$128 Billion"
+      },
+      "company_guess": "New Zealand Startup",
+      "group_key": "new zealand startup",
+      "group_rank": 0,
+      "resolved_url": "https://aviationa2z.com/index.php/2026/12/20/new-zealand-startup-lands-safety-technology-deal-for-dubais-128-billion-airport/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "743c16ba088b",
+      "title": "India's deep tech firms raise record $3.1 billion in 2026, funding rounds fall 42%: Tracxn",
+      "publisher": "ET Manufacturing",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRFN3NE9NRXlMeENBVHRUTWVDamtBT0RCd1NNTDRpbnY3V1hTcWF3OFVyT1BVUS1HZUpQcjFoenBzZlBHZEUwZVhHTlZDMVlLYXJoanJCMVctUUFIZmRMWEdxTVRHaE9pcmFyZmhxa1ZxVnRzbmpCX2V0WGdwcTZWSmhaS2o3UnlJVmRTRThDUHRmbFZVSDhSTEJ4OFNkeXNlSmw2dzVaaVM5WFh3WlFPY1FWRDlBTWM3dzc5VUR4SHI1TUVlUDRrLS14NmVHTEhaU3oydGx5RTVYbDhqUU1rSnBGd3lIS1ZuV0Z6aGsyRETSAfYBQVVfeXFMUGR2OWVYRDItWHFlbFQ4ZEFTTWVDZ1lrcWtTQWN2SUVucjRlaEJyakJLZWUxQl9ibWFFS3Axd1Frc3lZZ3V4b2hLQlZjQW1OZlhRTGZzVmFCRFI2MjNEUDZ3NkZPaVlJRzJHV2k2SDZ1OU0zQkxndnl2SzFPX1VqTU5ncF9YZFc1RGxXQWZTdDVkVUQyRnJCOFFyNzZwT3dwUnU5WmJEMmFma2Z0cUZhYkt1ZjdocnlDVnZpUGN0eHZ6ZGtsTlJIMGdVb1lRTU42cFBlLUtqMmRBOWxvQm13RWI3VmtsWDJ1c3BIcjZaS0FJX3JlX0hR?oc=5",
+      "published_at": "2026-12-18T13:56:54.000Z",
+      "publisher_url": "https://manufacturing.economictimes.indiatimes.com",
+      "snippet": "India's deep tech firms raise record $3.1 billion in 2026, funding rounds fall 42%: Tracxn ET Manufacturing",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 3100000000,
+        "currency": "USD",
+        "raw": "$3.1 billion"
+      },
+      "company_guess": "India's deep tech firms",
+      "group_key": "indias deep tech firms",
+      "group_rank": 0,
+      "resolved_url": "https://manufacturing.economictimes.indiatimes.com/news/hi-tech/indias-deep-tech-firms-raise-record-3-1-billion-in-2026-funding-rounds-fall-42-tracxn/136853678",
+      "text": "Hi-Tech\n3 min Read\nIndia's deep tech firms raise record $3.1 billion in 2026, funding rounds fall 42%: Tracxn\nThe Report shows capital concentrating in fewer, larger deals, with Bengaluru accounting for 51% of total funding. The sector added seven unicorns during the year, compared with none in 2025.\nETManufacturing Desk\nETManufacturing\nPublished On Dec 18, 2026 at 06:53 PM IST\nSet ETManufacturing as your preferred source on Google\nShare Icon\nCopy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on Facebook\nBookmark\nComment\nA representative picture.\nIndia's deep tech companies raised a record $3.1 billion in 2026, up 38 per cent from $2.3 billion in 2025, even as the number of funding rounds fell 42 per cent to 348, according to Tracxn's latest Annual 2026 report.\nThe report said this is the highest funding level across the periods covered since 2019. The report covers time period between January 1, 2026 and December 16, 2026.\nFewer rounds and fewer first-time funded companies point to capital concentrating in fewer companies and larger deals, the report said.\nThe average round grew to $8.9 million from $3.8 million in 2025. First-time funded companies fell 53 per cent to 84 from 177. Series A and later rounds fell 9 per cent to 106 from 117.\nNeysa, a Mumbai-based provider of AI cloud infrastructure, raised the year's largest round, a $325 million Series B in February. TVS Capital Funds , 360 One and Nexus Venture Partners were among its backers.\nThe round alone made up 10 per cent of total funding. The 10largest rounds together raised $1.6 billion, or 51 per cent of the total.\nBengaluru-based Sarvam, a developer of a sovereign AI platform, raised $255 million in a Series B in June and a further $90.4 million in August. NUVACORE, a developer of processors for AI, raised $200 million in a Series A in November from Coatue and Arm.\nBy stage, early stage funding rose 71 per cent to $1.9 billion, or 62 per cent of the total. It made up 94 per cent of the $847 million increase over 2025. Late stage funding rose 21 per cent to $795 million. Seed funding fell 18 per cent to $390 million, across 242 rounds against 478, the report noted.\nIndia has 11,640 deep tech companies, of which 2,250 have raised funding. Their cumulative equity funding stands at $14.3 billion.\nBengaluru leads, Mumbai second Bengaluru-based companies raised $1.6 billion, or 51 per cent of the total, against a 38 per cent share in 2025, when they raised $845 million. Sarvam, Emergent and NUVACORE were the city's three largest raisers.\nMumbai came second with $541 million, or 18 per cent, up from $118 million and a 5 per cent share in 2025. Neysa and Yotta together raised $475 million there. Noida was third with $294 million, or 10 per cent, down from $385 million in 2025. Innovaccer's $150 million Series F was its largest round.\nSeven new unicorns, fewer exits The sector added seven unicorns in 2026, against none in 2025. Esyasoft turned unicorn in January, followed by Neysa in February, Skyroot Aerospace in May, Sarvam in June, Emergent in July, NUVACORE in November and Raphe in December. Four of the seven are based in Bengaluru. India accounted for seven of the 138 new unicorns in global deep tech.\nAcquisitions fell to 14 from 15 in 2025. Marico bought Bengaluru-based Cosmix for $24.9 million in February, Nippo bought Bengaluru-based Aidin Technologies for $8.2 million in April, and Thermax bought Bengaluru-based ExactSpace for $3.4 million in February. Ten of the 14 deals had no disclosed price.\nPublic listings fell to five from six. Molbio Diagnostics listed in August at a market cap of $973 million, Kusumgar in July at $456 million and Tonbo Imaging in October at $423 million.\nComments\nWhat are your thoughts?",
+      "text_status": "ok"
+    },
+    {
+      "id": "bd77506ddc45",
+      "title": "Deep tech gets richer, startup pool shrinks",
+      "publisher": "The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdjR6c01Jb1hZYmpnMW0wRUpXRkJsajF0dlJ4ejdzOFhEcy1qbGJwQllnX0pkN0JVaXdtWERjVUpUTnJ4TFB0V0s4M0k2VUZ6UWMyYzIzVlJ4VG5KTXNuWGpoaUZCdDJ2X1lLNWlfSEtrM3Nmd2pKalhTZElRM2dWTlljREF2S0d2MHBRRU8zcnFaMXFKeERGcG04c9IBogFBVV95cUxQc0Z6OHp5X3FOdGtqemljMWRlMUJiTWRWQkZGVDAyLXB5THo0U2JVSWJObl9IWWl3SEgxME52WkptT2dCVDcwY0FnNU1qamh6WW9FWGhuSkRTdVBXN0NGdEh3clNqZnhPVHg4NW5RcUpIaHNMcmdsTG9GWVh1SW9fdHBSaVFzTk1Ed3FEY0ZzcFBDOEVIanVBa1hvZlJyNFdBSWc?oc=5",
+      "published_at": "2026-12-19T00:58:56.000Z",
+      "publisher_url": "https://www.financialexpress.com",
+      "snippet": "Deep tech gets richer, startup pool shrinks The Financial Express",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Deep tech",
+      "group_key": "indias deep tech firms",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "836ef102071f",
+      "title": "[WOWTALE Global Weekly #9] Ramp's $3B Round and Physical Intelligence's $1.5B Lead a Week That Funded Agents, Their Security and the Physical World",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PMEJ1aEF4eXVpYkZ5Zk52Y01Gb3pUR21hTDlaYUczbzVVVnlpVElRMEM4UkFHT0xJTnpIcXVjWjlnT0o4TEtwZFlrZ3pJcFhYY0ZN?oc=5",
+      "published_at": "2026-12-20T03:42:38.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "[WOWTALE Global Weekly #9] Ramp's $3B Round and Physical Intelligence's $1.5B Lead a Week That Funded Agents, Their Security and the Physical World Wowtale",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 3000000000,
+        "currency": "USD",
+        "raw": "$3B"
+      },
+      "company_guess": "[WOWTALE Global Weekly #9]",
+      "group_key": "wowtale global weekly 9",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world",
+      "text": "WOWTALE Global Weekly Global startup and technology signals, curated weekly\nby WOW TALE · Dec 14 – Dec 20, 2026\nRamp raised $3 billion at a $78 billion valuation, Physical Intelligence raised about $1.5 billion at $20.6 billion, and Cyera raised $1 billion at $20 billion. AI agent platforms, the security companies built to protect them, and robots, reactors and chips each drew large rounds in the same week.\nDaily global coverage at WOWTALE English → | 한국어로 보기: Wowtale.net →\nLEAD STORY\nBusiness Software and Agent Platforms Raise at Ever Higher Valuations\nRamp raised $3 billion at a $78 billion valuation in a round led by Coatue, with annualized revenue expected to top $2.5 billion by year-end. ClickHouse raised a $500 million Series E led by Goldman Sachs Alternatives at a $25 billion valuation, up from $15 billion in January, as AI agents strain data infrastructure. Perplexity closed a round at a $35 billion valuation with substantial Nvidia backing, citing 4.5x revenue growth and a shift from search to enterprise work agents.\nAgent platforms raised early money at large sizes. Hyperagent, spun out of Airtable, raised a $60 million seed from Benchmark, Thrive Capital, Coatue, Greenoaks and Y Combinator and previewed a multiplayer Hyperagent 2.0. All Purpose launched with $180 million led by NEA to configure teams of AI agents for enterprises and governments. Manifest, from the team behind the open-source agent testing tool Harbor, launched with a $60 million seed co-led by a16z and Laude Ventures. Teamworks raised $390 million led by Hg and closed its Synergy Sports acquisition at a valuation above $2.1 billion.\nThe open standard that Sierra and Meta announced in October for how personal AI agents work with businesses now has more than 100 design partners , including Korea’s Pickle.\nSpending, data and agent work each raised at scale, and the base for agents is being built in both software and standards.\nAs Agents Spread, the Companies That Secure Them Raise Too\nCyera raised a $1 billion Series H led by Cyberstarts at a $20 billion valuation, up from $12 billion in June, to build security for AI agents. Irregular, a frontier AI security lab, raised a $200 million Series B at a $1.5 billion valuation led by Greenoaks. Doppel raised a $150 million Series D led by 9Yards Capital at a $1.25 billion valuation to fight phishing and impersonation. Aurascape raised a $55 million Series B co-led by Seligman Ventures and Mayfield and unveiled its Zero Bypass AI Security Platform.\nResearch that looks inside models drew money as well. Goodfire raised a $200 million Series C led by NEA, ten months after its Series B, to read model internals with frontier labs.\nData security, model security, social-engineering defense and interpretability each raised nine-figure or near-nine-figure rounds.\nRobots, Reactors and Chips Fund the Physical Side of AI\nPhysical Intelligence raised about $1.5 billion , led by Avenir and Lux Capital according to Forbes, at a $20.6 billion valuation to build general-purpose AI for robots. Westmag raised an $80 million Series A co-led by a16z and Lightspeed to build robot actuators and drone motors, bringing total funding to $94 million. Aktoria Robotics raised a $6 million seed led by Accel to collect teleoperation data from robots working in real facilities.\nEnergy and compute hardware followed. Antares raised a $465 million Series D at a $4 billion valuation led by Paradigm, four months after its Series C. SHINE raised more than $300 million in Series F equity and credit, lifting total funding above $1.3 billion. 1AU emerged from stealth with $325 million in seed and Series A funding at a $1.6 billion valuation to build laser and microwave weapons on semiconductor chips. Ceres, formerly Opticore, emerged from stealth with $65 million led by Maverick Silicon to compute AI inference with light. Halter raised a $255 million Series F led by Blackbird at a $5.3 billion valuation, more than double its value at the start of the year.\nRobot models, actuators, reactors, isotopes, chips and ranch fencing each found large investors in the same seven days.\nMedicine and Research Get Their Own Large Rounds\nGRAIL’s Galleri became the first FDA-approved multi-cancer detection test ; it looks for signals of about 100 cancer types from one blood draw, and the self-pay price was cut from $949 to $799. Polyphron raised an $82 million Series A led by Oak HC/FT to predict drug response from engineered human tissue with AI. Edison Scientific raised a $70 million seed to build AI scientists for drug discovery, and Airfield Bio launched with a $285 million Series A for a dual-target COPD antibody.\nAlso This Week\nLaunchpoint Raises $45M Series A From Goodwater and GV to Automate Creator Marketing · Marketing\nEllipsis Health Raises $70M Series B for Its AI Care Manager Sage · Healthcare\nRivan Raises $100M Series B to Make Natural Gas From Sunlight · Energy\nCrux Raises $100M Series C to Modernize How Clean Energy Infrastructure Gets Financed · Climate\nCalcore Raises €31M Seed to Build AI Factories Next to Europe’s Power · Infrastructure\nVertical Emerges From Stealth With $15M Seed for an Autonomous Engineer · AI\nLore Space Emerges From Stealth With $10M to Fly Science Missions to Mars, No Defense Work · Space\nThinking Machines Lab Unveils Inkling Interaction, a Real-Time AI That Sees, Hears and Works at Once · AI\nWhat We’re Seeing\nRamp, ClickHouse and Perplexity show business software and agent platforms raising at valuations that moved up sharply within months.\nCyera, Irregular, Doppel, Aurascape and Goodfire show money flowing to the companies that secure and inspect AI agents.\nPhysical Intelligence, Westmag, Antares, SHINE, 1AU and Ceres show robot models, reactors and chips drawing large rounds together.\nPolyphron, Edison Scientific, Airfield Bio and the FDA’s Galleri approval show AI and clinical research funded and moving in the same week.\nThis Week in Korea\nKorea Eximbank invested about USD 15 milli",
+      "text_status": "ok"
+    },
+    {
+      "id": "a02a9b6483d8",
+      "title": "Adabas & Natural Secures ICG-Led Continuation Vehicle Investment At €2 Billion Valuation",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/adabas-natural-secures-icg-led-continuation-vehicle-investment-at-e2-billion-valuation/",
+      "published_at": "2026-12-19T18:33:45.000Z",
+      "publisher_url": null,
+      "snippet": "Adabas & Natural (A&N), a provider of mission-critical database and application infrastructure software, has announced that ICG Strategic Equity is leading a continuation vehicle investment in the company at a €2 billion valuation. Silver Lake will continue to manage A&N in partnership with ICG and the company's management team as the business enters what it describes as its next chapter of accelerated growth, backed by structural AI tailwinds.\nThe post Adabas & Natural Secures ICG-Led Continuation Vehicle Investment At €2 Billion Valuation appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 2000000000,
+        "currency": "EUR",
+        "raw": "€2 Billion"
+      },
+      "company_guess": "Adabas & Natural",
+      "group_key": "adabas & natural",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/adabas-natural-secures-icg-led-continuation-vehicle-investment-at-e2-billion-valuation/",
+      "text": "Adabas & Natural Secures ICG-Led Continuation Vehicle Investment At €2 Billion Valuation\nBy Amit Chowdhry\nYesterday at 1:33 PM\nAdabas & Natural Secures ICG-Led Continuation Vehicle Investment At €2 Billion Valuation\nAdabas & Natural (A&N), a provider of mission-critical database and application infrastructure software, has announced that ICG Strategic Equity is leading a continuation vehicle investment in the company at a €2 billion valuation. Silver Lake will continue to manage A&N in partnership with ICG and the company’s management team as the business enters what it describes as its next chapter of accelerated growth, backed by structural AI tailwinds.\nThe transaction gives Silver Lake’s existing investors a choice between taking a substantial cash distribution and staying invested for additional value creation. A&N said the deal underscores its growth trajectory as demand rises for modern, mission-critical infrastructure software.\nUnder Chief Executive Officer Hans Roth, A&N is focused on continued investment in product innovation, including AI-driven capabilities. It also aims to help customers modernize and extend their mission-critical systems while maintaining the performance and reliability those systems depend on.\nA&N is Software AG’s original database and application infrastructure business. Since acquiring Software AG in September 2023, Silver Lake has carried out a comprehensive strategic transformation of the company. That included divesting several businesses and establishing A&N and ARIS as independent, focused software platforms. A&N now operates as a standalone platform serving some of the world’s largest enterprises and government organizations.\nA&N provides a non-relational transactional database and application software suite with its own programming language and development environment. It processes billions of transactions for essential business and government processes across mainframe, Linux, and cloud platforms.\nThe transaction is expected to close in the first quarter of 2027, subject to regulatory approvals and other closing conditions. After closing, ARIS will remain a separate, independent company fully owned and controlled by Silver Lake.\nSilver Lake has roughly $131 billion in combined assets under management and committed capital. ICG manages $145 billion in assets.\nThe deal traces back to Silver Lake’s purchase of Software AG. Pulse 2.0 reported that Silver Lake completed a public tender offer to acquire Software AG for about $2.6 billion . It also covered IBM’s agreement to buy StreamSets and webMethods from Software AG for €2.13 billion in cash, when the company was majority owned by Silver Lake.\nICG has also been raising capital in Europe. It closed ICG Europe Fund IX at €12 billion , a 50% increase over its predecessor.\nSingle-asset continuation vehicles of this size are drawing investors. Montagu closed a €2 billion single-asset continuation vehicle to extend its investment in IoT connectivity provider Wireless Logic.\nKEY QUOTES:\n“A&N plays an important role in powering the operations of some of the world’s largest organizations and has tremendous opportunity to build on its strong foundation and accelerate long-term growth through investing in innovation. Together with management, we have re-established A&N as an independent, foundational software platform. We are pleased to continue to support the new CEO Hans and the team and to welcome ICG as a new investment partner in A&N’s next chapter while also delivering the choice of a substantial cash distribution or an additional value creation opportunity to our existing investors.”\nChristian Lucas, Managing Partner, Silver Lake, and Chairman of the Board, A&N and Software GmbH\n“For decades, A&N has helped some of the world’s most important organizations operate their most critical systems with exceptional performance and reliability. With the continued support of Silver Lake, we are well positioned to accelerate innovation, expand our capabilities and help public and private sector customers modernize their technology environments for the AI era, from the mainframe to the cloud, while protecting the systems and maintaining the data sovereignty at the heart of their operations. This is an exciting next chapter for A&N, our customers and our employees.”\nHans Roth, Chief Executive Officer, A&N\n“A&N is a highly differentiated business with a strong market position, longstanding customer relationships and an essential role in supporting some of the world’s most important enterprises. We see significant potential to build on this foundation and support the company’s next phase of growth. We look forward to partnering with Silver Lake and Hans and his team to capitalize on the opportunities ahead and create long-term value.”\nAdi Bhagwat, Head of Europe, ICG Strategic Equity\nSources for the added context (not for publication): the four Pulse 2.0 articles linked above (Silver Lake/Software AG, IBM/StreamSets and webMethods, ICG Europe Fund IX, Montagu/Wireless Logic).\nNotes: The Software AG tender offer and IBM links are direct (parent company history and a prior divestiture). The ICG Europe Fund IX link is context-only, because it is a different ICG strategy from the Strategic Equity team leading this deal. The Montagu link is a context-only peer continuation vehicle of similar size. Pulse 2.0 had no direct A&N or ARIS coverage. The Silver Lake tender article is a fund-closing piece that mentions the Software AG deal, so I attributed only the tender offer and its approximate price from it. The release attributes the Lucas chairmanship to “A&N and Software GmbH”, and I kept that wording; you may want to confirm the entity name. No cash distribution amount, stake sizes, or advisors were disclosed, so I said nothing about terms and there is no Support paragraph. I removed the Business Wire dateline, subhead line, ICG ticker and footnote, all About sections, and website and LinkedIn links. I cut the “best-in-cla",
+      "text_status": "ok"
+    },
+    {
+      "id": "9a9a28af506d",
+      "title": "NinjaOne Secures $500 Million to Strengthen AI-Driven IT Management",
+      "publisher": "n24.com.tr",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNm42YkU5a3V3eHpDWno5SEhhZXMyZ1BKaWQ0VnY4REZSZWt1UEhZUTAtSEh6cU1SZXVLeXFrZnljSGNWZGFZWnVOZzRxdE4tZVlKU1BremsxVUtKQW1KbkQwLXZlam5va0JHY25ickk1TGQ3YnFqaDBXYWhWdDBuc25vbXRxWXZHdVhUSUlfS0pwS1JUYWVaNEVpT2w1dw?oc=5",
+      "published_at": "2026-12-20T08:32:41.000Z",
+      "publisher_url": "https://n24.com.tr",
+      "snippet": "NinjaOne Secures $500 Million to Strengthen AI-Driven IT Management n24.com.tr",
+      "source_feed": "gnews-5",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 500000000,
+        "currency": "USD",
+        "raw": "$500 Million"
+      },
+      "company_guess": "NinjaOne",
+      "group_key": "ninjaone",
+      "group_rank": 0,
+      "resolved_url": "https://n24.com.tr/en/sectoral/ninjaone-secures-500-million-to-strengthen-ai-driven-it-management",
+      "text": "Sectoral\nNinjaOne Secures $500 Million to Strengthen AI-Driven IT Management\nNinjaOne has raised $500 million in Series C extensions, bringing its valuation to $5 billion. The funding round was led by ICONIQ Growth and CapitalG, the independent investment arm of Alphabet, with participation from private investors. This investment reinforces the company's position in the IT management sector while maintaining a founder-led structure, as Sal Sferlazza and Chris Matarese retain majority control over the board and voting powe\nDeniz Akerman\n·\n25 February 2025 09:23\n·\n3 min read\n·\n17,582 reads\nGoogle'a Ekle\nNinjaOne has raised $500 million in Series C extensions, bringing its valuation to $5 billion . The funding round was led by ICONIQ Growth and CapitalG , the independent investment arm of Alphabet , with participation from private investors. This investment reinforces the company's position in the IT management sector while maintaining a founder-led structure , as Sal Sferlazza and Chris Matarese retain majority control over the board and voting power. The company has achieved this milestone without incurring debt, emphasizing its financial stability.\nExpanding AI-Powered Endpoint Management\nWith businesses increasingly dependent on digital infrastructure, endpoint management has become a key priority for IT teams. NinjaOne provides an automated platform for monitoring, patch management, and security across a wide range of organizations. The company continues to refine its solutions, aiming to make IT operations more seamless and efficient.\nSal Sferlazza , CEO and co-founder, stated that NinjaOne is committed to investing in platform innovation to enhance endpoint and patch management, making the process \"as easy and autonomous as possible.\" He emphasized the role of endpoints in modern businesses, adding that supporting users and their devices will be crucial to customer success in the coming years.\nUtilizing the New Investment\nThe newly secured funding will primarily focus on research and development in autonomous endpoint management, automated patching, and security enhancements . Additionally, the company plans to expand IT management capabilities to improve user experience and operational efficiency.\nA significant portion of the funds will also support NinjaOne ’s $262 million acquisition of Dropsuite , a SaaS provider specializing in data protection and backup solutions. This move will strengthen the company's data security capabilities. Moreover, part of the investment will be allocated to maintaining a high level of customer support, ensuring continued improvements in service quality.\nGrowing Global Presence and Industry Recognition\nWith over 24,000 customers in more than 120 countries , NinjaOne serves major brands such as Nvidia , Lyft, Cintas, Vimeo, HelloFresh, The King’s Trust , and Porsche . Over the past year, the company has made notable advancements, including:\nInitiating the acquisition of Dropsuite ,\nBeing recognized as a Representative Vendor in Gartner's Market Guide for Endpoint Management Tools ,\nReleasing 20 product updates, including NinjaOne AI for Patch Sentiment and Mobile Device Management (MDM) ,\nSecuring a Champion position in the Canalys RMM and PSA Leadership Matrix 2025 .\nDerek Zanutto , General Partner at CapitalG , highlighted NinjaOne 's potential, noting that its platform is redefining automated endpoint management while delivering tangible results for customers and partners. He also pointed to the company's strong culture and leadership as key factors in its market strength.\nInvestor Confidence and Future Outlook\nThe increased investment from ICONIQ Growth and CapitalG reflects confidence in NinjaOne ’s long-term trajectory. Roy Luo , General Partner at ICONIQ Growth , stated that Sal Sferlazza and Chris Matarese have developed a sophisticated yet user-friendly platform, particularly at a time when endpoint expansion is accelerating.\nUnlike many private-equity-backed firms that prioritize cost-cutting, NinjaOne continues to focus on reinvesting in customer value and product innovation. Chris Matarese , President and CFO, emphasized that while many companies reduce services to increase profitability, NinjaOne remains committed to investing more to enhance customer value .\nWith this funding , NinjaOne aims to further advance AI-driven IT management solutions, reinforcing its role in the evolving landscape of IT automation.\nShare This News\nBildir\nX\nWhatsApp\nFacebook\nSimilar Content\nEOS to Acquire German Defence Tech Firm ATS for 50 Million Euros\n19 December 2026\nsimpleclub Secures €10 Million From Mayfair for US Expansion\n19 December 2026\nXIOS/3 Secures €12 Million to Streamline AI-Generated Software\n19 December 2026\nMonzo Secures $500 Million as European Tech Funding Tops €1.8B\n18 December 2026\nCrux Secures $100M Series C to Expand Energy Finance Platform\n18 December 2026\nYield Lab Europe Secures €50 Million to Fund AgriTech Startups\n18 December 2026",
+      "text_status": "ok"
+    },
+    {
+      "id": "63a7a7f9b27b",
+      "title": "Where Is India Startup Funding Flowing? 34 Deals Raised $398.6 Million This Week",
+      "publisher": "Sahyadri Startups",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdEwyY2dQWFNZVWwxV043WE5rV1oyTC1jYzAwUThFRlcwT1lrdVl2VmlreXR4NWZ1UENFRDVaMWtQVTFELXEyZ1VROGVSSm5RbWdpM1N2U2lpdDdFWmd0QTRfNGQ2ckxCLXk2Y0hkVlp3SFFEWjFOR2NtX3hiV2FHZ1NB?oc=5",
+      "published_at": "2026-12-18T11:02:24.000Z",
+      "publisher_url": "https://sahyadristartups.com",
+      "snippet": "Where Is India Startup Funding Flowing? 34 Deals Raised $398.6 Million This Week Sahyadri Startups",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 398600000,
+        "currency": "USD",
+        "raw": "$398.6 Million"
+      },
+      "company_guess": "Where Is India Startup",
+      "group_key": "where is india startup",
+      "group_rank": 0,
+      "resolved_url": "https://sahyadristartups.com/spotlight/india-startup-funding-weekly-tracker/",
+      "text": "Home &rsaquo; Spotlight &rsaquo; Where Is India Startup Funding Flowing? 34 Deals Raised $398.6 Million This Week\nWhere Is India Startup Funding Flowing? 34 Deals Raised $398.6 Million This Week\nSpotlight Posted on December 18, 2026 &bull; Updated December 18, 2026 &mdash;by Salil Urunkar\nShare\nShare on WhatsApp\nShare on X\nShare on LinkedIn\nShare on Telegram\nPune: India Startup Funding reached $398.6 million during December 11–17, 2026, as a sharp increase in late-stage investments pushed weekly fundraising to its highest level in the three-week comparison.\nThe latest weekly tracker by Sahyadri Startups, in association with Tracxn, recorded 34 funding rounds, compared with 21 rounds worth $248 million in the previous week.\nJoin our WhatsApp community Subscribe to our email newsletter\nThe 60.71% week-on-week increase was largely driven by large transactions involving established startups. Innovaccer’s $150 million Series F round alone accounted for nearly 38% of the total capital raised, while investments in Constl, TBX and SOLARA further strengthened the week’s fundraising numbers.\nThe latest funding total was also 36.07% higher than the $293 million recorded between November 27 and December 3.\nHowever, the increase was not evenly distributed across funding stages, with late-stage transactions accounting for the bulk of the capital.\nLate-Stage Investments Account for Nearly 72% of Weekly Funding\nThe shift in distribution was one of the most significant developments during the week.\nLate-stage companies raised $286.6 million, representing 71.9% of the total funding. This was a substantial change from the previous week, when late-stage funding was absent from the tracker.\nEarly-stage investments, covering Series A and Series B rounds, contributed $68.56 million, while seed and angel investments accounted for $43.45 million.\nThe stage-wise distribution was:\nFunding stage Dec 11–17 Share\nSeed and Angel $43.45 million 10.9%\nEarly Stage (Series A and B) $68.56 million 17.2%\nLate Stage (Series C and above, PE and unattributed) $286.60 million 71.9%\nTotal $398.62 million 100%\nThe contrast with the previous week is particularly notable. Between December 4 and December 10, early-stage funding accounted for approximately 96.6% of the capital raised, with $239.67 million invested in this category.\nThe latest figures suggest that large growth-stage transactions, rather than a broad increase in smaller funding rounds, were responsible for the weekly jump in India Startup Funding.\nInnovaccer, Constl and TBX Lead Weekly Funding Deals\nInnovaccer emerged as the largest fundraising contributor, securing $150 million in a Series F round. Founded in 2014, the company develops a healthcare operations platform that integrates data, insights and AI agents to streamline clinical and administrative workflows.\nGurugram-based Constl followed with a $60 million Series C round, while Mumbai-based TBX raised $30 million in another Series C transaction.\nThe activity also included consumer businesses, aerospace companies and emerging deeptech ventures. SOLARA raised $27 million in Series A funding, while Country Delight secured $25 million in a Series E round.\nThe 10 largest funding transactions were:\nStartup Funding raised\nInnovaccer $150 million\nConstl $60 million\nTBX $30 million\nSOLARA $27 million\nCountry Delight $25 million\nRaphe $21.6 million\nAI4M Technology $14.97 million\nVyomIC $11.5 million\nNabhDrishti $8.33 million\nASTRM $8.3 million\nThe presence of Raphe, VyomIC, NabhDrishti and ASTRM among the larger transactions also highlights the funding activity in aerospace, satellite technology and defence-related businesses.\nNoida-based Raphe develops unmanned aerial systems and aerospace technology solutions. Bengaluru-based VyomIC is building a low Earth orbit satellite constellation focused on positioning, navigation and timing services.\nNabhDrishti, another Bengaluru-based company, manufactures micro gas turbines for propulsion and power generation. ASTRM is developing AI-native defence technology, including autonomous battlefield systems and spatial intelligence solutions.\nPune-based AI4M Technology also featured among the top deals, raising approximately $15 million in seed funding. Its video analytics platform focuses on manufacturing operations and process control.\nBeyondSeed Tops Active Venture Capital Investors\nBeyondSeed was the most active investor in the December 11–17 period, participating in four funding rounds. Its investments included Joyspoon, Stroom, Kingdom Of Chess and Lemonlords.\nSpeciale Invest and Gujarat Venture Finance followed with three rounds each.\nSpeciale Invest participated in funding rounds involving VyomIC, UNMANND and PlasmaZen, while Gujarat Venture Finance backed VyomIC, Dopar Energy and 7RD.\nThe most active venture capital investors were:\nVenture capital firm Number of rounds Companies backed\nBeyondSeed 4 Joyspoon, Stroom, Kingdom Of Chess, Lemonlords\nSpeciale Invest 3 VyomIC, UNMANND, PlasmaZen\nGujarat Venture Finance 3 VyomIC, Dopar Energy, 7RD\nThe investor activity shows that seed-stage transactions continued alongside the larger growth-stage deals that dominated the overall funding value.\nFour Acquisitions and Three IPOs Add to Startup Exit Activity\nIndia’s startup ecosystem also recorded seven exit transactions during the week, comprising four acquisitions and three IPOs.\nThe acquisition activity included transactions across travel, consumer brands, skincare and education technology.\nOnline travel company Yatra was acquired by Ixigo for approximately $104 million, making it the largest acquisition recorded during the period.\nKwality Wall’s (India) acquired Mumbai-based ice cream brand Go Zero for approximately $46.7 million. The transaction is notable for the entry of an established consumer food business into the fast-growing better-for-you ice cream segment.\nNykaa acquired skincare brand 82°E for approximately $4.4 million, while Edumerge Solutions acquired Chennai-based sch",
+      "text_status": "ok"
+    },
+    {
+      "id": "fb709b646dfd",
+      "title": "Fulcrum Therapeutics closes Slate Medicines reverse merger, $245M raise",
+      "publisher": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObkliUU1RemU5QzM2OVJvUnhNOXJLdFFRWDNVblZOZ1pmRGhlSWJPcTU3MzVBMW80d3dhVTdGQVN1ZHBXVHJFQ0d3M1gyLUw2LV9sbjhZc253Qi1VQ0t4cmkzSUxMaUttX05YN0lydVlCOTNrTlFaLVBLZThvd3M3UURJUWtLQ0RUQUVGSGoxU195aVdf?oc=5",
+      "published_at": "2026-12-19T19:53:46.000Z",
+      "publisher_url": "https://mlq.ai",
+      "snippet": "Fulcrum Therapeutics closes Slate Medicines reverse merger, $245M raise MLQ.ai",
+      "source_feed": "gnews-g7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 245000000,
+        "currency": "USD",
+        "raw": "$245M"
+      },
+      "company_guess": "Fulcrum Therapeutics",
+      "group_key": "fulcrum therapeutics",
+      "group_rank": 0,
+      "resolved_url": "https://mlq.ai/news/fulcrum-therapeutics-closes-slate-medicines-reverse-merger-245m-raise/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "69f15f2fb4ad",
+      "title": "NC Life Sciences News: Slate’s $245M Financing, Opus Phase 3 Dosing & More",
+      "publisher": "BioBuzz",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQTFXTUxtRlQxLUFZZ25ndjFWOFFRblFtSGhXRy0tYlVndmRsa0NOeXR4eUtvOXlaVVFpaGV4TS1mUkMxRzVrOUNxSUFKVFhfYUVuRzZ0UjYyWktPVlp3NXRDY0F5cER4cm5tR0lvWERGbTBLdzk1UjRBUTlJYnl5S0JkeTdQVnFpTDFKUEJxRlhIWGM?oc=5",
+      "published_at": "2026-12-18T16:52:02.000Z",
+      "publisher_url": "https://biobuzz.io",
+      "snippet": "NC Life Sciences News: Slate’s $245M Financing, Opus Phase 3 Dosing & More BioBuzz",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 245000000,
+        "currency": "USD",
+        "raw": "$245M"
+      },
+      "company_guess": "NC Life Sciences News",
+      "group_key": "nc life sciences news",
+      "group_rank": 0,
+      "resolved_url": "https://biobuzz.io/news/nc-life-sciences-news-slate-s-245m-financing-opus-phase-3-dosing/",
+      "text": "BioHealth Capital Region Career & Professional Development People\nHatch Biotech Accelerator, Powered by Bessel, Celebrates Third Cohort at New Fairhope Home\nDecember 18, 2026",
+      "text_status": "thin"
+    },
+    {
+      "id": "15d19a6833e5",
+      "title": "J2 Ventures Raises $150 Million to Fuel Growth of Tech Startups with Dual-Use Applications",
+      "publisher": "n24.com.tr",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQUJ1ZS1qLUV6VnhNaGlaQjNPMWJfN3NsUVlqRkJhR2ZDR3VHaXJqdDlRV0hCQ29xSHhiQXNCNUlFWTRodUQwN05LN2o5UHpETUh6bklBVXNSMFBIS05UN004ZVJjMWdJVWJNaDZLMURNOGx3QVp5bUZtaTBiOUJXeFczdEVaa3g0MFhicE80UDZrel9sdkc5TE1XZUg0TmlEUGQzQVh5YU52YjVPQnBXRHFUUTlGRk5HYUV0NWFR?oc=5",
+      "published_at": "2026-12-20T08:30:17.000Z",
+      "publisher_url": "https://n24.com.tr",
+      "snippet": "J2 Ventures Raises $150 Million to Fuel Growth of Tech Startups with Dual-Use Applications n24.com.tr",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "$150 Million"
+      },
+      "company_guess": "J2 Ventures",
+      "group_key": "j2 ventures",
+      "group_rank": 0,
+      "resolved_url": "https://n24.com.tr/en/companies/j2-ventures-raises-150-million-to-fuel-growth-of-tech-startups-with-dual-use-applications",
+      "text": "Companies\nJ2 Ventures Raises $150 Million to Fuel Growth of Tech Startups with Dual-Use Applications\nJ2 Ventures, a deep-tech venture capital firm focusing on technologies crucial for both the private sector and national security, has successfully raised $150 million for its new Argonne Fund. This oversubscribed fund, which is majority veteran-owned and led, marks more than double the size of their previous fund, drawing support from major financial institutions including JP Morgan, MetLife, and the New Mexico State Investment Council.\nDeniz Akerman\n·\n5 July 2024 09:39\n·\n3 min read\n·\n18,801 reads\nGoogle'a Ekle\nJ2 Ventures , a deep-tech venture capital firm focusing on technologies crucial for both the private sector and national security, has successfully raised $150 million for its new Argonne Fund . This oversubscribed fund, which is majority veteran-owned and led, marks more than double the size of their previous fund, drawing support from major financial institutions including JP Morgan , MetLife , and the New Mexico State Investment Council .\nThe newly secured capital will enable J2 Ventures to further invest in startups with potential for government collaborations, utilizing technologies that promise significant returns with minimal correlation to traditional markets. J2 Ventures specializes in Advanced Computing , Cybersecurity , Telecom/Infrastructure , and Healthcare startups, assisting them in securing funding and contracts from military and other government branches to scale frontier technology products for broader markets.\n\"It is an honor to continue and significantly grow the impact we are having at J2 Ventures with our latest fund,\" said Alexander Harstrick , Managing Partner of J2 Ventures . \"The growth of our portfolio, the doubling down of existing LPs, and the attraction of some of the most sophisticated institutional investors is a great confidence boost. There is not only appetite for our model but a strong and rapidly growing interest. We are truly just getting started.\"\nJ2 Ventures has invested in over 25 companies, often drawing coinvestment from top-performing generalist venture capital funds. Notable among their investments are companies like Aalyria , Micron Biomedical , and Lumia Health , where J2 Ventures is the sole institutional financial backer.\nRaquel Bono , MD, Advisor to J2 Ventures and Former Director of the Defense Health Agency , commented, \"J2 Ventures is a special team doing fantastic work in places that I know firsthand need innovation now more than ever. I told the team I would only join if their intent was to swing for the fences, find solutions for the hardest challenges, and strive for durable change by bringing best-in-class capabilities to our men and women in uniform. I have not been disappointed; J2 Ventures has done more than hold up their end of the deal.\"\nIn 2021, J2 Ventures raised their $68 million inaugural fund. The team comprises seasoned professionals with extensive experience in healthcare, science, technology, and defense, uniquely positioning them to lead and invest in dual-use technology ventures. They have previously advised on over $3 billion worth of Department of Defense contracts for startups.\nJ2 Ventures is based in Boston and manages over $200 million in assets. The firm focuses on sectors critical to national security and private sector advancements, including advanced computing, cybersecurity, telecom and infrastructure, and healthcare. The fund is backed by some of the largest and most sophisticated limited partners globally, such as JP Morgan , MetLife , and the New Mexico State Investment Council . For more information about J2 Ventures and their initiatives, please visit j2vp.com.\nThis announcement highlights J2 Ventures ' commitment to fostering innovation and supporting startups that address both commercial and national security needs. The firm's strategy of leveraging government collaborations to scale frontier technology products positions it uniquely in the venture capital landscape, ensuring it plays a vital role in the growth and success of the startups within its portfolio.\nShare This News\nBildir\nX\nWhatsApp\nFacebook\nSimilar Content\nEOS to Acquire German Defence Tech Firm ATS for 50 Million Euros\n19 December 2026\nsimpleclub Secures €10 Million From Mayfair for US Expansion\n19 December 2026\nXIOS/3 Secures €12 Million to Streamline AI-Generated Software\n19 December 2026\nMonzo Secures $500 Million as European Tech Funding Tops €1.8B\n18 December 2026\nYield Lab Europe Secures €50 Million to Fund AgriTech Startups\n18 December 2026\nKIME Secures €5.8 Million in Seed Round for AI Search Marketing\n18 December 2026",
+      "text_status": "ok"
+    },
+    {
+      "id": "34165f4a2dfc",
+      "title": "ZenaTech Raises FY27 Sales Guidance to C$120M on New Contract Visibility",
+      "publisher": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOV8zd1ctU3FnX0wteldyOTJ6dkdEQmkzWWlFbFBlQWlSRUhTTDNOSlczVHg4dEl0cnNmalJFYnNpdEhhRTl2aFMwdGlHbXk4OGdicTJOVjBKUjhJc2ZjSzRVWnVtdngtZmlmMTZ1VElKX3dzWnBYcWEtc3ZMemJxRHVzOVlrOTlEN0I2YVhpck82TUtUeVRtcXRpN3liX1I2cnlETmEzclpMYmRJWHhha2licmFVQzhjVlFzazBR?oc=5",
+      "published_at": "2026-12-18T15:59:30.000Z",
+      "publisher_url": "https://scanx.trade",
+      "snippet": "ZenaTech Raises FY27 Sales Guidance to C$120M on New Contract Visibility scanx.trade",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 120000000,
+        "currency": "CAD",
+        "raw": "C$120M"
+      },
+      "company_guess": "ZenaTech",
+      "group_key": "zenatech",
+      "group_rank": 0,
+      "resolved_url": "https://scanx.trade/stock-market-news/companies/zenatech-forecasts-2026-revenue-above-c-40-million-tripling-fy25/58888444",
+      "text": "ScanX News ZenaTech Raises FY27 Sales Guidance to C$120M on New Contract Visibility\nZenaTech Raises FY27 Sales Guidance to C$120M on New Contract Visibility\n3 min read | Published on 15 Dec 2026, 07:24 PM | Updated on 17 Dec 2026, 07:40 PM\nReviewed by\nSuketu G ScanX News Team\nAdd as a preferred\nsource on Google\nKey Highlights\nRaised FY27 revenue guidance to C$120 million from C$100 million\nSigned contracts provide C$20 million visibility, representing 20% of target\nStrategy focuses on AI automation over new infrastructure build-out\nFY26 estimated revenue exceeds C$40 million, tripling FY25 levels\npowered by\n*this image is generated using AI for illustrative purposes only.\nZenaTech Inc has raised its fiscal 2027 revenue guidance to C$120 million (US$84.5 million), up from the previously announced C$100 million target. The company attributes this increase to new contract expectations and a strategic focus on integrating AI automation across its existing operations to expand revenue capacity while maintaining capital expenditure discipline.\nUpdated Fiscal 2027 Revenue Targets\nThe revised outlook for the fiscal year ending December 31, 2027, combines C$70 million (US$49 million) in consolidated revenue with approximately C$30 million (US$21 million) in additional revenue from AI-powered products and services. This updated target reflects management’s confidence in scaling its core business segments through technological enhancement rather than heavy infrastructure investment.\nMetric\nPrevious Target\nUpdated Target\nBreakdown of Updated Target\nTotal Revenue\nC$100 million\nC$120 million\nC$70M Consolidated + C$30M AI Products\nApproximate USD Value\nUS$70 million\n~US$84.5 million\nUS$49M + US$21M\nNote: Canadian dollar amounts were converted using a Bank of Canada exchange rate of US$1.00 = C$1.42.\nSigned Contract Visibility and Backlog\nAs of December 16, 2026, ZenaTech reported that contracts signed provide visibility into approximately C$20 million (US$14 million) in fiscal 2027 revenue. This figure represents roughly 20% of the total revenue target, subject to current project schedules and anticipated delivery dates.\nThis C$20 million is a new measurement of expected recognition from signed contracts, distinct from the contracted revenue backlog reported on November 19, 2026. Recent awards summarized on November 24 totaled approximately US$1.8 million across solar, transportation, and energy customers, with an additional US$3.5 million in potential follow-on work identified by management.\n\"Roughly C$20 million of our fiscal 2027 revenue is already under signed contracts, before any follow-on work with existing customers or new awards from our growing DaaS network,\" said Shaun Passley, Ph.D., ZenaTech CEO. \"We are layering AI automation onto operations we already own rather than building new infrastructure, which we believe allows us to grow revenue with capital discipline and move toward operational profitability. We intend to keep investors informed of our progress as we work toward achieving these targets.\"\nHistorical Performance and 2026 Outlook\nThe company’s outlook for 2026 marks a significant expansion from its performance in the fiscal year ended December 31, 2025. During that period, ZenaTech reported revenue of C$12.9 million (US$9.1 million). The previous estimate for the fiscal year ending December 31, 2026, was expected to exceed C$40 million (approximately US$28 million), representing more than three times the previous year's revenue.\nMetric\nFiscal Year Ended Dec 31, 2025\nEstimated Fiscal Year Ending Dec 31, 2026\nConsolidated Revenue\nC$12.9 million\n> C$40.00 million\nApproximate USD Value\nUS$9.1 million\n~ US$28.00 million\nDrone as a Service Segment Growth\nIn its most recent results for the six months ended June 30, 2026, the Drone as a Service (DaaS) business accounted for approximately 93% of consolidated revenue. This segment provides turnkey drone piloting, aerial data capture, and data processing for commercial and government customers. The company has built a global network of approximately 45 DaaS locations through an acquisition-led strategy, integrating drone technology with legacy service businesses such as licensed land surveying.\nOperational Footprint and Strategy\nZenaTech is executing a roll-up strategy to digitize and automate legacy service industries, including land surveys and inspections. The company aims to pursue repeat assignments across construction, solar energy, environmental services, and energy infrastructure. Its operating footprint spans North America, Europe, the Middle East, Asia, and Australia.\nKey operational highlights include:\nIntegration of AI data processing into acquired surveying and inspection businesses.\nExpansion of services from initial planning and construction through ongoing asset monitoring.\nAdvancement of AI drones for applications in agriculture, logistics, ISR, cargo, and counter-UAS for defense sectors.\nDisclaimer on Financial Estimates\nThe outlook reflects management’s current expectations and is preliminary and unaudited. ZenaTech stated that it expects to report its full-year financial results separately after completing its year-end financial close and audit. Actual results may differ materially from the outlook due to factors such as timing of revenue recognition, customer cancellations, contract modifications, delays, operating requirements, integration of acquired businesses, currency exchange rate fluctuations, and market conditions.\nHistorical Stock Returns for ZenaTech\n1 Day 5 Days 1 Month 6 Months 1 Year 5 Years\n- 8. 75 % - 1. 03 % - 29. 69 % - 72. 62 % - 86. 78 % - 95. 61 % Disclaimer: This article is AI-generated using data from ViewTrade. ScanX is not liable for any inaccuracies.\nHow will the integration of AI automation specifically impact ZenaTech's gross margins as it scales toward the C$120 million revenue target? fuzz it\nWhat specific milestones or contract signings are required in 2026 to bridge the gap between the cur",
+      "text_status": "ok"
+    },
+    {
+      "id": "b0b2576fe770",
+      "title": "Motai raises $110M in a seed round through equity and debt",
+      "publisher": "LatamList",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdVR6RVhoYm5aXzNhclJIMjZacmZNTURqSVZnSmZBeFZGX3A0QVRoQXVsZ0VZWm02WUdTWVNfUWJjbVZCd3RLV1RMakVabHJNcWtCM1NZTGFuNHRhM2pkUEdHWk8zcy1kcUk2TkEyejM3cmFONjZmaGx5SjlaeU9qZEd1NjFzZHfSAYwBQVVfeXFMT2Z4V0doYlNia1FpV1owWUFnd2Y2RlVMNGhsaUU0VkQwMFBXck9kencweGZqMmo2bFg0NWc0RHdSU1hqX2NUVWpJM09kQVpiZ3F6dUV3ZlhITUtXSWdNclZzeWUwdkkzblVwSkZKOHFDRnE0aEk3aHFaQU1EbDNZZjBjYjJtdDBmVTh6N3U?oc=5",
+      "published_at": "2026-12-18T19:24:51.000Z",
+      "publisher_url": "https://latamlist.com",
+      "snippet": "Motai raises $110M in a seed round through equity and debt LatamList",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 110000000,
+        "currency": "USD",
+        "raw": "$110M"
+      },
+      "company_guess": "Motai",
+      "group_key": "motai",
+      "group_rank": 0,
+      "resolved_url": "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/",
+      "text": "f featured\nMotai raises $110M in a seed round through equity and debt\nby Araceli Dominguez\nDecember 18, 2026\n1 minute read\n0\nShares\nColombian motorcycle commerce and financing startup Motai raised $110M in equity and debt in a seed round led by Driven VC and Innogen Capital . The deal includes a joint venture with I RIS Compañía de Financiamiento and credit lines from local and international banks, including Mexico’s Banco Covalto.\nMotai offers new and used motorcycles, financing, and rental services. Motai uses AI and a proprietary risk assessment model to evaluate customers’ repayment capacity based on the income they can generate from their motorcycles.\nWith the funds Motai will expand its financing capacity, strengthen its technology, and consolidate its presence in Colombia before expanding internationally in late 2027.\n“A motorcycle is not just a vehicle; it is access to opportunities, autonomy and time. We are building the technological and financial infrastructure so that owning one stops being a privilege of those who already have a credit history,” said Mauricio Gil, cofounder and CEO of Motai.\nMotai operates 11 showrooms in Colombia and serves over 4,000 riders working on platforms such as Rappi, DiDi, and Uber. Its annualized revenue grew from $200K in August 2024 to $20M in August 2026. Motai achieved profitability in Q1 2026 and reported a 0% net default rate during that quarter.\n0\n0\n0\nTags:\nColombia\nDriven VC\nFintech\nInnogen Capital\nMotai\nmotorcycles\nAraceli Dominguez\nAraceli is a marketer and has been a volunteer and organizer of Hackathons, Startup Weekends, and H/F Community. She's currently PR Manager at Magma Partners, where she helps startups to develop communication strategies in the United States and Latin America.",
+      "text_status": "ok"
+    },
+    {
+      "id": "e11a224928ce",
+      "title": "B.C. vacancy tax raises $77 million in 2025 as legislated review gets underway",
+      "publisher": "CTV News",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM3N5WmZhYlVSaTRZQmI0UHE0c3ZUeElZYk1zQmNjUVdETDRuaTFUeGx6TU1KLUk3V3h2SDUxNGpNUmlIQVRUbTlLYU9DZDN2WEVvQnZ4N0dvalY5Y2R5bmZrOXdxRU45dmdoYm9VTGxud0tQMFprZUxGYVRPMkxrcWt4V05tNjFQZkNtMHFuUTdaa25WMzdUU3NXUG1TbUFpSUlhZ2RBRzJfT0ZkRVZHaFNiLXVZM3RuLVlacUQzUWQyRVVo?oc=5",
+      "published_at": "2026-12-18T18:19:17.000Z",
+      "publisher_url": "https://www.ctvnews.ca",
+      "snippet": "B.C. vacancy tax raises $77 million in 2025 as legislated review gets underway CTV News",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 77000000,
+        "currency": "USD",
+        "raw": "$77 million"
+      },
+      "company_guess": "B.C. vacancy tax",
+      "group_key": "b c vacancy tax",
+      "group_rank": 0,
+      "resolved_url": "https://www.ctvnews.ca/edmonton/vancouver/article/bc-vacancy-tax-raises-77-million-in-2025-as-legislated-review-gets-underway/",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "cb59f17e0b44",
+      "title": "US DAC developer raises $68m, acquires energy storage firm",
+      "publisher": "Quantum Commodity Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMVhNb0RERE9ZMHowZW5hc2ZqNnpLbUtLNWU0ZzdBVnZNN0YteVZ2ZEt5bXJNUUwtM0pzMUJXRDZCQmloLU9kcG1rY2JNRThlcWJnX0w0Tk01bVFTRWVFamFiV2xXaHBQYlRkX1Zkd3M5UjZIRWVHdjZtREprZHBlU2l3blRrVy1HcUNDQWpBODNQN09PdXdpc1R5TUk4VUNrSDRXUTBCSWdkdw?oc=5",
+      "published_at": "2026-12-18T22:27:28.000Z",
+      "publisher_url": "https://www.qcintel.com",
+      "snippet": "US DAC developer raises $68m, acquires energy storage firm Quantum Commodity Intelligence",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 68000000,
+        "currency": "USD",
+        "raw": "$68m"
+      },
+      "company_guess": "US DAC developer",
+      "group_key": "us dac developer",
+      "group_rank": 0,
+      "resolved_url": "https://www.qcintel.com/carbon/article/us-dac-developer-raises-68m-acquires-energy-storage-firm-79914.html",
+      "text": "US DAC developer raises $68m, acquires energy storage firm\nDAC\n18 Dec 2026\nThe company aims to reduce the cost of DAC by using the same manufacturing capabilities and components...",
+      "text_status": "thin"
+    },
+    {
+      "id": "c9b11339bfa7",
+      "title": "Serbia Raises Blast Death Toll as EU Pledges €60 Million",
+      "publisher": "cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRUmwtdXBoYTdXNC1WbXlEc0ctaFFfZlQ4anN2ZkZtc3dneVAwYmZwSDVPblpQdGVIWlZ2TWI3QVpEZU9YTFk0eWlhQ0hoc1BjRWE2cTZxb0wzT0JJNkJz?oc=5",
+      "published_at": "2026-12-19T05:49:38.000Z",
+      "publisher_url": "https://cwibc.co.id",
+      "snippet": "Serbia Raises Blast Death Toll as EU Pledges €60 Million cwibc.co.id",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 60000000,
+        "currency": "EUR",
+        "raw": "€60 Million"
+      },
+      "company_guess": "Serbia",
+      "group_key": "serbia",
+      "group_rank": 0,
+      "resolved_url": "https://cwibc.co.id/en/serbia-factory-blast-eu-aid",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "9257b721fcbf",
+      "title": "Serbia Raises Blast Death Toll as EU Pledges €60 Million",
+      "publisher": "BeritaJejaring.co.id",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95LVR1a1ZiSUctX3lTazY4YXNMWkV6OEp5ZXBCN29DWWU2M0V1Tm9QU0JTa2UwZEdteTRwbjJKNHN5YVc5QlJPS05IMHZFRHZhU1pOeEZVMlBWakVvQ2htZWFfby0yVW5ZVy1N?oc=5",
+      "published_at": "2026-12-19T05:52:00.000Z",
+      "publisher_url": "https://beritajejaring.co.id",
+      "snippet": "Serbia Raises Blast Death Toll as EU Pledges €60 Million BeritaJejaring.co.id",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 60000000,
+        "currency": "EUR",
+        "raw": "€60 Million"
+      },
+      "company_guess": "Serbia",
+      "group_key": "serbia",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "0e444ae9f630",
+      "title": "Tanzania Ranks 5th in Africa Startup Funding at $52M",
+      "publisher": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmRZNkVUTC1yZkxXOUJadHpYVGZkM1VZYXowcU5CZlB3WHExUlF4WFJtcXQ4OHpVQkwyTlFzcDJKdnRjanhzb2VtbktZcERRNWN0YWZLcXdMRThkbVNwVU1RczBxdXN3eFpBV2JsUGg0QXVEMGNHVGlDVDd3VFRVUExWNEFQblRneWFaeU53?oc=5",
+      "published_at": "2026-12-20T02:08:15.000Z",
+      "publisher_url": "https://shattered.io",
+      "snippet": "Tanzania Ranks 5th in Africa Startup Funding at $52M shattered.io",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 52000000,
+        "currency": "USD",
+        "raw": "$52M"
+      },
+      "company_guess": "Tanzania Ranks 5th in",
+      "group_key": "tanzania ranks 5th in",
+      "group_rank": 0,
+      "resolved_url": "https://shattered.io/tanzania-startup-funding-fifth-largest-africa-52-million-dec-20/",
+      "text": "Home\nCoding & Dev Tools\nTanzania Ranks 5th in Africa Startup Funding at $52M\nRyan Cole\nUpdated Dec 20, 2026 &middot; 15 min read\nPhoto: Chen Hualin, CC BY-SA 3.0, via Wikimedia Commons\nTanzania pulled in $52 million in startup funding between January and June 2026, according to figures reported by The Citizen and RS Web Solutions. That total ranks the country as Africa’s fifth-largest startup funding destination for the half-year. Tanzania startup funding now sits behind Egypt, Nigeria, Kenya and South Africa, and ahead of Côte d’Ivoire and Morocco.\nTable of Contents\nWhat the January to June 2026 Numbers Say\nThe Full Ranking in One Table\nHow Far Tanzania Sits From the Top Four\nThe gap to Kenya and South Africa\nThe cushion over Côte d’Ivoire and Morocco\nGap Analysis: Tanzania Against Each Neighbour\nWhat “Back to Average” Actually Means\nThe Record-Year Claim, Tested Against the Arithmetic\nWhat the Reports Do Not Tell Us\nWhy Coding-Tools Readers Should Watch Tanzania\nInfrastructure Demand Behind the Funding\nConcentration at the Top: Egypt and Nigeria\nMarket Impact for Founders and Investors\nHistorical Context: Reading a Half-Year Snapshot\nFive Predictions for Tanzania’s Startup Scene\nWhat to Watch in the Next Data Release\nFrequently Asked Questions\nHow much startup funding did Tanzania attract in the first half of 2026?\nWhich countries raised more than Tanzania?\nWho finished just behind Tanzania?\nWill 2026 be a record year for Tanzania’s startups?\nWhich Tanzanian companies raised the money?\nWhy does this matter to developers?\nIs the 5.7 percent share figure a share of all African funding?\nCould Tanzania move up the ranking?\nRelated Coverage\nThe ranking matters less for the bragging rights than for what it signals about capital flow in East Africa. A single $52 million half-year does not rewrite the continent’s venture map. It does confirm that Tanzania is competing in the same conversation as larger, better-known markets. We treat this the way we treated the concentration of Indian AI funding in a handful of rounds : the headline total is the starting point, and the structure underneath is where the analysis lives.\nThis piece walks through the confirmed numbers, calculates the gaps between neighbours in the ranking, flags what the reports do not establish, and explains why developers and tooling vendors should watch a market like this one. Every figure below comes from the reported ranking. Anything we calculate ourselves is labeled as arithmetic, not as a new data point.\nThe Shattered Newsletter\nThe week's biggest stories in tech, gaming and security, in one email.\nEmail address\nSubscribe\nFree, once a week. Unsubscribe any time.\n·\nGoogle · Preferred Sources\nDon't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions. Add now\nWhat the January to June 2026 Numbers Say\nThe headline is simple. Tanzania attracted $52 million in startup funding across the first six months of 2026. That figure placed it fifth among African countries for the period. Both The Citizen and RS Web Solutions carried the story, and both framed the result as a return to form for the country’s startup scene.\nFour countries finished ahead. Egypt led at $327 million, followed by Nigeria at $254 million, Kenya at $126 million and South Africa at $83 million. Two countries finished just behind. Côte d’Ivoire attracted $45 million and Morocco attracted $28 million over the same six months.\nYou may like\nNigeria Tops Africa Startup Funding at $635M [2026]\nSEA Startup Funding: $3.68B Oct Claim Unconfirmed [2026]\nKEPCO Breach: 1.52M People Hit, $400 Dark Web Listing\nThose seven numbers form the entire confirmed dataset for this story. They give us a ranking, a set of gaps and a rough sense of scale. They do not give us a deal count, a list of investors or a breakdown by sector. We will come back to that limit in a later section, because it shapes how far any reader should push the conclusions.\nThe Full Ranking in One Table\nThe table below lays out the seven countries named in the reports. The share column is our own arithmetic. It shows each country’s slice of the combined $915 million raised across these seven markets. It is not a share of total African startup funding , because the reports do not give a continental total.\nRank Country H1 2026 funding Share of the seven-country total\n1 Egypt $327 million 35.7%\n2 Nigeria $254 million 27.8%\n3 Kenya $126 million 13.8%\n4 South Africa $83 million 9.1%\n5 Tanzania $52 million 5.7%\n6 Côte d’Ivoire $45 million 4.9%\n7 Morocco $28 million 3.1%\nSource for the funding figures: The Citizen and RS Web Solutions reporting on the January to June 2026 period. Shares are calculated by Shattered from those figures and rounded to one decimal place.\nHow Far Tanzania Sits From the Top Four\nFifth place hides a wide spread. Egypt raised roughly 6.3 times what Tanzania did. Nigeria raised about 4.9 times as much. Together those two markets account for $581 million, or 63.5 percent of the seven-country total. The top of the African startup funding table is steep, and Tanzania is nowhere near the summit.\nThe gap to Kenya and South Africa\nThe more interesting comparison is with the two markets directly above. Kenya’s $126 million is about 2.4 times Tanzania’s figure, a difference of $74 million. South Africa’s $83 million sits only $31 million higher. That makes South Africa the one market in the top four that Tanzania could plausibly challenge in a future period if its momentum holds.\nSouth Africa’s position also tells a story about how funding and market size diverge. The country has a large, mature consumer economy, and its digital markets run deep. Even so, it raised only $31 million more than Tanzania in this window. Readers who follow how mobile dominates South African spending, such as our look at how mobile drives 91 percent of the country’s game spending , will recognise the pattern. Big consumer markets do not automatically convert int",
+      "text_status": "ok"
+    },
+    {
+      "id": "1101a6f18740",
+      "title": "Scale Asia Ventures Closes Oversubscribed $45m Second AI Fund",
+      "publisher": "Medium",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT21UeGsxTFN0UFg5aHdEZG1sUF9VQUxuMDFjS0NwaWplSzJWaF8wTVJVQjJjMERZU2loU0lMbFk3djVvOTJJSkpDQzFONGxBSmRNMjhfcWZpZ2kxbW5NU0ZZMU0zeFl0dGFqSTJ5S0hCNFB1VlRSVlZYcVo3U09VT2p3eU9VT2hQbVVrdThUcFQ5NHVYaE5yVnhVWVVzZ3hBNjlEUmViaC01QQ?oc=5",
+      "published_at": "2026-12-19T00:10:14.000Z",
+      "publisher_url": "https://norbertgehrke.medium.com",
+      "snippet": "Scale Asia Ventures Closes Oversubscribed $45m Second AI Fund Medium",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 45000000,
+        "currency": "USD",
+        "raw": "$45m"
+      },
+      "company_guess": "Scale Asia Ventures",
+      "group_key": "scale asia ventures",
+      "group_rank": 0,
+      "resolved_url": "https://norbertgehrke.medium.com/scale-asia-ventures-closes-oversubscribed-45m-second-ai-fund-03231dd9c692?source=rss-6a0f4b766479------2",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "7fbebe7fd0d4",
+      "title": "The Beat: Chicago fintech raises $42M; Google commits $3M for IL quantum talent",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkwtX200TUhHR0wzb0NCSWdBMVBSby01cDc0YUlHbkV3QXBrYTNEcWZyZWNQSUw5M0dVY3hjalhZbkFjbnRVeXlGUUJ6TW8wTFNQQ0phdlZkajYwMjl5TldDejFmcjVsbGgxZ1pDSzZYcU1RSXpTdFIwMVMyZFpvVGxoYkRLNkZUU2l2NmZkMlBVWElWZTZz?oc=5",
+      "published_at": "2026-12-18T20:46:00.000Z",
+      "publisher_url": "https://www.bizjournals.com",
+      "snippet": "The Beat: Chicago fintech raises $42M; Google commits $3M for IL quantum talent The Business Journals",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 42000000,
+        "currency": "USD",
+        "raw": "$42M"
+      },
+      "company_guess": "Beat: Chicago fintech",
+      "group_key": "beat chicago fintech",
+      "group_rank": 0,
+      "resolved_url": "https://www.bizjournals.com/chicago/news/2026/12/18/the-beat-coinflow-google-42-million.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "2f6ebd13e0f3",
+      "title": "Exclusive: Sterling raises $30M to bring AI to portfolio management",
+      "publisher": "Axios",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWjA4RXF6d0FjTFpqd09QbUJBU3FBUXFodGRKclgyUEUtcEhTVVVST3BCZnJHM2E1TXVqajBfTFdTSDVNYzRkb2phci01OGF6MU5zQk9zS0ptcWFtUWl4TjdSMGZJcHMtTXNJbmZyaWRUS1UxNUhDZzFQYzVFTlVwcnV3?oc=5",
+      "published_at": "2026-12-18T14:17:45.000Z",
+      "publisher_url": "https://www.axios.com",
+      "snippet": "Exclusive: Sterling raises $30M to bring AI to portfolio management Axios",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30M"
+      },
+      "company_guess": "Sterling",
+      "group_key": "sterling",
+      "group_rank": 0,
+      "resolved_url": "https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "88a9cb1cbb34",
+      "title": "Sterling raises $30M seed for AI stock research aimed at retail investors",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3BGTkcyekFmSE45eUxqSThfclRDai1vNGdLalpGVllscmlUdDA4QkpSR0NFdXcwMXUxWmdpVUhiODV1QkN2TGRNU1JFS2F0YmtIcWdVaGtBZjNVRy1qeUUwWUxpdkp5SnhlU243ZmlQbElwU2phUGtwcWJmSU9vRXgyU1RvdGlqdG1QQUtuY1NIOHhtOXBYWWlJcDBPTUVwWHBHZVdHdDdEQQ?oc=5",
+      "published_at": "2026-12-20T07:34:47.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Sterling raises $30M seed for AI stock research aimed at retail investors Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30M"
+      },
+      "company_guess": "Sterling",
+      "group_key": "sterling",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "918915fa5420",
+      "title": "Virtual Pediatric Obesity Clinic Beans Raises $15M to Expand Insurance-Covered Childhood Obesity Care Nationwide",
+      "publisher": "HIT Consultant",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM09KZjdSZDFJNTZlckZKVS1iZmlfRllFNGlXbEhvUEpnM2xDMGtiMGhjNTk5MGpua3VXaHBYd0FYNzY4UGgxYUcyT05BRllzVWplM3FkUkpLdWpHc0hfVm5UbG9vOXY3bG5HVk5nal9KVF9jTnNEYVU1c2h3V3BnbzJRdUlBMWJNM0lLZnNBcjFEWktLc3VnQU5oMUs1c0Q0MHhjeEotZkRsWkE4NGNyLUNvaFNTdkhHMXJN?oc=5",
+      "published_at": "2026-12-18T22:11:38.000Z",
+      "publisher_url": "https://hitconsultant.net",
+      "snippet": "Virtual Pediatric Obesity Clinic Beans Raises $15M to Expand Insurance-Covered Childhood Obesity Care Nationwide HIT Consultant",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "Virtual Pediatric Obesity Clinic",
+      "group_key": "virtual pediatric obesity clinic",
+      "group_rank": 0,
+      "resolved_url": "https://hitconsultant.net/2026/12/18/bean-raises-15-million-expand-insurance-covered-childhood-obesity-care-nationwide/",
+      "text": "Virtual Pediatric Obesity Clinic Beans Raises $15M to Expand Insurance-Covered Childhood Obesity Care Nationwide\nby Jasmine Pennic 12/18/2026 Leave a Comment\nWhat You Should Know\nNew York-based virtual pediatric obesity clinic Bean (formerly Hey Nouri, co-founded by CEO Franca Ziervogel and President Anna Trepekli, MD) announced on December 17, 2026, an oversubscribed $15M seed round led by Headline , with participation from SpringTide Ventures , Mother Ventures , and others—bringing total funding to $17M.\nAlready serving thousands of families across 31 states and in-network with more than 500 insurance plans (covering roughly 85% of commercially insured individuals in its active states), Bean will use the capital to expand nationwide and extend care to younger children ages 2 to 8.\nBean offers next-day virtual access combining pediatricians (prescribing FDA-approved medications such as GLP-1s for eligible adolescents ages 12+ when appropriate), weekly registered dietitian coaching aligned with the 2023 AAP recommendation of at least 26 hours over 3–12 months, and separate child and parent apps synced to each child’s medical record.\nAAP-Aligned Multidisciplinary Care Paired with Dual-App Engagement\nRather than operating a cash-pay prescription mill or offering isolated dietary handouts, Bean engineered an integrated virtual medical clinic aligned with AAP intensive health behavior and lifestyle treatment (IHBLT) guidelines and connected directly into continuous family tracking.\nNext-Day Virtual Specialty Team and Weight-Neutral Child Experience\nIn-Network Pediatric Medical Care: Bean pediatricians deliver comprehensive metabolic evaluations and prescribe FDA-approved anti-obesity medications (including eligible GLP-1 therapies for adolescents ages 12 and older) when clinically indicated.\nWeekly Registered Dietitian Coaching: Families participate in weekly virtual sessions with a registered dietitian focused on sustainable health behaviors and family-based lifestyle coaching—operationalizing the AAP’s 26-hour longitudinal care standard without requiring families to commute to hospital-based specialty clinics.\nStrength- and Confidence-Focused Goal Setting: Rather than centering every conversation on the scale, children conclude each visit by selecting a personal goal tied to confidence, energy, or strength—tracking progress inside the Bean app via points and streaks, allowing some participants to complete the entire program without focusing directly on weight.\nDual Child–Parent Apps Synced to the Clinical Record\nBean built proprietary software separating child-facing and parent-facing mobile applications, both connected directly to each patient’s longitudinal medical record. As progress updates, habit streaks, and barriers come in between visits, clinicians gain real-time visibility—converting episodic outpatient appointments into continuous, adaptive care.\n“It’s a common misconception that children simply grow out of obesity. About 80% of teens with obesity still have it as adults, and serious complications like type 2 diabetes and fatty liver disease can begin in childhood,” said Anna Trepekli, MD, co-founder and president of Bean.\nTagged With: Virtual Care\nTap Native\nGet in-depth healthcare technology analysis and commentary delivered straight to your email weekly",
+      "text_status": "ok"
+    },
+    {
+      "id": "8b9757c2db82",
+      "title": "Moneymoon Raises SAR 23 Million Series A Led by SIB Capital to Scale Consumer P2P Lending",
+      "publisher": "صحيفة مال",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMEs5Rjh3b3EzOUhJSHgwLS1TOE9uaHMxd211cHdDY2tTNFZaMUNRWHkzZGtnMjg2anVWRXp3M0t5MkREelM1M2JnM2lxNU1aZUJjdk1oV3liNGNVcloxSEZFNEwtLWkwQ1hfbFc5RXRxb0JPQnl1SERaXzg2NjlmZm1GZEVXV1d1UXVOX0FSY3g2X3lvQk40Rkp3?oc=5",
+      "published_at": "2026-12-20T10:00:12.000Z",
+      "publisher_url": "https://maaal.com",
+      "snippet": "Moneymoon Raises SAR 23 Million Series A Led by SIB Capital to Scale Consumer P2P Lending صحيفة مال",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Moneymoon",
+      "group_key": "moneymoon",
+      "group_rank": 0,
+      "resolved_url": "https://maaal.com/en/news/details/moneymoon-raises-sar-23-million-series-a-led-by-sib-capital/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "06ed9e88a372",
+      "title": "Pretty Things Online raises $250,000 seed round as its Latin and Caribbean dating apps reach iPhone and Android",
+      "publisher": "Issuewire.com",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQVFCR0pWeERYUWNXS1dGVDlYZEtESDZZbFo3WmNwX1ZjVlhTanNYanpFUW4waFFTX0FvZGM2SDh1dmJsaUNSLV92eFdQVDkzQktpNnM0cGZTZ1g4aUZ6RTFCZ21YYVlITHdGZWRVeElocDB2b0hHZmVvZm5xdVY0T3RiZmZnY2hYeFVqOWU4Q3p2eVhqMElwdjR1ZTJIZXZvQTYzYjFYTmtsREItX1JfaHRCUHAxZy10RW5yYVF4MWVYUDRQMVZNUmxVUXhDVXNlNUxFQkk2aXBxZGhnajRkSEhoeE45bGc?oc=5",
+      "published_at": "2026-12-18T17:12:34.000Z",
+      "publisher_url": "https://www.issuewire.com",
+      "snippet": "Pretty Things Online raises $250,000 seed round as its Latin and Caribbean dating apps reach iPhone and Android Issuewire.com",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Pretty Things Online",
+      "group_key": "pretty things online",
+      "group_rank": 0,
+      "resolved_url": "https://www.issuewire.com/pretty-things-online-raises-250000-seed-round-as-its-latin-and-caribbean-dating-apps-reach-iphone-and-android-1884930771084278",
+      "text": "Toggle navigation\nHow it Works\nAbout Us\nEditorial\nWriting\nPricing\nLogin\nSign Up\nPdf\nwhatsapp\nPretty Things Online raises $250,000 seed round as its Latin and Caribbean dating apps reach iPhone and Android\nLatialma is live on the App Store and Google Play; LuvFindMe launches on Android with an iPhone app to follow\nLatialma, the Latin and Caribbean dating app by Pretty Things Online\nDover, Delaware Dec 18, 2026 ( Issuewire.com ) - DOVER, Del. and SANTO DOMINGO, Dominican Republic - Pretty Things Online Inc., a product studio that builds and runs consumer web and mobile platforms, today announced a $250,000 seed investment from a private angel investor. The round closed on November 11, 2026.\nThe company is using the funding to grow its team, expand its own platforms and take on more client projects across the United States, the Caribbean and Latin America.\nLATIALMA: DATING FOR LATIN AMERICAN AND CARIBBEAN SINGLES\nLatialma ( latialma.com ) connects people in Latin America and the Caribbean with people from around the world. The app launched on Google Play on November 15, 2026 and is now also on the App Store; version 1.0.9 is live on both. Search \"Latialma\" on the App Store or Google Play.\nLatialma is built around privacy and community:\nMembers can hide their profile from search engines for free.\nPremium is not sold. Members earn it by inviting others to join.\nThe app is available in English, Spanish and Haitian Creole.\nLUVFINDME: MEET PEOPLE IN YOUR CITY OR AROUND THE WORLD\nLuvFindMe (luvfindme.com) launched its website in December 2026 and released its Android app on Google Play on December 10, 2026. Its Travel mode lets members meet people in a city before they arrive. An iPhone app is coming soon.\nA STUDIO THAT RUNS ITS OWN PRODUCTS\nPretty Things Online also operates IslaFans, a creator platform for Dominican and Caribbean talent. Alongside its own platforms, the studio designs, builds and runs websites, SaaS products, mobile apps and AI tools for other businesses.\n\"We build products for communities that the big dating apps overlook, and we run them every day ourselves,\" said James Eriksen, Founder and CEO of Pretty Things Online. \"This seed round lets us grow the team and bring Latialma and LuvFindMe to more people across the Americas.\"\nABOUT PRETTY THINGS ONLINE\nPretty Things Online Inc. is a Delaware company with offices in Dover, Delaware and Santo Domingo, Dominican Republic. Founded in 2026 by James Eriksen, it builds and operates Latialma, LuvFindMe and IslaFans, and delivers web, mobile and AI projects for clients. Learn more at prettythingsonline.com.\nMedia Contact\nJames Eriksen\nhello@prettythingsonline.com\n+1 917 549 2200\n8 The Green, STE A, Dover, DE 19901\nhttps://prettythingsonline.com\nSource : Pretty Things Online Inc.\nCategories : Internet , Lifestyle , Mobile , Software , Technology\nTags : seed funding , dating app , Latialma , LuvFindMe , startup\nView as PDF\nPretty Things Online Inc.\nProduct studio that designs, builds and runs web and mobile platforms, including the Latialma and LuvFindMe dating apps and the IslaFans creator platform.\nhello@prettythingsonline.com\n8 The Green, STE A, Dover, DE 19901\nDover, Delaware\n19901\n+1 917 549 2200\nhttps://prettythingsonline.com\nhttps://www.linkedin.com/company/146702088/\nReport Spam\nShare this article:\nwhatsapp\n&times;\nReport\nPretty Things Online raises $250,000 seed round as its Latin and Caribbean dating apps reach iPhone and Android\nName: *\nEmail: *\nMessage: *\nSubmit\nClose\n&times;\nThank you for contact with Us.\nWe will get back soon.\nSign Up\nLog In\nPricing\nWriting\nDistribution\nBlog\nAbout Us\nHow It Works\nEditorial\nTerms\nPrivacy\nContact Us\nNews Room\nMagazine\nPodcast\nJournalist\nTestimonial\nFaq\nHave any questions?\ninfo@issuewire.com\nCopyright &copy; 2026 IssueWire.\nSubscribe\nSubscribe\nCopyright &copy; 2026 IssueWire.",
+      "text_status": "ok"
+    },
+    {
+      "id": "b6e2af27e92d",
+      "title": "Bangladesh-raised founder’s AI health firm raises $70mn",
+      "publisher": "The New Nation",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TVTZKR0JnUWlMdkRfc0lhV0F1TWc5ell0TXdMMkUwWk03eWUzd3lrV2ZkMk1meXpsOWJWRFIxVmFOclRjTzZiV0ktU1N1Znc?oc=5",
+      "published_at": "2026-12-19T18:10:27.000Z",
+      "publisher_url": "https://dailynewnation.com",
+      "snippet": "Bangladesh-raised founder’s AI health firm raises $70mn The New Nation",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Bangladesh-",
+      "group_key": "bangladesh",
+      "group_rank": 0,
+      "resolved_url": "https://dailynewnation.com/news/879034",
+      "text": "Bangladesh-raised founder’s AI health firm raises $70mn\nNews Desk\nPublished: 12:04 AM, 20 December 2026\nUpdated: 11:34 PM, 19 December 2026\nEllipsis Health, founded by Bangladesh-raised entrepreneur Mainul Mondal, has raised $70 million to expand its artificial intelligence platform for coordinating patient care.\nIts Series B round was co-led by CVS Health Ventures and Salesforce. The money will expand its core service, Sage, and support new tools to coordinate treatment.\nSage uses phone calls and text messages to understand patients’ needs and identify barriers to care. It can flag gaps in treatment, help people move between services and alert clinicians when follow-up is needed.\nEllipsis says patient information is scattered across insurers, hospitals, primary care providers, specialists, pharmacies and homes, leaving doctors without a complete picture, reports bdnews24.com.\nIts platform aims to bring that information together and improve continuity of care.\n“AI has incredible capabilities, but technological intelligence alone cannot transform healthcare,” Mainul said, stressing trust, empathy, safety and accountability.\nHe said the goal was to build AI that understands patients, earns their trust and helps them get the care they need. Mainul’s family experience helped inspire the venture. As a child, he helped his sister monitor their mother’s health while their father was at work.\nFounded in 2017, Ellipsis initially developed technology to identify signs of depression and anxiety by analysing speech and voice patterns.\nThe new funding will support hospital discharge follow-ups, chronic disease management and tools to identify high-risk patients. Doctors will retain final authority over clinical decisions, the company said.\nEllipsis raised $45 million in June 2025 and says its total funding now exceeds $140 million.",
+      "text_status": "ok"
+    },
+    {
+      "id": "a60174c7c874",
+      "title": "PSL's big-money raid on IPL stars raises questions over financial sustainability",
+      "publisher": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeVhic1pGN0hMZU5tOXRoN2YySEhTNG90UnRUaDM4a0JISVhFNjNOWlRfZGs5ckZCUVNVMWtraTV3LWRFekZmY2g5QlJ4S1phbDRsX05yOEVHemJsbk1pRzZtLUV4V3FaTG1jMXZSSFRULVFGSTFwWW9Hc25EakpQWV9JX0R0WGp0YjB1bUhDeFVDYmtPWTdfZmliVmN5NERoM0Q1R1pjQ1lqUk12TWRwOGY3X01MTFRPRDVjRnhoeUp2U3ZDLVE?oc=5",
+      "published_at": "2026-12-18T12:44:18.000Z",
+      "publisher_url": "https://www.reuters.com",
+      "snippet": "PSL's big-money raid on IPL stars raises questions over financial sustainability Reuters",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "PSL's big-money raid on",
+      "group_key": "psls big money raid on",
+      "group_rank": 0,
+      "resolved_url": "https://www.reuters.com/sports/cricket/psls-big-money-raid-ipl-stars-raises-questions-over-financial-sustainability-2026-12-18/",
+      "text_status": "blocked:401"
+    },
+    {
+      "id": "558c707fdc60",
+      "title": "Seeds | LatentVerse Closes Angel Round, First Embodied Foundation Model Versal Set for Release",
+      "publisher": "Gasgoo",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcjh3MjB4SmVWVjI1M050WmM0Qnk0TkVHa2g3QVVacGR3LV93bmhmMzJKMUVXYW91U2NHZVNpUFd6VWlJT3FrTnlfM1FvMGpkR3BOMVZBYURwRTBXbUZvWVN1OUZLZ0RwS1dqUXRoS0Q0bXl1UXc1UTBKQ3NpZEU4d0RJRG1qcUI4T3JZaVU2aG56Z0ZFSmVZbTEzeFF2SFQ2enZRYmhXdXAwSXgxYmJiaGFpRlp2OTVMYm44dTkwSVFJbURNRmtIVm9xU3ZtdV9OUV9KSVFoQ2QwdTNxbF9wRzBpQmgtRnAt?oc=5",
+      "published_at": "2026-12-18T10:36:22.000Z",
+      "publisher_url": "https://autonews.gasgoo.com",
+      "snippet": "Seeds | LatentVerse Closes Angel Round, First Embodied Foundation Model Versal Set for Release Gasgoo",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Seeds",
+      "group_key": "seeds",
+      "group_rank": 0,
+      "resolved_url": "https://autonews.gasgoo.com/articles/news/seeds-latentverse-closes-angel-round-first-embodied-foundation-model-versal-set-for-release-2133874005987491841",
+      "text": "Home\n/ News\n/ Seeds | LatentVerse Closes Angel Round, First Embodied Foundation Model Versal Set for Release\nEmbodied Intelligence\nSeeds | LatentVerse Closes Angel Round, First Embodied Foundation Model Versal Set for Release\nEdited by Betty From Gasgoo | December 18 , 2026 18:36 BJT\nf SHARE TWEET in SHARE\nSHARE\nScan for mobile\nVERTEX\nMain products Window blinds, pleated blinds\nSpirit\nMain products EMS\nGasgoo Munich- Gasgoo Embodied AI, December 17 — LatentVerse (Beijing Qianjie Technology Co., Ltd.) has closed an angel round worth several hundred million yuan, backed by top-tier VC firms including Vertex Ventures, Linear Capital, and Ludong (an independent early-stage fund backed by Source Code Capital), among others.\nFounded in May 2026, LatentVerse is barely over six months old. Its team is defined by one striking trait: youth. Every core member is a post-2000s PhD holder, with the founding team hailing from Tsinghua University's Institute for Interdisciplinary Information Sciences. The company focuses on embodied foundation models — general-purpose perception and decision-making models designed for robots.\nNotably, this is the company's second round in just four months. Roughly four months ago, LatentVerse secured a seed round — also worth several hundred million yuan. Investors include Hillhouse Venture Capital, Crystal Stream Capital, and Inno Angel Fund, together with embodied-intelligence companies AGIBOT and ROBOTERA.\nAccording to public information, LatentVerse is set to release its first embodied model, Versal, which takes aim at the cost challenge of cross-embodiment transfer. Using a unified interface, Versal enables zero-shot deployment across robots with different configurations — covering dual-arm, single-arm, and various end-effectors. The company has begun technical validation with Spirit AI, Tianji Robotics, Astribot, LimX Dynamics, and Simplexity Robotics, among others. The new funding will primarily support team expansion and model iteration.\nAt a time when capital is growing increasingly selective about embodied AI, a six-month-old startup raising several hundred million yuan in back-to-back rounds within four months — with a cap table spanning both financial investors and industry players — suggests that foundation models remain the central narrative of this investment cycle. Robot makers need a more versatile brain, while model companies must prove their generalization capabilities across multiple embodiments. Whether Versal can transition from technical validation to scaled deployment will be the key storyline to watch after this round.\nAbout \"Seeds Discovery\":\nGasgoo's \"Seeds Discovery\" column aims to build a service platform connecting startups, supply-chain ecosystem partners, investors, and local governments — providing deep enablement across the industry value chain. Since its launch, the column has been dedicated to uncovering companies, technologies, and business models that offer meaningful inspiration and leadership amid the wave of intelligent transformation, helping nurture the forces of industrial innovation. According to Gasgoo's own tracking, nearly every startup featured in \"Seeds Discovery\" has successfully connected with supply-chain ecosystem resources.\nCompanies in this article Autodata Company Insights & Industry Data\nVERTEX Supplier\nLocation: Poland/Silesia\nMain products Window blinds, pleated blinds\nSpirit Supplier\nLocation: Philippines/Calabarzon\nMain products EMS\nGasgoo not only offers timely news and profound insight about China auto industry, but also help with business connection and expansion for suppliers and purchasers via multiple channels and methods. Buyer service: buyer-support@gasgoo.com Seller Service: seller-support@gasgoo.com\nAll Rights Reserved. Do not reproduce, copy and use the editorial content without permission. Contact us: autonews@gasgoo.com\nRelated Documents ( 3 ) Download All Attachments\nRankings of smart cockpit component suppliers in China (Jan.-Sept. 2026) .7z\nDownload\nChina Passenger Vehicle Export Rankings for Jan.-Sept. 2026 .7z\nDownload\nRankings of ADAS component suppliers in China (Jan. - Sept. 2026) .7z\nDownload\nRelated Articles\nIM Motors\nAll-New IM LS9 2.0 hits market, starting at RMB 319,800 Dec. 18 , 2026\nDENZA\nDENZA Z sets Nürburgring production EV lap record with 6:50.964 Dec. 18 , 2026\nWeRide\nWeRide rolls out first factory-built right-hand-drive Robotaxi Dec. 18 , 2026\nIM Motors\nAll-new IM LS9 2.0 officially hits the market, starting at 319,800 yuan Dec. 18 , 2026",
+      "text_status": "ok"
+    }
+  ]
+}
