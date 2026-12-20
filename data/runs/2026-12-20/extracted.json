@@ -1,0 +1,1339 @@
+{
+ "run_date": "2026-12-20",
+ "extractor": "parallel agents",
+ "notes": "[extracted.part-01.json] Wowtale weekly roundup yields 15 rows (announced_date set to roundup date 2026-12-20; exact announce dates unknown); HQ left unknown where text/own certain knowledge lacking. SHINE row skipped: text truncated. Sahyadri India tracker: only Innovaccer (SF HQ per own knowledge), Constl, TBX emitted; other listed deals skipped. Group 7 (BioBuzz) duplicates group 6 (Fulcrum/Slate). NinjaOne article is a Feb 2025 republish. Dropped stale NinjaOne (Feb 2025) and J2 Ventures (2024) republished articles.\n[extracted.part-02.json] Group \"us dac developer\" ($68M, company unnamed, QCIntel thin text) skipped: company name could not be verified by lookup. Sterling $30M seed found only via Axios/Dealroom titles; lookup did not confirm lead or HQ. Coinflow: Dealroom says Series B, others say strategic round, so left Venture - Unspecified; lead HSG per lookup not in source text so not recorded.\n[extracted.part-03.json] Ellipsis HQ San Francisco and Dec 17 date from lookup (Fierce Healthcare / HIT Consultant). Salesforce is named as \"Salesforce\" in the source.",
+ "rows": [
+  {
+   "group_key": "new zealand startup",
+   "candidate_ids": [
+    "30043d4c37c4"
+   ],
+   "company": "New Zealand Startup",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-20",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "NZ",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Contract news, not a funding round.",
+   "description": "Safety technology contract for Dubai airport; no funding round.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "New Zealand Startup Lands Safety Technology Deal for Dubai’s $128 Billion Airport",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://aviationa2z.com/index.php/2026/12/20/new-zealand-startup-lands-safety-technology-deal-for-dubais-128-billion-airport/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "indias deep tech firms",
+   "candidate_ids": [
+    "743c16ba088b",
+    "bd77506ddc45"
+   ],
+   "company": "India deep tech sector (Tracxn report)",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-18",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Sector statistics report, not a round.",
+   "description": "Tracxn annual report on Indian deep tech funding; no single round.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "India's deep tech firms raise record $3.1 billion in 2026, funding rounds fall 42%: Tracxn",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://manufacturing.economictimes.indiatimes.com/news/hi-tech/indias-deep-tech-firms-raise-record-3-1-billion-in-2026-funding-rounds-fall-42-tracxn/136853678"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Ramp",
+   "website": "ramp.com",
+   "amount_usd": 3000000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "Coatue"
+   ],
+   "investors": [
+    "Coatue"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Spend-management platform marketed with AI agents; round tied to agent-era business software in the roundup.",
+   "description": "Corporate card and spend management platform.",
+   "confidence": 0.65,
+   "evidence": {
+    "amount": "Ramp raised $3 billion at a $78 billion valuation in a round led by Coatue",
+    "round": null,
+    "lead": "led by Coatue",
+    "investors": "led by Coatue"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "ClickHouse",
+   "website": "clickhouse.com",
+   "amount_usd": 500000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series E",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "Goldman Sachs Alternatives"
+   ],
+   "investors": [
+    "Goldman Sachs Alternatives"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Analytics database positioned for AI agent data workloads.",
+   "description": "Open-source analytical database.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "ClickHouse raised a $500 million Series E led by Goldman Sachs Alternatives",
+    "round": "a $500 million Series E",
+    "lead": "led by Goldman Sachs Alternatives",
+    "investors": "led by Goldman Sachs Alternatives"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Perplexity",
+   "website": "perplexity.ai",
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-20",
+   "lead_investors": [],
+   "investors": [
+    "Nvidia"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI answer engine and enterprise work agents.",
+   "description": "AI search and work agent company.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "Perplexity closed a round at a $35 billion valuation with substantial Nvidia backing",
+    "round": null,
+    "lead": null,
+    "investors": "with substantial Nvidia backing"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Hyperagent",
+   "website": null,
+   "amount_usd": 60000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-20",
+   "lead_investors": [],
+   "investors": [
+    "Benchmark",
+    "Thrive Capital",
+    "Coatue",
+    "Greenoaks",
+    "Y Combinator"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI agent platform.",
+   "description": "AI agent platform spun out of Airtable.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Hyperagent, spun out of Airtable, raised a $60 million seed from Benchmark, Thrive Capital, Coatue, Greenoaks and Y Combinator",
+    "round": "raised a $60 million seed",
+    "lead": null,
+    "investors": "from Benchmark, Thrive Capital, Coatue, Greenoaks and Y Combinator"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "All Purpose",
+   "website": null,
+   "amount_usd": 180000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "NEA"
+   ],
+   "investors": [
+    "NEA"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Configures teams of AI agents for enterprises.",
+   "description": "Platform to configure teams of AI agents for enterprises and governments.",
+   "confidence": 0.55,
+   "evidence": {
+    "amount": "All Purpose launched with $180 million led by NEA",
+    "round": null,
+    "lead": "led by NEA",
+    "investors": "led by NEA"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Manifest",
+   "website": null,
+   "amount_usd": 60000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "a16z",
+    "Laude Ventures"
+   ],
+   "investors": [
+    "a16z",
+    "Laude Ventures"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Team behind open-source AI agent testing tool Harbor.",
+   "description": "AI agent testing startup from the Harbor team.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "launched with a $60 million seed co-led by a16z and Laude Ventures",
+    "round": "a $60 million seed",
+    "lead": "co-led by a16z and Laude Ventures",
+    "investors": "co-led by a16z and Laude Ventures"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Teamworks",
+   "website": null,
+   "amount_usd": 390000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "Hg"
+   ],
+   "investors": [
+    "Hg"
+   ],
+   "hq_city": "Durham",
+   "hq_state": "NC",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Roundup gives no AI claim for the product.",
+   "description": "Sports team operations software.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "Teamworks raised $390 million led by Hg",
+    "round": null,
+    "lead": "led by Hg",
+    "investors": "led by Hg"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Cyera",
+   "website": "cyera.com",
+   "amount_usd": 1000000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series H",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "Cyberstarts"
+   ],
+   "investors": [
+    "Cyberstarts"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Data and AI agent security platform.",
+   "description": "Data security platform, building security for AI agents.",
+   "confidence": 0.65,
+   "evidence": {
+    "amount": "Cyera raised a $1 billion Series H led by Cyberstarts",
+    "round": "a $1 billion Series H",
+    "lead": "led by Cyberstarts",
+    "investors": "led by Cyberstarts"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Irregular",
+   "website": null,
+   "amount_usd": 200000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "Greenoaks"
+   ],
+   "investors": [
+    "Greenoaks"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Frontier AI security lab.",
+   "description": "Frontier AI security lab.",
+   "confidence": 0.55,
+   "evidence": {
+    "amount": "Irregular, a frontier AI security lab, raised a $200 million Series B at a $1.5 billion valuation led by Greenoaks",
+    "round": "a $200 million Series B",
+    "lead": "led by Greenoaks",
+    "investors": "led by Greenoaks"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Doppel",
+   "website": "doppel.com",
+   "amount_usd": 150000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series D",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "9Yards Capital"
+   ],
+   "investors": [
+    "9Yards Capital"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI-driven phishing and impersonation defense.",
+   "description": "Social-engineering and impersonation defense platform.",
+   "confidence": 0.55,
+   "evidence": {
+    "amount": "Doppel raised a $150 million Series D led by 9Yards Capital",
+    "round": "a $150 million Series D",
+    "lead": "led by 9Yards Capital",
+    "investors": "led by 9Yards Capital"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Aurascape",
+   "website": null,
+   "amount_usd": 55000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "Seligman Ventures",
+    "Mayfield"
+   ],
+   "investors": [
+    "Seligman Ventures",
+    "Mayfield"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI security platform.",
+   "description": "Zero Bypass AI Security Platform.",
+   "confidence": 0.55,
+   "evidence": {
+    "amount": "Aurascape raised a $55 million Series B co-led by Seligman Ventures and Mayfield",
+    "round": "a $55 million Series B",
+    "lead": "co-led by Seligman Ventures and Mayfield",
+    "investors": "co-led by Seligman Ventures and Mayfield"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Goodfire",
+   "website": null,
+   "amount_usd": 200000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series C",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "NEA"
+   ],
+   "investors": [
+    "NEA"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI interpretability research.",
+   "description": "Model interpretability for frontier labs.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Goodfire raised a $200 million Series C led by NEA",
+    "round": "a $200 million Series C",
+    "lead": "led by NEA",
+    "investors": "led by NEA"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Physical Intelligence",
+   "website": "physicalintelligence.company",
+   "amount_usd": 1500000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "Avenir",
+    "Lux Capital"
+   ],
+   "investors": [
+    "Avenir",
+    "Lux Capital"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "General-purpose AI for robots.",
+   "description": "General-purpose AI models for robots.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Physical Intelligence raised about $1.5 billion",
+    "round": "Physical Intelligence raised about $1.5 billion",
+    "lead": "led by Avenir and Lux Capital according to Forbes",
+    "investors": "led by Avenir and Lux Capital"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Westmag",
+   "website": null,
+   "amount_usd": 80000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "a16z",
+    "Lightspeed"
+   ],
+   "investors": [
+    "a16z",
+    "Lightspeed"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Robot actuators and drone motors for robotics.",
+   "description": "Robot actuators and drone motors.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "Westmag raised an $80 million Series A co-led by a16z and Lightspeed",
+    "round": "an $80 million Series A",
+    "lead": "co-led by a16z and Lightspeed",
+    "investors": "co-led by a16z and Lightspeed"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Aktoria Robotics",
+   "website": null,
+   "amount_usd": 6000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "Accel"
+   ],
+   "investors": [
+    "Accel"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Robot teleoperation data collection.",
+   "description": "Teleoperation data collection from robots in real facilities.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Aktoria Robotics raised a $6 million seed led by Accel",
+    "round": "a $6 million seed",
+    "lead": "led by Accel",
+    "investors": "led by Accel"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "wowtale global weekly 9",
+   "candidate_ids": [
+    "836ef102071f"
+   ],
+   "company": "Antares",
+   "website": null,
+   "amount_usd": 465000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series D",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "Paradigm"
+   ],
+   "investors": [
+    "Paradigm"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Energy hardware; AI claim not stated in available text.",
+   "description": "Energy and compute hardware company.",
+   "confidence": 0.45,
+   "evidence": {
+    "amount": "Antares raised a $465 million Series D at a $4 billion valuation led by Paradigm",
+    "round": "a $465 million Series D",
+    "lead": "led by Paradigm",
+    "investors": "led by Paradigm"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/20/236596/?utm_source=rss&utm_medium=rss&utm_campaign=wowtale-global-weekly-9-ramps-3b-round-and-physical-intelligences-1-5b-lead-a-week-that-funded-agents-their-security-and-the-physical-world"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "adabas & natural",
+   "candidate_ids": [
+    "a02a9b6483d8"
+   ],
+   "company": "Adabas & Natural",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-19",
+   "lead_investors": [
+    "ICG Strategic Equity"
+   ],
+   "investors": [
+    "ICG Strategic Equity",
+    "Silver Lake"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Database software; continuation vehicle, not venture.",
+   "description": "Database and application infrastructure software business of Software AG, under Silver Lake.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "a continuation vehicle investment in the company at a €2 billion valuation",
+    "round": null,
+    "lead": "ICG Strategic Equity is leading a continuation vehicle investment",
+    "investors": "ICG Strategic Equity is leading a continuation vehicle investment"
+   },
+   "source_urls": [
+    "https://pulse2.com/adabas-natural-secures-icg-led-continuation-vehicle-investment-at-e2-billion-valuation/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "where is india startup",
+   "candidate_ids": [
+    "63a7a7f9b27b"
+   ],
+   "company": "Innovaccer",
+   "website": "innovaccer.com",
+   "amount_usd": 150000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series F",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-18",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Healthcare platform with AI agents.",
+   "description": "Healthcare operations platform integrating data, insights and AI agents.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "Innovaccer emerged as the largest fundraising contributor, securing $150 million in a Series F round",
+    "round": "a Series F round",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://sahyadristartups.com/spotlight/india-startup-funding-weekly-tracker/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "where is india startup",
+   "candidate_ids": [
+    "63a7a7f9b27b"
+   ],
+   "company": "Constl",
+   "website": null,
+   "amount_usd": 60000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series C",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-18",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Gurugram",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "No AI claim in text.",
+   "description": "Gurugram-based startup (business not described).",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "Gurugram-based Constl followed with a $60 million Series C round",
+    "round": "a $60 million Series C",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://sahyadristartups.com/spotlight/india-startup-funding-weekly-tracker/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "where is india startup",
+   "candidate_ids": [
+    "63a7a7f9b27b"
+   ],
+   "company": "TBX",
+   "website": null,
+   "amount_usd": 30000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series C",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-18",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Mumbai",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "No AI claim in text.",
+   "description": "Mumbai-based startup (business not described).",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "Mumbai-based TBX raised $30 million in another Series C transaction",
+    "round": "another Series C transaction",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://sahyadristartups.com/spotlight/india-startup-funding-weekly-tracker/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "fulcrum therapeutics",
+   "candidate_ids": [
+    "fb709b646dfd",
+    "69f15f2fb4ad"
+   ],
+   "company": "Fulcrum Therapeutics (Slate Medicines)",
+   "website": null,
+   "amount_usd": 245000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-18",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Biotech reverse merger; no AI claim.",
+   "description": "Biotech reverse merger with $245M financing (public company).",
+   "confidence": 0.7,
+   "evidence": {
+    "amount": "Fulcrum Therapeutics closes Slate Medicines reverse merger, $245M raise",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://mlq.ai/news/fulcrum-therapeutics-closes-slate-medicines-reverse-merger-245m-raise/",
+    "https://biobuzz.io/news/nc-life-sciences-news-slate-s-245m-financing-opus-phase-3-dosing/"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "zenatech",
+   "candidate_ids": [
+    "34165f4a2dfc"
+   ],
+   "company": "ZenaTech",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-15",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Public company revenue guidance.",
+   "description": "Public company raising revenue guidance; not a funding round.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "ZenaTech Raises FY27 Sales Guidance to C$120M on New Contract Visibility",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://scanx.trade/stock-market-news/companies/zenatech-forecasts-2026-revenue-above-c-40-million-tripling-fy25/58888444"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "motai",
+   "candidate_ids": [
+    "b0b2576fe770"
+   ],
+   "company": "Motai",
+   "website": null,
+   "amount_usd": 110000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-18",
+   "lead_investors": [
+    "Driven VC",
+    "Innogen Capital"
+   ],
+   "investors": [
+    "Driven VC",
+    "Innogen Capital"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CO",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Uses AI and a proprietary risk model to assess customers.",
+   "description": "Colombian motorcycle commerce and financing startup.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "raised $110M in equity and debt in a seed round led by Driven VC and Innogen Capital",
+    "round": "a seed round",
+    "lead": "led by Driven VC and Innogen Capital",
+    "investors": "led by Driven VC and Innogen Capital"
+   },
+   "source_urls": [
+    "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "b c vacancy tax",
+   "candidate_ids": [
+    "e11a224928ce"
+   ],
+   "company": "B.C. vacancy tax",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-18",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CA",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Government tax news.",
+   "description": "Provincial tax revenue story.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "B.C. vacancy tax raises $77 million in 2025 as legislated review gets underway",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.ctvnews.ca/edmonton/vancouver/article/bc-vacancy-tax-raises-77-million-in-2025-as-legislated-review-gets-underway/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "serbia",
+   "candidate_ids": [
+    "c9b11339bfa7",
+    "9257b721fcbf"
+   ],
+   "company": "Serbia (EU aid)",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-19",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "RS",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Government aid news.",
+   "description": "EU pledges aid after factory blast.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "Serbia Raises Blast Death Toll as EU Pledges €60 Million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://cwibc.co.id/en/serbia-factory-blast-eu-aid"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "tanzania ranks 5th in",
+   "candidate_ids": [
+    "0e444ae9f630"
+   ],
+   "company": "Tanzania startup ecosystem",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-20",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "TZ",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Aggregate statistics.",
+   "description": "Half-year funding ranking article.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "Tanzania Ranks 5th in Africa Startup Funding at $52M",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://shattered.io/tanzania-startup-funding-fifth-largest-africa-52-million-dec-20/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "scale asia ventures",
+   "candidate_ids": [
+    "1101a6f18740"
+   ],
+   "company": "Scale Asia Ventures",
+   "website": null,
+   "amount_usd": 45000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-19",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "VC fund.",
+   "description": "Venture fund closing its second AI fund.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "Scale Asia Ventures Closes Oversubscribed $45m Second AI Fund",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://norbertgehrke.medium.com/scale-asia-ventures-closes-oversubscribed-45m-second-ai-fund-03231dd9c692?source=rss-6a0f4b766479------2"
+   ],
+   "exclude_reason": "fund"
+  },
+  {
+   "group_key": "beat chicago fintech",
+   "candidate_ids": [
+    "7fbebe7fd0d4"
+   ],
+   "company": "Coinflow",
+   "website": "coinflow.cash",
+   "amount_usd": 42000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-16",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Chicago",
+   "hq_state": "IL",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Stablecoin payments settlement; no AI product claim in the source text.",
+   "description": "Chicago payments startup settling merchant payments through stablecoins.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Chicago fintech raises $42M",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.bizjournals.com/chicago/news/2026/12/18/the-beat-coinflow-google-42-million.html",
+    "https://www.coinspeaker.com/coinflow-raises-42-million-stablecoin-settlement/amp/",
+    "https://dealroom.co/news/182439-coinflow-raises-42m-series-b-to-settle-ai-agent-payments-faster/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "sterling",
+   "candidate_ids": [
+    "2f6ebd13e0f3",
+    "88a9cb1cbb34"
+   ],
+   "company": "Sterling",
+   "website": null,
+   "amount_usd": 30000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-18",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI for portfolio management / stock research.",
+   "description": "AI portfolio management and stock research for retail investors.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "Sterling raises $30M to bring AI to portfolio management",
+    "round": "Sterling raises $30M seed for AI stock research aimed at retail investors",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "virtual pediatric obesity clinic",
+   "candidate_ids": [
+    "918915fa5420"
+   ],
+   "company": "Bean",
+   "website": null,
+   "amount_usd": 15000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-17",
+   "lead_investors": [
+    "Headline"
+   ],
+   "investors": [
+    "Headline",
+    "SpringTide Ventures",
+    "Mother Ventures"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "No AI claim for the product in the release; earlier coverage of Hey Nouri called it AI-powered.",
+   "description": "Virtual pediatric obesity clinic (formerly Hey Nouri) with insurance-covered care.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "an oversubscribed $15M seed round led by Headline",
+    "round": "$15M seed round",
+    "lead": "led by Headline",
+    "investors": "led by Headline , with participation from SpringTide Ventures , Mother Ventures"
+   },
+   "source_urls": [
+    "https://hitconsultant.net/2026/12/18/bean-raises-15-million-expand-insurance-covered-childhood-obesity-care-nationwide/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "moneymoon",
+   "candidate_ids": [
+    "8b9757c2db82"
+   ],
+   "company": "Moneymoon",
+   "website": null,
+   "amount_usd": 6100000,
+   "amount_disclosed": true,
+   "currency_note": "SAR 23M converted at 3.75 per USD",
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-20",
+   "lead_investors": [
+    "SIB Capital"
+   ],
+   "investors": [
+    "SIB Capital"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "SA",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Consumer P2P lending; no AI claim.",
+   "description": "Saudi consumer peer-to-peer lending platform.",
+   "confidence": 0.6,
+   "evidence": {
+    "amount": "Moneymoon Raises SAR 23 Million Series A Led by SIB Capital",
+    "round": "SAR 23 Million Series A",
+    "lead": "Led by SIB Capital",
+    "investors": "Led by SIB Capital"
+   },
+   "source_urls": [
+    "https://maaal.com/en/news/details/moneymoon-raises-sar-23-million-series-a-led-by-sib-capital/"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "pretty things online",
+   "candidate_ids": [
+    "06ed9e88a372"
+   ],
+   "company": "Pretty Things Online",
+   "website": null,
+   "amount_usd": 250000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-18",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Dover",
+   "hq_state": "DE",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Product studio; no AI product claim for funded business.",
+   "description": "Product studio running consumer dating apps and building web/mobile products.",
+   "confidence": 0.85,
+   "evidence": {
+    "amount": "announced a $250,000 seed investment from a private angel investor",
+    "round": "seed investment",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.issuewire.com/pretty-things-online-raises-250000-seed-round-as-its-latin-and-caribbean-dating-apps-reach-iphone-and-android-18849307710842"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "bangladesh",
+   "candidate_ids": [
+    "b6e2af27e92d"
+   ],
+   "company": "Ellipsis Health",
+   "website": "ellipsishealth.com",
+   "amount_usd": 70000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-17",
+   "lead_investors": [
+    "CVS Health Ventures",
+    "Salesforce"
+   ],
+   "investors": [
+    "CVS Health Ventures",
+    "Salesforce"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI platform (Sage) coordinating patient care.",
+   "description": "AI patient-care coordination platform (Sage) using calls and texts to find barriers to care.",
+   "confidence": 0.85,
+   "evidence": {
+    "amount": "has raised $70 million to expand its artificial intelligence platform",
+    "round": "Its Series B round was co-led by CVS Health Ventures and Salesforce",
+    "lead": "co-led by CVS Health Ventures and Salesforce",
+    "investors": "co-led by CVS Health Ventures and Salesforce"
+   },
+   "source_urls": [
+    "https://dailynewnation.com/news/879034",
+    "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "psls big money raid on",
+   "candidate_ids": [
+    "a60174c7c874"
+   ],
+   "company": "PSL cricket",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-18",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "PK",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Sports news.",
+   "description": "Cricket league spending story.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "PSL's big-money raid on IPL stars raises questions over financial sustainability",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.reuters.com/sports/cricket/psls-big-money-raid-ipl-stars-raises-questions-over-financial-sustainability-2026-12-18/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "seeds",
+   "candidate_ids": [
+    "558c707fdc60"
+   ],
+   "company": "LatentVerse",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-17",
+   "lead_investors": [],
+   "investors": [
+    "Vertex Ventures",
+    "Linear Capital",
+    "Ludong"
+   ],
+   "hq_city": "Beijing",
+   "hq_state": null,
+   "hq_country": "CN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Embodied foundation models for robots.",
+   "description": "Beijing embodied foundation model startup for robots.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "closed an angel round worth several hundred million yuan",
+    "round": null,
+    "lead": null,
+    "investors": "backed by top-tier VC firms including Vertex Ventures, Linear Capital, and Ludong"
+   },
+   "source_urls": [
+    "https://autonews.gasgoo.com/articles/news/seeds-latentverse-closes-angel-round-first-embodied-foundation-model-versal-set-for-release-2133874005987491"
+   ],
+   "exclude_reason": null
+  }
+ ]
+}
