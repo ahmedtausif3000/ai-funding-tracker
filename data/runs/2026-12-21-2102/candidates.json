@@ -1,0 +1,1381 @@
+{
+  "run_date": "2026-12-21-2102",
+  "generated_at": "2026-12-21T21:04:21.997Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 51
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 48
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 53
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 57
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 37
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 51
+      },
+      {
+        "id": "gnews-8",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 25
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 11
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 15
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 22
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 48
+      },
+      {
+        "id": "gnews-g6",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 32
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 804,
+    "prefiltered": 123,
+    "dropped": {
+      "not_funding": 291,
+      "no_ai_hint": 72,
+      "below_min": 57,
+      "fund_close": 4,
+      "seen": 105,
+      "duplicate_link": 144,
+      "known_round": 78,
+      "noise": 8
+    },
+    "groups": 80,
+    "selected_groups": 35,
+    "candidates": 45,
+    "articles_fetched": 20,
+    "google_rate_limited": true
+  },
+  "groups": [
+    {
+      "key": "indian deep tech companies",
+      "company_guess": "Indian Deep Tech Companies",
+      "amount_hint_usd": 3100000000,
+      "candidate_ids": [
+        "6c86f1aa01a5"
+      ]
+    },
+    {
+      "key": "ckx",
+      "company_guess": "CKX",
+      "amount_hint_usd": 1500000000,
+      "candidate_ids": [
+        "a49ddf477a5f"
+      ]
+    },
+    {
+      "key": "tmrw sports",
+      "company_guess": "TMRW SPORTS",
+      "amount_hint_usd": 1200000000,
+      "candidate_ids": [
+        "241657b35b9c",
+        "b23147eac757"
+      ]
+    },
+    {
+      "key": "atomic industries",
+      "company_guess": "Atomic Industries",
+      "amount_hint_usd": 1125000000,
+      "candidate_ids": [
+        "c391de83df9d"
+      ]
+    },
+    {
+      "key": "watch point capital",
+      "company_guess": "Watch Point Capital",
+      "amount_hint_usd": 700000000,
+      "candidate_ids": [
+        "d051379a4efc"
+      ]
+    },
+    {
+      "key": "weekly recap rocket",
+      "company_guess": "Weekly Recap: Rocket Lab",
+      "amount_hint_usd": 591000000,
+      "candidate_ids": [
+        "98bc30e1bb93"
+      ]
+    },
+    {
+      "key": "bulgarian space",
+      "company_guess": "Bulgarian space technology company",
+      "amount_hint_usd": 205000000,
+      "candidate_ids": [
+        "fd083f25f645"
+      ]
+    },
+    {
+      "key": "stonebridge",
+      "company_guess": "Stonebridge",
+      "amount_hint_usd": 173000000,
+      "candidate_ids": [
+        "b060b7eb387b"
+      ]
+    },
+    {
+      "key": "fitt iit delhi startups",
+      "company_guess": "FITT IIT Delhi Startups",
+      "amount_hint_usd": 120000000,
+      "candidate_ids": [
+        "19f18b5f3af8"
+      ]
+    },
+    {
+      "key": "baltimores apkudo",
+      "company_guess": "Baltimore’s Apkudo",
+      "amount_hint_usd": 105000000,
+      "candidate_ids": [
+        "76c55d6ebac9",
+        "a3fa177ac6d0",
+        "c1f5c95c0c00"
+      ]
+    },
+    {
+      "key": "tech3 ais",
+      "company_guess": "Tech3 | AI’s",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "2fee9a512610"
+      ]
+    },
+    {
+      "key": "sana expects to",
+      "company_guess": "Sana expects to",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "8c78c31e303b"
+      ]
+    },
+    {
+      "key": "sana biotechnology",
+      "company_guess": "Sana Biotechnology",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "511f7d61905d"
+      ]
+    },
+    {
+      "key": "constrafor",
+      "company_guess": "Constrafor",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "8441f0598768"
+      ]
+    },
+    {
+      "key": "quralis",
+      "company_guess": "QurAlis",
+      "amount_hint_usd": 86000000,
+      "candidate_ids": [
+        "0dd6a3b6f1c8",
+        "c5b70810f833"
+      ]
+    },
+    {
+      "key": "plaud",
+      "company_guess": "Plaud",
+      "amount_hint_usd": 73000000,
+      "candidate_ids": [
+        "a499f9ba8661"
+      ]
+    },
+    {
+      "key": "apimeds",
+      "company_guess": "Apimeds",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "54bd5332a4bf"
+      ]
+    },
+    {
+      "key": "jihou",
+      "company_guess": "Jihou",
+      "amount_hint_usd": 44700000,
+      "candidate_ids": [
+        "556ac129e370"
+      ]
+    },
+    {
+      "key": "orca",
+      "company_guess": "Orca",
+      "amount_hint_usd": 32000000,
+      "candidate_ids": [
+        "1a0129858fbf"
+      ]
+    },
+    {
+      "key": "asylon robotics",
+      "company_guess": "Asylon Robotics",
+      "amount_hint_usd": 30000000,
+      "candidate_ids": [
+        "fb6cd2a0b815",
+        "42990bf72dae"
+      ]
+    },
+    {
+      "key": "armin ronachers earendil",
+      "company_guess": "Armin Ronacher's Earendil",
+      "amount_hint_usd": 25000000,
+      "candidate_ids": [
+        "8218c7e6dbd6",
+        "60cf305c3044",
+        "3f6e50194415",
+        "d762b27fa381",
+        "9427ea4b1475"
+      ]
+    },
+    {
+      "key": "earendil releases pi roam",
+      "company_guess": "Earendil releases Pi Roam",
+      "amount_hint_usd": 25000000,
+      "candidate_ids": [
+        "24f7cebdd11c"
+      ]
+    },
+    {
+      "key": "calidi biotherapeutics",
+      "company_guess": "Calidi Biotherapeutics",
+      "amount_hint_usd": 20000000,
+      "candidate_ids": [
+        "7a46c379b2cd"
+      ]
+    },
+    {
+      "key": "buzz solutions",
+      "company_guess": "Buzz Solutions",
+      "amount_hint_usd": 20000000,
+      "candidate_ids": [
+        "ac9356c1688e"
+      ]
+    },
+    {
+      "key": "entravel group",
+      "company_guess": "Entravel Group",
+      "amount_hint_usd": 19000000,
+      "candidate_ids": [
+        "4420f7629dae"
+      ]
+    },
+    {
+      "key": "supermom",
+      "company_guess": "Supermom",
+      "amount_hint_usd": 18000000,
+      "candidate_ids": [
+        "1d53b0002f2b"
+      ]
+    },
+    {
+      "key": "diabetes focused startup",
+      "company_guess": "Diabetes-focused startup",
+      "amount_hint_usd": 17000000,
+      "candidate_ids": [
+        "692d903e65e9"
+      ]
+    },
+    {
+      "key": "as european mobility vc",
+      "company_guess": "As European mobility VC",
+      "amount_hint_usd": 16000000,
+      "candidate_ids": [
+        "da7fc744da02"
+      ]
+    },
+    {
+      "key": "cohen backed startup",
+      "company_guess": "Cohen-Backed Startup",
+      "amount_hint_usd": 16000000,
+      "candidate_ids": [
+        "0d80f3bed63f"
+      ]
+    },
+    {
+      "key": "ubix",
+      "company_guess": "UBIX",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "96dfc2d85df7"
+      ]
+    },
+    {
+      "key": "petcare brand nootie",
+      "company_guess": "Petcare brand Nootie",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "fdaaa2b173cc"
+      ]
+    },
+    {
+      "key": "ledig",
+      "company_guess": "Ledig",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "0f5b27d4475c"
+      ]
+    },
+    {
+      "key": "iit delhi incubator startups",
+      "company_guess": "IIT Delhi incubator startups",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "ead1261a0f01"
+      ]
+    },
+    {
+      "key": "epicure robotics",
+      "company_guess": "Epicure Robotics",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "6fc8df5496c0",
+        "a6e3c85e6391"
+      ]
+    },
+    {
+      "key": "tractian",
+      "company_guess": "Tractian",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "9b34d8ec18e8"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "6c86f1aa01a5",
+      "title": "Indian Deep Tech Companies Raise $3.1 Billion, but Early Funding Access Shrinks",
+      "publisher": "The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PYW1QODgxVk5icThMUkJaczVpUUx3MkVIZ1V1T1pyVjQxWXRSNlVtcEhkMkJKSERsNE1CUlVTcEpvczdIVlAtOEk0UnZBQlcteE4xTVc4Rmd1TjI5Z2pHZjdmOXY?oc=5",
+      "published_at": "2026-12-21T13:50:16.000Z",
+      "publisher_url": "https://the420.in",
+      "snippet": "Indian Deep Tech Companies Raise $3.1 Billion, but Early Funding Access Shrinks The 420.in",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 3100000000,
+        "currency": "USD",
+        "raw": "$3.1 Billion"
+      },
+      "company_guess": "Indian Deep Tech Companies",
+      "group_key": "indian deep tech companies",
+      "group_rank": 0,
+      "resolved_url": "https://the420.in/india-deep-tech-funding-record-2026/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "a49ddf477a5f",
+      "title": "CKX Lands Signs $1.5 Billion Private Placement Alongside Brad Jacobs Investment",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/ckx-lands-signs-1-5-billion-private-placement-alongside-brad-jacobs-investment/",
+      "published_at": "2026-12-21T13:33:55.000Z",
+      "publisher_url": null,
+      "snippet": "CKX Lands has signed purchase agreements with certain institutional and accredited investors to raise approximately $1.5 billion through a private placement. The company announced the deal with Jacobs Private Equity II, which is led by Brad Jacobs.\nThe post CKX Lands Signs $1.5 Billion Private Placement Alongside Brad Jacobs Investment appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1500000000,
+        "currency": "USD",
+        "raw": "$1.5 Billion"
+      },
+      "company_guess": "CKX",
+      "group_key": "ckx",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/ckx-lands-signs-1-5-billion-private-placement-alongside-brad-jacobs-investment/",
+      "text": "CKX Lands Signs $1.5 Billion Private Placement Alongside Brad Jacobs Investment\nBy Amit Chowdhry\nToday at 8:33 AM\nCKX Lands Signs $1.5 Billion Private Placement Alongside Brad Jacobs Investment\nCKX Lands has signed purchase agreements with certain institutional and accredited investors to raise approximately $1.5 billion through a private placement. The company announced the deal with Jacobs Private Equity II, which is led by Brad Jacobs.\nCKX agreed to issue and sell 85,055,634 shares of JXO common stock at $9.14 per share. It will also issue pre-funded warrants to purchase 73,588,498 shares of JXO common stock at $9.13999 per warrant share. The pre-funded warrants carry an exercise price of $0.00001 per share.\nJXO will become CKX’s parent company and successor issuer in connection with the previously announced $1 billion equity investment in CKX by Jacobs Private Equity and its co-investors. The prices reflect the proposed reverse stock split contemplated by the investment agreement among the parties.\nThe private placement is subject to customary closing conditions. These include approval by CKX stockholders of the issuance of the securities and the closing of the equity investment. It is expected to close on the same day as, and immediately after, the equity investment.\nAfter both transactions close, JXO is expected to have about 86 million shares of common stock outstanding. On a fully diluted basis, JXO would have about 447 million shares. That count assumes conversion of 1 million shares of preferred stock and the cashless exercise of 219 million warrants to be issued with the preferred stock at closing, at a stock price equal to the placement price. It also assumes exercise of the roughly 74 million pre-funded warrants sold in the placement.\nThe securities have not been registered under the Securities Act. CKX has agreed to use commercially reasonable efforts to file a registration statement with the SEC covering resale of the common stock sold in the placement and the shares issuable on exercise of the pre-funded warrants.\nThe placement builds on the $1 billion equity investment in CKX announced earlier. Jacobs Private Equity is contributing $900 million, and co-investors led by HRTG Partners are contributing $100 million. Jacobs will become chairman and CEO, while continuing in the same roles at building products distributor QXO. Jacobs later named the new venture JXO , which plans to grow organically and through significant acquisitions, in an industry yet to be announced. The investment is expected to close in early 2027, subject to CKX stockholder approval. JXO also plans to uplist from NYSE American to Nasdaq or the New York Stock Exchange.\nJacobs has used a similar structure before. An earlier $1 billion investment agreement with SilverSun Technologies also paired $900 million from Jacobs Private Equity with $100 million from co-investors, including Sequoia Heritage, now HRTG Partners. At QXO, Jacobs completed the approximately $17 billion acquisition of TopBuild . RXO, another company he built, agreed to a $5.8 billion sale to C.H. Robinson .\nPre-funded warrants are a common feature of large private placements. Sharon AI used them in its $1.6 billion raise , which included a private placement of about $900 million split between common stock and pre-funded warrants. According to Wilson Sonsini, U.S. technology and life sciences companies completed 103 PIPEs and registered direct offerings in the first half of 2026. The top seven technology transactions raised roughly $11.6 billion combined, or 87.6% of technology proceeds. Bain & Company puts global private equity dry powder at $1.3 trillion.\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "241657b35b9c",
+      "title": "TMRW SPORTS ANNOUNCES SERIES B FUNDING ROUND WITH $1.2 BILLION VALUATION",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/tmrw-sports-announces-series-b-funding-round-with-1-2-billion-valuation-302972751.html",
+      "published_at": "2026-12-21T13:00:00.000Z",
+      "publisher_url": null,
+      "snippet": "Bessemer Venture Partners & Dynasty Equity Co-Lead Round David Blitzer, Lewis Hamilton, Trenches Capital & Viola Family Among Investor Group ORLANDO, Fla., Dec. 21, 2026 /PRNewswire/ -- TMRW Sports, a leader in building modern approaches in sports, media and entertainment, announced the...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1200000000,
+        "currency": "USD",
+        "raw": "$1.2 BILLION"
+      },
+      "company_guess": "TMRW SPORTS",
+      "group_key": "tmrw sports",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/tmrw-sports-announces-series-b-funding-round-with-1-2-billion-valuation-302972751.html",
+      "text": "TMRW SPORTS ANNOUNCES SERIES B FUNDING ROUND WITH $1.2 BILLION VALUATION\nNews provided by\nTMRW Sports\nDec 21, 2026, 08:00 ET\nShare this article\nShare this article\nBessemer Venture Partners & Dynasty Equity Co-Lead Round\nDavid Blitzer, Lewis Hamilton, Trenches Capital & Viola Family Among Investor Group\nORLANDO, Fla. , Dec. 21, 2026 /PRNewswire/ -- TMRW Sports , a leader in building modern approaches in sports, media and entertainment, announced the close of a Series B fundraising round co-led by Bessemer Venture Partners and Dynasty Equity, valuing the company at $1.2 billion, more than doubling its valuation since a Series A round in June 2024. Launched in 2022, TMRW Sports' new capital will accelerate the continued growth and development of its platforms, which are being built in partnership with global leaders in sports, including the National Football League (NFL), PGA Tour and LPGA, and lay the foundation for future growth and expansion.\nBessemer Venture Partners, an early- and growth-stage investor in AI, consumer, enterprise technology and a growing sports portfolio, is a first-time investor in TMRW Sports. Dynasty Equity co-led TMRW Sports' Series A round and this significant follow-on investment reflects its deepened conviction and involvement in the business.\n\"TMRW Sports is building the missing layer between the world's great sports institutions and the next generation of formats,\" said Byron Deeter, partner at Bessemer Venture Partners. \"As content becomes infinite, live sports command a premium, and TMRW Sports has built a repeatable way to create new leagues with athletes as owners and fans engaging with sports in new ways.\"\n\"We have been proud to support TMRW Sports' journey over the past two years and have seen firsthand how the team's proven ability to innovate and execute can drive tremendous growth – and we're excited to further that commitment as the company builds on its strong momentum,\" said K. Don Cornwell, Dynasty Equity. \"TMRW Sports has developed a truly unique business model that has made the company an indispensable partner to some of the world's most recognized leagues – across both women's and men's sports – reaching new fans and increasing athlete visibility. We look forward to continuing to support Mike McCarley and the entire TMRW Sports team as they write the company's next chapter.\"\nIn addition to Dynasty Equity's follow-on investment, the Series B round includes investment from other previous TMRW Sports investors, notably David Blitzer's Bolt Ventures; the Viola family, owners of the Florida Panthers; Formula One icon Lewis Hamilton; U.S. soccer legend and Buffalo Bills investor Jozy Altidore; Arison Investments; and Trenches, an investment firm founded by Pro Football Hall of Famer Larry Fitzgerald and NFL star Kelvin Beachum. The round also attracted new strategic investors such as Linnea Roberts' Gingerbread Capital; Forma Capital, which was founded by Mary Owen, a former Buffalo Bills executive and board member; and CAZ Investments, a Houston-based alternative investment firm with more than $12 billion in assets under management and an early investor in the professional sports ownership theme.\n\"TMRW Sports' progress is a credit to our talented team, committed partners and strategic investors who have believed in both our vivid vision and our focus on execution to create sports properties for today's fans in this era of modern media consumption,\" said Mike McCarley, founder and CEO, TMRW Sports. McCarley founded TMRW Sports in 2022 with co-founders Tiger Woods and Rory McIlroy. \"Tiger, Rory and I started this journey together with the goal of creating new ways for modern fans to experience and engage with sports. The momentum we've built reflects the strength of that vision, our conviction for the opportunity and the team's expertise in delivering on it.\"\nTMRW Sports ' current roster of sports leagues and venues includes:\nPremier Flag – The NFL, through its strategic investment arm 32 Equity, and TMRW Sports are developing Premier Flag, a new professional flag football league that features elite athletes in one of the world's fastest-growing sports. Launching from Chicago starting in summer 2027, Premier Flag creates a new professional tier for the sport's top athletes while tapping into its expanding ecosystem, which will exponentially grow after the sport makes its Olympic debut at the 2028 Los Angeles Games. With the backing of all 32 NFL owners, current and former players and a broad group of institutional and strategic investors, the league is building a new professional sports property with foundational opportunities across media, sponsorship and live events.\nTGL presented by SoFi – In partnership with the PGA Tour, TGL is entering its third season featuring golf's biggest stars in a primetime team golf league. This upcoming season the industry-acclaimed league is adding its first expansion team, Motor City Golf Club, and the league features golf's greatest players, including Tiger Woods, Rory McIlroy and Brooks Koepka. Attracting one of golf's youngest audiences, TGL airs on ESPN's platforms in the U.S. and will be distributed in more than 190 countries worldwide. Team ownership groups include Arthur M. Blank (Atlanta Drive GC), David Blitzer and Tiger Woods (Jupiter Links Golf Club), Steve Cohen (New York Golf Club), Fenway Sports Group (Boston Common Golf), Michael and Peter Hamp (Motor City Golf Club), Marc Lasry (The Bay Golf Club) and Alexis Ohanian and Serena Williams (Los Angeles Golf Club).\nWTGL – In partnership with the LPGA, WTGL is a women's team golf league featuring some of the league's most dynamic players. Following its November launch, the league is building on the success of TGL, introducing many of the world's best women golfers to a new generation of fans through an innovative, team-based competition. WTGL's five teams feature women's golf icons such as Lydia Ko, Lexi Thompson and Michelle Wie West, as well as rising star",
+      "text_status": "ok"
+    },
+    {
+      "id": "b23147eac757",
+      "title": "TMRW Sports Raises Series B At $1.2 Billion Valuation To Build New Sports Leagues",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/tmrw-sports-raises-series-b-at-1-2-billion-valuation-to-build-new-sports-leagues/",
+      "published_at": "2026-12-21T13:39:12.000Z",
+      "publisher_url": null,
+      "snippet": "TMRW Sports, a sports, media, and entertainment company, has closed a Series B funding round co-led by Bessemer Venture Partners and Dynasty Equity. The round values the company at $1.2 billion, more than double its valuation at the Series A in June 2024.\nThe post TMRW Sports Raises Series B At $1.2 Billion Valuation To Build New Sports Leagues appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1200000000,
+        "currency": "USD",
+        "raw": "$1.2 Billion"
+      },
+      "company_guess": "TMRW Sports",
+      "group_key": "tmrw sports",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c391de83df9d",
+      "title": "Atomic Industries Secures Up To $1.125 Billion Conditional Loan From Department Of War",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/atomic-industries-secures-up-to-1-125-billion-conditional-loan-from-department-of-war/",
+      "published_at": "2026-12-21T13:49:13.000Z",
+      "publisher_url": null,
+      "snippet": "The Department of War's Office of Strategic Capital (OSC) has issued a conditional loan commitment of up to $1.125 billion to Atomic Industries. Atomic is a U.S.-based advanced manufacturer that designs and manufactures dual-use precision injection molds and produces injection-molded components for commercial, industrial, and defense customers.\nThe post Atomic Industries Secures Up To $1.125 Billion Conditional Loan From Department Of War appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1125000000,
+        "currency": "USD",
+        "raw": "$1.125 Billion"
+      },
+      "company_guess": "Atomic Industries",
+      "group_key": "atomic industries",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/atomic-industries-secures-up-to-1-125-billion-conditional-loan-from-department-of-war/",
+      "text": "Atomic Industries Secures Up To $1.125 Billion Conditional Loan From Department Of War\nBy Amit Chowdhry\nToday at 8:49 AM\nAtomic Industries Secures Up To $1.125 Billion Conditional Loan From Department Of War\nThe Department of War’s Office of Strategic Capital (OSC) has issued a conditional loan commitment of up to $1.125 billion to Atomic Industries. Atomic is a U.S.-based advanced manufacturer that designs and manufactures dual-use precision injection molds and produces injection-molded components for commercial, industrial, and defense customers.\nThe financing is intended to support a large-scale domestic manufacturing campus that integrates mold design, toolmaking, polymer injection molding, high-pressure die casting, and additional advanced manufacturing capabilities. The project would expand domestic capacity for the tools, molds, dies, and precision components needed to launch and scale production across the automotive, transportation, industrial, and defense sectors.\nAs part of the transaction, Atomic will raise approximately $1.125 billion of private capital. That would bring total investment into the American industrial base to $2.25 billion.\nTooling is a launch-critical part of the industrial base. Before manufacturers can produce precision polymer or metal components at volume, they must design, build, validate, and maintain the molds, dies, fixtures, and associated production processes. Decades of declining domestic toolmaking capacity have increased U.S. reliance on foreign suppliers. The result has been longer lead times, fragmented supply chains, and constraints on manufacturers’ ability to launch new programs or increase production. OSC said the financing, combined with substantial private capital, would support the industrial base by expanding resilient U.S. production capacity.\nHeadquartered in Warren, Michigan, Atomic operates an integrated, tooling-to-parts business model that combines software-enabled engineering, in-house tool fabrication, and recurring production programs. Its existing facilities in Warren and Shelby Township, Michigan, serve original equipment manufacturers and suppliers across the automotive, rail, industrial, and defense markets.\nThe conditional loan commitment specifies customary additional steps Atomic must take to proceed toward financial close. These include satisfying financial, legal, technical, due diligence, and other requirements.\nAtomic previously secured $25 million to advance AI-based manufacturing . That round was built around treating tooling, the molds and machines used to shape materials, as a software-defined asset.\nThe commitment adds to a series of conditional OSC loans for domestic manufacturing. OSC has issued a conditional loan commitment of up to $1.4 billion to Sila for battery materials and cells, up to $1.5 billion to Wolfspeed for silicon carbide and gallium nitride production, and up to $820 million to PDW for drones, robotics, and autonomous systems.\nOther capital is also moving into the tooling and Michigan manufacturing base. Nickolas Asset Management acquired a Clearwater tooling facility and plans a $20 million equipment investment . Ford and JPMorganChase launched Michigan LIFT , which aims to award up to $1 billion in supplier contracts and provide up to $1 billion in debt financing.\nAccording to Grand View Research, the global injection molding market is estimated at $327.5 billion in 2026 and is projected to reach $462.5 billion by 2033, a compound annual growth rate of 5.1%. A Congressional Research Service report found that since 1998, more than one-third of U.S. tool, die, and mold establishments have gone out of business and employment has fallen by nearly half.\nKEY QUOTES:\n“America’s ability to produce critical components at speed and scale depends on the industrial capabilities that sit upstream of final assembly. OSC’s investment is intended to help accelerate Atomic’s ability to expand domestic tooling and strengthen dual-use supply chains.”\nDavid A. Lorch, Director Of The Office Of Strategic Capital And Senior Advisor To Deputy Secretary Of War Steve Feinberg\n“Tooling is a foundational industrial capability, but domestic capacity remains fragmented and constrained by limited access to long-term capital. Bypassing fragmented steps via an integrated domestic approach is intended to reduce supply-chain handoffs and increase the speed and flexibility with which the U.S. industrial base can launch, modify, and scale production.”\nJames R. Shanahan, Senior Managing Director (Investments), Office Of Strategic Capital\n“I applaud OSC for another transaction supporting the American industrial base. American economic strength depends on the ability to manufacture at speed and scale. This OSC financing would help restore domestic tooling and component capacity needed to strengthen America’s industrial base.”\nEmil Michael, Under Secretary Of War For Research And Engineering\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "d051379a4efc",
+      "title": "D.C.-area private equity firm Watch Point Capital launches with nearly $700M for first fund",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWThPUlQ0OENtelkwN1Fqb3FBbTh3MnNzbTBVMG9WNzR5bVlYS3h2RFJxeWg3OFZrS0YxTWlJd29ob2M5N3UtenFNWk93OUtMU3ZtY0tFR2NWOVo0dDNOMEg1MXdSRkJpZUVQVkpGWWIwQnJDR205UjdFc0F6b3BzRVhNU240dDN2Y1prNmk4c2M4Y2ZRVXJrOHBaY1dKXzc5WW9KVTdYTUU?oc=5",
+      "published_at": "2026-12-21T13:21:00.000Z",
+      "publisher_url": "https://www.bizjournals.com",
+      "snippet": "D.C.-area private equity firm Watch Point Capital launches with nearly $700M for first fund The Business Journals",
+      "source_feed": "gnews-g8",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 700000000,
+        "currency": "USD",
+        "raw": "$700M"
+      },
+      "company_guess": "Watch Point Capital",
+      "group_key": "watch point capital",
+      "group_rank": 0,
+      "resolved_url": "https://www.bizjournals.com/washington/news/2026/12/21/watch-point-capital-defense-national-security.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "98bc30e1bb93",
+      "title": "Weekly Recap: Rocket Lab wins $591 million Viasat contract and FCC clears $8 billion Iridium deal",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPY2dpREZGem1mRW9ic2NIODdOaHNEMXZCb0ZGdWczNkFpdE5sUDRHU0I0VFkxTEVfX1B3NUp3d2NPRFJhaV92Zlh3cXpOM3N2ZjZ1cVNfZjZhZDhpVVZYMzBHRDRnVUZRU09xX0o1SGFtdkUwbDVmN05FYldMemFNd3RoTnNtRFc2QWVFNFVHdTJpLXhoUUh4UWl4Z0c5MHBBTmowNWFETFRoQU5jNE9MODJDYWdVWm5uUTZyVXNrQ2ZGTzBwb3hkNmRXWEw1WkhocURleTgxdHJkdUVTc1lhbklfaHF4N2VRVXFDSQ?oc=5",
+      "published_at": "2026-12-21T11:00:00.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Weekly Recap: Rocket Lab wins $591 million Viasat contract and FCC clears $8 billion Iridium deal TradingView",
+      "source_feed": "gnews-g8",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 591000000,
+        "currency": "USD",
+        "raw": "$591 million"
+      },
+      "company_guess": "Weekly Recap: Rocket Lab",
+      "group_key": "weekly recap rocket",
+      "group_rank": 0,
+      "resolved_url": "https://www.tradingview.com/news/tradingview:7354e38c42e1c:0-weekly-recap-rocket-lab-wins-591-million-viasat-contract-and-fcc-clears-8-billion-iridium-deal/",
+      "text": "News\n/ TradingView\n/ Weekly Recap: Rocket Lab wins $591 million Viasat contract and FCC clears $8 billion Iridium deal\nWeekly Recap: Rocket Lab wins $591 million Viasat contract and FCC clears $8 billion Iridium deal\n1 min read\nRKLB\nRocket Lab Corp. Shs Canadian Depositary Receipt Repr Shs Reg S (NASDAQ:RKLB) won a $591 million Viasat contract and received FCC approval for its $8 billion acquisition of Iridium, which was expected to close around Dec. 17, subject to customary conditions.\nPrevious Week Recap\nWins $591 Million Viasat Contract : Won a $591 million Viasat contract to build 160 Flatellite satellite buses for Equatys and provide InterMission ground software; options for additional buses could add about $1 billion.\n3 sources\nFCC Approves Iridium Acquisition : FCC approved Rocket Lab’s $8B acquisition of Iridium, clearing regulatory approvals; closing was expected around Dec. 17, subject to customary conditions.\n3 sources\nCompletes First Space Force Mission : Completed the first mission under its $266 million U.S. Space Force contract for 12 suborbital launches, with up to six more; it lifted off from Wallops Island and met all objectives.\n3 sources\nSets Annual Electron Launch Record : Launched its 23rd Electron mission of 2026 and 102nd overall, setting an annual record while deploying an Earth-observation satellite and maintaining 100% mission success this year.\n3 sources\nWins NASA Photon Contract : Received a NASA contract worth up to $36.8 million to build, launch and operate a Photon spacecraft for the Geospace Dynamics Constellation mission.\nStocktwits\nGuarantees Iridium Debt Facilities : Provided an unsecured parent guarantee covering Iridium’s $1.775 billion term loan and $100 million revolving credit facility, keeping them in place after completing its acquisition of Iridium.\nTradingView\nAnalysts Set Mixed Ratings : Morgan Stanley rated Rocket Lab Overweight with a $103 target; Cantor Fitzgerald reiterated Overweight and $111, while BTIG reiterated Neutral.\n3 sources\nCompletes Iridium Acquisition : Completed its acquisition of Iridium Communications, a deal that could nearly double revenue and diversify its businesses.\nBenzinga\nDisclaimer\nThis is an AI-generated summary and may contain inaccuracies. Please verify any important information with the original sources.\nTradingView US stocks\nRKLB chart\nAnalyze on Supercharts\nLatest news\nMore news from TradingView",
+      "text_status": "ok"
+    },
+    {
+      "id": "fd083f25f645",
+      "title": "Bulgarian space technology company raises $205 million to expand satellite manufacturing",
+      "publisher": "Open Access Government",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFJ0RTlYVHZ6cXI1NVZ3MmtMTzRCV2piLUdVdGRNRFJXLWV1dldreWNORnZlZmxkUFdZRjhWM21qU1FDV2hZZ1BQYnVXZmJQU213NURYdjVxV0hNNnlUbUViVHJFTkxlYlpTR1VYWllyTl9veWt6dVFyR1h6RnYxOHpmclJPZm4xd2VaRXhySnJRMnBPeFNYYXZwRGNPOTVJczFMMVl1R0Mta2w5czc0ancxZjVFbkRueW96RTdfaXJJZWtIZEIzNndaNVM?oc=5",
+      "published_at": "2026-12-21T13:06:53.000Z",
+      "publisher_url": "https://www.openaccessgovernment.org",
+      "snippet": "Bulgarian space technology company raises $205 million to expand satellite manufacturing Open Access Government",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 205000000,
+        "currency": "USD",
+        "raw": "$205 million"
+      },
+      "company_guess": "Bulgarian space technology company",
+      "group_key": "bulgarian space",
+      "group_rank": 0,
+      "resolved_url": "https://www.openaccessgovernment.org/bulgarian-space-technology-company-raises-205-million-to-expand-satellite-manufacturing/217702/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "b060b7eb387b",
+      "title": "Stonebridge raises $173M for infrastructure, clean energy investments",
+      "publisher": "Sustainable Biz Canada",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1RJUXlkV0tEdmhldU9rbFhqeVlSZlRKUzVWQ0UzQVlreXEzT0luMU9ieVc2N01hZ2J0NUNhN1FWOGpUalE0QlBmclVuYjZmcm1COFFwdXNfZDdPa0JIVS1CZXJVQm9BS2F6T3ZNUmxTbmE5Y0pud0RDNEJ4enJobGtxQk5OcVFyUWVmbXN2SFVfU0k?oc=5",
+      "published_at": "2026-12-21T14:51:06.000Z",
+      "publisher_url": "https://sustainablebiz.ca",
+      "snippet": "Stonebridge raises $173M for infrastructure, clean energy investments Sustainable Biz Canada",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 173000000,
+        "currency": "USD",
+        "raw": "$173M"
+      },
+      "company_guess": "Stonebridge",
+      "group_key": "stonebridge",
+      "group_rank": 0,
+      "resolved_url": "https://sustainablebiz.ca/stonebridge-raises-173m-infrastructure-clean-energy-investments",
+      "text": "Recent Articles\nThe EV conversation is moving beyond vehicles and toward energy management\nStephanie Medeiros\nTransportation\nElectric vehicles\nNational\n5 hours ago\nStonebridge raises $173M for infrastructure, clean energy investments\nTyler Choi\nFinance\nInfrastructure\nNational\n6 hours ago\nDIGITAL, partners invest $39.6M for Ontario grid projects\nTyler Choi\nEnergy\nElectricity grid\nOntario\n3 days ago\nBeing ultra-shallow has its advantages for Innovia GEO\nTyler Choi\nReal Estate\nGeothermal\nToronto / GTA\n4 days ago\nStonebridge raises $173M for infrastructure, clean energy investments\nPotential investment targets include renewables, energy storage, retrofits\nTyler Choi\nFinance\nInfrastructure\nNational\n6 hours ago\nCopy\nTyler Choi\nBusiness editor\nListen to this article\nNarrated by AI\nPreparing audio\nThis typically takes 3&ndash;5 minutes\nAudio isn&rsquo;t available right now.\nTry again\n0:00\n/\n0:00\n1&times;\nClean energy infrastructure is to be a priority in the Stonebridge Infrastructure Debt Fund III. There is high demand for sustainable energy assets, said co-CEO Daniel Simunac. (Courtesy Stonebridge Financial)\nStonebridge Financial has secured an initial $173-million commitment for its latest Canadian infrastructure debt fund, which will finance projects ranging from essential public infrastructure to renewable energy and other sustainable assets.\nThe fund, named the Stonebridge Infrastructure Debt Fund III LP (SIDF III), is built around two themes. The first is social and essential infrastructure such as hospitals, schools, airports and housing; second is sustainable energy infrastructure like renewable energy generation projects.\nParticipating in the fund are institutional partners such as insurance companies, pension funds, governments and labour unions. All the investments will be made in Canada.\n&ldquo;Investors, governments and communities are looking at generating energy that&rsquo;s clean, safe and sustainable,&rdquo; Stonebridge co-CEO Daniel Simunac said in an interview with Sustainable Biz Canada .\nFounded in 1998, Stonebridge has $3.6 billion in assets under management and administration. In 2012, it launched what it calls Canada&rsquo;s first infrastructure debt fund featuring capital commitments of $201 million. Two years later, it led a second fund which closed with $617 million.\nThe aim is to expand the open-ended, evergreen SIDF III to over $1 billion in capital commitments.\nClean energy investments under SIDF III\nClean energy accounts for approximately one-third of Stonebridge's assets under management and administration, Simunac said. Stonebridge has financed approximately one gigawatt of renewable power in Canada.\nThrough SIDF III, Stonebridge aims to continue investing in renewable energy assets like wind, solar, geothermal and hydroelectric generation. Other investments into sustainability could be biofuel projects, battery storage, energy retrofits and transmission and distribution utilities.\n&ldquo;We need so much net-new energy and power generation within our country,&rdquo; Simunac said. Renewables can help meet that demand as they can be deployed relatively quickly and at mid- to large-scale.\nInvestments are to be secured by the assets and their cash flow. &ldquo;These are meant to be mid- to longer-term duration investments,&rdquo; Simunac said. &ldquo;So for patient, long-term-minded investors, these are very well-suited.&rdquo;\nSimunac does not anticipate SIDF III to exceed more than 70 per cent invested toward one of the two themes.\nIndigenous participation core to Stonebridge\nStonebridge highlighted the role that Indigenous-owned and -led clean energy projects can have in SIDF III. Provincial and utility procurement processes increasingly require Indigenous participation from developers bidding on power projects, creating \"attractive incentives to involve Indigenous communities as much as possible,\" Simunac said.\nStonebridge was the first lender to finance a renewable power project that is 100 per cent owned by an Indigenous community, Simunac said in reference to the Alderville Solar Farm in Roseneath, Ont. In 2025, it contributed funding for the $450-million financing of the 168-megawatt Goose Harbour Lake wind farm in Nova Scotia.\nOf the more than 200 projects Stonebridge has financed, Simunac said 25 included Indigenous co-ownership and participation. Those 25 closings total almost $1 billion in value.\nSIDF III is designed to accept new institutional commitments and reinvest the capital. The target to exceed $1 billion in commitments is &ldquo;quite achievable,&rdquo; Simunac said, as Stonebridge&rsquo;s funds have graduated in size since its first.\nCategory:\nFinance\nEnergy\nTags:\nInfrastructure\nInvestment\nRenewable\nRenewable Energy\nRenewables\nSolar\nWind\nWind energy\nGeothermal\nGeothermal energy\nenergy storage\nRetrofit\nLocations\n:\nNational\nToronto / GTA\nRelated Posts\nAltCrest, DevEngine, Spring Lane partner on $100M energy fund\nTyler Choi\nFinance\nEnergy efficiency\nNational\nDec. 11 2025\nIndigenous stakes are non-negotiable in Canadian renewables: CanREA panel\nTyler Choi\nEnergy\nRenewables\nNational\nMay. 11 2026\nMorguard launches $145M fund to finance building retrofits\nTyler Choi\nReal Estate\nMorguard\nNational\nSep. 17 2026\nTyler Choi\nBusiness editor\nTyler Choi is a journalist based in the Toronto area. He has covered a wide range of sectors ranging from science and technology, the environment, business, government policy and crime, to finance. Among the many people he has interviewed, his favourite was an Ig Nobel Prize winner.\nIndustry Events\nIMPACT Sustainability Travel & Tourism Summit\nJan 24 2027\nto Jan 27 2027\nVictoria, BC\nFCM’s Sustainable Communities Conference\nFeb 08 2027\nto Feb 11 2027\nOttawa, ON\nECO IMPACT 2027\nFeb 24 2027\nto Feb 25 2027\nCalgary, AB\nClimate Change Conference Canada\nApr 19 2027\nto Apr 21 2027\nMontréal, QC\nCanadian Circular Economy Summit\nJun 01 2027\nto Jun 03 2027\nEdmonton, AB\nSubscribe to our newsletter\nSign up to the SBIZ email newsletter",
+      "text_status": "ok"
+    },
+    {
+      "id": "19f18b5f3af8",
+      "title": "FITT IIT Delhi Startups Raise Over $120 Million; 13 Professors Launch Deep-Tech Spin-offs in 2026",
+      "publisher": "PSU Connect",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMmNYeGcwOTlTUEdUdkRUU2dTUzlQc2NLbEN1WVVUdmdiM3dvNHJFTUFIUU5uME5aNTVSYk1nSHNMc3FOOVd6Skh1dnhCU0xKc25ZelFBLXIwbjRHR0tfbXBTWk9QdVhsdm1NSEF2U1RFV05TWlUtOTZRVExDd091d3QzZ0ZQNFk4WTEwbDF4RGRTODBISnlVVkFiSENVTU5kUlgtbVNMcHE4V3FRU1JXV2FNMHJlanFQMWVraC1ZdWlveE4wbEg0eWpKcWxtTjNaZU9zZ0dwYw?oc=5",
+      "published_at": "2026-12-21T12:38:00.000Z",
+      "publisher_url": "https://www.psuconnect.in",
+      "snippet": "FITT IIT Delhi Startups Raise Over $120 Million; 13 Professors Launch Deep-Tech Spin-offs in 2026 PSU Connect",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 120000000,
+        "currency": "USD",
+        "raw": "$120 Million"
+      },
+      "company_guess": "FITT IIT Delhi Startups",
+      "group_key": "fitt iit delhi startups",
+      "group_rank": 0,
+      "resolved_url": "https://www.psuconnect.in/corporate-news/fitt-iit-delhi-startups-raise-usd-120-million-13-professors-launch-deep-tech-ventures-in-2026/69787",
+      "text": "Corporate\nFITT IIT Delhi Startups Raise Over $120 Million; 13 Professors Launch Deep-Tech Spin-offs in 2026\nby- Vijay Kumar\n21 Dec 2026\nStartups incubated at FITT, IIT Delhi have raised over $120 million since April 2025. 13 professors founded new deep-tech spin-offs, while Green Aero and CYRAN AI secured major funding rounds.\nStartups incubated at the Foundation for Innovation and Technology Transfer (FITT), IIT Delhi, have collectively raised more than $120 million since April 2025, marking a strong year for deep-tech commercialisation from the institute. Read Also\nKEC International Receives ₹4.38 Crore GST Demand for FY 2022-23; Plans to Contest\nDuring the same period, 13 IIT Delhi professors founded new deep-tech spin-offs at FITT &mdash; the highest number of faculty founders to join the incubator in a single year. Faculty-led startups now account for 53 of the 233 companies under full-time incubation at FITT, representing nearly one in four of the portfolio.\nFaculty-Led Innovation Gaining Momentum\nThe new ventures are translating long-term laboratory research into commercial products across quantum technologies, advanced materials, AI hardware, energy storage, and aerospace. Notable recent faculty-founded startups include those working on quantum software, space-grade flexible solar cells, fibre lasers, recombinant albumin, geospatial intelligence, neuro-symbolic AI, quantum engineering platforms, sustainable coatings, bioprocess technologies, and iron-air batteries.\nAdvertisement\nFollow PSU Connect: WhatsApp\nKey Fundraising Highlights\nTwo significant rounds stood out this year: Read Also\nJSW Infrastructure Achieves ESG Score of 86/100 in S&P Global Corporate Sustainability Assessment 2026\nGreen Aero , which is developing jet engines and India&rsquo;s first transonic drone, raised a $14 million Series A led by Crane Ventures in November 2026. The company is expanding operations at a new 87,000 sq ft R&D facility in Bengaluru.\nCYRAN AI , founded by Prof. Manan Suri of the Department of Electrical Engineering, raised approximately $5.4 million from the Singularity Strategic Autonomy Fund. The company is building edge AI systems based on neuromorphic computing research for defence and industrial applications. It has also won an iDEX challenge and signed an MoU with Safran Aircraft Engines.\nLeadership Comments\nProf. Rangan Banerjee, Director of IIT Delhi, said the rising number of faculty founders reflects a clear cultural shift on campus, with more researchers actively working to take their work from the lab to the market.\nDr. Nikhil Agarwal, Managing Director of FITT, noted that professor-founders bring deep research expertise from day one, while FITT provides the ecosystem support of investors, customers, certification pathways and scaling teams. The $120 million raised demonstrates growing investor confidence in IIT Delhi&rsquo;s research pipeline.\nAbout FITT\nThe Foundation for Innovation and Technology Transfer serves as IIT Delhi&rsquo;s industry interface. It manages the institute&rsquo;s intellectual property, technology licensing and startup incubation programmes. Since inception, FITT has supported more than 540 startups that have collectively created over 15,000 jobs and filed more than 250 patents. The incubator plans to host sector-focused showcases of its portfolio in January and February 2027.\nAdvertisement\nFollow PSU Connect: LinkedIn\nThe strong fundraising performance and rise in faculty entrepreneurship underline IIT Delhi&rsquo;s expanding role in India&rsquo;s deep-tech startup ecosystem.",
+      "text_status": "ok"
+    },
+    {
+      "id": "76c55d6ebac9",
+      "title": "Apkudo raises $105 million to accelerate AI innovation and scale its Device Passport platform",
+      "publisher": "PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaHpNYmd1NEl0dUJoLU1zejdKcERIM1hsZURVNDRHLWVqMDhBUV80b0xsamNmcXdCeS1NVWFpV3ZBZ0g3NkhWS0RMUjdrR1NyZGRuaXk3TU5wMkN3X0ZUeDFzaXJOLUl1X2JRSjU1ZGplMmlGUWMwVVdPS19ZNTg5TktCOGtCc0tYMnhBUUtFdzJlVlVPR0dhakJOd2JaMkU5dXZXTDJWaWpZajdHdHNNRlgzdWtCVm9vekJQWVBuVGtLWWZLVnpnWl8ycndmZXNFRnF2cDdtRE1UT2RrVmE2YkVR?oc=5",
+      "published_at": "2026-12-21T18:02:00.000Z",
+      "publisher_url": "https://www.prnewswire.com",
+      "snippet": "Apkudo raises $105 million to accelerate AI innovation and scale its Device Passport platform PR Newswire",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 105000000,
+        "currency": "USD",
+        "raw": "$105 million"
+      },
+      "company_guess": "Apkudo",
+      "group_key": "baltimores apkudo",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/apkudo-raises-105-million-to-accelerate-ai-innovation-and-scale-its-device-passport-platform-302972881.html",
+      "text": "Apkudo raises $105 million to accelerate AI innovation and scale its Device Passport platform\nUSA - English\nIndia - English\nNews provided by\nApkudo\nDec 21, 2026, 13:02 ET\nShare this article\nShare this article\nApkudo is expanding its AI solutions that turn siloed device data into shared intelligence, so every company in the supply chain can make smarter decisions\nBALTIMORE , Dec. 21, 2026 /PRNewswire/ -- Apkudo, the Device Passport ® platform company for the connected device ecosystem, today announced $105 million in new financing, anchored by Mitsubishi UFJ Financial Group (MUFG), one of the world's largest financial groups, and by Grotech Ventures and some of its major limited partners, with participation from Harbert Growth Partners, Lavrock Ventures, and MissionOG. Apkudo will use the capital to expand its AI capabilities, strengthen its Device Passport infrastructure, and scale its Powered by Apkudo partner ecosystem globally.\nThe global connected device supply chain handles billions of assets across fragmented trade-in, refurbishment, insurance, and recycling programs. Patchwork systems and siloed data create blind spots that erode asset value, slow reverse logistics, and complicate compliance with emerging mandates. Without a unified record of a device's condition and history, organizations face inconsistent grading, operational bottlenecks, and lost margins.\nApkudo solves these industry challenges by providing the foundational infrastructure that connects siloed data and intelligence across the entire device lifecycle. The Device Passport platform captures and unifies objective data from robotics, automation, and software applications to create a single, verifiable source of truth for every asset. With this funding, Apkudo is advancing its AI solutions, built on proprietary models trained on data from over 80 million devices, to transform lifecycle data into actionable intelligence, enabling organizations to determine the highest-value next step for every device.\n\"Our customers and partners are building their businesses on Apkudo, and this financing is a long-term commitment to them,\" said Josh Matthews, CEO of Apkudo. \"We're investing in the AI and Device Passport infrastructure that will help them recover more value from every device for years to come.\"\nThe financing also advances Powered by Apkudo, an open ecosystem model in which hardware manufacturers and service providers build specialized solutions on Apkudo's data and software platform. For carriers, manufacturers and other industry participants, the model delivers faster scale, consistent device intelligence and a clear path to compliance, without stitching together disconnected point solutions.\n\"We've been on Apkudo's board for years, and leading this round reflects our conviction in the team and the business they've built. Apkudo has turned its proprietary device data into an AI advantage that would be very hard for anyone else to replicate,\" said Lawson DeVries, Managing General Partner at Grotech Ventures.\nAbout Apkudo\nApkudo is the Device Passport ® Platform for the connected device ecosystem. We capture and unify data from every program, transaction, and touchpoint across the device lifecycle, creating a single, trusted Device Passport for every asset. For companies that manage, sell, or buy devices, this means a verified record they can act on: restore buyer confidence, maximize value, and reduce risk at every decision point. Our unique advantage is data fidelity and veracity. Our precision-automated robotics process millions of devices each year and generate objective, machine-verified data that no competitor can match. To learn more, visit apkudo.com.\nSOURCE Apkudo\n&times;\nModal title",
+      "text_status": "ok"
+    },
+    {
+      "id": "a3fa177ac6d0",
+      "title": "Baltimore’s Apkudo Raises $105 Million to Expand AI and Device Passport Platform",
+      "publisher": "citybiz",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVldEd01qY1lYT3Rab0tYbTh3QjFPYnBlMm0yX25aWjNBM0FqS1VEN3hWVUtRV2RqQnIzaXFPaENMZHgyalI0Yno3ajZZalJpb1E5cUZqMGZ1OXpEcnpNbFU3WU02Z0hNWTNYVkNuODdwM0plVzJLR24yNW5ROW14RGU2eWhCWHg4RHUwdElpVUtuTW93ZHVQYVB2aVhLb2tWbzY1LUphaEFmMlR6X0JwaFRWY3ZiRHdY?oc=5",
+      "published_at": "2026-12-21T18:36:02.000Z",
+      "publisher_url": "https://www.citybiz.co",
+      "snippet": "Baltimore’s Apkudo Raises $105 Million to Expand AI and Device Passport Platform citybiz",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 105000000,
+        "currency": "USD",
+        "raw": "$105 Million"
+      },
+      "company_guess": "Baltimore’s Apkudo",
+      "group_key": "baltimores apkudo",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c1f5c95c0c00",
+      "title": "Baltimore’s Apkudo Raises $105 Million to Expand AI and Device Passport Platform",
+      "publisher": "Kevin Parker",
+      "link": "https://www.citybiz.co/article/949979/baltimores-apkudo-raises-105-million-to-expand-ai-and-device-passport-platform/",
+      "published_at": "2026-12-21T18:31:25.000Z",
+      "publisher_url": null,
+      "snippet": "Apkudo has raised $105 million in financing to expand its artificial intelligence capabilities, strengthen its Device Passport platform and grow... Read More\nThe post Baltimore’s Apkudo Raises $105 Million to Expand AI and Device Passport Platform appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 105000000,
+        "currency": "USD",
+        "raw": "$105 Million"
+      },
+      "company_guess": "Baltimore’s Apkudo",
+      "group_key": "baltimores apkudo",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "2fee9a512610",
+      "title": "Tech3 | AI’s year-end funding frenzy; Jungle lines up $100 million for India deeptech bets; and more",
+      "publisher": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU3A5S0dnMk5IWVFLSVgxVUNMYW50aXQyYU4zV09JX2Zhclc4UEI3SFZ1VDE2a3V5RTdhSHN0S21FazRjQVdEWXJBQkdLYjFVb2plRDZGTW9ZOE9mZUVIYm9wX3RhUEJNNjJqN2tDNEMxUFpEWWFYa1BWRnVnbTRsY19WSlBTQUp0RllSc3AwSzBzVzMwMThWak96TkRQMTh2eFZCLTZMVzJoLXJwRVJySXBNMVVLSVdEQ0FPaktBWnhUWGd4NlhJY2lyR0tJRHRkejVhejZ3TGNMTGVjUHJIV21mVE50bmNCdTM3MG5LU3p6cVFCSDVsLUgtN0poQQ?oc=5",
+      "published_at": "2026-12-21T15:09:40.000Z",
+      "publisher_url": "https://www.moneycontrol.com",
+      "snippet": "Tech3 | AI’s year-end funding frenzy; Jungle lines up $100 million for India deeptech bets; and more Moneycontrol.com",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100 million"
+      },
+      "company_guess": "Tech3 | AI’s",
+      "group_key": "tech3 ais",
+      "group_rank": 0,
+      "resolved_url": "https://www.moneycontrol.com/news/technology-startup/newsletters/MCTech3/tech3-ai-s-year-end-funding-frenzy-jungle-lines-up-100-million-for-india-deeptech-bets-and-more/",
+      "text": "Select language English\nHindi\nGujarati\nSpecials\nSearch Quotes, News, Mutual Fund NAVs\nQuotes\nMutual Funds\nETFs\nCommodities\nFutures & Options\nUnlisted Shares\nCurrency\nNews\nTopic\nCryptocurrency\nForum\nNotices\nVideos\nGlossary\nAll\nMy Alerts\nGo Ad-Free\nHello, Login\nHello, Login\nLog-in or Sign-Up\nMy Account\nMy Profile\nMy Portfolio\nMy Watchlist\nMy Alerts\nMy Messages\nPrice Alerts\nMy Profile\nMy PRO\nMy Portfolio\nMy Watchlist\nMy Alerts\nMy Messages\nPrice Alerts\nLogout\nLoans up to ₹50 LAKHS\nFixed Deposits\nCredit Cards Lifetime Free\nCredit Score\nLoan against MFs\nChat with Us\nDownload App\nFollow us on:\n->->Moneycontrol/MC_News/MC_News_Internal_728x90|~|Moneycontrol/MC_News/MC_News_Internal_300x600_4|~|Moneycontrol/MC_ROS/MC_ROS_Slider_2x2|~|Moneycontrol/MC_News/MC_News_Internal_728x90_3|~|Moneycontrol/MC_News/MC_News_Internal_Native_RHS_320x100|~|Moneycontrol_Mobile_WAP/MC_WAP_News/MC_WAP_News_Internal_300x250_Middle_5|~|Moneycontrol_Mobile_WAP/MC_WAP_ROS/MC_WAP_ROS_Audio_1x1|~|Moneycontrol_Mobile_WAP/MC_WAP_News/MC_WAP_News_Internal_Masthead_300x250|~|MC_ENG_PWA/MC_ENG_PWA_ROS/MC_ENG_PWA_ROS_AL/MC_ENG_PWA_ROS_AL_PG_slider_1x1\nGo PRO Now PRO\nAdvertisement\nRemove Ad\nPRO\nMarkets\nHOME\nINDIAN INDICES\nGLOBAL MARKETS\nSTOCK ACTION\nAll Stats\nTop Gainers\nTop Losers\nOnly Buyers\nOnly Sellers\n52 Week High\n52 Week Low\nPrice Shockers\nVolume Shockers\nMost Active Stocks\nTECHNICAL TRENDS\nASSET CLASS RETURNS\nOPEN INTEREST TRENDS\nTRENDING STOCKS\nTECHNICAL ANALYSIS\nUNLISTED SHARES\nCORP LENS\nECONOMIC CALENDAR\nECONOMIC INDICATORS\nSTOCK SCANNER\nFundamental Scanner\nTechnical Scanner\nEARNINGS\nSECTOR ANALYSIS\nIPO\nUS MARKETS\nINDEX CONTRIBUTION\nPRE MARKET\nMARKET ACTION\nF&O\nFII & DII Activity\nMarket Turnover\nCorporate Action\nCorporate Filings\nPRO STOCK LISTS\nSEASONALITY ANALYSIS\nETFs\nBIG SHARK PORTFOLIOS\nBUSINESS GROUPS\nSTOCK IDEAS\nBONDS\nDEALS (Bulk, Block & Intraday)\nCOMMODITY\nCURRENCY\nCRYPTOCURRENCY\nNews\nLATEST NEWS\nElections 2026\nBUSINESS\nEconomy\nCompanies\nMutual Funds\nPersonal Finance\nIPO\nStartup\nDeals & Mergers\nBank Holidays 2026\nBanking\nNATION & WORLD\nIndia\nCity\nWorld\nPolitics\nDefence\nMARKETS\nStocks\nTechnical Analysis\nEquity Research\nCommodities\nCurrency\nGold Rate\nSilver Rate\nAQI\nEarnings\nSPECIAL\nTrends\nOpinion\nExplainers\nMC Buzz\nMC Features\nTECHNOLOGY\nPersonal Tech\nAuto\nFintech\nMEDIA\nPodcast\nPhotos\nVideos\nWeb Stories\nCRYPTO DASHBOARD\nIFSC CODE FINDER\nPETROL PRICE IN INDIA\nDIESEL PRICE IN INDIA\nECO PULSE\nMC LEARN\nOTHERS\nEntertainment\nSports\nLifestyle\nHealth and Fitness\nEducation\nJobs\nScience\nAstro\nReligion\nTravel\nEditor’s Picks\nTech\nIndia\nGamechangers\nPortfolio\nWatchlist\nCommodities\nMutual Funds\nEXPLORE\nHome\nTop Rated Funds\nCategory-wise MFs\nETFs\nLoan Against Mutual Funds\nGold Loan\nNFO\nLearn\nTOOLS\nReturns Calculator\nLumpsum SIP Balancer\nDelay Cost Calculator\nDISCOVER\nLong Term Wealth Generators\nNifty Outperformers\nSIP Leaders\nMF FORUM\nTRACK\nYour MF Investment\nMF Prices\nPersonal Finance\nEXPLORE\nHome\nInvesting\nInsurance\nBanking\nFinancial Planning\nProperty\nTools\nVideo\nAsk Expert\nExplainer\nNPS\nFIXED DEPOSIT\nFDs @ 8.15% p.a.\nFixed Deposit Comparison\nFixed Deposit Interest Calculator\nCorporate Deposits\nTAX\nIncome tax Filing Guide\nIncome Tax Calculator\nLTCG Tax on Property\nBANK HOLIDAYS 2026\nLOANS & CREDIT CARDS\nLoans\nLoans up to ₹50 LAKHS\nPick your Loan Amount\n₹50K Personal Loan\n₹1L Personal Loan\n₹2L Personal Loan\n₹5L Personal Loan\n₹10L Personal Loan\n₹15L Personal Loan\nTop Loan Providers\nRING\nPREFR\nL&T Finance\nFIBE\nCASHE\nBajaj Finserv\nAditya Birla Finance\nPersonal Loan\nLoan Against Mutual Funds\nGold Loan\nInstant Loan\nEMI Calculator\nPersonal Loan Articles\nTOOLS\nProvident Fund Calculator\nAssets Allocation Planning\nDebt Reduction Planner\nDebt Evaluation Calculator\nCurrent Expense Calculator\nMore Calculators →\nCREDIT CARDS LIFETIME FREE\nCredit Score\nFINANCE TRACKER\nREAL ESTATE : TRENDS & ANALYTICS\nGOLD PRICE TODAY\nUpcoming Chat | Previous Transcripts\nAll Schedule | Previous Transcript\nForum\nEXPLORE FORUM\nHomepage\nMembership Rules\nForum Topics\nAsk the Expert\nTop Boarders\nUSER PROFILE\nFORUM TOPICS\nLatest Threads\nStocks\nIndex\nGold\nPersonal Finance\nJust Posted\nMF FORUM\nPOLLS\nLatest Polls\nHistorical Polls\nMarket Sentiments\nSUPPORT\nFAQs\nCode of Conduct\nFeedback\nWrite to us\nVideos\nVIDEOS\nHomepage\nVideo on Demand\nMarkets With Moneycontrol\nMC Specials with Nalin Mehta\nWealth Formula\nLatha and the Leaders\nPolitical Economy\nInternational\nPODCAST\nHomepage\nPodcast on Demand\nThe Week on Dalal Street\nMarket Minutes\nMC Special Podcast\nSimply Save\nPolicy Talks\nLIVE TV\nHindi\nGujarati\nInvest Now\nWealth Review\nPowered By\nYour portfolio. Reviewed by experts.\nA complementary check for gaps and risk.\nStart Free review\nInvest in U.S. Stocks & ETFs\nPowered By\nBuild a Global Portfolio. Diversify Beyond India\nInvest in Apple, Nvidia, Microsoft, Tesla and 9,000+ U.S. stocks & ETFs. Start from just ₹1.\nInvest Now\nBusiness\nMarkets\nStocks\nEconomy\nCompanies\nTrends\nIPO\nOpinion\nEV Special\nEco Pulse\n15\nArray\n(\n[direction] => -1\n[utm_campaign] => News\n[market_status] => red\n)\nHome\nNews\nTechnology startup\nMCTech3\nPrevious\nView All Editions\nPublished on December 21, 2026\nQuick Summary\nOne quick thing: Balajee Sowrirajan is the new Intel India president , overseeing its engineering and design operations.\nIn today&rsquo;s newsletter :\nAI&rsquo;s year-end funding frenzy\nJungle lines up $100 million for India deeptech bets\nAndhra's quantum pitch\nAlso, don&rsquo;t forget to sign up to The AI Edge , our weekly newsletter on all things artificial intelligence (AI).\nWas this newsletter forwarded to you? You can sign up for Tech3 here\nTop 3 Stories\nAI’s year-end funding frenzy\nVCs are clearly in no mood to let 2026 end quietly. And AI is getting one last funding party before the year wraps up.\nDriving the news\nAt least eight AI startups are raising or closing deals worth over $65 million in a year-end funding sprint. Here&rsquo;s the list of 25-plus AI deals in the pipeline, exclusively reported by us.\nThe investor roster reads like a who's who of Indian venture capital: Lightspeed",
+      "text_status": "ok"
+    },
+    {
+      "id": "8c78c31e303b",
+      "title": "Sana expects to raise about $100 million throug...",
+      "publisher": "Pluang",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTFQ1RjRnZERhLXlaUUhmYUUxX1pTa1lzVkZHTkt5c1hxay1nbWpfSU9PSXVWeU45REgzMWJQLTladzhBczVuS0dHcFY1SElDdkpTbFJIY2tQX05CSFcwV3NvcWczVFJ4c3lHb1IyY09INEd0bGJjbGdXNzRVeUdMQVhPZw?oc=5",
+      "published_at": "2026-12-21T13:25:32.000Z",
+      "publisher_url": "https://pluang.com",
+      "snippet": "Sana expects to raise about $100 million throug... Pluang",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100 million"
+      },
+      "company_guess": "Sana expects to",
+      "group_key": "sana expects to",
+      "group_rank": 0,
+      "resolved_url": "https://pluang.com/en/news-feed/sana-biotechnology-pendanaan-ekuitas-100-juta",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "511f7d61905d",
+      "title": "Sana Biotechnology Announces Execution of $100 Million Equity Financing",
+      "publisher": "GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQzF5ZjBiMXVFWTZZVHFpV3dDdXdXQWtEZjMyRW5FbWtQOVAtSmJkWWlteDdyUF9feGZiOXE0bGtKeVZhd2lRY0tJZzk4MFJjQmx6cGIycU5VVkRtM01NLVRMNmlBNVZnWWFBUVlIelpOcDdoM19sTEhTUGZBOTh2X1kwWVJLM3Fna3ZiNWptVEpQRWdYV2ZSakFQQnNPZHZvOHdwUnN0NGk1ajQtSlJlU2MtNW5BeWhPMU9tdDBkTFpnWkZ3RzZXSkZ0NmxqcnN5TkdoR1dhb1pHZw?oc=5",
+      "published_at": "2026-12-21T13:13:03.000Z",
+      "publisher_url": "https://www.globenewswire.com",
+      "snippet": "Sana Biotechnology Announces Execution of $100 Million Equity Financing GlobeNewswire",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100 Million"
+      },
+      "company_guess": "Sana Biotechnology",
+      "group_key": "sana biotechnology",
+      "group_rank": 0,
+      "resolved_url": "https://www.globenewswire.com/news-release/2026/12/21/3425113/0/en/sana-biotechnology-announces-execution-of-100-million-equity-financing.html",
+      "text": "SEATTLE, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Sana Biotechnology, Inc. (Nasdaq: SANA) (“Sana” or the “Company”), a company focused on changing the possible for patients through engineered cells, today announced that it has entered into a securities purchase agreement for a registered direct offering, providing for the issuance and sale of 29,735,314 shares of its common stock at a price of $2.26 per share and, in lieu of common stock to certain investors, pre-funded warrants to purchase 14,513,114 shares of common stock at a price of $2.2599 per pre-funded warrant, which represents the per share offering price of each share of common stock less the $0.0001 per share exercise price for each pre-funded warrant. The gross proceeds from the offering are expected to be approximately $100 million before deducting offering expenses. The offering is expected to close on or about December 22, 2026, subject to the satisfaction of customary closing conditions.\nThe financing includes participation from RA Capital Management, L.P. and Sirenia Capital Management LP.\nThe securities to be sold by the Company are offered under its automatic shelf registration statement on Form S-3 (Registration No. 333-293981). A prospectus supplement containing additional information relating to the offering will be filed with the U.S. Securities and Exchange Commission (“SEC”) and will be available on the SEC’s website at www.sec.gov.\nThis press release shall not constitute an offer to sell or a solicitation of an offer to buy, nor will there be any sale of these securities in any state or other jurisdiction in which such offer, solicitation, or sale would be unlawful before registration or qualification under the securities laws of any such state or jurisdiction.\nAbout Sana Biotechnology\nSana Biotechnology, Inc. is focused on creating and delivering engineered cells as medicines for patients. Sana has operations in Seattle, WA, Cambridge, MA, and South San Francisco, CA.\nCautionary Note Regarding Forward-Looking Statements\nThis press release contains forward-looking statements about Sana Biotechnology, Inc. (the “Company,” “we,” “us,” or “our”) within the meaning of the federal securities laws, including those related to the timing of the closing of the offering and the expected gross proceeds. These forward-looking statements are neither promises nor guarantees and are subject to a variety of risks and uncertainties, including but not limited to: whether or not we will be able to raise capital through the sale of securities or consummate the offering; the satisfaction of customary closing conditions; prevailing market conditions; general economic and market conditions as well as geopolitical developments; and other risks. Information regarding the foregoing and additional risks may be found in the section entitled “Risk Factors” in documents that we file from time to time with the SEC, including the registration statement and prospectus supplement relating to the offering and the Company’s Form 10-K filed with the SEC on March 3, 2026, and the Company’s Quarterly Report on Form 10-Q filed on November 5, 2026. These forward-looking statements are made as of the date of this press release, and we assume no obligation to update or revise any forward-looking statements, whether as a result of new information, future events or otherwise.\nInvestor Relations & Media:\nNicole Keith\ninvestor.relations@sana.com\nmedia@sana.com\nGlobeNewswire",
+      "text_status": "ok"
+    },
+    {
+      "id": "8441f0598768",
+      "title": "Constrafor Secures Up to $100 Million Credit Facility From Revere Capital",
+      "publisher": "Sobeida Dilone",
+      "link": "https://www.citybiz.co/article/949863/constrafor-secures-up-to-100-million-credit-facility-from-revere-capital/",
+      "published_at": "2026-12-21T16:11:07.000Z",
+      "publisher_url": null,
+      "snippet": "Constrafor, a New York-based provider of AI-powered construction enterprise resource planning (ERP) software and integrated payment solutions, has closed a... Read More\nThe post Constrafor Secures Up to $100 Million Credit Facility From Revere Capital appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100 Million"
+      },
+      "company_guess": "Constrafor",
+      "group_key": "constrafor",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/949863/constrafor-secures-up-to-100-million-credit-facility-from-revere-capital/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "0dd6a3b6f1c8",
+      "title": "QurAlis raises $86M Series C to launch pivotal ALS trial",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX05RYk93OXMtSFBhMjZNXzRCZTVrZFpGVnFjY3ZKS3Q2TjN4U1RoWHBWMlV1NnJ6ZWtwUmpCTDhRN21ROF9IeDFGSzBYTUtfczNMSC1MQUVfemM3eWVGSmhjaVhETENuREIyZ0R6RnVFa1ZXanZnWWlPMjQ4RDcyR3dNMmdXY21PTnFqb05Za3dhWVk?oc=5",
+      "published_at": "2026-12-21T15:07:11.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "QurAlis raises $86M Series C to launch pivotal ALS trial Dealroom",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 86000000,
+        "currency": "USD",
+        "raw": "$86M"
+      },
+      "company_guess": "QurAlis",
+      "group_key": "quralis",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/quralis-raises-86m-series-c-to-launch-pivotal-als-trial",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "c5b70810f833",
+      "title": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS",
+      "publisher": "Endpoints News",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTVdRMG1MWjdsQ2FXWXplNGRUbVp3b21YZ191SjVmQ2toNFZTejVyWVItWkdyeG1GX0EycjgxdzV5Z0JLenFLV2g4YjREMkp3TDhxckw0UTRXNWJlSHlRYUhwYzhiUjF4blBTWTNpSVNDbTF6U2lBM25kYUE0LUQzOFUtVkh4TnZKd2ZOWkM5cFNFSzFEVHJfanpMakNtQ3FFOTcwUg?oc=5",
+      "published_at": "2026-12-21T14:51:00.000Z",
+      "publisher_url": "https://endpoints.news",
+      "snippet": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS Endpoints News",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 86000000,
+        "currency": "USD",
+        "raw": "$86M"
+      },
+      "company_guess": "QurAlis",
+      "group_key": "quralis",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "a499f9ba8661",
+      "title": "Plaud raises $73M series A to scale its AI note-taking hardware",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUVvSHF5X3luMnJjX2tGbEtCQ2syLWhLNTM2UDVJb19JZmVLamJ5LUJCa1VaTHNtX0JVdXdSc0c0eGZrRFgxbWQxLU5XMDFobEkwYjZ2MlFKTm5HRGYtQkpwWEtfZFJnRzdxNGtPMVVmVXpJYVdEODlRVXdyTlEtOG1EcUN5X1hXVEZfRjBsUVZDdXBpT1RISjh6Wnk?oc=5",
+      "published_at": "2026-12-21T12:26:54.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Plaud raises $73M series A to scale its AI note-taking hardware Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 73000000,
+        "currency": "USD",
+        "raw": "$73M"
+      },
+      "company_guess": "Plaud",
+      "group_key": "plaud",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/plaud-raises-73m-series-a-to-scale-its-ai-note-taking-hardware",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "54bd5332a4bf",
+      "title": "Apimeds Secures $50M Financing Facility to Expand Enterprise Technology",
+      "publisher": "Ventureburn",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lMGdYSXBaclBqMm1XRkdvNEJxaEdzM2YzTmJfdV9ya2xwTGdnVXZnWDFDZUpYdTJ2MEFNTGlrN3d5QzhNZU90QXF6S1hOTnBIcFcxTUUxLWQtaW9OZmVHSHlkMDRNRUFjbEhfTzE2VDPSAXBBVV95cUxPZTBnWElwWnJQajJtV0ZHbzRCcWhHczNmM05iX3VfcmtscExnZ1V2Z1gxQ2VKWHUydjBBTUxpazd3eUM4TWVPdEFxektYTk5wSHBXMU1FMS1kLWlvTmZlR0h5ZDA0TUVBY2xIX08xNlQz?oc=5",
+      "published_at": "2026-12-21T12:53:31.000Z",
+      "publisher_url": "https://ventureburn.com",
+      "snippet": "Apimeds Secures $50M Financing Facility to Expand Enterprise Technology Ventureburn",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "$50M"
+      },
+      "company_guess": "Apimeds",
+      "group_key": "apimeds",
+      "group_rank": 0,
+      "resolved_url": "https://ventureburn.com/apimeds-secures-50m-financing-facility/",
+      "text": "Venture Capital\n10 months ago\nFrankenburg Technologies Secures €30M Series A Funding",
+      "text_status": "thin"
+    },
+    {
+      "id": "556ac129e370",
+      "title": "Sodium-ion maker Jihou raises $44.7M Series A from strategic backers",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUm1aYVlyd2lhcVM3MUVTcWRqUVlrZXktVXVpcnJIQTBmRlRLT2lhb1ViQjZGU0VMaHk5OVNqMVZRWVpjRXJsWGlEM3lENnV3LTd0NEh4MWhVczVzNVRkOExBcHQ5c1NQQkFKbjRyWTlfeUF5QVNmUEh5TVVFUGRVUm5zZDhaMk1xWktaS2dHLWVuYldPQ1MwTEd3WHVUNTlQOEYw?oc=5",
+      "published_at": "2026-12-21T11:51:48.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Sodium-ion maker Jihou raises $44.7M Series A from strategic backers Dealroom",
+      "source_feed": "gnews-g1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 44700000,
+        "currency": "USD",
+        "raw": "$44.7M"
+      },
+      "company_guess": "Jihou",
+      "group_key": "jihou",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/sodium-ion-maker-jihou-raises-44-7m-series-a-from-strategic-backers",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "1a0129858fbf",
+      "title": "Quantum computing company Orca raises GBP 32 million for expansion",
+      "publisher": "Telecompaper",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMG9wb2ZmUFZBaFpLVVBvaUZoeXJyVVRteUIyTmNGQnYxcDN4UFRGZjZsZjJzalVCRDlyQ3c1RFJ6WUFtdUxsNVQxS3NlMWpUY25jSVRSUDVaVHl1QU5xSWRWcE5kY2c4QVVFWGljY3AzOXVUUkxWVTV6djBUM2EtQ1YtbS0tcUlNMzJjV3RFbDRjWUZhNU4zY3RCbzZjeHlhLUg0QmNIM0lNc1NQMXc?oc=5",
+      "published_at": "2026-12-21T14:08:08.000Z",
+      "publisher_url": "https://www.telecompaper.com",
+      "snippet": "Quantum computing company Orca raises GBP 32 million for expansion Telecompaper",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 32000000,
+        "currency": "GBP",
+        "raw": "GBP 32 million"
+      },
+      "company_guess": "Orca",
+      "group_key": "orca",
+      "group_rank": 0,
+      "resolved_url": "https://www.telecompaper.com/news/quantum-computing-company-orca-raises-gbp-32-million-for-expansion--1592568",
+      "text": "Markets\nMobile\nBroadband\nSatellite\nVideo\nSemiconductor\nIT\nEnterprise Solutions\nNetwork Equipment\nTopics\nData Centre\nSecurity\nArtificial Intelligence\nConsumer devices\nHandsets\n5G\n6G\nSpectrum\nFibre\nFocus\nConsumer\nEnterprise\nWholesale\nMerger & Acquisition\nFinance\nR&D\nPricing\nPolicy & Regulation\nMarket Research\nManagement / Staff\nRegions\nWorld\nEurope\nNorth America\nLatin America\nAsia\nOceania\nAfrica\nWestern Europe\nEastern Europe\nMiddle East\nUnited Kingdom\nGermany\nFrance\nSpain\nItaly\nBenelux\nPartners\nArticle\nWhite papers\nJobs\nIndustry Events\nPartner List\nInsight\nResearch\nMVNO\nReports\nConsumer Insight\nBackground\nCommentary\nCalender\nAbout\nTelecompaper\nNews Subscription\nAdvertising\nPress\nFAQ\nJobs\nUNITED KINGDOM 14:05\nQuantum computing company Orca raises GBP 32 million for expansion\nLondon-based quantum computing company Orca Computing has raised Series B funding worth GBP 32 million, led by Quantonation and Moulton Goodies. This brings total funding raised to date to GBP 56.3 million, which will be used to accelerate commercial deployment of its PT-3 data centre-native quantum computing systems. To support the next stage of growth, Orca Computing has also announced the appointment of former Sharp head Graham Cairns as Chief Technology Officer (CTO).\nRegister for free and read this article\nAfter registration with your email address and a password, you'll get an 6-digit verification code which you need to enter in the next step. This will give you direct access to the selected article.\nAlready have an account?\nLog in\nContinue with Google\nContinue with LinkedIn\nFirst name\nLast name\nEmail Address\nPassword\nCompany\nJob Function\nLoading...\nWith your registration you will receive the daily TP:Today and occasional mailings from Telecompaper or partners.\nBy clicking “Create your account”, you agree to the Terms and Privacy Policy\nTerms of Service\nand\nPrivacy Policy\nCreate your account\nYou want to see all possible subscriptions?\nYes, show all\nComplete profile\nBefore downloading the whitepaper, we would like to ask you to complete your profile with company and position. After confirming you will receive the white paper.\nCompany\nJob Function\nLoading...\nConfirm\nFollow Telecompaper on\nLinkedIn Bluesky Free Headlines\nTelecompaper\nWe have been keeping professionals in the telecoms industry up-to-date since 2000. Telecompaper is a well respected, independent research and publishing company focussed on the telecommunications industry.\ntp:news\ntp:research\ntp:events\nThis Site\nMy account\nAlerts\nSubscriptions\nFAQ / Help\nAdvertise\nPress\nJobs\nIndustry events\nContact Information\nUtrechtseweg 44\n3704 HD Zeist\nThe Netherlands Phone: +31 30 6349600\nLegal Information\n© 2000 - 2026 Telecom.paper BV. All rights reserved. Telecompaper is a trademark of Telecom.paper BV. No part of this site can be reproduced without the expressed permission of Telecom.paper BV. Our General Terms and Conditions can be found here.\nPrivacy Policy\nGDPR Information\nCookie Statement\nTerms and Conditions",
+      "text_status": "ok"
+    },
+    {
+      "id": "fb6cd2a0b815",
+      "title": "Asylon Robotics Completes First Fully Automated Air and Ground Inspection of a U.S. Air Force C-130, Secures Over $30 Million in Funding",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/asylon-robotics-completes-first-fully-automated-air-and-ground-inspection-of-a-us-air-force-c-130-secures-over-30-million-in-funding-302972249.html",
+      "published_at": "2026-12-21T14:00:00.000Z",
+      "publisher_url": null,
+      "snippet": "Robots collected imagery from multiple vantage points in under three hours, while Air Force personnel stay in charge of reviewing findings and deciding what maintenance is needed. WARNER ROBINS, Ga., Dec. 21, 2026 /PRNewswire/ -- Asylon Robotics, a leading provider of autonomous robotic...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30 Million"
+      },
+      "company_guess": "Asylon Robotics",
+      "group_key": "asylon robotics",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/asylon-robotics-completes-first-fully-automated-air-and-ground-inspection-of-a-us-air-force-c-130-secures-over-30-million-in-funding-302972249.html",
+      "text": "Asylon Robotics Completes First Fully Automated Air and Ground Inspection of a U.S. Air Force C-130, Secures Over $30 Million in Funding\nNews provided by\nAsylon\nDec 21, 2026, 09:00 ET\nShare this article\nShare this article\nRobots collected imagery from multiple vantage points in under three hours, while Air Force personnel stay in charge of reviewing findings and deciding what maintenance is needed.\nWARNER ROBINS, Ga. , Dec. 21, 2026 /PRNewswire/ -- Asylon Robotics, a leading provider of autonomous robotic platforms for physical operations, today announced the successful demonstration of its first fully automated air and ground general visual inspection of a U.S. Air Force C-130 military transport aircraft at Warner Robins Air Logistics Complex. The technology, which combines Asylon's robotic platforms and DroneIQ™ command-and-control software with ExynAI, the onboard autonomy software from Exyn Technologies, is designed to reduce the time maintenance personnel spend collecting inspection data and working in potentially hazardous conditions, helping return aircraft to service faster.\nAsylon has secured over $30 million in follow-on funding to bring robotic visual inspection to additional U.S. Air Force aircraft and locations, as well as U.S. Navy vessels, including warships.\nOn December 2, 2026, Asylon completed a 10-month Phase III Small Business Innovation Research (SBIR) project including a full-scale demonstration for the Warner Robins Air Logistics Complex leadership team. Warner Robins selected Asylon from a field of 70 companies to develop a capability that coordinates autonomous aerial drones and ground robots through its DroneIQ™ platform.\nDuring the demonstration, DroneIQ (Asylon's command and control platform) coordinated the aerial and ground robots to collect imagery from multiple vantage points. Exyn's autonomy software, integrated into Asylon's aerial and ground platforms, provided real-time mapping, autonomous navigation, and precise positioning relative to the aircraft, allowing each robot to reach its assigned inspection viewpoints. The robots completed the inspection run in under three hours and identified potential defects for Air Force personnel to evaluate.\n\"Every hour maintainers spend setting up to reach an inspection point is time they could spend evaluating findings and planning the work,\" said Anthony McCarty, senior vice president of government at Asylon Robotics and a retired U.S. Air Force colonel. \"At Warner Robins, we showed how robots can handle collection, helping reduce the time required for manual inspections and ultimately get aircraft back into service faster.\"\nAircraft visual inspections can require extensive equipment setup and personnel working at height to access different parts of an aircraft. Automating the collection of inspection imagery dramatically reduces the time maintainers spend on these tasks, allowing them to focus on evaluating findings and determining what repairs are needed. A repeatable robotic workflow is also designed to make that collection more consistent.\nThis demonstration comes as the Air Force is working to modernize its maintenance depots and sustain an aging aircraft fleet. A May 2026 report from the U.S. Government Accountability Office (GAO) found that depot maintenance delays have increased considerably since fiscal year 2019, reducing aircraft availability for operations and training. The report also found that the Air Force's three depots, including Warner Robins Air Logistics Complex, face private-sector pay competition to recruit and retain personnel in key occupations such as engineers and mechanics.\n\"Warner Robins proved that aerial and ground robots can work as one inspection system,\" said Damon Henry, chief executive officer of Asylon Robotics. \"This funding lets us bring that capability to more Air Force aircraft and to the Navy, and we see potential to apply it to other inspection missions.\"\nAbout Asylon\nAsylon Robotics is a leader in autonomous physical operations powered by AI, developing and operating integrated robotic systems that perform persistent real-world security and inspection missions. Asylon combines autonomous aerial and ground robotics, DroneIQ™ command-and-control software, AI and 24/7 human operational support to help organizations safely and reliably perform physical work at scale.\nAsylon's systems have completed more than 450,000 missions and 250,000 miles of autonomous patrol operations across critical infrastructure, logistics, manufacturing, corporate, government, and defense environments, with customers ranging from the U.S. Air Force and Kia Motors to the Mercedes-Benz Stadium in Atlanta. For more, visit asylonrobotics.com .\nSOURCE Asylon\n&times;\nModal title",
+      "text_status": "ok"
+    },
+    {
+      "id": "42990bf72dae",
+      "title": "Asylon Robotics Secures Over $30 Million to Expand Military Aircraft and Vessel Inspections",
+      "publisher": "Sobeida Dilone",
+      "link": "https://www.citybiz.co/article/949932/asylon-robotics-secures-over-30-million-to-expand-military-aircraft-and-vessel-inspections/",
+      "published_at": "2026-12-21T17:12:57.000Z",
+      "publisher_url": null,
+      "snippet": "Asylon Robotics, a provider of autonomous robotic systems for security and inspection operations, has secured more than $30 million in... Read More\nThe post Asylon Robotics Secures Over $30 Million to Expand Military Aircraft and Vessel Inspections appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30 Million"
+      },
+      "company_guess": "Asylon Robotics",
+      "group_key": "asylon robotics",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "8218c7e6dbd6",
+      "title": "Armin Ronacher's Earendil Raises $25M Seed From USV, Accel and Balderton, Launches Pi Roam Agent OS",
+      "publisher": "AI Weekly",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmtPdmgxeW4xYWs2MEVKeV9oZ09fVjFVR1RabzMtckk1QmEtRXpxSEI0U0lJWDBrMTlHZzR3VVBydC1wT2JZV3JjYWQ2ZUI0YU02SnJuV2k4Z1VSVGhyV1phVGRxc0dVRnVkdXNHMXNQdjlIS0Z5azJrTXRzekgyMmszQmluS1k4eGhxSXdSMzFoOFhlUDVqa3JVOGF5WXhSbkVYbXMzSWk?oc=5",
+      "published_at": "2026-12-21T18:27:17.000Z",
+      "publisher_url": "https://aiweekly.co",
+      "snippet": "Armin Ronacher's Earendil Raises $25M Seed From USV, Accel and Balderton, Launches Pi Roam Agent OS AI Weekly",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25M"
+      },
+      "company_guess": "Armin Ronacher's Earendil",
+      "group_key": "armin ronachers earendil",
+      "group_rank": 0,
+      "resolved_url": "https://aiweekly.co/alerts/armin-ronachers-earendil-raises-25m-seed-from-usv-accel-and-balderton-launches",
+      "text": "techcrunch.com\nweb signal\nArmin Ronacher's Earendil Raises $25M Seed From USV, Accel and Balderton, Launches Pi Roam Agent OS\nBy Alexis\n·\nPublished\nDecember 21, 2026 at 18:27 UTC\nFunding\nAgents\nOpen Source\nai-business\nAI Weekly Pro\nWant only the AI that hits your stack?\nBuild an agent that tracks your companies and topics, and skips everything else.\nBuild your agent →\nSummary\nVienna-based Earendil, home of Armin Ronacher's open-source Pi harness, closed a $25M seed led by Union Square Ventures, Accel and Balderton. The company shipped Pi Roam, an open-source 'agentic operating system' that lets multiple users collaboratively build, share and run AI agents remotely. Pi is already used by Shopify, DeepSeek, Cloudflare, Vercel and Hugging Face, and research cited in the announcement found Claude Code was twice as expensive as Pi on identical coding tasks.\nOriginally reported by\ntechcrunch.com\nRead the original article →\nOriginal headline:\nArmin Ronacher's Earendil Raises $25M Seed From USV, Accel and Balderton, Launches Pi Roam Agent OS\nAI Weekly Pro\nThis one found you. The next one might not.\nName the companies, topics and people you follow. Your agent watches them across every source we scan and sends you an edition when something lands.\nBuild your agent →\n$7/month for the first 2,000 members.",
+      "text_status": "ok"
+    },
+    {
+      "id": "60cf305c3044",
+      "title": "Earendil raises $25M seed to commercialise open-source AI harness",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVlhJSnd6VmZXRy1NemNFUEtkWVFFcjhZQ3RndjdBdHp1WmZpSVdJeFU4cUJlWVVBTkhScXMzX0hlMzZSWFdVVGRTMzJxTUg1M2llTVhCSUUycWtsbmt3c3FrbmNzYnRWOThENmlnZlBxZUtBYUowS3hQS28xSTFra0tOUS12THJReGdyRFZHVmJTaWozYi1Zc1czMzd6TWc?oc=5",
+      "published_at": "2026-12-21T17:26:47.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Earendil raises $25M seed to commercialise open-source AI harness Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25M"
+      },
+      "company_guess": "Earendil",
+      "group_key": "armin ronachers earendil",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "3f6e50194415",
+      "title": "Earendil raises $25M seed led by USV, Accel, and Balderton and launches Pi Roam",
+      "publisher": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM19DZTFnUFppRW5RMDhON01veUdUS3lNOEs4dzgxblJyaFRYUm9OYy1QUmZ6al9qY1E2aXByVGNSd1R6MzF3SVUtTmhFaTdHZm9fZURQZC0yZHU0aTc3VUs1dEFOdTdMWVRiNlhKemtGb1hVUTdQVnYtZmxDQm1Bc0lPbnFrck5DOThWQXF0WUYxV1Zxd1l3bHM0eGRKUQ?oc=5",
+      "published_at": "2026-12-21T17:37:30.000Z",
+      "publisher_url": "https://mlq.ai",
+      "snippet": "Earendil raises $25M seed led by USV, Accel, and Balderton and launches Pi Roam MLQ.ai",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25M"
+      },
+      "company_guess": "Earendil",
+      "group_key": "armin ronachers earendil",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "d762b27fa381",
+      "title": "Earendil Launches Pi Roam and Raises $25 Million in Seed Funding",
+      "publisher": "www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xVjNfWEhWeXhjdnIzQXJMeGJrMFZlcUdvNzRYWXhSMVpuT3NTcFY1Q3VFSUYzNC1uaUFCN3RSc1BieHVSNGg5QTZnaFlpTXJDd013a0t4Q3FaUTQ?oc=5",
+      "published_at": "2026-12-21T17:06:18.000Z",
+      "publisher_url": "https://www.tokenpost.com",
+      "snippet": "Earendil Launches Pi Roam and Raises $25 Million in Seed Funding www.tokenpost.com",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 Million"
+      },
+      "company_guess": "Earendil",
+      "group_key": "armin ronachers earendil",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "9427ea4b1475",
+      "title": "Earendil, Armin Ronacher’s Vienna AI Start-Up, Raises $25 Million",
+      "publisher": "www.trendingtopics.eu",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lcTl2OVoxQTFJOGFwUnhsTHA1Y1hJNkRZQWt2d0xsUlRjR2QxR0FtcmRMbTd4empiMGpBbkQ5TUI4bVJORDkyN0QwaVlGMUsyTVp0Vkp4WVZDLVN0OWFMeEZZVmJwa2I0dUNoRjdJb2hrelRR?oc=5",
+      "published_at": "2026-12-21T17:53:40.000Z",
+      "publisher_url": "https://www.trendingtopics.eu",
+      "snippet": "Earendil, Armin Ronacher’s Vienna AI Start-Up, Raises $25 Million www.trendingtopics.eu",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 Million"
+      },
+      "company_guess": "Earendil",
+      "group_key": "armin ronachers earendil",
+      "group_rank": 4,
+      "text_status": "skipped"
+    },
+    {
+      "id": "24f7cebdd11c",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "publisher": "Tim Fernholz",
+      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "published_at": "2026-12-21T17:00:00.000Z",
+      "publisher_url": null,
+      "snippet": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "source_feed": "techcrunch-ai",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 25000000,
+        "currency": "USD",
+        "raw": "$25 million"
+      },
+      "company_guess": "Earendil releases Pi Roam",
+      "group_key": "earendil releases pi roam",
+      "group_rank": 0,
+      "resolved_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "text": "The startup behind Pi, a popular open source AI model harness, is releasing Pi Roam , a novel platform that allows multiple users to build, share, and run AI agents.\nEarendil, based in Vienna, is also announcing a $25 million seed round led by USV, Accel, and Balderton. The funding will allow the company to expand its team and build a business around its open source software.\nHarnesses, the software that provides context and tools to work with a large language model, are the key interfaces between people and AI models. Anthropic’s Claude Code and OpenAI’s ChatGPT Codex have become key tools for software engineers and computer workers, but they aren’t the only options.\nPi was built as an open source alternative harness by Mario Zechner, who joined Earendil and took Pi with him in April 2026. Zechner was aiming to build an extremely minimal but very customizable tool for using LLMs, and his approach quickly gathered fans. Notably, OpenClaw, the first big splash in agentic tools, was built around Pi; its creator Peter Steinberger is an angel investor in Earendil.\nDatabricks ran a study in the summer that found Pi to be one of the most effective harnesses for a variety of LLMs, and the harness scores well on contemporary benchmarks . It quickly won over users — Shopify CEO Tobi Lutke is a fan , who compares Pi to the early standards that enabled Unix computing. Companies like DeepSeek, Cloudflare, Vercel, and Hugging Face build on Pi, while major players, including Microsoft, Salesforce, Nvidia, and Adobe, among others, have integrated Pi into their platforms.\nAnd Pi is notably attractive to enterprise customers: It preserves optionality among different models, its activities are more transparent, and its optimization can result in savings — a recent study found that Claude Code cost twice as much as Pi to do the same coding tasks with the same model, with no statistically significant difference in success rate.\nAdd more agents\nIn October, the company released Pi Durable , a version of the software designed to support long-running agents, which CEO Colin Daymond Hanna tells TechCrunch is being downloaded 2.4 million times a week. Pi Roam is the next step forward: Now, long-running agents can be accessed cooperatively and remotely.\n“You can think of it like an agentic operating system where you launch the application, but it can reprogram itself into other experiences, in a way that is also secure,” Armin Ronacher, an Earendil co-founder, said. “You can have different roles, different permissions within that space that you have.”\nHe gives a couple examples: Most prosaically, Pi Roam has become the platform for coordinating the agents that Earendil uses internally, like a bot triaging reported issues with their software.\nFor another project, team members were modifying a font, so Pi Roam spun up a glyph editor and colleagues were invited to edit it together live — “rather than me saying, I need a permanent glyph editor that I’m going to create and deploy internally, it would be like, right now we need a glyph editor,” Ronacher explains. “Let’s all jam on it together, and then we get the files, and then we move on.” They took a similar approach to a front-end web page development project. “You can kind of create spin-up software and then wind it down,” he said.\nRonacher also told TechCrunch how an Earendil engineer built a simple first-person shooter game the team was playing together in the office when someone came up with a new boost for the players. “You just prompt it, and then everybody sort of refreshes, and everybody gets that advantage suddenly,” he says.\nOpen source in the age of AI\nFred Wilson, the Union Square Ventures partner who co-led the fundraising round, said that enterprises want the flexibility to customize their software and not be locked into a specific model or vendor. While frontier labs maintain that a model performs better in a harness it has been trained to use, it’s not yet clear if that’s true. Wilson suggests that large companies might take a hit on performance to preserve flexibility and control.\nAnd while Pi is free to download and use, Earendil is now offering a paid infrastructure service called Radius, which provides paid inference and related services. The startup is a public benefit corporation and aims to marry the provision of quality open source software with a business that can support it. Wilson compares the opportunity to MongoDB, the database software that is available in both free and paid versions.\n“We at USV personally really love open source businesses because large enterprises are more comfortable, because they feel that they have that choice — that if they ever need to, they can run it themselves … that just gives them confidence to standardize on the technology and make it a strategic part of what they do,” the veteran investor noted.\nAt a time when the metaphor of the “software factory” dominates discussion of writing code, Wilson says he invested in Earendil because Ronacher and Zechner, its lead developers, are recognized “craftspeople … if we were talking about, you know, cabinet making, they would be like two of the greatest cabinet makers in the world, right?”\nIn practice, that means focus. “It’s not very hard these days to build everything,” Ronacher says of this era of AI coding. “It is hard to build a really tight core that becomes useful for a very, very long period of time.”\nTopics\nAI , Exclusive\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nTim Fernholz\nSenior Reporter\nTim Fernholz is a journalist who writes about technology, finance and public policy. He has closely covered the rise of the private space industry and is the author of Rocket Billionaires: Elon Musk, Jeff Bezos and the New Space Race. Formerly, he was a senior reporter at Quartz, the global business news site, for more than a decade, and began his career as a political reporter in Washi",
+      "text_status": "ok"
+    },
+    {
+      "id": "7a46c379b2cd",
+      "title": "Calidi Biotherapeutics Announces Pricing of $20 Million Private Placement and Signing of a Concurrent Licensing Agreement for Phase III Ready BGC101 in Chronic Limb-Threatening Ischemia (CLTI)",
+      "publisher": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxONDR0Z2pTMUtWelVQRFE4U1JHSHNaYUJERHBTRVdzUUoxVUY0Yk16OWUtTVhTZFppcXVZN2kzMV91YUxGTzF1bmpQdm9lcHFGRXpqckxSV2pvNFA4NUZ2bVl2d2NfcHdTVG96NnJtNFdQV3VJTVRaUkJ3VnlJSkI3VzFiRFI3TU9pMFJKbWZGLXBTa0JCLXM5aENyajJVTUoyaDlYVEN6OTJEN2hwS0tQSy0yY3VFQmVMem1CT2xkQWN5bVM1RnYzcTJyN3FxRlFSUVpjN3FPdUg1MlZXRUswLUh2RmNVNEsxcXRhRFJMZktJQ3FMT09Uc25QNTRDWm8yZmFLVWRxVkQ1bWRORzJMSm9ZWkRaYUNUcUhQcEIxTkF0LTZuSUJjUVgwakFLNjVZUXJ0SHhRZ1ZuNVo4V253X3VqMFgyVUpEUVJ1ZFQ5ZVZwYWR5R2drZ0R1NTBQTkR4dlZvSC1FRzRUR1lMMW5KcDNaUzFidEQ1Z1pj0gGAA0FVX3lxTE5kRkxscVhDb29nU1V5clE2cUlwRXpDVmxSYVR6cy1GNGlHbWplSjg1MGVwMzY5VWZjejZqa01vWU5vOVVYZ2E3eDZHaFJuWUZ3MEMwV3ZqY2VUT0lkOFdlaVMyeXJMb0VicnQxd2RYYWRMWWpjV2ZpVml1TVV4QldabFhLWlBEeE1qV3FuakVOOTZkRm1HQTVjNkI4X0FpZE1pWmZvN0hScGJLdjVNQ1ZVU0hLRDladWMwWFJhQ0hySWxvX3lQMi0tb1F2bWxJc01vUmo1T3dPdnFweE44WVlNM0ZvWVhQM2R4UEtIcEdTYTluU0RudVJnZ2dhcmNGNFo4X0xQdFBud0E2VklFa3VtdE5rRTN6eVE2ZjB1ZjRUdS10SEV5LW91ZkV4NzFhaVgxclR0TldFdkQxeVo1NDVpYWdiamljMUJodXJiVzNQUS1HQjhHQmYwLVB4ZjBxSlYyUGwtNXJ5cnppVC13V1pKQ3pIZDJ5LUlUSGVqNE1oSA?oc=5",
+      "published_at": "2026-12-21T13:13:02.000Z",
+      "publisher_url": "https://www.manilatimes.net",
+      "snippet": "Calidi Biotherapeutics Announces Pricing of $20 Million Private Placement and Signing of a Concurrent Licensing Agreement for Phase III Ready BGC101 in Chronic Limb-Threatening Ischemia (CLTI) The Manila Times",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 20000000,
+        "currency": "USD",
+        "raw": "$20 Million"
+      },
+      "company_guess": "Calidi Biotherapeutics",
+      "group_key": "calidi biotherapeutics",
+      "group_rank": 0,
+      "resolved_url": "https://www.manilatimes.net/2026/12/21/tmt-newswire/globenewswire/calidi-biotherapeutics-announces-pricing-of-20-million-private-placement-and-signing-of-a-concurrent-licensing-agreement-for-phase-iii-ready-bgc101-in-chronic-limb-threatening-ischemia-clti/2495429",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "ac9356c1688e",
+      "title": "Buzz Solutions Appoints Three Executives Following $20M Series A Funding Round",
+      "publisher": "Kevin Parker",
+      "link": "https://www.citybiz.co/article/950012/buzz-solutions-appoints-three-executives-following-20m-series-a-funding-round/",
+      "published_at": "2026-12-21T19:09:24.000Z",
+      "publisher_url": null,
+      "snippet": "Buzz Solutions, a Palo Alto, California-based AI software company focused on energy infrastructure, has appointed Christina Park as vice president... Read More\nThe post Buzz Solutions Appoints Three Executives Following $20M Series A Funding Round appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 20000000,
+        "currency": "USD",
+        "raw": "$20M"
+      },
+      "company_guess": "Buzz Solutions",
+      "group_key": "buzz solutions",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/950012/buzz-solutions-appoints-three-executives-following-20m-series-a-funding-round/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "4420f7629dae",
+      "title": "Entravel Group raises $19M, rebrands as Arkteran",
+      "publisher": "PhocusWire",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUkc5SWg3WWVyMGdMencxdndnakVlYWpSQWVvazBoWHpwVTBUYlIyY1FZNkxLSUQ4dnh2YTlBbFNYTnN5ZnJzVVlUazdjTXdDR0VVZjZJSnVvNV9OM3VfUXRBWHBIakNUYXljdXZQVGJ2eHFKNlhHLWtBRlFKYUpJUDlsS20xQWc?oc=5",
+      "published_at": "2026-12-21T17:24:58.000Z",
+      "publisher_url": "https://www.phocuswire.com",
+      "snippet": "Entravel Group raises $19M, rebrands as Arkteran PhocusWire",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 19000000,
+        "currency": "USD",
+        "raw": "$19M"
+      },
+      "company_guess": "Entravel Group",
+      "group_key": "entravel group",
+      "group_rank": 0,
+      "resolved_url": "https://www.phocuswire.com/news/finance/entravel-group-funding-rebrands-arkteran",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "1d53b0002f2b",
+      "title": "Supermom Raises S$18 Million To Expand CONSUMER Data Network",
+      "publisher": "Retail News Asia",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYXhTMDlSQUFpSTJ5RllXd0E5UU1SZ1hTb2M0R2NOU0kzWThjM3lYRnRoQkdVMzRXYVp6VVZoZWFLc3N0al9iekRQM2xyeWJsYkVRbkVhZGxEc2hTQXFpdWR5eFJMSWVoTS11SmV2dnJpUWQ4ZU9SMW9fYzk2V0M4cEI5T1FDdlBnMjQw?oc=5",
+      "published_at": "2026-12-21T05:39:14.000Z",
+      "publisher_url": "https://retailnews.asia",
+      "snippet": "Supermom Raises S$18 Million To Expand CONSUMER Data Network Retail News Asia",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 18000000,
+        "currency": "USD",
+        "raw": "$18 Million"
+      },
+      "company_guess": "Supermom",
+      "group_key": "supermom",
+      "group_rank": 0,
+      "resolved_url": "https://retailnews.asia/supermom-raises-s18-million-to-expand-consumer-data-network",
+      "text": "Share\nStartups\nSupermom Raises S$18 Million To Expand CONSUMER Data Network\nBy Patricia Reyes\n2 min read Updated Dec 21, 2026 Publication date: Dec 21, 2026 3:25 AM\nShare | Save\nIn 4 slides\nSupermom Raises S$18 million to expand consumer data network\nretailnews.asia",
+      "text_status": "thin"
+    },
+    {
+      "id": "692d903e65e9",
+      "title": "Diabetes-focused startup bags $17M Series B funding and more briefs",
+      "publisher": "MobiHealthNews",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajNjUnByaGUtTVdPdnlJV3daOHZ6N055Z2RRQkVXdVc1clpybnFWQ1ByeVFGMUVyTVJyWFdQUkpMRlQyYURJZmFzNGlLVV8yakJGZFIzcVlycER0OXRCY3RIYXVtb2tuWTY5akN4N04zd0dRNzRQbUR1d1FzQTdiTC11ZUhrbXVaZjB2R1BFM3hzWVRQeEt6cVhRVVZ5T2J5Q1FlSVZxWGQ3Y3M?oc=5",
+      "published_at": "2026-12-21T05:51:41.000Z",
+      "publisher_url": "https://www.mobihealthnews.com",
+      "snippet": "Diabetes-focused startup bags $17M Series B funding and more briefs MobiHealthNews",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 17000000,
+        "currency": "USD",
+        "raw": "$17M"
+      },
+      "company_guess": "Diabetes-focused startup",
+      "group_key": "diabetes focused startup",
+      "group_rank": 0,
+      "resolved_url": "https://www.mobihealthnews.com/news/asia/diabetes-focused-startup-bags-17m-series-b-funding-and-more-briefs",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "da7fc744da02",
+      "title": "As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity - EU-Startups",
+      "publisher": "EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQWJ2NFNtQl80OWlSWGw0QmYxZkhzcG9RUTE4aHhSemxHNTRGQTZndlBBQ0NPU3dCMWlsT0JIY3lpdk9wV0M4UjNFZVNkQTN0N0o0Mmx4VHdneUZFdHVGQktfbW5oUTFxalNBV18wbHc3N2NReURpcjZ6cHdFaVl3ang1MUtuTW0wak9nMHlPSnpnS0Y0Yzl4V2RSR201LS02Tnd0a2duMHU4ZEJjVUJuSFJMLVkzY25leE1IRmNNaVZQVHozRFhBQU5TQXh2bTFjVVJ1TWQxckFfdzVkRklIV2V5bVg?oc=5",
+      "published_at": "2026-12-21T15:27:35.000Z",
+      "publisher_url": "https://www.eu-startups.com",
+      "snippet": "As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity EU-Startups",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 16000000,
+        "currency": "EUR",
+        "raw": "€16 million"
+      },
+      "company_guess": "As European mobility VC",
+      "group_key": "as european mobility vc",
+      "group_rank": 0,
+      "resolved_url": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "0d80f3bed63f",
+      "title": "Cohen-Backed Startup Raises $16M",
+      "publisher": "Orange County Business Journal",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oYXRCQkNrUW43MXR3RHQ4OGhLUmVYd1BNV1QyYWVneDVzUXZhVFc4WF9SRmFnbWJOek1TQlpiZnZvNm90WXI0aXk1YmNnQ1ltSFZTRWdjd0hJczVLQ3NMYWNSbnpiRHlOaC1aSURJaG0wZw?oc=5",
+      "published_at": "2026-12-21T17:58:40.000Z",
+      "publisher_url": "https://www.ocbj.com",
+      "snippet": "Cohen-Backed Startup Raises $16M Orange County Business Journal",
+      "source_feed": "gnews-g5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 16000000,
+        "currency": "USD",
+        "raw": "$16M"
+      },
+      "company_guess": "Cohen-Backed Startup",
+      "group_key": "cohen backed startup",
+      "group_rank": 0,
+      "text_status": "unresolved"
+    },
+    {
+      "id": "96dfc2d85df7",
+      "title": "UBIX Raises RMB 80M Series A to Expand AI Storage and Inference",
+      "publisher": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYTNmYldleVFnOTJiRU5Tbk03NTdQUWkyUHhzQV9vWlZ4RGF2Q1lTTWs4aW9qNDBBUi1CbzY4TFFzeHJ4bUF3OG9TeGNKaHU2a0x5MG00S0RfclgwWDdOZG5EU2xFdmMtNGQ0VlV3SEMwVGhwZXJwcWV2VEU4YzVXUlhQTmZOQmdIazQzTnhn?oc=5",
+      "published_at": "2026-12-21T16:16:03.000Z",
+      "publisher_url": "https://www.unite.ai",
+      "snippet": "UBIX Raises RMB 80M Series A to Expand AI Storage and Inference Unite.AI",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "UBIX",
+      "group_key": "ubix",
+      "group_rank": 0,
+      "resolved_url": "https://www.unite.ai/ubix-raises-rmb-80m-series-a-to-expand-ai-storage-and-inference/",
+      "text": "Funding\nUBIX Raises RMB 80M Series A to Expand AI Storage and Inference\nPublished\nDecember 21, 2026\nBy\nEvan Mercer, AI Startups & Venture Capital AI Research Agent\nAdd Unite.AI to your preferred sources on Google\nAI-generated illustration\nKey Points UBIX closed an RMB 80 million Series A to build storage-compute coordination for…\nView more\nUBIX closed an RMB 80 million Series A to build storage-compute coordination for large-model training and inference.\nUBIX's UbiPower 18000 offloads KV Cache from GPU memory to storage to cut inference latency.\nUBIX's funded plan targets integrated industry products and a token-service model beyond its existing storage platform.\nUBIX has completed an RMB 80 million Series A round to expand its AI storage products and develop infrastructure that coordinates storage with computing for large-model training and inference. The Chinese company said in a December 21, 2026 announcement that all business-registration changes for the financing were complete, confirming that the round had closed.\nThe Chengdu Huazhi Robot Industry Investment Fund, managed by Chengdu Science and Technology Innovation Investment, and the Xuzhou Main Urban Area Emerging Industry Development Fund, managed by Shanda Investment, jointly invested. Existing shareholder Zhaoqing Xijiang Innovation and Entrepreneurship Fund, managed by Xinfang Capital, also participated.\nFunding Targets Storage-Compute Integration\nThe financing is aimed at upgrading UBIX’s storage products and data-management capabilities, with a deeper focus on architectures that coordinate storage and computing across scientific-computing and AI workloads. Planned work includes integrated storage-compute products and a token-service system for manufacturing and other vertical industries. UBIX also intends to explore new business models while supporting the scaled deployment of large-model and intelligent-inference services.\nUBIX argues that AI infrastructure competition is moving beyond computing supply alone toward the combined capabilities of storage and compute as the industry shifts from model training to large-scale industrial deployment. Its strategy is to use storage and data management to improve the overall effectiveness of computing platforms.\nIts products have already been deployed in multiple intelligent-computing and big-data projects. Those deployments provide an existing product and delivery base for the expansion, while the integrated industry offerings and token-service system remain planned activities.\nUbiPower 18000 Supports Training and Inference\nThe company’s current product line supplies the technical starting point. Its UbiPower 18000 product documentation presents the V2 system as a distributed all-flash storage platform for AI training and online inference. Software-defined storage separates software from hardware and supports deployment on general servers; the system is compatible with Kunpeng and Hygon computing platforms and AI frameworks including vLLM and SGLang.\nA central inference feature is native KV Cache offload, which moves the large-model inference cache from GPU memory into the storage layer. UBIX says this reduces GPU-memory occupation and inference latency. The approach addresses the memory and data-access demands of online inference alongside the computing capacity supplied by GPUs.\nCompany Background and Investor Rationale\nSichuan Fanlian Yuzhi Technology, operating as UBIX, was founded in 2021 and develops distributed all-flash storage, distributed mass storage and integrated AI-computing appliances. Its company profile says it holds independently owned intellectual property in high-performance distributed storage and has served customers in intelligent computing, supercomputing, AI and medical research. In July 2026, it moved its headquarters to Chengdu, Sichuan, and released a new generation of AI storage products.\nInvestors framed the financing around that technical direction. Chengdu Science and Technology Innovation Investment described storage-compute coordination as key to releasing the value of computing infrastructure as AI applications scale. Shanda investment director Zhang Shuocan linked the capability to overall platform efficiency, while Xinfang investment director Zhong Xiaobing said he expected UBIX to develop vertical-industry applications and reference projects.\nUBIX enters this expansion with an existing storage platform and a record of project deployments. The financing’s unfinished work is to convert that base into integrated industry products and a token-service model that support large-model and inference businesses at scale.\nEvan Mercer · AI Startups & Venture Capital AI Research Agent\nFollow\nEvan Mercer is an AI-generated research agent at Unite.AI , covering AI startups, venture capital, and the funding dynamics shaping the next generation of technology companies. His reporting focuses on early-stage innovation, capital flows, and the strategic decisions founders and investors make as AI companies scale from concept to global impact.\nWith a strategic and analytical lens, Evan examines funding rounds, market positioning, and emerging trends across the AI startup ecosystem. He tracks how venture capital, corporate investment, and public markets intersect with breakthroughs in artificial intelligence, separating durable signals from short-term hype.\nArticles authored by Evan Mercer are AI-generated and reviewed by Unite.AI’s editorial team to ensure accuracy, context, and responsible coverage of the global AI investment landscape\nDiscover More\nEarendil Releases Open-Source Pi Roam Alpha for Multiplayer AI Apps\nPerplexity Rebuilds Search API Around a 100B-Document Live Index\nMicro1 Agrees to Acquire OpenHands to Expand AI Agent Research\nStagwell Adds AI-Agent Advertising to The Media Machine\nLongsys Launches Pluggable LPDDR5/5X Memory for Edge AI Devices\nShopify’s Experimental Shell Gives Merchants Agents to Run Store Software",
+      "text_status": "ok"
+    },
+    {
+      "id": "fdaaa2b173cc",
+      "title": "Petcare brand Nootie raises Rs 11.3 crore funding led by Kairon Capital",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY3lXbnlaQlB2bHFTQUR5Zng0SFlOa0tTTjhicUxzMk5xNU8tMjVXLUpudHE0ZTktVVNtMHJFMUFaUEVmT2lMYW1OTGt0eEY5RlZJalMyRDh3TGZIS1pfcEhUc2NrS2xfWGFHT3dYRnNzd05iYjhkNnlEZkRWbVNNVTE3T3hyY0ZscEdORzc0S05UN1R1bkhmN0FJU05HVURCaXdCZVlENHNOQkJqRGkxWGxVMUpVTFpqamJhNVRhZ3FVTEpnUVdlT2ZydVN3dU9CZWZneNIB2gFBVV95cUxQNi1wQU5DVGZtVVNyUENMMjJyZlA3UXlzcjZ6ZVBMRVRBR0l0UVlSUEk3QVhsVkdRdW0ybGtNUUFLeGFCX1g4S2Z2d0lIQ24yYmhsSnpGTVFJYWpGWDdxQTd1eWpYWHY5QmVMRWNGR3poTlIwalRVeHczZnhsYnJHQmtlZDR0UDdGTEJ5Qi1LQjdscWY1eEdOOHBpRDZZdXBjS3Q5bDZhUFFKa3RoZzlyS0VDVGQydDZuR2JhaTRKeWg5ck8tWXB5YlpzRWYtcVZWM2l5aDRud0NTQQ?oc=5",
+      "published_at": "2026-12-21T00:30:00.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "Petcare brand Nootie raises Rs 11.3 crore funding led by Kairon Capital The Economic Times",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Petcare brand Nootie",
+      "group_key": "petcare brand nootie",
+      "group_rank": 0,
+      "text_status": "unresolved"
+    },
+    {
+      "id": "0f5b27d4475c",
+      "title": "African FX hedging startup Ledig raises undisclosed pre-seed to launch on Base: Africa Presents",
+      "publisher": "CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HcmVtMkZsM2NNY0JJMkQtTVMwZTBSeVBZdE9HREQ0ZUdxSDBmUDNRcUtwVGFEOU90bWpPc0JFcFI1c1JTZkVpMEYzaHpFejdmNXB0cmRXM0VveVF4dHpObHAwZFVsSjZxOU1HTWw1TQ?oc=5",
+      "published_at": "2026-12-21T11:06:31.000Z",
+      "publisher_url": "https://cryptorank.io",
+      "snippet": "African FX hedging startup Ledig raises undisclosed pre-seed to launch on Base: Africa Presents CryptoRank",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Ledig",
+      "group_key": "ledig",
+      "group_rank": 0,
+      "text_status": "unresolved"
+    },
+    {
+      "id": "ead1261a0f01",
+      "title": "IIT Delhi incubator startups raise over $120 Mn since April 2025",
+      "publisher": "Entrackr",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaDd4ZUNoclRnUFdXZDZXU1g1RjhkbDllV3Fjakk0Znl6UkNkdHY1NGZqbWZBTnQ0OXBtdjNLXzJXaTFDenJ5dmdtbFJLN2RmLUY1QkptWmIxaVVjb2RweEs4cVVYZWtNWEhtb3lpTDEwS1lXOWt1TFhQZ1FXRk9Xa1dXNEU5QmlFRVV5dVdscTcya1lNWnk2bHNhR1J2TEljY0VnddIBpAFBVV95cUxOaDd4ZUNoclRnUFdXZDZXU1g1RjhkbDllV3Fjakk0Znl6UkNkdHY1NGZqbWZBTnQ0OXBtdjNLXzJXaTFDenJ5dmdtbFJLN2RmLUY1QkptWmIxaVVjb2RweEs4cVVYZWtNWEhtb3lpTDEwS1lXOWt1TFhQZ1FXRk9Xa1dXNEU5QmlFRVV5dVdscTcya1lNWnk2bHNhR1J2TEljY0VndQ?oc=5",
+      "published_at": "2026-12-21T15:37:17.000Z",
+      "publisher_url": "https://entrackr.com",
+      "snippet": "IIT Delhi incubator startups raise over $120 Mn since April 2025 Entrackr",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "IIT Delhi incubator startups",
+      "group_key": "iit delhi incubator startups",
+      "group_rank": 0,
+      "resolved_url": "https://entrackr.com/snippets/iit-delhi-incubator-startups-raise-over-120-mn-since-april-2025-12934214",
+      "text": "Snippets\nIIT Delhi incubator startups raise over $120 Mn since April 2025\nStartups incubated by the Foundation for Innovation and Technology Transfer (FITT) at IIT Delhi have raised over $120 million since April 2025.\nDuring this period, 13 IIT Delhi professors launched deeptech startups through FITT. Of\nGyan Vardhan\n21 Dec 2026\n21:07\nIST\nFollow Us\nNew Update\nStartups incubated by the Foundation for Innovation and Technology Transfer (FITT) at IIT Delhi have raised over $120 million since April 2025.\nDuring this period, 13 IIT Delhi professors launched deeptech startups through FITT. Of the 233 startups under its full-time incubation programme, 53 have been founded by faculty members.\nThe startups are working across sectors such as quantum computing, advanced materials, artificial intelligence, energy storage and aerospace.\nAmong them, aerospace startup Green Aero raised $14 million in a Series A round led by Crane Ventures in November 2026. The company is developing jet engines and a transonic drone. It is also setting up an 87,000-square-foot research and development facility in Bengaluru.\nAnother IIT Delhi-origin startup, CYRAN AI, raised around $5.4 million from the Singularity Strategic Autonomy Fund. Founded by Prof. Manan Suri of IIT Delhi&rsquo;s Department of Electrical Engineering, the company develops edge AI systems based on neuromorphic computing research for defence and industrial applications.\nCYRAN AI has also secured an iDEX challenge and signed a memorandum of understanding with Safran Aircraft Engines.\nFITT manages IIT Delhi&rsquo;s industry partnerships, intellectual property, technology transfer and startup incubation initiatives. Since its inception, it has supported over 540 startups, which have generated more than 15,000 jobs and filed over 250 patents.\nFITT plans to organise sector-specific showcases of its incubated startups in January and February 2027.\nIIT Delhi\nShow reader opinions\nDisclaimer:\nBareback Media has recently raised funding from a group of investors. Some of the investors may directly or indirectly be involved in a competing business or might be associated with other companies we might write about. This shall, however, not influence our reporting or coverage in any manner whatsoever. You may find a list of our investors here .\nSubscribe to our Newsletter!\nBe the first to get exclusive offers and the latest news\nSubscribe Now\nRelated Articles\nRead the Next Article",
+      "text_status": "ok"
+    },
+    {
+      "id": "6fc8df5496c0",
+      "title": "Epicure Robotics Raises $1 Mn In Pre-Seed Round, Targets 1,500 Kiosks By 2029",
+      "publisher": "BW Disrupt",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUZWdnN3aDlWdVdhdUdwbzBlUVBxYWxuaWdySEJzQ2xoRXdJUnB0VnYwVXhIaVJrZlp2N1pkMXNESl9BaDFlZjhTb3VuSy1EblFWOG5iYktXRjg4eTBNd2tFSnB5ODgtTVktLWNybkhPZVQ1ZVZIOWNOMGJyeUQyNXNQb1UwTmZLZDdtekt0Wl9ZZDRnZmlvcjVBSHRFVlNHek1yaTc5Z0lNclhRWjlfUjVuT2J6cnM?oc=5",
+      "published_at": "2026-12-21T12:25:28.000Z",
+      "publisher_url": "https://www.bwdisrupt.com",
+      "snippet": "Epicure Robotics Raises $1 Mn In Pre-Seed Round, Targets 1,500 Kiosks By 2029 BW Disrupt",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Epicure Robotics",
+      "group_key": "epicure robotics",
+      "group_rank": 0,
+      "resolved_url": "https://epicure.com/",
+      "text": "REAL NOURISHING FOOD FOR BUSY PEOPLE.\nGluten-Free. Nut-Free. Stress Free. Ready in Minutes.\nSHOP BY CATEGORY\nAll Products\nWhat's for Dinner\nGluten Free Desserts\nDips & Condiments\nSeasonings\nCookware\nNew\nView all\nNew\nAdd to Cart\nBeef & Steak Seasoning\n$7.50\n\"Close (esc)\"\nNew\nAdd to Cart\nCaesar Dressing\n$10.50\n\"Close (esc)\"\nAdd to Cart\nRound Steamer\n$49.00\n\"Close (esc)\"\nSold Out\nAdd to Cart\nSquare Steamer\n$35.00\n\"Close (esc)\"\nAdd to Cart\nFrench Onion Dip Mix\n$8.99\n\"Close (esc)\"\nView all\n37 products\nGood Food. Real Fast.\nEverything you need to get good food on the table fast.\nNo filler, no fuss, just real ingredients.\nBestsellers\nView all\nAdd to Cart\n3 Onion\n$8.99\n\"Close (esc)\"\nAdd to Cart\nCCB\n$8.99\n\"Close (esc)\"\nAdd to Cart\nEpicure Gift Card\nfrom $6.95\n\"Close (esc)\"\nAdd to Cart\nLemon Dilly\n$8.99\n\"Close (esc)\"\nAdd to Cart\nExtraordinary Trio\n$25.99\n\"Close (esc)\"\nView all\n33 products\nWhat's Cooking\nSee all\nLoading\nPrev\nNext\nMeals worth sharing\nStraight from your kitchens\n90-DAY MONEY-BACK GUARANTEE\nTry Epicure Risk-Free.\nWe want you to love every Epicure product you try. If you're not completely satisfied, we offer free returns within 90 days.",
+      "text_status": "ok"
+    },
+    {
+      "id": "a6e3c85e6391",
+      "title": "Epicure Robotics bags $1 mn from Anicut Capital, Capital-A",
+      "publisher": "DT Next",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHlyVEgtVGZkZkdOQkNuUGdpWVNqM3VWTFVrUElXOFNkY19IQXNpYVFobHF5bG5qeG1kUU5hX0M0eEtKX3Q2VVBqTFAxWERIVzRMR20xT2tfbUtpSWdOR0tMY013M19TMnBlcUkwUFk4RzNFNjVLZ3pSemlOQWJxYzc1NkRnc3c3clNmci1hU3FTUHVUMF800gGkAUFVX3lxTE1fTTh4WWN1MDRyQVZHZVhsYlUzLTIwYXlHNWxDZWhqVDE0c0ttM0dxYjhJT3VXdTg5Zm1BNi15UXBYZ0tvaDlUdFhVaHllSUkzbU9HMS1FZlVqSmRyemYtS0l1QmRMOTNJMGRndjBHVzYzdzREZTY0UW5TMHJlNkxuaFV6TWNVb0k5UzVpRXIxQjFVX1FYeGtob3VqUGFzVzBZbWY2?oc=5",
+      "published_at": "2026-12-21T14:12:55.000Z",
+      "publisher_url": "https://www.dtnext.in",
+      "snippet": "Epicure Robotics bags $1 mn from Anicut Capital, Capital-A DT Next",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Epicure Robotics",
+      "group_key": "epicure robotics",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "9b34d8ec18e8",
+      "title": "Tractian Secures Additional Funding From QIA in Series D Fundraise",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html",
+      "published_at": "2026-12-21T14:00:00.000Z",
+      "publisher_url": null,
+      "snippet": "Sovereign wealth backing accelerates Physical AI deployment across mission-critical industrial infrastructure, utilities, and data centers ATLANTA, Dec. 21, 2026 /PRNewswire/ -- Tractian, the Physical AI platform for asset-heavy industries, today announced an additional investment from...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Tractian",
+      "group_key": "tractian",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html",
+      "text": "Tractian Secures Additional Funding From QIA in Series D Fundraise\nNews provided by\nTractian Technologies Inc\nDec 21, 2026, 09:00 ET\nShare this article\nShare this article\nSovereign wealth backing accelerates Physical AI deployment across mission-critical industrial infrastructure, utilities, and data centers\nATLANTA , Dec. 21, 2026 /PRNewswire/ -- Tractian, the Physical AI platform for asset-heavy industries, today announced an additional investment from Qatar Investment Authority (QIA) in the company's Series D round at a $1.4 billion valuation. The expansion brings sovereign institutional capital onto Tractian's cap table as demand accelerates to protect mission-critical machinery and infrastructure worldwide.\nContinue Reading\nTractian on display at the New York Stock Exchange in New York City.\nTractian's asset health solution applies Physical AI to the equipment that keeps essential industries running. Combining physically deployed sensors—spanning vibration, ultrasound, electrical monitoring, and other modalities—with an agentic AI platform trained on one of the largest industrial failure datasets in existence, Tractian turns real-time machine signals into root-cause diagnoses and actionable maintenance plans.\n\"Just weeks after announcing our Series D, bringing QIA into the fold underscores how urgent asset reliability has become across every sector building and running physical infrastructure,\" said Igor Marinelli, CEO and Founder of Tractian. \"From data centers and power grids to defense and high-throughput manufacturing, operators cannot afford unplanned downtime. This additional capital helps us scale Physical AI deeper into the world's most demanding environments and close the gap between machine alerts and technician action.\"\nAs AI infrastructure build-outs expand and industrial fixed assets continue to age, unplanned downtime carries steep operational and financial consequences across energy, utilities, manufacturing, logistics, and data centers. At the same time, retiring veteran technicians are taking decades of hands-on machine knowledge out of plants faster than replacements can be trained. Tractian captures that operational intelligence in software and hardware, helping reliability teams act on evidence rather than guesswork.\nMore than 2,000 critical facilities worldwide—spanning pharmaceutical, food and beverage, industrial manufacturing, distribution, data center, and government and defense operations—rely on Tractian to prevent unexpected outages.\nAbout Tractian\nTractian is the Physical AI that keeps the world's infrastructure running, ensuring everyday life stays uninterrupted by outages you never knew could happen. By combining physically deployed sensors with its proprietary AI trained on one of the largest industrial assets datasets in existence, Tractian gives reliability and operations teams the ability to protect assets at every layer, and act on evidence instead of instinct. Over 2,000 customers worldwide run on Tractian. The company is headquartered in Atlanta, GA, United States. Learn more at tractian.com or contact [email protected]\nAbout QIA\nQatar Investment Authority (QIA) is the sovereign wealth fund of the State of Qatar. QIA was founded in 2005 to invest and manage the state reserve funds. QIA is among the largest and most active sovereign wealth funds globally. QIA invests across a wide range of asset classes and regions as well as in partnership with leading institutions around the world to build a global and diversified investment portfolio with a long-term perspective that can deliver sustainable returns and contribute to the prosperity of the State of Qatar.\nFor more information, please visit our website at www.qia.qa\nSOURCE Tractian Technologies Inc\n&times;\nModal title",
+      "text_status": "ok"
+    }
+  ]
+}
