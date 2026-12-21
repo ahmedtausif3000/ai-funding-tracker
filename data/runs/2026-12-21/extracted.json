@@ -1,0 +1,408 @@
+{
+ "run_date": "2026-12-21",
+ "extractor": "parallel agents",
+ "notes": "[extracted.part-01.json] Skipped non-startup items: Russell Investments mandate, Israeli annual roundup, IFM/Aqualia acquisition, Gol/Copart/Black Bayou/ACWA/Egypt loans. Physical Intelligence already stored from 2026-12-16 (Forbes).\n[extracted.part-02.json] Meshy text says announced July 20 (stale item in feed; search confirms July 2026). Hercules (announced 2026-12-09, $41M ~ A$62M) already stored; no investor names since not in feed text. Sharon AI is AU debt. Redaptive warehouse facility is debt. Culmia, Farmer Mac, bonds, IIT Delhi, India roundup skipped as non-startup funding.\n[extracted.part-03.json] Tera AI already stored (Series A $16M, 2026-12-16) so flagged duplicate. 6 River Systems item is a stale April 2018 Series B republished (confirmed by search): excluded. Fonio round not announced/undisclosed investors. Aniai HQ not stated in text. Downing, o15/Verstela are non-startup finance.\n[extracted.part-04.json] Mostly sub-$15M or non-US items. Medi Intech is Korean. qlub UAE undisclosed venture debt. Riot item is an analyst note on a public company.\n[extracted.part-05.json] Roundups and a non-AI acquisition; no distinct in-scope rounds. Naitiv funding amount undisclosed.",
+ "rows": [
+  {
+   "website": "physicalintelligence.company",
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "Avenir",
+    "Lux Capital"
+   ],
+   "investors": [
+    "Avenir",
+    "Lux Capital"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "exclude_reason": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "is_ai_ml": true,
+   "confidence": 0.85,
+   "group_key": "amazon founder jeff bezos backed",
+   "candidate_ids": [
+    "5f476e779bf1"
+   ],
+   "company": "Physical Intelligence",
+   "amount_usd": 1500000000,
+   "announced_date": "2026-12-20",
+   "hq_country": "US",
+   "ai_ml_rationale": "Builds general-purpose AI models for robots.",
+   "description": "Builds a general-purpose AI 'brain' that controls off-the-shelf robots.",
+   "evidence": {
+    "amount": "has raised $1.5 billion at a valuation of $20.6 billion",
+    "round": null,
+    "lead": "The round was led by existing investors Avenir and Lux Capital",
+    "investors": "The round was led by existing investors Avenir and Lux Capital"
+   },
+   "source_urls": [
+    "https://www.billionaires.africa/2026/12/20/amazon-founder-jeff-bezos-backed-robot-startup-raises-1-5-billion-at-20-6-billion-valuation/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "exclude_reason": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "is_ai_ml": true,
+   "confidence": 0.6,
+   "group_key": "khazna",
+   "candidate_ids": [
+    "a7ac9a883280"
+   ],
+   "company": "Khazna",
+   "amount_usd": 1000000000,
+   "announced_date": "2026-12-21",
+   "hq_country": "AE",
+   "ai_ml_rationale": "AI data center infrastructure in the UAE.",
+   "description": "UAE data center operator; financing to develop AI infrastructure.",
+   "evidence": {
+    "amount": "Khazna closes US$ 1 billion financing to develop AI infrastructure across UAE",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://w.media/khazna-closes-us-1-billion-financing-to-develop-ai-infrastructure-across-uae/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": "A$62m per headline, about US$41M per other reports",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "San Francisco",
+   "hq_state": "CA",
+   "exclude_reason": "duplicate",
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "is_ai_ml": true,
+   "confidence": 0.7,
+   "group_key": "hercules",
+   "candidate_ids": [
+    "05df514532f5"
+   ],
+   "company": "Hercules",
+   "amount_usd": 41000000,
+   "announced_date": "2026-12-09",
+   "hq_country": "US",
+   "ai_ml_rationale": "AI software builder for business.",
+   "description": "AI builder of custom business software (CRM, ERP) as an alternative to Salesforce/SAP.",
+   "evidence": {
+    "amount": "Hercules raises A$62m Series A to challenge enterprise SaaS",
+    "round": "Series A",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://quasa.io/stories/australian-founder-s-hercules-raises-a-62m-to-challenge-enterprise-saas"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "exclude_reason": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "is_ai_ml": true,
+   "confidence": 0.7,
+   "group_key": "sharon",
+   "candidate_ids": [
+    "ada6122b7950"
+   ],
+   "company": "Sharon AI",
+   "amount_usd": 400000000,
+   "announced_date": "2026-12-21",
+   "hq_country": "AU",
+   "ai_ml_rationale": "GPU cloud for AI workloads.",
+   "description": "GPU neocloud in Australia and New Zealand.",
+   "evidence": {
+    "amount": "a $400 million committed senior secured debt facility from Brookfield",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://pulse2.com/sharon-ai-secures-400-million-gpu-backed-debt-facility-from-brookfield/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": "KRW 47B at about 1,340 KRW/USD",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "exclude_reason": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "is_ai_ml": true,
+   "confidence": 0.8,
+   "group_key": "dalpha",
+   "candidate_ids": [
+    "40ff46d15252"
+   ],
+   "company": "DALPHA",
+   "amount_usd": 35000000,
+   "announced_date": "2026-12-20",
+   "hq_country": "KR",
+   "ai_ml_rationale": "Foundation model for human behavior.",
+   "description": "South Korean AI startup building SIMO, a social world model that simulates human behavior.",
+   "evidence": {
+    "amount": "raised KRW 47 billion in a Series A round",
+    "round": "Series A round",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.unite.ai/dalpha-raises-krw-47b-series-a-bringing-total-funding-to-krw-60-3b/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": "GBP 32M at about 1.34",
+   "lead_investors": [
+    "Quantonation",
+    "Moulton Goodies Limited"
+   ],
+   "investors": [
+    "Quantonation",
+    "Moulton Goodies Limited"
+   ],
+   "hq_city": "London",
+   "hq_state": null,
+   "exclude_reason": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "group_key": "orca",
+   "candidate_ids": [
+    "e364a76686e7"
+   ],
+   "company": "Orca Computing",
+   "amount_usd": 43000000,
+   "announced_date": "2026-12-21",
+   "hq_country": "GB",
+   "ai_ml_rationale": "Photonic quantum computing, UK-based.",
+   "description": "UK photonic quantum computing company deploying accelerators in data centres.",
+   "evidence": {
+    "amount": "raised £32m in Series B funding",
+    "round": "Series B funding",
+    "lead": "led by Quantonation and Moulton Goodies Limited",
+    "investors": "led by Quantonation and Moulton Goodies Limited"
+   },
+   "source_urls": [
+    "https://www.siliconrepublic.com/start-ups/uk-photonic-quantum-company-orca-raises-32m-series-b-data-centres-ai-london"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": "Series A inferred: $24M total to date after prior funding; already stored",
+   "lead_investors": [
+    "Tamarack",
+    "King River"
+   ],
+   "investors": [
+    "Tamarack",
+    "King River",
+    "Felicis"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "exclude_reason": "duplicate",
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "is_ai_ml": true,
+   "confidence": 0.5,
+   "group_key": "tera",
+   "candidate_ids": [
+    "a36dfbb67ce2"
+   ],
+   "company": "Tera AI",
+   "amount_usd": 16000000,
+   "announced_date": "2026-12-16",
+   "hq_country": "US",
+   "ai_ml_rationale": "Spatial foundation model for navigation.",
+   "description": "Spatial foundation model letting ships, aircraft and drones navigate with cameras only.",
+   "evidence": {
+    "amount": "Tera AI raises $24 Million",
+    "round": "Series A",
+    "lead": "led by Tamarack and King River",
+    "investors": "led by Tamarack and King River, with participation from existing investors including Felicis"
+   },
+   "source_urls": [
+    "https://cyprusshippingnews.com/2026/12/21/tera-ai-raises-24-million-to-teach-machines-to-navigate-anywhere/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": "EUR 21M, about $23M per Fortune",
+   "lead_investors": [
+    "Plural",
+    "Relentless"
+   ],
+   "investors": [
+    "Plural",
+    "Relentless"
+   ],
+   "hq_city": "Amsterdam",
+   "hq_state": null,
+   "exclude_reason": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "is_ai_ml": true,
+   "confidence": 0.85,
+   "group_key": "desert ant",
+   "candidate_ids": [
+    "0bc40bfedcf3"
+   ],
+   "company": "Desert Ant Labs",
+   "amount_usd": 23000000,
+   "announced_date": "2026-12-21",
+   "hq_country": "NL",
+   "ai_ml_rationale": "On-device AI models.",
+   "description": "Amsterdam startup building small AI models that run on phones and laptops.",
+   "evidence": {
+    "amount": "raised €21 million (about $23 million) in a seed round",
+    "round": "seed round",
+    "lead": "Plural and Relentless co-led the funding round",
+    "investors": "Plural and Relentless co-led the funding round"
+   },
+   "source_urls": [
+    "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [
+    "DI Dongil"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "exclude_reason": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "is_ai_ml": true,
+   "confidence": 0.5,
+   "group_key": "aniai",
+   "candidate_ids": [
+    "fe2eed9fb1cc"
+   ],
+   "company": "Aniai",
+   "amount_usd": 15000000,
+   "announced_date": "2026-12-21",
+   "hq_country": "unknown",
+   "ai_ml_rationale": "AI cooking robots.",
+   "description": "AI cooking robot startup for restaurant kitchen automation.",
+   "evidence": {
+    "amount": "raised about USD 15 million",
+    "round": "SeriesA round",
+    "lead": "from DI Dongil",
+    "investors": "from DI Dongil"
+   },
+   "source_urls": [
+    "https://en.wowtale.net/2026/12/21/236605/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": true,
+   "currency_note": "KRW 43.8B at about 1,340 KRW/USD",
+   "lead_investors": [
+    "Atinum Investment",
+    "KB Investment"
+   ],
+   "investors": [
+    "Atinum Investment",
+    "KB Investment",
+    "Smilegate Investment",
+    "SL Investment",
+    "Korea Development Bank"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "exclude_reason": null,
+   "round_type": "Series C",
+   "stage_bucket": "Late Stage Venture",
+   "is_ai_ml": true,
+   "confidence": 0.8,
+   "group_key": "medi intech",
+   "candidate_ids": [
+    "aadc1effbacd"
+   ],
+   "company": "Medi Intech",
+   "amount_usd": 33000000,
+   "announced_date": "2026-12-21",
+   "hq_country": "KR",
+   "ai_ml_rationale": "AI-powered robotic endoscopes.",
+   "description": "Korean medical robotics company making AI-powered flexible robotic endoscopes.",
+   "evidence": {
+    "amount": "completed a 43.8 billion won Series C funding round",
+    "round": "Series C funding round",
+    "lead": "The round was co-led by Atinum Investment and KB Investment",
+    "investors": "Smilegate Investment and SL Investment also participating"
+   },
+   "source_urls": [
+    "https://en.sedaily.com/business/2026/12/21/medi-intech-raises-438-billion-won-in-series-c-for-robotic"
+   ]
+  },
+  {
+   "website": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [
+    "Beltone Venture Capital"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "exclude_reason": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "is_ai_ml": false,
+   "confidence": 0.7,
+   "group_key": "qlub",
+   "candidate_ids": [
+    "af7bd9979aff"
+   ],
+   "company": "qlub",
+   "amount_usd": null,
+   "announced_date": "2026-12-20",
+   "hq_country": "AE",
+   "ai_ml_rationale": "Payments fintech, no AI claim in text.",
+   "description": "UAE fintech offering digital payments for restaurants and hospitality.",
+   "evidence": {
+    "amount": "The amount of the financing has not been disclosed",
+    "round": null,
+    "lead": null,
+    "investors": "venture debt financing from Egypt's Beltone Venture Capital"
+   },
+   "source_urls": [
+    "https://www.arageek.com/en/qlub-secures-venture-debt-from-beltone-venture-capital-to-fuel-expansion"
+   ]
+  }
+ ]
+}
