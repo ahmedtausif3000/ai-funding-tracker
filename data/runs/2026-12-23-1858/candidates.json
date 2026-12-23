@@ -1,0 +1,973 @@
+{
+  "run_date": "2026-12-23-1858",
+  "generated_at": "2026-12-23T18:59:23.223Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 55
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 61
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 58
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 68
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 52
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 63
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 7
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 28
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 15
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 25
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 39
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 57
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 59
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 37
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 38
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 1009,
+    "prefiltered": 109,
+    "dropped": {
+      "not_funding": 361,
+      "no_ai_hint": 132,
+      "below_min": 115,
+      "fund_close": 8,
+      "seen": 197,
+      "duplicate_link": 81,
+      "known_round": 80,
+      "noise": 6
+    },
+    "groups": 67,
+    "selected_groups": 25,
+    "candidates": 29,
+    "articles_fetched": 13,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "india tech funding hits",
+      "company_guess": "India Tech Funding Hits",
+      "amount_hint_usd": 11900000000,
+      "candidate_ids": [
+        "389f9aea4f80",
+        "a6a0652db3e0"
+      ]
+    },
+    {
+      "key": "northland",
+      "company_guess": "Northland",
+      "amount_hint_usd": 5200000000,
+      "candidate_ids": [
+        "616424e6a294"
+      ]
+    },
+    {
+      "key": "from a 2 3 billion",
+      "company_guess": "From a $2.3 billion",
+      "amount_hint_usd": 2300000000,
+      "candidate_ids": [
+        "179e4f6f2670"
+      ]
+    },
+    {
+      "key": "circle commits 300m to",
+      "company_guess": "Circle commits $300M to",
+      "amount_hint_usd": 300000000,
+      "candidate_ids": [
+        "e2ded21b9c29"
+      ]
+    },
+    {
+      "key": "meet vignesh rajendran",
+      "company_guess": "Meet Vignesh Rajendran",
+      "amount_hint_usd": 250000000,
+      "candidate_ids": [
+        "5d29cf5c92e8"
+      ]
+    },
+    {
+      "key": "serapha bio completes boundless",
+      "company_guess": "Serapha Bio completes Boundless",
+      "amount_hint_usd": 230000000,
+      "candidate_ids": [
+        "586d87cca783"
+      ]
+    },
+    {
+      "key": "6 construction startups",
+      "company_guess": "6 construction startups",
+      "amount_hint_usd": 188000000,
+      "candidate_ids": [
+        "565e68c55a1d"
+      ]
+    },
+    {
+      "key": "southern cross gold",
+      "company_guess": "Southern Cross Gold",
+      "amount_hint_usd": 160000000,
+      "candidate_ids": [
+        "4175d76e62a5"
+      ]
+    },
+    {
+      "key": "cerberus to invest up",
+      "company_guess": "Cerberus To Invest Up",
+      "amount_hint_usd": 134000000,
+      "candidate_ids": [
+        "041aa74600ea"
+      ]
+    },
+    {
+      "key": "sable offshore",
+      "company_guess": "Sable Offshore",
+      "amount_hint_usd": 102000000,
+      "candidate_ids": [
+        "353987c8804c"
+      ]
+    },
+    {
+      "key": "seattle biotech sana",
+      "company_guess": "Seattle biotech Sana",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "1da2bead653b"
+      ]
+    },
+    {
+      "key": "aip capital",
+      "company_guess": "AIP Capital",
+      "amount_hint_usd": 88000000,
+      "candidate_ids": [
+        "4b568cf0faca"
+      ]
+    },
+    {
+      "key": "leonabio",
+      "company_guess": "LeonaBio",
+      "amount_hint_usd": 80000000,
+      "candidate_ids": [
+        "c6f7805e4396"
+      ]
+    },
+    {
+      "key": "outmarket reports tenfold revenue",
+      "company_guess": "Outmarket Reports Tenfold Revenue",
+      "amount_hint_usd": 51500000,
+      "candidate_ids": [
+        "30daf9735901",
+        "04063e84e1a3"
+      ]
+    },
+    {
+      "key": "6fd19ecb1379",
+      "company_guess": "AI",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "6fd19ecb1379"
+      ]
+    },
+    {
+      "key": "foundry robotics",
+      "company_guess": "Foundry Robotics",
+      "amount_hint_usd": 40000000,
+      "candidate_ids": [
+        "456a3d1bbb0d"
+      ]
+    },
+    {
+      "key": "qnity electronics to",
+      "company_guess": "Qnity Electronics To",
+      "amount_hint_usd": 38000000,
+      "candidate_ids": [
+        "568791328dfa"
+      ]
+    },
+    {
+      "key": "bounce",
+      "company_guess": "Bounce",
+      "amount_hint_usd": 27000000,
+      "candidate_ids": [
+        "84860057f1c8",
+        "8a8e95147805",
+        "62d3d2dc839a"
+      ]
+    },
+    {
+      "key": "eicher motors backs electric",
+      "company_guess": "Eicher Motors backs electric",
+      "amount_hint_usd": 27000000,
+      "candidate_ids": [
+        "ceee710d8f7e"
+      ]
+    },
+    {
+      "key": "groupsocial",
+      "company_guess": "GroupSocial",
+      "amount_hint_usd": 20000000,
+      "candidate_ids": [
+        "2702c1af6aca"
+      ]
+    },
+    {
+      "key": "foundry robotics",
+      "company_guess": "Foundry Robotics",
+      "amount_hint_usd": 19000000,
+      "candidate_ids": [
+        "988899389957"
+      ]
+    },
+    {
+      "key": "byzanlink",
+      "company_guess": "Byzanlink",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "cd55cda966d5"
+      ]
+    },
+    {
+      "key": "marutope",
+      "company_guess": "marutope",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "4cda5c865cb3"
+      ]
+    },
+    {
+      "key": "funding alert d2c lifestyle",
+      "company_guess": "{Funding Alert} D2C Lifestyle",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "8bade622e82e"
+      ]
+    },
+    {
+      "key": "these 5 charts show",
+      "company_guess": "These 5 Charts Show",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "07241f81a790"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "389f9aea4f80",
+      "title": "India Tech Funding Hits $11.9 Billion as AI Funding Surges",
+      "publisher": "Techgenyz",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlM0ZYRDJEU0pkSTRCMFFUMTM3SEtuNHluRldTenBYVzBuVDJyUnlZQ3paQlFQMV9zM29RaE1UWXVFVFo0d19oVVFOSFAtcmZNNEVxWHlDblVrY0ZvZHFXaHVmN0lmZw?oc=5",
+      "published_at": "2026-12-23T17:05:20.000Z",
+      "publisher_url": "https://techgenyz.com",
+      "snippet": "India Tech Funding Hits $11.9 Billion as AI Funding Surges Techgenyz",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 11900000000,
+        "currency": "USD",
+        "raw": "$11.9 Billion"
+      },
+      "company_guess": "India Tech Funding Hits",
+      "group_key": "india tech funding hits",
+      "group_rank": 0,
+      "resolved_url": "https://techgenyz.com/business/india-tech-funding-2026/",
+      "text": "Business\nIndia Tech Funding Hits $11.9 Billion as AI Funding Surges\nBy Shreshtha Saha\n14min ago\nRepresentational image based on an official image | Techgenyz\nHighlights\nIndia’s tech funding rose 1% to $11.9 billion in 2026.\nIndia slipped from third to fifth in global technology funding rankings.\nAI infrastructure funding jumped fivefold to $1.7 billion.\nIndia added nine unicorns despite a 38% decline in funding rounds.\nIndia’s technology startup ecosystem closed 2026 with a mixed funding report card. Indian tech companies raised $11.9 billion in equity funding during the year, representing just 1% growth from the $11.8 billion recorded in 2025. However, the country slipped from third to fifth place among the world’s most-funded technology ecosystems as other markets attracted significantly more investment.\nIndia Falls Behind China and Singapore in Global Funding Rankings\nIndia’s $11.9 billion funding total placed it fifth globally, behind the United States, China, the United Kingdom and Singapore. The US remained far ahead with $537.1 billion, followed by China at $53.3 billion and the UK at $39.6 billion. Singapore attracted $13.2 billion, while Germany came close behind India with $11.8 billion.\nThe number of funding rounds fell 38% to 1,623, compared with 2,609 in 2025. First-time funded companies dropped 32% to 463, suggesting that fewer startups managed to secure fresh capital. Representational image based on an official image | Techgenyz\nHowever, the average funding round increased from $4.5 million to $7.3 million. The ten biggest funding rounds alone attracted $3.4 billion, accounting for approximately 29% of the year’s total.\nIndia Tech Funding: AI Infrastructure Funding Jumps Fivefold\nThe sector attracted $1.7 billion, compared with $336 million in 2025, representing a fivefold increase and making it India’s third most-funded technology sector. As companies move beyond experimenting with AI tools towards building and deploying models at scale, access to computing capacity has become a major investment priority.\nSeveral large funding rounds contributed to this momentum. Nxtra, Bharti Airtel’s data centre business, raised $710 million, making it the year’s largest funding round. CtrlS secured $423 million, while AI infrastructure company Neysa raised $325 million. Sarvam , which is developing AI models and products for Indian users, attracted $255 million.\nEnterprise applications remained the largest funded sector, securing $3.4 billion, up from $3.1 billion in 2025. Fintech followed with $2.5 billion, compared with $2.3 billion a year earlier. Both sectors recorded 9% annual growth.\nSeed Funding Takes a Hit as Early-Stage Capital Holds Up\nSeed-stage funding fell to $1.1 billion from $1.6 billion in 2025, highlighting the challenges faced by startups seeking their first institutional investment. The number of companies receiving funding for the first time declined, indicating a tougher environment for founders without established business models or a track record. Institutional investors backing Indian technology companies decreased from 980 to 786, while overseas investors fell from 335 to 286. Representational image based on an official image | Techgenyz\nHowever, early-stage and Series A/B funding showed comparatively stronger activity. Companies raising Series A and B rounds collectively secured $5.5 billion, up from $4.8 billion in 2025. This suggests that investors continued backing businesses that had moved beyond their earliest development stages.\nNine New Unicorns Add to India’s AI Momentum\nDespite the slower funding environment, India added nine new unicorns in 2026, compared with five in 2025. Three of these companies operate in the AI ecosystem: Sarvam, Emergent and Neysa.\nTheir businesses represent different parts of the AI value chain. Sarvam is developing foundation models and enterprise AI products, Emergent focuses on AI-assisted software creation , and Neysa provides computing infrastructure for organisations building and deploying AI systems.\nThe three additions highlight how India’s AI ambitions are expanding beyond consumer-facing applications. Investment is reaching companies developing underlying models, software platforms and the infrastructure required to run AI workloads.\nOther new unicorns included fintech platform KreditBee, defence technology company Raphe, spacetech startup Skyroot Aerospace , astrology platform Astrotalk, real estate platform Square Yards and smart utility software company Esyasoft.\nIndia’s Startup Funding Story Is Changing\nIndia’s 2026 funding figures do not point to a complete slowdown in technology investment. Capital is increasingly concentrated in established companies, larger funding rounds and sectors with significant infrastructure requirements. Representational image based on an official image | Techgenyz\nThe fivefold rise in AI infrastructure funding is particularly important because data centres and computing capacity could become essential foundations for India’s next generation of AI businesses. However, the decline in seed funding and first-time investments raises questions about how easily new founders can enter the ecosystem.\nIndia still attracted nearly $12 billion in technology equity funding, but its global ranking shows that competing startup markets are moving faster. The next phase will depend on whether the country’s AI infrastructure boom can translate into sustainable businesses while creating more opportunities for early-stage startups.\nSHARE\nFollow us on:\nLatest Now\nMSI QD-OLED Gaming Monitors Offer 360Hz and OLED Care 2.0\nIndia Tech Funding Hits $11.9 Billion as AI Funding Surges\nLG UltraGear evo GX9 Adds AI to 5K2K OLED at CES 2027\nSmartphone Camera Comparison: Vivo vs OPPO vs Samsung",
+      "text_status": "ok"
+    },
+    {
+      "id": "a6a0652db3e0",
+      "title": "India Raises $11.9 Billion in Tech Funding but Loses Global Ranking",
+      "publisher": "The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBURWJMR1RSVUNHYmFRamZYaEhnNnVtcUJQY2JMVDdWNEpKSjVQVVROZk83SG90TjlIcG8zdUZUWlR5VE1IT2Q5eS1keEkzb1FLV2JSejUtLUJHSkpYSmJYT3l3?oc=5",
+      "published_at": "2026-12-22T08:00:00.000Z",
+      "publisher_url": "https://the420.in",
+      "snippet": "India Raises $11.9 Billion in Tech Funding but Loses Global Ranking The 420.in",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 11900000000,
+        "currency": "USD",
+        "raw": "$11.9 Billion"
+      },
+      "company_guess": "India",
+      "group_key": "india tech funding hits",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "616424e6a294",
+      "title": "Northland raises New Era Energy & Digital price target to $18.50 after $5.2 billion AI lease",
+      "publisher": "Blockspace Media",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CY25VZmVpVDBHcG5TZi12NzlaZ0RWZ3R1M0xibUZ0NWlTZnUya2NXZGxDQkdMN3FUZl9vTjMtTkR5R2lnNmx6YlE1eTdBY1ROaXlva3hnZlR6SjJCRk93N3FCdnZ6ZS1QYmo2SUN3?oc=5",
+      "published_at": "2026-12-23T16:46:37.000Z",
+      "publisher_url": "https://blockspace.media",
+      "snippet": "Northland raises New Era Energy & Digital price target to $18.50 after $5.2 billion AI lease Blockspace Media",
+      "source_feed": "gnews-g9",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 5200000000,
+        "currency": "USD",
+        "raw": "$5.2 billion"
+      },
+      "company_guess": "Northland",
+      "group_key": "northland",
+      "group_rank": 0,
+      "resolved_url": "https://blockspace.media/insight/new-era-energy-price-target/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "179e4f6f2670",
+      "title": "From a $2.3 billion Intel deal to $153 million in funding, Israel’s quantum sector hits a milestone year",
+      "publisher": "CTech",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiVDdqWWpyY3hMSWNSeEVTRVNyc0UwbUtPNFJKdmV4X1FsRGZuN3pyZ2JfMmNPWHMwaEZUQnJnOWhqMS05MjEtT09nLUNFV3FpVXNYSmItN1gyajlDZDJzdmpJbDBPQWc?oc=5",
+      "published_at": "2026-12-23T10:03:00.000Z",
+      "publisher_url": "https://www.calcalistech.com",
+      "snippet": "From a $2.3 billion Intel deal to $153 million in funding, Israel’s quantum sector hits a milestone year CTech",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 2300000000,
+        "currency": "USD",
+        "raw": "$2.3 billion"
+      },
+      "company_guess": "From a $2.3 billion",
+      "group_key": "from a 2 3 billion",
+      "group_rank": 0,
+      "resolved_url": "https://www.calcalistech.com/ctechnews/article/ueztwkela",
+      "text": "Photo: Eyal Toueg",
+      "text_status": "thin"
+    },
+    {
+      "id": "e2ded21b9c29",
+      "title": "Circle commits $300M to Variational partnership, including $100M Series B investment",
+      "publisher": "CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRk9YLUJfeW9ZTXJYS3U0UWtleloxU3hsTmpTLTZfZ1BtQTdoQUlOdnhzWDd0clFLZjhJaDdrS0duN3dNNEZrSGdsdFdoQXd1V25mQ0gzRXY1M2JMNEhKY1N4bFJ1OEd4R2RnZFJNdzlESkE0Z0ZrbEtXbl9CTU5aYTZzZw?oc=5",
+      "published_at": "2026-12-23T08:04:11.000Z",
+      "publisher_url": "https://cryptorank.io",
+      "snippet": "Circle commits $300M to Variational partnership, including $100M Series B investment CryptoRank",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 300000000,
+        "currency": "USD",
+        "raw": "$300M"
+      },
+      "company_guess": "Circle commits $300M to",
+      "group_key": "circle commits 300m to",
+      "group_rank": 0,
+      "resolved_url": "https://cryptorank.io/insights/deals/variational-extended-series-b-2026-12-22",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "5d29cf5c92e8",
+      "title": "Meet Vignesh Rajendran, the 29-year-old Indian-origin founder who began studying computational biology in a Vermont high school; his New York AI startup has raised $250 million in less than two years",
+      "publisher": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPcUVtVXRNSXlEREN4UmZHS3pxQWRjeFFFUXBNMGE2ZDdFWjRZczExTVo1UzljRjFxNk9vVVN0MENwdWI4NDhXYU5KZGhscmZScXdlVDVqMGlWcU5nT0dQVkhYTmFmVzlBek5kNUJTNFZUZUVPRVR2akRXb3dYMWlZem9aYkNlaEJSa2NXVTZsTk1aX2t5N1JibVVQa2V0QVZidUlUY3lpWkg1ZTdzTmpRUjVJV2dMMWg5djI5Zzl2amNqS1ZRTUV2WW8tSWxKYmFNRjRMZUFoUjhVazZHSmtYUEdhSFk3MXF2aGllZTc1bkE1QV90ZXFCQUxUTjYxdEpRNFVOdkNfSDU2MlZBY3RhbU0zWmk4Q09LNW1JOW1IcDVsTWpDWlNUUms2SGdKdndrLVNQWWhqck1pMWRDd0V3YnBYVjBCcHlzZ0Vhcm1aZmpnUXdyLVpzb2ptYU1LQl85b1ZBTldSb2NLX29fZXY2RHowZ0Q1dDBXdjlZaTV1M1lVQk4zay15Y3ZhaEN4dGpaVjlfYVFubU5wNlFfclpzOWNnLXRCRmJLZEpvbHQxNFo1dWZLVGkteXQ4c0Y1U292dVJEbFdsV1VtMF80NnJPZA?oc=5",
+      "published_at": "2026-12-22T06:35:00.000Z",
+      "publisher_url": "https://timesofindia.indiatimes.com",
+      "snippet": "Meet Vignesh Rajendran, the 29-year-old Indian-origin founder who began studying computational biology in a Vermont high school; his New York AI startup has raised $250 million in less than two years The Times of India",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 250000000,
+        "currency": "USD",
+        "raw": "$250 million"
+      },
+      "company_guess": "Meet Vignesh Rajendran",
+      "group_key": "meet vignesh rajendran",
+      "group_rank": 0,
+      "resolved_url": "https://timesofindia.indiatimes.com/world/us/meet-vignesh-rajendran-the-29-year-old-indian-origin-founder-who-began-studying-computational-biology-in-a-vermont-high-school-his-new-york-ai-startup-has-raised-250-million-in-less-than-two-years/articleshow/136918053.cms?utm_source=newsletter&utm_medium=email&utm_campaign=amp_rss",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "586d87cca783",
+      "title": "Serapha Bio completes Boundless Bio merger and closes $230 million in private financing",
+      "publisher": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSTE4OHg5ZHF2OUZtdTNXSDZqNENyekhUdFgzbFlIdF82LVNIYjdMWmV0N3FFYUp0a24zZlJveUg2V1ZGVHJhb01NYkZrdVdoSG9YS3A1UlNNS2ZHVWhyUXRYQXFNRW15cGNhM2JpM3VBMWxjeVRvU1h4R2dMT3N0akc3Q190MXdIcFlpd3JJQnpUX2loczJLdUdvN0wtbVV5?oc=5",
+      "published_at": "2026-12-23T10:27:43.000Z",
+      "publisher_url": "https://tradersunion.com",
+      "snippet": "Serapha Bio completes Boundless Bio merger and closes $230 million in private financing Traders Union",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 230000000,
+        "currency": "USD",
+        "raw": "$230 million"
+      },
+      "company_guess": "Serapha Bio completes Boundless",
+      "group_key": "serapha bio completes boundless",
+      "group_rank": 0,
+      "resolved_url": "https://tradersunion.com/news/institutions/show/4838146-serapha-bio-boundless-bio-merger-financing/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "565e68c55a1d",
+      "title": "6 construction startups raise a combined $188M to end 2026",
+      "publisher": "Construction Dive",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeVFnVkNhci10RUU5QzNJVXhEd0FBYkp1c1dZUFJSbW1kMjR2aFhXVWN3SkFXcFJIMUlKMzJudVZNbDJReExEalZkc3ljNHQyNnJYTVRDQjhhQXNKVThEVDRldUMwR1BpUXBldnRZbklORVVzQy01Z1ZnLS1udVdWSmdHVDF2ZENndzJETA?oc=5",
+      "published_at": "2026-12-23T16:29:24.000Z",
+      "publisher_url": "https://www.constructiondive.com",
+      "snippet": "6 construction startups raise a combined $188M to end 2026 Construction Dive",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 188000000,
+        "currency": "USD",
+        "raw": "$188M"
+      },
+      "company_guess": "6 construction startups",
+      "group_key": "6 construction startups",
+      "group_rank": 0,
+      "resolved_url": "https://www.constructiondive.com/news/6-contech-firms-raise-188-million-2026/886724/",
+      "text": "An article from\n6 construction startups raise a combined $188M to end 2026\nArtificial intelligence continued to attract investors’ dollars, as did permitting and reality capture offerings that streamline preconstruction.\nPublished Dec. 23, 2026\nMatthew Thibault\nReporter\nShare\nCopy link\nEmail\nLinkedIn\nX/Twitter\nFacebook\nPrint\nLicense\nAdd us on Google\nGetty Images\nListen to the article\n6 min\nThis audio is auto-generated. Please let us know if you have feedback .\nAs 2026 comes to a close, it’s no surprise that artificial intelligence continues to attract investors’ capital . The sector both drives the AI boom in construction while also supplying an ever-growing list of tech tools to help builders more efficiently construct these same projects.\nContractors also found use for the tech in preconstruction. In particular, startups that helped builders get the correct permits, compare plans and avoid rework all received fresh investor cash leading up to the holidays.\nHere are six startups that caught investors’ eyes to end the year.\nPulley\n$64 million\nSan Francisco-based Pulley, which employs AI-enabled tech to manage permitting for builders and businesses, has raised a combined $64 million across both a Series A and Series B funding round, according to a Nov. 18 announcement from the firm. Early-stage investors CRV and Susa Ventures led the Series A round, while Jump Capital led the Series B.\nPulley’s AI technology is paired with 75 experts on permitting regulations across the U.S. The teams develop approval strategies, review construction plans and work on permit approval across different jurisdictions, per the announcement. The firm manages permitting for customers that include Amazon, Starbucks, JLL and Equinix and says it is certified to directly approve building plans in place of local jurisdictions in over 2,000 cities and counties.\nThe tech’s users average one round of comments from those jurisdictions per project, according to the firm, while more than 40% of projects are approved without any feedback.\nWith the funding, Pulley will expand its permitting service and launch new products, per the announcement.\nGarage\n$41 million\nNew York City-based Garage, which runs an AI-enabled marketplace for heavy and municipal equipment, has completed a $41 million Series B funding round , according to a Nov. 10 announcement from the startup. Investment firm Invus Opportunities led the round.\nGarage has created an AI-powered secondary marketplace that trades in heavy equipment, according to the announcement. Listed equipment includes construction vehicles , according to its website. The marketplace offers an AI appraisal engine, equipment warranties, transport coordination and financing options.\nWith the funds, Garage will hire more staff and expand into other heavy-duty sectors such as public works and sanitation.\nAI Clearing\n$32 million\nAustin, Texas-based AI Clearing, which offers AI-based software for infrastructure construction, raised $32 million in a Series B funding round led by Future Energy Ventures, per a Dec. 15 announcement.\nThe firm’s core offering, named “Theo” for the surveyor’s theodolite tool, ingests a project’s drone, satellite, LiDAR, and mobile field data alongside designs and schedules. Then, the platform uses an agentic AI layer called “Clara” that turns that data into reports and actions for customers.\nWith the cash, AI Clearing will continue to develop its products and expand across the energy and infrastructure segments.\nPromise Robotics\n$27.8 million\nPromise Robotics, which uses physical AI to build homes, has raised $40 million Canadian dollars ($27.8 million) in a Series B funding round, the startup announced on Nov. 17. Venture capital and private equity firm White Star Capital led the round.\nThe startup, which is headquartered in Toronto with a U.S. facility planned for Phoenix, offers what it calls a “factory-as-a-service” platform. Builders provide plans and designs to Promise, which then manufactures various components and ships them to the jobsite for installation, according to its website. The firm recently signed a multi-year commercial agreement with D.R. Horton, the largest homebuilder in the U.S. by volume.\nWith the funding, the company will continue to scale its production network across North America, per the news release.\nSupersede\n$13 million\nSupersede, which creates manufactured sheathing, has raised $13 million in a Series A funding round, according to a Nov. 9 announcement from the startup shared with Construction Dive. AP Ventures led the Series A round.\nPhoenix-based Supersede creates building materials that are moisture and warp-resistent and aim to replace plywood and OSB in the building process, per the announcement. The firm also offers pricing consistency and supply chain predictability as a U.S.-based business.\nThe Series A will help the firm, which currently supplies marine and recreational vehicle manufacturers, expand into construction and increase production. For builders, the products help reduce waste on the jobsite and address areas where traditional materials can fail, such as rot and mold, per the announcement. Supercede offers an offcut and end-of-life buyback program to recover trimmings and used material for reuse.\nIconic\n$10 million\nIconic, a construction technology startup that uses AI to connect important project documents and hunt for discrepancies, has raised $10 million in seed funding , according to a Nov. 17 announcement. Venture capital firm Peak Capital led the round.\nThe company, which was founded in Amsterdam, uses AI to connect design, engineering, commercial and contract documents to flag contradictions, missing information and design flaws before they cause rework or claims, per the firm. Founded in mid-2025, the firm said its clients include a global energy provider, a European utility, a European airport, a European rail infrastructure owner, and a global contractor building semiconductor fabs and data centers.\nWith t",
+      "text_status": "ok"
+    },
+    {
+      "id": "4175d76e62a5",
+      "title": "Southern Cross Gold closes $160M of $175M financing round",
+      "publisher": "StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTFVGa3BCQUNxOFdNSEVYWVpvMDBpTF9KdHNjRnRKR3JlZ1dTTDREYmRqMkJCYU1OVjlWZG0wTEFnWmtmVVdxR2IyRG15VTc2VlRPa0pHcnhSRW1mMFo1TWFvTF9yQWJ4M3BxRndyMmJCZ1lvcDNmTV9uWHRlT0pZZGhGZi0zNWVnYlBweEZXaVVXSXR5Q0t6QnJ5Tjd0Rm83X1dWWVlsOGxmdlRXZ21JMU1qVUVMOTdoS0QxV1RIOA?oc=5",
+      "published_at": "2026-12-21T22:32:48.000Z",
+      "publisher_url": "https://www.streetinsider.com",
+      "snippet": "Southern Cross Gold closes $160M of $175M financing round StreetInsider",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 160000000,
+        "currency": "USD",
+        "raw": "$160M"
+      },
+      "company_guess": "Southern Cross Gold",
+      "group_key": "southern cross gold",
+      "group_rank": 0,
+      "resolved_url": "https://www.streetinsider.com/Equity+Offerings/Southern+Cross+Gold+closes+%24160M+of+%24175M+financing+round/27503072.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "041aa74600ea",
+      "title": "Cerberus To Invest Up To €134 Million In BFF Bank’s €400 Million Capital Raise",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/cerberus-to-invest-up-to-e134-million-in-bff-banks-e400-million-capital-raise/",
+      "published_at": "2026-12-23T18:30:30.000Z",
+      "publisher_url": null,
+      "snippet": "An affiliate of Cerberus Capital Management has entered an investment agreement with BFF Bank to participate in a €400 million capital raise that supports the bank's new business plan, \"Reset, Refocus, Rise.\" Cerberus has committed to subscribe up to €134 million. BFF has also entered separate agreements with J.C. Flowers & Co. and AMCO, an asset management company.\nThe post Cerberus To Invest Up To €134 Million In BFF Bank’s €400 Million Capital Raise appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 134000000,
+        "currency": "EUR",
+        "raw": "€134 Million"
+      },
+      "company_guess": "Cerberus To Invest Up",
+      "group_key": "cerberus to invest up",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/cerberus-to-invest-up-to-e134-million-in-bff-banks-e400-million-capital-raise/",
+      "text": "Cerberus To Invest Up To €134 Million In BFF Bank’s €400 Million Capital Raise\nBy Amit Chowdhry\nToday at 1:30 PM\nCerberus To Invest Up To €134 Million In BFF Bank’s €400 Million Capital Raise\nAn affiliate of Cerberus Capital Management has entered an investment agreement with BFF Bank to participate in a €400 million capital raise that supports the bank’s new business plan, “Reset, Refocus, Rise.” Cerberus has committed to subscribe up to €134 million. BFF has also entered separate agreements with J.C. Flowers & Co. and AMCO, an asset management company.\nBFF will issue mandatory convertible notes in an aggregate principal amount of about €96 million. Cerberus will subscribe for about €36 million of notes, corresponding to about 15% of BFF’s share capital before the rights issue. J.C. Flowers will subscribe for about 15% and AMCO for about 10%, under their own agreements. BFF will then launch a rights issue for the balance of about €304 million, offered to all shareholders including each noteholder and fully underwritten by a syndicate of banks. The notes convert mandatorily into ordinary shares once the full raise is completed. Cerberus will also act as sub-underwriter in the rights issue and will hold between about 15% and 29.99% of BFF’s share capital after completion.\nThe plan also includes the sale of certain legacy portfolios in Italy, Poland, and Slovakia to Cerberus and BROCC Finance, a Swedish credit institution owned by Cerberus funds. A forward flow agreement for Italian public-sector receivables with BROCC is also part of the plan. These agreements are subject to completion of the capital raise. The rights issue is expected to be completed in the second quarter of 2027, subject to regulatory authorizations and shareholder approval.\nBFF Banking Group is a specialty finance group in securities services and payment services, and in the management and factoring of trade receivables due from public administrations. It operates in Croatia, the Czech Republic, France, Greece, Italy, Poland, Portugal, Slovakia, and Spain, and is listed on the Italian Stock Exchange.\nCerberus funds currently invest in Hamburg Commercial Bank in Germany, CCF and My Money Bank in France, VeloBank in Poland, and BROCC in Sweden, and previously invested in BAWAG P.S.K. in Austria. These deals involved approvals from supervisors including the European Central Bank, BaFin, ACPR, KNF, and the Swedish Financial Supervisory Authority. From 2018 to 2025, Cerberus funds owned a majority stake in Officine CST, a Rome-based specialist in the management and acquisition of receivables owed by the Italian Public Administration. In Poland, one of BFF’s main markets, Cerberus funds acquired an 80.2% interest in VeloBank in 2024 alongside the EBRD and IFC, and VeloBank completed the acquisition of Citi Handlowy’s retail operations in June 2026. Cerberus manages about $74 billion in assets across credit, private equity, and real estate strategies.\nCerberus has been active across sectors. It agreed to acquire a portion of Goodwin’s Mechanical Engineering Division for up to about £1.1 billion in cash. It formed the Frontier Power USA joint venture with Eos Energy Enterprises , and its venture arm co-led a $65 million Series A for Star Catcher .\nReceivables and factoring finance is also expanding in Europe and the U.S. Sennder secured €228 million , including a €100 million non-recourse factoring line from Coface. TJC acquired a majority interest in freight fintech OTR Solutions , and Aegle Capital’s founder described healthcare factoring that provides immediate reimbursement.\nSupport: Vitale&Co, Alvarez & Marsal, Cleary Gottlieb Steen & Hamilton, Greenberg Traurig, and Ernst & Young are advising Cerberus.\nKEY QUOTES:\n“With this investment in BFF, we are delighted to build on our experience in Italian financial services, a sector we know well from our previous ownership of Officine CST. BFF has exceptional franchises in transaction services and public-sector factoring, and this capital raise enables the management team, led by Guiseppe Sica, to execute their new strategic plan. We thank the Commissioners, BFF’s Board, the management team and all the stakeholders involved for the exceptional cooperation over the past months. We look forward to supporting the Bank in the next phase of its development.”\nCharles Dunlap, Senior Managing Director and Head of Global Financial Opportunities, Cerberus\n“This transaction enables BFF to scale its custodian banking and payments platform for the benefit of its institutional and bank clients and resolve legacy PA factoring issues—continuing to meet the needs of public healthcare and administrations. Over half of the capital increase is offered on a pre-emptive basis, allowing existing shareholders to participate in future upside alongside Cerberus, a committed investor supporting long-term growth with capital and strategic know-how.”\nRoberto Nicastro, Senior Advisor, Cerberus\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "353987c8804c",
+      "title": "Sable Offshore raises $102 million at 70 cents after an NYSE price warning",
+      "publisher": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXBzdjdZYWl5ZW04eE8wUEZNRk9MU3BtVjhXdmdPcnMtekR5bVpkRVhkcjVaajEtRmd5TGc3SzFNNTZNUWlnYU1fWmw2d3NYX2ltbGZ5YkM5SnJPcnlTenp4Z1JTdzlmNDZjZ1p3MF94eVpyRDF6LUd4aFlhekxaU3RkQXNBelVVUXlJMnVMUkxCTUJwWUhjN3NR?oc=5",
+      "published_at": "2026-12-22T19:23:57.000Z",
+      "publisher_url": "https://mlq.ai",
+      "snippet": "Sable Offshore raises $102 million at 70 cents after an NYSE price warning MLQ.ai",
+      "source_feed": "gnews-g9",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 102000000,
+        "currency": "USD",
+        "raw": "$102 million"
+      },
+      "company_guess": "Sable Offshore",
+      "group_key": "sable offshore",
+      "group_rank": 0,
+      "resolved_url": "https://mlq.ai/news/sable-offshore-raises-102-million-at-70-cents-after-an-nyse-price-warning/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "1da2bead653b",
+      "title": "Seattle biotech Sana raises $100M, gets FDA go-ahead to test one-time treatment for type 1 diabetes",
+      "publisher": "GeekWire",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVjJlTUxQTEFDMm5qNkRGbV9Gb2lBaFNSSjd5WGVOSnJDU2RkTG91QVlzRGY0aEM1MmRsX1VPWjlqdDFsUjFEYWNDQkNnRmVlc0Jrb2lfbjJaZ0lXUURQSm1yM2htTThvbWl5ampqNXozSDMxMXppZHRXdm9oYlJGaGNRWHhPeElBYTN6SDQwX1JqcENDejRQRjhHMEVDUlpNYXdYTjNEVlFTSTZicEdoY1diMk1nbU1hRzhIRWRyNk5COTZlX21V?oc=5",
+      "published_at": "2026-12-22T04:03:41.000Z",
+      "publisher_url": "https://www.geekwire.com",
+      "snippet": "Seattle biotech Sana raises $100M, gets FDA go-ahead to test one-time treatment for type 1 diabetes GeekWire",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100M"
+      },
+      "company_guess": "Seattle biotech Sana",
+      "group_key": "seattle biotech sana",
+      "group_rank": 0,
+      "resolved_url": "https://www.geekwire.com/2026/seattle-biotech-sana-raises-100m-gets-fda-go-ahead-to-test-one-time-treatment-for-type-1-diabetes/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "4b568cf0faca",
+      "title": "AIP Capital Closes $88 Million Pre-Delivery Payment Facility For JetSMART",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/aip-capital-closes-88-million-pre-delivery-payment-facility-for-jetsmart/",
+      "published_at": "2026-12-23T18:28:04.000Z",
+      "publisher_url": null,
+      "snippet": "AIP Capital has closed an $88 million standalone Pre-Delivery Payment financing facility for JetSMART, an ultra-low-cost carrier with domestic operations in Chile, Argentina, Peru, and Colombia. The facility finances pre-delivery payments on new Airbus A320neo and A321neo aircraft as JetSMART expands across South America.\nThe post AIP Capital Closes $88 Million Pre-Delivery Payment Facility For JetSMART appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 88000000,
+        "currency": "USD",
+        "raw": "$88 Million"
+      },
+      "company_guess": "AIP Capital",
+      "group_key": "aip capital",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/aip-capital-closes-88-million-pre-delivery-payment-facility-for-jetsmart/",
+      "text": "AIP Capital Closes $88 Million Pre-Delivery Payment Facility For JetSMART\nBy Amit Chowdhry\nToday at 1:28 PM\nAIP Capital Closes $88 Million Pre-Delivery Payment Facility For JetSMART\nAIP Capital has closed an $88 million standalone Pre-Delivery Payment financing facility for JetSMART, an ultra-low-cost carrier with domestic operations in Chile, Argentina, Peru, and Colombia. The facility finances pre-delivery payments on new Airbus A320neo and A321neo aircraft as JetSMART expands across South America.\nJetSMART expects to end 2026 with a fleet of 62 Airbus aircraft and aims to surpass 100 aircraft by 2030. It has a firm order for 120 Airbus aircraft, with deliveries scheduled through 2031. The airline was founded in 2016, is marking its 10th anniversary, operates more than 100 routes across nine countries, and has carried more than 66 million passengers. It is owned by Indigo Partners and American Airlines, and its partnership with American lets passengers earn and redeem AAdvantage miles on flights operated by both airlines.\nThe A320neo and A321neo aircraft use Pratt & Whitney GTF engines, which the companies say deliver more than 20% savings in fuel consumption and CO₂ emissions and a 50% reduction in noise compared with previous-generation aircraft.\nAIP Capital is a global alternative investment manager focused on asset-based finance, including aviation and equipment finance. Together with its affiliates, it manages about $7.5 billion of assets for a global investor base. The firm has more than 70 professionals across offices in Stamford, New York City, Los Angeles, Dublin, Singapore, Seoul, and Tokyo. Its Private Credit business uses its global origination capabilities and long-term investor relationships to provide tailored financing solutions to airline customers around the world.\nAIP has built out its aviation platform through several recent deals. It and Bridgepoint ordered 11 CFM LEAP-1B spare engines to expand a joint venture portfolio valued at more than $1 billion, and it launched an aircraft leasing venture with Monroe Capital targeting about $1 billion of mid-life aircraft investments. Phoenix Aviation Capital, which AIP manages, expanded its senior secured credit facility to $550 million , and AIP’s affiliate Harbor Point Equipment Finance acquired a $17 million seasoned loan portfolio .\nAcross the broader market, GA Telesis acquired three Airbus A320neo airframes for its aftermarket platform. Gol secured a bank guarantee for R$2.7 billion ($470 million) of BNDES financing, and Abra Group agreed to acquire up to 45 Embraer E195-E2 aircraft .\nKEY QUOTES:\n“We are proud to support JetSMART’s fleet growth with this important financing, and we look forward to growing our relationship in the years ahead. This transaction is AIP’s first standalone PDP financing, and we look forward to building on it by supporting our airline and OEM partners in this space.”\nColm Daly, Director, AIP Capital\n“This agreement reflects our commitment to growth and financial discipline, enabling us to advance our long-term expansion strategy while optimizing our working capital. The addition of new Airbus A320neo and A321neo aircraft is key to strengthening our regional presence, expanding connectivity, and enabling more people to fly across South America at ultra-low fares.”\nMatt Bernier, Chief Financial Officer, JetSMART\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "c6f7805e4396",
+      "title": "LeonaBio Announces Financing of over $80 Million Backed by",
+      "publisher": "GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQZ1BnY0NyYllnWTB1T2Nta0x0MGw3NGQzRFdGUllIQW5aSlRfN1dTS2xXX1FVTEVKUXpKZmxnNGFLbmwxbXNlZTdzdy1IZzZKOHhJLV9taTlubFFjT3NqaWhQNVJqNlFWb0dJVFdMUDJzV1JBR2NBX3AxcU1wSjVXWEZ3Rmp3ZjV0OWdaZGJ4LU1zUzdtRllLREFiOUJPdUo2UjEwMHU1aFg5YWFlS2UzcUFadkdkZkV5QU01R1VMdm1xVE5KVUlnZ2NZcFNCM1pSVE5oeDdyTmpJeVF3eElZVzJINHo2cUU2WnlUZE56UkF2X3g5RER1bHBhWnYxZEc1dktNRElEcUpSQ0dvOVZpUW9uSEVWb2F4QUo2eWdkcVVMMG1jUmN0bXpPdXZKcjhMdGNqRi1DRXVHeWJOSVE?oc=5",
+      "published_at": "2026-12-23T13:00:00.000Z",
+      "publisher_url": "https://www.globenewswire.com",
+      "snippet": "LeonaBio Announces Financing of over $80 Million Backed by GlobeNewswire",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 80000000,
+        "currency": "USD",
+        "raw": "$80 Million"
+      },
+      "company_guess": "LeonaBio",
+      "group_key": "leonabio",
+      "group_rank": 0,
+      "resolved_url": "https://www.globenewswire.com/news-release/2026/12/23/3426723/0/en/leonabio-announces-financing-of-over-80-million-backed-by-leading-life-sciences-investors-and-appoints-dawn-carter-bir-as-chief-executive-officer.html",
+      "text": "Accomplished biopharmaceutical executive brings three decades of biotech leadership experience and value creation spanning corporate strategy, drug development, commercialization, strategic transactions and organizational growth\nLeadership transition positions company for next phase of growth ahead of pivotal Phase 3 data readout and potential commercial launch\nBOTHELL, Wash., Dec. 23, 2026 (GLOBE NEWSWIRE) -- LeonaBio, Inc. (NASDAQ: LONA), a clinical-stage biopharmaceutical company dedicated to the development of novel therapeutics for diseases with high unmet medical needs, today announced the appointment of Dawn Carter Bir as Chief Executive Officer, effective immediately. Ms. Bir succeeds Mark Litton, Ph.D., who is stepping down following a successful tenure leading the company through a transformative period of growth, clinical advancement and financing.\nThe leadership transition comes at an important inflection point for LeonaBio as the company nears completion of enrollment in its pivotal Phase 3 ELAINE-3 clinical trial evaluating lasofoxifene in patients with ER-positive (ER+), HER2-negative, ESR1-mutated metastatic breast cancer and advances preparations for potential regulatory submissions and commercialization.\nLeonaBio also announced a private placement financing of over $80 million in gross proceeds from the sale of common stock and pre-funded warrants, accompanied by warrants to purchase an equal number of shares of common stock (or pre-funded warrants in lieu thereof), exercisable on a cashless net exercise basis. The financing includes participation from Perceptive, Commodore Capital, Great Point Partners, LLC, Acorn Bioventures, Columbia Threadneedle Investments, ADAR1 Capital Management, TCGX, Nantahala Capital, New Enterprise Associates (NEA) and Dawn Carter Bir. The company intends to use the proceeds from the private placement to support lasofoxifene development and anticipates that the proceeds, together with its existing cash, cash equivalents and investments, will support such development through topline data readout with sufficient capital for runway into 2028.\nThe private placement is expected to close on or about December 28, 2026, subject to the satisfaction of customary closing conditions.\nCantor is acting as sole placement agent in connection with the private placement.\n“We are excited to welcome Dawn to the team at this defining time for LeonaBio as we approach several potentially transformative milestones that could position the company to deliver a much-needed new treatment option for patients with metastatic breast cancer,” said Kelly Romano, Board Chair of LeonaBio. “After a thoughtful succession planning process, the Board unanimously concluded that Dawn is the right leader to guide LeonaBio through its next chapter of growth. She has built and led high-performing teams across multiple oncology and neurodegenerative therapeutic areas and has extensive experience developing and executing growth strategies for emerging biotechnology companies. Dawn’s leadership background encompasses commercial excellence, strategic planning, corporate development, market access and stakeholder engagement, making her uniquely qualified to lead LeonaBio as we advance toward pivotal Phase 3 clinical data, registration activities and commercialization. Importantly, this leadership transition comes alongside the private placement led by a premier syndicate of life sciences investors, which we believe provides the resources needed to execute on our near-term clinical, regulatory and commercial objectives. Together, we believe these developments place LeonaBio in a position of strength as we prepare for the ELAINE-3 topline data readout and the next phase of the company’s evolution.”\n“On behalf of the Board, I would also like to express our sincere gratitude to Mark Litton for his extraordinary commitment, vision and leadership. Mark has worked tirelessly to build LeonaBio into the company it is today, assembling a talented team, advancing the clinical pipeline through critical stages of development and helping secure the financial resources necessary to advance the program toward completion of the Phase 3 ELAINE-3 clinical trial. His dedication and perseverance established a strong foundation from which LeonaBio can continue to grow into a leading biopharmaceutical company focused on bringing innovative medicines to patients facing serious diseases. We thank Mark for his many contributions and look forward to continuing to benefit from his support during the leadership transition.”\n“I am honored and excited to join LeonaBio at such a pivotal moment in the company’s evolution,” said Ms. Bir. “The opportunity to lead an organization with promising late-stage assets, a talented and passionate team, and a clear focus on improving outcomes for patients is incredibly compelling. With the Phase 3 ELAINE-3 clinical trial nearing completion of enrollment, we are entering a transformative period for the company, and I look forward to working closely with the LeonaBio team as we prepare for the pivotal data readout, regulatory approval, and, if approved, ultimately bringing lasofoxifene to patients with metastatic breast cancer who may benefit from this important therapy.”\nMs. Bir continued, “Throughout my career, I have been driven by a commitment to advancing innovative medicines for serious diseases that can make a meaningful difference for patients. That same mission is at the heart of LeonaBio. I look forward to working alongside the team to build on the progress made, execute on the opportunities ahead, and strive to realize the full potential of our promising clinical-stage assets.”\nELAINE-3 Trial Updates\nCurrently, the ELAINE-3 trial is over 94% enrolled, and the company expects that enrollment will be completed in the first quarter of 2027.\nGiven longer-than-expected aggregated median progression-free survival (PFS) observed based on local investigator assessments, the company ",
+      "text_status": "ok"
+    },
+    {
+      "id": "30daf9735901",
+      "title": "Outmarket Reports Tenfold Revenue Growth in 2026, Raises $51.5 Million",
+      "publisher": "citybiz",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU3VMNW4wTlBOamlCSlVTaktRLVREdnZFNXFCdmllYlVCUmw5M1JoUXdQVWdYdmQ2b2N1anR5aDNHeTBqeGlTYjdIb2hFMDAxNEpXUUxIek5WM19zbG93ZThUR2p1X1hsb3VCeXZVQ0RhdU5zVkRURnYxX0liTWNOQ21Zckc5SzR2SmtJX2traVBheDFZaGVXaTUwNHBuOFlRaUp0Vkdhb29zTlk?oc=5",
+      "published_at": "2026-12-23T16:31:08.000Z",
+      "publisher_url": "https://www.citybiz.co",
+      "snippet": "Outmarket Reports Tenfold Revenue Growth in 2026, Raises $51.5 Million citybiz",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 51500000,
+        "currency": "USD",
+        "raw": "$51.5 Million"
+      },
+      "company_guess": "Outmarket Reports Tenfold Revenue",
+      "group_key": "outmarket reports tenfold revenue",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/950880/outmarket-reports-tenfold-revenue-growth-in-2026-raises-51-5-million/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "04063e84e1a3",
+      "title": "Outmarket Reports Tenfold Revenue Growth in 2026, Raises $51.5 Million",
+      "publisher": "Sobeida Dilone",
+      "link": "https://www.citybiz.co/article/950880/outmarket-reports-tenfold-revenue-growth-in-2026-raises-51-5-million/",
+      "published_at": "2026-12-23T16:27:33.000Z",
+      "publisher_url": null,
+      "snippet": "Outmarket, a San Francisco-based artificial intelligence platform for insurance agencies and brokerages, reported tenfold year-over-year revenue growth in 2026, raised... Read More\nThe post Outmarket Reports Tenfold Revenue Growth in 2026, Raises $51.5 Million appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 51500000,
+        "currency": "USD",
+        "raw": "$51.5 Million"
+      },
+      "company_guess": "Outmarket Reports Tenfold Revenue",
+      "group_key": "outmarket reports tenfold revenue",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "6fd19ecb1379",
+      "title": "AI agent commerce protocol TermiX closes pre-Series A at $50 million valuation",
+      "publisher": "CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92LW1UbGFTQkVvanppclZsbmMxbDJNclFqSjVlOF9VcThXRUVzTTZMbXhvZGtKYTJBbF8yYldkSnlKclpTLVktU3BSUkVnclBGZUQwNklza1VmanVyWE1iMmtWcXJuWFA2VVVicWlrekUzRndxTFE?oc=5",
+      "published_at": "2026-12-23T09:36:26.000Z",
+      "publisher_url": "https://cryptorank.io",
+      "snippet": "AI agent commerce protocol TermiX closes pre-Series A at $50 million valuation CryptoRank",
+      "source_feed": "gnews-5",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "$50 million"
+      },
+      "company_guess": "AI",
+      "group_key": "6fd19ecb1379",
+      "group_rank": 0,
+      "resolved_url": "https://cryptorank.io/insights/deals/termix-pre-series-a-2026-12-22",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "456a3d1bbb0d",
+      "title": "Foundry Robotics Secures $40 Million From Erebor Bank to Expand Autonomous Manufacturing",
+      "publisher": "Sobeida Dilone",
+      "link": "https://www.citybiz.co/article/950860/foundry-robotics-secures-40-million-from-erebor-bank-to-expand-autonomous-manufacturing/",
+      "published_at": "2026-12-23T16:22:25.000Z",
+      "publisher_url": null,
+      "snippet": "Foundry Robotics has secured $40 million in debt financing from Erebor Bank to expand its autonomous manufacturing operations, increase robotic... Read More\nThe post Foundry Robotics Secures $40 Million From Erebor Bank to Expand Autonomous Manufacturing appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 40000000,
+        "currency": "USD",
+        "raw": "$40 Million"
+      },
+      "company_guess": "Foundry Robotics",
+      "group_key": "foundry robotics",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/950860/foundry-robotics-secures-40-million-from-erebor-bank-to-expand-autonomous-manufacturing/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "568791328dfa",
+      "title": "Qnity Electronics To Acquire Taiwan Campus In $38 Million Investment For Advanced Chips",
+      "publisher": "Shan Sadiq",
+      "link": "https://pulse2.com/qnity-electronics-to-acquire-taiwan-campus-in-38-million-investment-for-advanced-chips/",
+      "published_at": "2026-12-23T12:22:36.000Z",
+      "publisher_url": null,
+      "snippet": "Qnity Electronics has announced a $38 million strategic investment to expand its advanced semiconductor manufacturing and research and development capabilities in Hsinchu Science Park, Taiwan, through the acquisition of an existing campus. The acquisition is expected to close in the first half of 2027, subject to regulatory approvals and other customary closing conditions.\nThe post Qnity Electronics To Acquire Taiwan Campus In $38 Million Investment For Advanced Chips appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 38000000,
+        "currency": "USD",
+        "raw": "$38 Million"
+      },
+      "company_guess": "Qnity Electronics To",
+      "group_key": "qnity electronics to",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/qnity-electronics-to-acquire-taiwan-campus-in-38-million-investment-for-advanced-chips/",
+      "text": "Qnity Electronics To Acquire Taiwan Campus In $38 Million Investment For Advanced Chips\nBy Shan Sadiq\nToday at 7:22 AM\nQnity Electronics To Acquire Taiwan Campus In $38 Million Investment For Advanced Chips\nQnity Electronics has announced a $38 million strategic investment to expand its advanced semiconductor manufacturing and R&D capabilities in Hsinchu Science Park, Taiwan, through the acquisition of an existing campus. The acquisition is expected to close in the first half of 2027, subject to regulatory approvals and other customary closing conditions.\nThe campus sits adjacent to Qnity’s existing Hsinchu footprint and spans about 215,000 square feet of land and 297,000 square feet of building space. It comes equipped with production areas, cleanrooms, warehousing infrastructure, research labs, and dedicated office space. The site is expected to begin operations in the second half of 2028, with additional capabilities and research facilities planned in future development phases.\nThe expansion builds on a 20-year history in Hsinchu and follows Qnity’s March announcement of a $61.5 million investment in its Advanced Innovation and Manufacturing Center, also in Hsinchu Science Park. That earlier project covered acquiring a separate semiconductor research and manufacturing facility in the same park.\nQnity plans to bring its manufacturing, R&D, and materials expertise together near key customers. The aim is to co-develop, test, and qualify integrated materials solutions across front-end and back-end processes, shortening the path from development to high-volume production. The site will also extend Qnity’s local-for-local operating model, which gives customers in Taiwan shorter lead times and a more resilient supply chain.\nAdvanced packaging has become a central growth area for Qnity. The company launched an Advanced Packaging Innovation Hub to showcase its packaging materials and technologies. It also introduced an integrated platform enabling 2-micrometer line- and space-metallization for 2.5D and 3D chips. In the second quarter of 2026, Interconnect Solutions segment sales rose 30% to $685 million , and adjusted operating EBITDA rose 44% to $197 million.\nQnity has been adding capacity and capabilities elsewhere as well. It opened a new 385,000-square-foot facility in Delaware for chemical mechanical planarization materials used in AI chip manufacturing. It also agreed to acquire Meridian Adhesives Group’s electronics business for $840 million to broaden its offering in advanced packaging, thermal management, and optical connectivity. Qnity became an independent public company when DuPont completed the spin-off of its electronics business on November 1, 2025.\nThe investment comes as packaging capacity expands across the region. According to Mordor Intelligence, the advanced packaging market is expected to grow from $57.46 billion in 2026 to $90.11 billion by 2031, at a compound annual growth rate of 9.42%. Equipment makers are also adding capacity, with HANMI Semiconductor investing $91.4 million in a new plant for AI chip packaging equipment.\nKEY QUOTE:\n“By acquiring a ready-built site rather than building one, we’re investing in line with customers’ roadmaps and the demand we’re seeing for the long term. Adjacent to our existing Hsinchu footprint, this campus provides future capacity and a robust footprint to continue enabling next-generation technologies, powered by advanced chips and advanced packaging.”\nJon Kemp, Chief Executive Officer, Qnity Electronics\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "84860057f1c8",
+      "title": "Bounce raises $27 million from Sofina, Eicher, others, to scale fleet to on lakh scooters",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOekt1X1Azd0R5bUhQa29PaXhUbC1WTFQyeGRiTGtHSzQ0QVdveEFIVHVBeU5yWnJJNzV2WTdPNzlicmtLSG5tX2lIeDFUTE10Tk5Ta3NmRWpqX01SOTZyMWlRZ2J5SzVZSE9iRnhMUGMxeS0xQnRfel9TZDBrWm1oX1Z4VG53NjB2X2FCZENkYW1icUJXTHg3Mm54bUQ0c3NIdmROUkwxeXdsN3g5c01HRjFKOW1qSU1PWEU5ZU5CZnRCa1dTZU03dklqc1lLOXM5SGtXd0Z5ZG1UWW9YZVYycThmUHhGVTRD0gHuAUFVX3lxTFBwWWR0RWwwbFVwN3Ayc0JMMl9ERTFpd3ZqUVd3TjlyMGFWLU9VU1dUb1NyeUpwNGFTbkF5Q0xzTEwzX0wzUy1yaldTVFZSZWwzdmlzWjlMc0tzdTItQWZfMnBCNFhLamozX3VUNEZGallETE4wX3Yta1hrWGdCbERacHVObVp4NHVseWctR2JBeVMyYXppMGdzX2c1TEtoT1MxeHV5S2pUejR0WF9yQTZYTWFSc3hyVzJlS0NON3diSjNpdzNVSlcyYjl6QUZRQXVpQUo0YVhEdHdhdVlaV3lfVnlaU1Y0VU53SF9VUGc?oc=5",
+      "published_at": "2026-12-23T13:01:01.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "Bounce raises $27 million from Sofina, Eicher, others, to scale fleet to on lakh scooters The Economic Times",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 27000000,
+        "currency": "USD",
+        "raw": "$27 million"
+      },
+      "company_guess": "Bounce",
+      "group_key": "bounce",
+      "group_rank": 0,
+      "resolved_url": "https://m.economictimes.com/tech/startups/bounce-raises-27-million-from-sofina-eicher-others-to-scale-fleet-to-on-lakh-scooters/articleshow/136984906.cms",
+      "text": "Electric mobility startup Bounce has raised $27 million led by Sofina, with a strategic investment from Eicher Motors, the parent of Royal Enfield, and participation from Razor Capital along with existing investors Accel and B Capital.ET had reported in August that Bounce was in talks to raise $20-25 million to expand its electric vehicle rental fleet.The company will use the money to expand its fleet of electric scooters rented to gig and",
+      "text_status": "ok"
+    },
+    {
+      "id": "8a8e95147805",
+      "title": "Bounce Raises $27M; Eicher Motors Takes 4.8% Stake",
+      "publisher": "Rediff MoneyWiz",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0hrTjRPeWp4Y0NIWVowRWgxNmUtcU5haDMxWklKT0JodXNPNWFnb1pVeWhPNlZ4WEJocVUzM2ctaURIaTRxV2tMLVBWZENEc2tYUXdseVM0T0FSb09LU0FfRW9UQ0dLZXNBd1E1NFJBV1d5cEQ2V3d4NzkwSWI2b29kSzJhVG94eE9fUUk4VXRWRnBJLVZZS0xsU041QzRP0gGmAUFVX3lxTE1Zd3NGdFlaVGtXQS0zNTgwczN6M0pBWVQ3WC1oWUFVRW9oMUlUcmVQVFd0b3JjMHVmSUNOUzlocUNMeXRaNlRYSUdxTW5xSjRPMkhZdG1xTGtiVzBfdlZLd1dIT0pGS2xEVGRuSUh6QURYLWtHTVNFRmF4eWlycjdzU29LaVFxR1FmbVREblJucDZ4S0hURTUxODB4M0YwVkRUdEI2b2c?oc=5",
+      "published_at": "2026-12-23T12:58:04.000Z",
+      "publisher_url": "https://money.rediff.com",
+      "snippet": "Bounce Raises $27M; Eicher Motors Takes 4.8% Stake Rediff MoneyWiz",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 27000000,
+        "currency": "USD",
+        "raw": "$27M"
+      },
+      "company_guess": "Bounce",
+      "group_key": "bounce",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "62d3d2dc839a",
+      "title": "Bounce secures $27 million from Sofina and Eicher Motors",
+      "publisher": "NewsBytes",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3ZWSG5EWjc3Z1dMREczclBVVDVNOGZKVXFiMGR6LVZHa3Mta0U5VTV2ZUV6STNNN1ZpYWhvd2tRWmFWV1NLNlB5SjYyZkswTjRFQzlROFh5cXVEbDhuX2hUbVBfdUJBclZUY213Q2hFNXE2U2h6STQ4eWNnU2c1TlRDU1ZfSGVaUXBkUVdYTm9weGpsOGE4Yjdpd1J2NVVBNFQteThR?oc=5",
+      "published_at": "2026-12-23T13:17:29.000Z",
+      "publisher_url": "https://www.newsbytesapp.com",
+      "snippet": "Bounce secures $27 million from Sofina and Eicher Motors NewsBytes",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 27000000,
+        "currency": "USD",
+        "raw": "$27 million"
+      },
+      "company_guess": "Bounce",
+      "group_key": "bounce",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "ceee710d8f7e",
+      "title": "Eicher Motors backs electric scooter startup Bounce in $27 million funding round",
+      "publisher": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2ZKNXRpaXBFZ08xRy1ucm5mY1pmOXBOWFB4OERsX0wzSm96QUppTW0zVUltQ1VQMk5NRndzcHpnNm5mbTBKYUxEZGVVQWxieko1UjZxd25Hdkg2Ny1tVHc4MjF1WFRNR2ZCUDJHZ1lEdTBLZXdidlpNYmNZblRaRDNYa1lsVzNqeVgzTnYzLUpqLWMtMmlsWmpzUWVqUUJxM0FUcm41c1NYa1c3Q2Y5S1R5RmxMam5fM2NUajVDNNIBxAFBVV95cUxPM2dKQzZ0Z0RtQmJCbU5yUGJONElHQ21yZnI4RTVsTXhZazBudUh3dTVIdGU2cTdwbmJkWnhGczZKdUUxU2RxME5VYllReTQ5Zm96ODBEaGJZZlF6eGI2M3NFSlhNb0tCUGVEdUlYQkNYZ2t3V2dCNS1PejE3QnpKcFhsX2VCQ0tJQjF3QkdTSG83T05FdkR4anBYR2lJT1g5NlNaT2pWUy1BSldKSUxpNkthQjNleW1BMzJrdWltOFU3WnVa?oc=5",
+      "published_at": "2026-12-23T13:34:46.000Z",
+      "publisher_url": "https://www.cnbctv18.com",
+      "snippet": "Eicher Motors backs electric scooter startup Bounce in $27 million funding round CNBC TV18",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 27000000,
+        "currency": "USD",
+        "raw": "$27 million"
+      },
+      "company_guess": "Eicher Motors backs electric",
+      "group_key": "eicher motors backs electric",
+      "group_rank": 0,
+      "resolved_url": "https://www.cnbctv18.com/auto/eicher-motors-backs-electric-scooter-startup-bounce-in-27-million-funding-round-20059746.htm",
+      "text": "Auto\nEicher Motors backs electric scooter startup Bounce in $27 million funding round\nBy : Navneet Singh\nDecember 23, 2026 | 19:04 IST\nPublished On Dec 23, 2026 | 19:04 IST\nLast Updated On Dec 23, 2026 | 19:04 IST\nTwitter\nWhatsapp\nFacebook\nLinkedIn\nCopy Link\nAI Summary\nElectric scooter startup Bounce secured a multi-million dollar injection led by Sofina, alongside strategic manufacturing backing from Eicher Motors, to scale its gig-worker fleet multi-fold. Discover how the partnership aims to overhaul supply chain operations.\n+ Follow on Google Add as preferred source\nBengaluru-based electric two-wheeler company Bounce has raised $27 million in an equity funding round led by Sofina, with strategic investment from Eicher Motors and participation from Razor Capital and existing investors Accel and B Capital.\nAs part of the investment, Eicher Motors, the parent company of Royal Enfield, will collaborate with Bounce on manufacturing and supply chain capabilities as the company looks to scale its electric two-wheeler fleet.\nBounce, operated by WickedRide Adventure Services Private Limited, designs, manufactures and operates electric scooters for India's gig workforce. The company currently operates a fleet of 15,000 scooters across Bengaluru, Delhi NCR, Hyderabad and Mumbai.\nIt plans to expand its fleet to 1 lakh scooters over the next 24 months. Each scooter covers more than 100 km a day, while the overall fleet covers more than 3.5 crore kilometres every month, according to the company.\nBounce manufactures its own homologated scooters at its facility in Bhiwadi. The company combines electric scooters with flexible rental plans and battery-swapping partnerships to serve delivery and mobility workers.\nEicher Motors Managing Director and Royal Enfield CEO B. Govindarajan said the investment in WickedRide goes beyond vehicles and supports the workforce driving India's economy. He added that the company has identified strategic areas for collaboration with Bounce.\nSofina Principal Tanya Sen said Bounce's integrated model, covering vehicle design, manufacturing and fleet operations, addresses a critical need in India's growing gig economy.\nBounce Co-founder and CEO Vivekananda Hallekere said the company had spent four years building a vehicle and operating platform focused on the reliability and affordability needs of gig workers.\nThe investment marks a rare strategic investment in a startup by Eicher Motors and its only investment in the commercial rental segment, according to the company.\nAlso Read: Christmas, New Year offers: Cashback, discounts and rewards from banks and lenders\nTags\nStartup Startup funding\nAdd as preferred source\nCheck out our latest updates on the Auto news along with updates on the new and upcoming car and bike launches with price and features on CNBC-TV18. Explore more India & World news, Expaliners and Interviews on CNBC TV18. Also, Watch our channels CNBC-TV18 , CNBC Awaaz and CNBC Bajar Live on-the-go!\nHome / Auto News /\nEicher Motors backs electric scooter startup Bounce in $27 million funding round\nMore from Auto\nHyundai Motor India CFO Wangdo Hur resigns; Ilsun Yoon to take over from January 1 Dec 23, 2026\nGulf Oil sees scope for margin expansion if crude stays at $80-85 Dec 23, 2026\nOver 1,900 km on wind power: Renault's electric SUV crosses Britain using renewable electricity alone Dec 23, 2026\nToyota targets 10 million cars in 2027 as hybrid and EV demand reshapes markets Dec 23, 2026\nContinue Reading",
+      "text_status": "ok"
+    },
+    {
+      "id": "2702c1af6aca",
+      "title": "GroupSocial raises from BHG.capital at $20M valuation",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbWVrTVZZaEg1N1hBUE56cU9nSlZwSGRDSllVNjdqYmxpcHlYd3JUdkNOUXRmSUtzVGNLc3ROQjloZUh4b0xGSFlWOHNZYVUxTkwyRldvVnFLRzhNZWlGTndvMHRzNThWR0thVlNkODMxNXFLTEc2aGtJT0Y0Mm9STHhMM21md2EtZW0zMW9fTQ?oc=5",
+      "published_at": "2026-12-23T12:15:49.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "GroupSocial raises from BHG.capital at $20M valuation Dealroom",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 20000000,
+        "currency": "USD",
+        "raw": "$20M"
+      },
+      "company_guess": "GroupSocial",
+      "group_key": "groupsocial",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/groupsocial-raises-from-bhg-capital-at-20m-valuation",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "988899389957",
+      "title": "Foundry Robotics raises $19 million in its 1st year",
+      "publisher": "NewsBytes",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTBGOS13X19yN1dUUlI1NmtBdWtmekx1WHd5bzUxTTZUN210UGtMbUlNeWN0b2dUV2tpQWp5SWt1TVZ4LXhrUEl1TndDV1ROUTZaV19wYk9XdThvdUlTdm5WcE82ZVlEeXpNcW1WVGtZOW9EQkpLTmloRVlqMEZDVmF1Tmc1cnh2UnZwSnRldlpkWFBFMkJCSHRyT2dmTmc?oc=5",
+      "published_at": "2026-12-23T13:17:05.000Z",
+      "publisher_url": "https://www.newsbytesapp.com",
+      "snippet": "Foundry Robotics raises $19 million in its 1st year NewsBytes",
+      "source_feed": "gnews-g9",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 19000000,
+        "currency": "USD",
+        "raw": "$19 million"
+      },
+      "company_guess": "Foundry Robotics",
+      "group_key": "foundry robotics",
+      "group_rank": 0,
+      "resolved_url": "https://www.newsbytesapp.com/news/business/foundry-robotics-raises-19-million-in-its-1st-year/tldr",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "cd55cda966d5",
+      "title": "Byzanlink raises USD 4.7 mln in seed funding",
+      "publisher": "The Paypers",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUxJZXhNZXFjbkt2XzVSRVA5OWhnWU9rY3hMdTM0SG5QNk9CcjA0TXNaQ3NkYUNpaDRYVThaa0tQWkVEekVQYlNiRlVXeTEybURPdU5adEpHZ1hhWnhjNUVST0JmdFJKdFVtQ1BKUW1kSS1YXzJESHpWakQ5dmpJZXdOUTF1dGpKRlE1blgybzV3U3UzZm55S1VxRFNFRjg2QkxmaFVNWm41Wjl1eFhabDRVdjBuQQ?oc=5",
+      "published_at": "2026-12-23T12:52:25.000Z",
+      "publisher_url": "https://thepaypers.com",
+      "snippet": "Byzanlink raises USD 4.7 mln in seed funding The Paypers",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Byzanlink",
+      "group_key": "byzanlink",
+      "group_rank": 0,
+      "resolved_url": "https://thepaypers.com/crypto-web3-and-cbdc/news/byzanlink-raises-usd-47-mln-for-ai-driven-on-chain-asset-execution",
+      "text": "Home News Payments Fraud and Fincrime Fintech Crypto, Web3 and CBDC Regulations M&A and Investments More\nKEY THEMES Sign Up\nHome /\nCrypto, Web3 and CBDC /\nNews /\nByzanlink raises USD 4.7 mln for AI-driven on-chain asset execution\nNews Crypto, Web3 and CBDC\nByzanlink raises USD 4.7 mln for AI-driven on-chain asset execution\nStefana Apetrei\n23 Dec 2026 / 5 Min Read\nByzanlink has raised USD 4.7 million in seed funding from MH Ventures, Moonhill Capital, Smart IT Frame, and other investors.\nThe UAE-based Web3 and financial infrastructure company also received backing from strategic angel investors and family offices across the US and the MENA region, with the round taking its total funding to USD 6 million. According to the company, the capital will go towards developing its AI agent execution capabilities, together with programmable financial infrastructure and blockchain-based liquidity integrations.\nFounded in 2024, Byzanlink builds blockchain-based infrastructure for the tokenisation and management of real-world assets (RWAs). Its target clients include financial institutions, fund administrators, and asset managers.\nAutomating execution within owner-defined limits\nByzanlink is developing a platform for on-chain capital markets that brings access to tokenised assets together with AI-based intelligence and execution. The model relies on asset owners setting the rules, permissions, and investment limits that apply to their portfolios, after which the company's AI-powered tools are intended to automate portfolio management and carry out transactions within those parameters.\nThe approach responds to what the company describes as a gap in the tokenisation market. While the movement of financial assets on-chain is changing how capital is issued, distributed, and accessed, Byzanlink argues that managing and deploying that capital is still a largely manual process, which creates a need to link market intelligence with execution that follows the owner's instructions.\nCommenting on the funding, Anbu Kannappan , Founder and CEO of Byzanlink , said that owners set the rules and execution follows them, adding that the investment will help the company bring this model to on-chain capital markets at a faster pace.\nFor the institutions and asset managers that Byzanlink targets, control is therefore central to the proposition, as automated agents would act under a mandate defined in advance by the owner.\nFrom pre-seed to seed funding\nThe seed round follows a USD 1 million pre-seed raise in June 2025, which was backed by Outlier Ventures, Saudi Arabia's National Technology Development Programme (NTDP), Smart IT Frame, Sensei Capital, and angel investors. Smart IT Frame has participated in both rounds, while MH Ventures and Moonhill Capital were not named among the earlier backers.\nByzanlink has also taken part in accelerator programmes run by Outlier Ventures, as well as in Tenity's XRPL Accelerator. The announcement did not include a launch date for the agentic execution capabilities, nor did it specify how the new capital will be divided between product development, infrastructure, and liquidity integrations.\nKeywords:\nfunding tokenised assets tokenisation AI agents digital assets\nCountries:\nUnited Arab Emirates\nNews on Crypto, Web3 and CBDC\nBoursoBank gets MiCA clearance to route crypto orders\n23 Dec 2026 / 5 min read / Crypto, Web3 and CBDC\nCoinbase launches connector in Meta's Muse AI assistant\n23 Dec 2026 / 5 min read / Crypto, Web3 and CBDC\nBitmine forms post-quantum alliance to secure Ethereum validators\n23 Dec 2026 / 5 min read / Crypto, Web3 and CBDC\nRedotPay receives VARA in-principle approval in Dubai\n23 Dec 2026 / 5 min read / Crypto, Web3 and CBDC\nADIB and Azer-Turk Bank settle Digital Dirham payment via Jisr\n23 Dec 2026 / 5 min read / Crypto, Web3 and CBDC\nWebinars on Crypto, Web3 and CBDC\nDigital Money, Real Business: Stablecoins, Tokenised Bank Money, and CBDCs in Payments\n06 Oct 2026 / 5 min read / Crypto, Web3 and CBDC\nFrom Crypto to Checkout: Stablecoins and the future of payments\n04 Dec 2025 / 5 min read / Crypto, Web3 and CBDC\nStablecoins & banks: opportunities and challenges\n11 Sep 2025 / 5 min read / Crypto, Web3 and CBDC\nStablecoin Payments in Action: Adoption & Use Cases\n13 May 2025 / 5 min read / Crypto, Web3 and CBDC\nWeb3 payments: unlocking faster, cheaper, borderless transactions\n27 Feb 2025 / 5 min read / Crypto, Web3 and CBDC\nThe Paypers is a global hub for market insights, real-time news, expert interviews, and in-depth analyses and resources across payments, fintech, and the digital economy. We deliver reports, webinars, and commentary on key topics, including regulation, real-time payments, cross-border payments and ecommerce, digital identity, payment innovation and infrastructure, Open Banking, Embedded Finance, crypto, fraud and financial crime prevention, and more &ndash; all developed in collaboration with industry experts and leaders.\nCategories\nPayments\nFraud and Fincrime\nFintech\nCrypto, Web3 and CBDC\nRegulations\nM&A and Investments\nCurrent themes\nA2A Payments\nPayment Orchestration\nTradFi and DeFi Convergence\nKYC, KYB and Digital Identity\nScams and Fraud\nEmbedded Finance\nReal-Time Payments\nThe Paypers\nTeam\nAdvertise\nAbout\nContact\nThe Paypers\nPrinsengracht 777e\n1017 JZ Amsterdam\nP: +31 20 658 0652 E: editor@thepaypers.com\nNo part of this site can be reproduced without explicit permission of The Paypers (v2.7).\nPrivacy Policy / Cookie Statement\nCopyright",
+      "text_status": "ok"
+    },
+    {
+      "id": "4cda5c865cb3",
+      "title": "marutope Raises $619,000 Seed to Scale Smart EV Charger in Japan",
+      "publisher": "Ventureburn",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92SV9pMDJ3Nnd2UnIzVExTOWFXYjB6TE50cU1yRHhtMWwtQUFFOFlMSW5ZSldrRkVHNllCZlg0NUh2alZFcl9vUzNRYWRIM2V5bkZ2OG1iUk03djJMRWVRc0ZkV2RHbUY2TkhDZFhWY3d2Z1BjZGfSAXZBVV95cUxPdklfaTAydzZ3dlJyM1RMUzlhV2IwekxOdHFNckR4bTFsLUFBRThZTEluWUpXa0ZFRzZZQmZYNDVIdmpWRXJfb1MzUWFkSDNleW5GdjhtYlJNN3YyTEVlUXNGZFdkR21GNk5IQ2RYVmN3dmdQY2Rn?oc=5",
+      "published_at": "2026-12-23T10:45:22.000Z",
+      "publisher_url": "https://ventureburn.com",
+      "snippet": "marutope Raises $619,000 Seed to Scale Smart EV Charger in Japan Ventureburn",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "marutope",
+      "group_key": "marutope",
+      "group_rank": 0,
+      "resolved_url": "https://ventureburn.com/marutope-raises-619k-seed-smart-ev-charger/",
+      "text": "Venture Capital\n10 months ago\nFrankenburg Technologies Secures €30M Series A Funding",
+      "text_status": "thin"
+    },
+    {
+      "id": "8bade622e82e",
+      "title": "{Funding Alert} D2C Lifestyle Brand Zouk Raises Rs 75 Cr from Tata Capital",
+      "publisher": "Indian Retailer",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOVdzcWRHelAzcVBjYTBPNktseFlJTE1nZTJ0NUZhSy1nS3I0RGR0ZURaRlplUlNJZlhqZUs3LWk2UTR3QUZ0WG5MS1dtaWhjUGtCQjRKY2JfYTRzRzl2Y25OWUhDQ2duNmFiTG9lbDNmbjVUTzlVVV9sNU1DVUQ4Wm91ZXhpWEg3XzdtcVhkdU51VU1jYmVHUkRpblBfYTJwSVFaZ2VB?oc=5",
+      "published_at": "2026-12-23T10:28:11.000Z",
+      "publisher_url": "https://www.indianretailer.com",
+      "snippet": "{Funding Alert} D2C Lifestyle Brand Zouk Raises Rs 75 Cr from Tata Capital Indian Retailer",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "{Funding Alert} D2C Lifestyle",
+      "group_key": "funding alert d2c lifestyle",
+      "group_rank": 0,
+      "resolved_url": "https://www.indianretailer.com/news/funding-alert-d2c-lifestyle-brand-zouk-raises-rs-75-cr-tata-capital",
+      "text": "By Industry\nMain navigation\nRetail & Business\nStores\nConsumer Trends\nInvestments\nRetail Trends\nRetail Meaning\nWhat is Retail?\nRetail Employees Day\nRetail Business Ideas\nFuture Retail\nRetail Glossary\nRetail Acronyms\nHappy New Year 2024\nRetailers\nTech & E-commerce\nInnovation\nOmni Channel\nDigital Trends\nFashion & Beauty\nTrends\nLuxury\nCollaboration\nSustanability\nD2C & New Commerce\nJust In\nFunding\nPerspective\nSubscription\nIrecwire\nBrand X Collab\nFood & Hospitality\nInsights\nArticles\nInterviews\nVideos\nEvents\nContact\nFranchiseTV\nHome\nBy Industry\nRetail & Business\nStores\nConsumer Trends\nInvestment\nRetail Trends\nRetail Meaning\nWhat is Retail?\nRetail Employees Day\nRetail Business Ideas\nRetail Stores Guide\nFuture Retail\nRetail Glossary\nRetail Acronyms\nHappy New Year 2024\nRetailers\nTech & E-Commerce\nInnovation\nOmni Channel\nDigital Trends\nFashion & Beauty\nTrends\nNew Launch\nLuxury\nCollaboration\nSustanability\nD2C & New Commerce\nJust In\nFunding\nPerspective\nIrecwire\nBrand X Brand\nFood & Hospitality\nVideos\nEvents\nContact-Us\nPaid Reports\nUnpaid Reports\nFranchiseTV\nSubscription\n{Funding Alert} D2C Lifestyle Brand Zouk Raises Rs 75 Cr from Tata Capital\nRetail\nNews\n{Funding Alert} D2C Lifestyle Brand Zouk Raises Rs 75 Cr From Tata Capital\nJust In\n{Funding Alert} D2C Lifestyle Brand Zouk Raises Rs 75 Cr from Tata Capital\nBY - Indian Retailer Bureau\nSub Editor\nDec 23, 2026\nDec 23, 2026 /\n171\n/ 3 MIN READ\nFollow Us\nD2C lifestyle and fashion accessories brand Zouk has raised Rs 75 Cr in its Series C funding round led by Tata Capital Growth Fund. The latest investment comes less than six months after the company secured Rs 60 Cr in a pre-Series C round from existing investors, taking its fundraising momentum forward.\nZouk's board has allotted 2,540 compulsorily convertible preference shares (CCPS) at an issue price of Rs 2,95,360 per share to raise the latest capital. The company's valuation is approximately Rs 805 Cr in the current round, compared with Rs 610 Cr during its previous fundraise.\nThe newly raised capital will be utilised to support business expansion, meet working capital requirements and cover general corporate expenses. Following the transaction, Tata Capital Growth Fund will hold a 9.32 percent stake in the company.\nFounded in 2016 by Disha Singh and Pradeep Krishnakumar, Zouk operates as a cruelty-free direct-to-consumer lifestyle brand offering handbags, tote bags, sling bags, wallets, laptop bags and other fashion accessories. The company has been expanding its presence in India's growing organised fashion accessories market.\nOn the financial front, Zouk reported a 59.2 percent increase in operating revenue to Rs 199 Cr in FY26, compared with Rs 125 Cr in FY25. However, its net loss also widened by 17.8 percent to Rs 23.13 Cr during FY26 from Rs 19.63 Cr in the previous financial year.\nZouk competes with brands such as Miraggio, Mokobara, Uppercase and Nasher Miles in India's bags and fashion accessories market. The segment has continued to attract investor interest, with several brands pursuing fresh capital to support their expansion plans.\nAmong its competitors, Mokobara raised Rs 170 Cr in its latest funding round, while Uppercase has reportedly explored raising $4-6 Mn in a new investment round. Miraggio, meanwhile, secured $6.5 Mn in May 2025 through a funding round led by RPSG Capital Ventures and Client Associates Alternate Fund.\nThe latest investment in Zouk reflects continued investor interest in India's D2C fashion and lifestyle accessories segment, where emerging brands are focusing on expanding their product portfolios, distribution networks, and consumer reach.\nfashion and lifestyle\nfashion accessories\nFunding\nexpansion\nretail india\nindia retail\nPopular Articles\nRetail & Business\nFrom Customer Acquisition to Profitability: How D2C Brands Are Preparing for 2027\nFashion & Beauty\nHow Indian Brands Are Building Growth Through Product Efficacy and Consumer Trust\nRetail & Business\nChristmas Gifting Ideas 2026: Best Festive Treats and Picks to Make the Season Special\nRetail & Business\nFrom Trend Adoption to Spending Patterns: How Regional Preferences Are Reshaping India’s Fashion Market\nStay on top – Get the daily news from Indian Retailer in your inbox\nJust In\n{Funding Alert} Battery Smart Secures Investment from BlueGreen Ventures' Maiden Fund\nBY - Indian Retailer Bureau\nSub Editor\nDec 23, 2026\n/ 1 MIN READ\nFollow Us\nElectric vehicle battery swapping startup Battery Smart has secured an investment from BlueGreen Ventures' maiden fund, BGV Fund I, marking the first capital deployment from the venture firm's inaugural fund. The investment also extends the association between Battery Smart and BlueGreen Ventures' founding partners Anup Jain and Rajeev Suri, who first backed the startup in 2020.\nJain and Suri had invested in Battery Smart's seed round while serving as managing partners at Orios Venture Partners. They had backed co-founders Pulkit Khurana and Siddharth Sikka during the company's early growth stage. According to BlueGreen Ventures, the investment generated an annualised gross internal rate of return (IRR) of over 190 percent by 2024.\nFounded in 2019, Battery Smart operates a battery swapping network for electric two-wheelers and three-wheelers. The company currently has a presence across more than 80 cities, supported by over 1,300 battery swapping stations and a user base of more than 100,000 EV users. It has facilitated over 100 million battery swaps and deployed more than 300,000 battery packs.\nOn the financial front, Battery Smart reported operating revenue of Rs 315 Cr in FY26, registering a 33 percent increase from Rs 237 Cr in FY25 . Its EBITDA margin also improved to negative 3 percent in FY26 from negative 11 percent in the previous fiscal.\nThe latest investment comes as the company prepares for a proposed Rs 1,650 Cr initial public offering (IPO). Battery Smart has filed its draft papers with the Securities and Exchange Board of India (SEBI). The proposed issue incl",
+      "text_status": "ok"
+    },
+    {
+      "id": "07241f81a790",
+      "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+      "publisher": "Marlize van Romburgh",
+      "link": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+      "published_at": "2026-12-23T12:00:37.000Z",
+      "publisher_url": null,
+      "snippet": "Last year, there were four months in which AI startups raised more money than all other startups combined. In 2026, we’re still waiting for a month in which they didn’t.",
+      "source_feed": "crunchbase-news",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "These 5 Charts Show",
+      "group_key": "these 5 charts show",
+      "group_rank": 0,
+      "resolved_url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+      "text": "Artificial intelligence &bull; Business &bull; Health, Wellness & Biotech &bull; M&A &bull; Startups &bull; Venture\nThese 5 Charts Show How AI Dominated Venture Funding And Exits In 2026\nMarlize van Romburgh\nDecember 23, 2026\nMarlize van Romburgh\nmarlizevr\n0\nShares\nEmail\nFacebook\nX\nLinkedIn\nLast year, there were four months in which artificial intelligence startups raised more money than all other startups combined. In 2026, we’re still waiting for a month in which they didn’t .\nAI’s share of global venture funding ranged from a high of 92% in February to a low of 56% in March, per Crunchbase data for the first 11 months of 2026.\nIn November , just 11 AI companies accounted for more than half the $50 billion startups raised worldwide. Every one of them had already raised money earlier this year.\nWhat if you take out the two biggest labs?\nOpenAI and Anthropic together raised $228 billion in private funding through Dec. 7, accounting for 70% of the $325 billion investors poured into frontier AI labs worldwide. The other labs raised $97 billion. That’s nearly $10 billion more than the entire sector raised last year, OpenAI and Anthropic included.\nA $50M Series A loses some of its bragging rights\nLast year, a $50 million round ranked among the largest 10% of U.S. Series A financings. By the end of October this year, the cutoff was $75 million .\nU.S. startups raised $42 billion at Series A through October , up about 60% from the same stretch last year, Crunchbase data shows. With 970 rounds reported in those 10 months, though, investors were on pace to do about as many deals as they averaged in the prior three years — roughly 1,200.\nAI accounts for biotech’s rebound\nBy early December, biotech startups worldwide had raised $45.3 billion, their best showing in four years. A single round — AI drug developer Isomorphic Labs ’ $5 billion Series C in November — was larger than the sector’s entire $4.7 billion gain over last year’s total.\nAI-focused biotechs raised $15 billion, more than double last year’s $6.9 billion, Crunchbase data shows. And here, deal counts actually rose alongside the dollars. Investors backed 281 such rounds, up from 247 in all of 2025, even as biotech dealmaking overall is on track for a multiyear low in 2026.\nBigger checks on the way out, too\nTwo years ago, public companies spent a combined $58.3 billion buying venture-backed startups in disclosed-price deals. 1 This year, SpaceX ’s purchase of AI coding startup Cursor alone was worth more than that, at $60 billion.\nBy early December 2026, public companies had announced 533 purchases of private, venture-backed companies, up 9% from 490 in all of 2025, Crunchbase data shows. The combined value of deals with disclosed prices also rose sharply, from $120.6 billion to $224 billion.\nAt least 48 of those deals were worth $1 billion or more, up from 27 last year. AI startups accounted for the three biggest deals and about 56% of the total disclosed value.\nThat leaves roughly $99 billion for startups outside AI. For perspective, that’s more than public companies spent buying venture-backed startups in disclosed-price deals in 2023 and 2024 combined.\nRelated Crunchbase queries:\nGlobal Venture Funding In 2026\nFoundational AI Funding In 2026\nUS Series A Funding, 2026\nGlobal Biotech And AI-Focused Venture Funding In 2026\nPublic Company Acquisitions Of Private, Venture-Backed Startups, 2026\nRelated reading:\nMore Money, Fewer Checks: These 3 Charts Show The Divide Behind VC’s Record Funding Year\nCrunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027\nIllustration: Dom Guzman\nThe vast majority of startup M&A deals do not have disclosed prices. ↩\nTags unicorn\nStay up to date with recent funding rounds, acquisitions, and more with the\nCrunchbase Daily.\nYou may also like\nArtificial intelligence &bull; Business &bull; M&A &bull; Startups &bull; Venture\nCrunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI\nMary Ann Azevedo\nDecember 21, 2026\nStartup buyers seem to be increasingly willing to write big checks for sought-after companies.",
+      "text_status": "ok"
+    }
+  ]
+}
