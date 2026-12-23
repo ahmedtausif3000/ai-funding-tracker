@@ -1,0 +1,961 @@
+{
+  "run_date": "2026-12-23",
+  "generated_at": "2026-12-23T11:29:52.010Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 67
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 54
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 59
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 64
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 48
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 9
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 28
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 17
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 27
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 43
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 27
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 40
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 59
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 1003,
+    "prefiltered": 121,
+    "dropped": {
+      "not_funding": 339,
+      "no_ai_hint": 126,
+      "below_min": 109,
+      "fund_close": 8,
+      "seen": 188,
+      "duplicate_link": 105,
+      "known_round": 92,
+      "noise": 7
+    },
+    "groups": 75,
+    "selected_groups": 25,
+    "candidates": 29,
+    "articles_fetched": 17,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "drone maker",
+      "company_guess": "Drone maker",
+      "amount_hint_usd": 11000000000,
+      "candidate_ids": [
+        "46f83ec80cfe"
+      ]
+    },
+    {
+      "key": "these 10 utah companies",
+      "company_guess": "These 10 Utah companies",
+      "amount_hint_usd": 1700000000,
+      "candidate_ids": [
+        "a18a2d06caa9"
+      ]
+    },
+    {
+      "key": "earthrise energy",
+      "company_guess": "Earthrise Energy",
+      "amount_hint_usd": 750000000,
+      "candidate_ids": [
+        "b7f0cb976cbe",
+        "c35ff71b64bd",
+        "f7e4f9e7158c"
+      ]
+    },
+    {
+      "key": "dentalcorp",
+      "company_guess": "Dentalcorp",
+      "amount_hint_usd": 700000000,
+      "candidate_ids": [
+        "3b117bd68970"
+      ]
+    },
+    {
+      "key": "ctrls",
+      "company_guess": "CtrlS",
+      "amount_hint_usd": 500000000,
+      "candidate_ids": [
+        "b540202cb2ef"
+      ]
+    },
+    {
+      "key": "cheque in 7 startups",
+      "company_guess": "Cheque-in: 7 startups",
+      "amount_hint_usd": 424500000,
+      "candidate_ids": [
+        "4a52f2bc570f"
+      ]
+    },
+    {
+      "key": "world bank group",
+      "company_guess": "World Bank Group",
+      "amount_hint_usd": 321500000,
+      "candidate_ids": [
+        "ebbdc816ce18"
+      ]
+    },
+    {
+      "key": "france",
+      "company_guess": "France",
+      "amount_hint_usd": 268000000,
+      "candidate_ids": [
+        "ae85c2f0c7bd"
+      ]
+    },
+    {
+      "key": "stellantis",
+      "company_guess": "Stellantis",
+      "amount_hint_usd": 228000000,
+      "candidate_ids": [
+        "0a369d5aca92"
+      ]
+    },
+    {
+      "key": "funding and m&a roundup",
+      "company_guess": "Funding and M&A Roundup:",
+      "amount_hint_usd": 225000000,
+      "candidate_ids": [
+        "34c728ef28d8"
+      ]
+    },
+    {
+      "key": "brimstone",
+      "company_guess": "Brimstone",
+      "amount_hint_usd": 189000000,
+      "candidate_ids": [
+        "57681405222f"
+      ]
+    },
+    {
+      "key": "qatar investment authority joins",
+      "company_guess": "Qatar Investment Authority joins",
+      "amount_hint_usd": 130000000,
+      "candidate_ids": [
+        "64c81f2badf5"
+      ]
+    },
+    {
+      "key": "chinas shanghai electric energy",
+      "company_guess": "China's Shanghai Electric Energy",
+      "amount_hint_usd": 59600000,
+      "candidate_ids": [
+        "18019d7425c2"
+      ]
+    },
+    {
+      "key": "termix",
+      "company_guess": "TermiX",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "760627306b94",
+        "93dab2bfc056"
+      ]
+    },
+    {
+      "key": "unbox robotics",
+      "company_guess": "Unbox Robotics",
+      "amount_hint_usd": 28000000,
+      "candidate_ids": [
+        "84807de2f250"
+      ]
+    },
+    {
+      "key": "swedens einride",
+      "company_guess": "Sweden’s Einride",
+      "amount_hint_usd": 18720000,
+      "candidate_ids": [
+        "e61a4d303938"
+      ]
+    },
+    {
+      "key": "osi systems",
+      "company_guess": "OSI Systems",
+      "amount_hint_usd": 17000000,
+      "candidate_ids": [
+        "f8e9165c08ae"
+      ]
+    },
+    {
+      "key": "lhyfe",
+      "company_guess": "Lhyfe",
+      "amount_hint_usd": 16000000,
+      "candidate_ids": [
+        "37c5dd4760b6"
+      ]
+    },
+    {
+      "key": "aetherquist",
+      "company_guess": "AetherQuist",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "3f92dc14e415",
+        "c56bcf92cd05"
+      ]
+    },
+    {
+      "key": "dispute buddy",
+      "company_guess": "Dispute Buddy",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "ae35c5436374"
+      ]
+    },
+    {
+      "key": "6a27d98af7d5",
+      "company_guess": "AI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "6a27d98af7d5"
+      ]
+    },
+    {
+      "key": "moroccos auto hall",
+      "company_guess": "Morocco’s Auto Hall",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "35368cb745c7"
+      ]
+    },
+    {
+      "key": "hyundai engineering and construction",
+      "company_guess": "Hyundai Engineering and Construction",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "059c117b5583"
+      ]
+    },
+    {
+      "key": "funding alert ice cream",
+      "company_guess": "{Funding Alert} Ice Cream",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "653e55da004e"
+      ]
+    },
+    {
+      "key": "funding alert bergner india",
+      "company_guess": "{Funding Alert} Bergner India",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "523f7cb74933"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "46f83ec80cfe",
+      "title": "Drone maker Quantum Systems hits $11 billion valuation in Series D extension",
+      "publisher": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeVI4M2ZXeU9MYjRvY2doT01ZVmkyVXdOaWlsUkIwaXlEc3pwRW12MHI5NlJpVk1MWXlBOXFjazFqQUJ6TTF6M3UxanRfNWYyWWhZR19wOWxiZi1haGFVajU5ekp6aHlSVzhtdFN4V054NW16R3JqNHdERlF0TGdJUFlOYTBHeTkzOF9ZbmlvdW81eHNnckxyOEVzSHhOUEtKYVhRaEd6My1Tdw?oc=5",
+      "published_at": "2026-12-22T11:38:56.000Z",
+      "publisher_url": "https://mlq.ai",
+      "snippet": "Drone maker Quantum Systems hits $11 billion valuation in Series D extension MLQ.ai",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 11000000000,
+        "currency": "USD",
+        "raw": "$11 billion"
+      },
+      "company_guess": "Drone maker",
+      "group_key": "drone maker",
+      "group_rank": 0,
+      "resolved_url": "https://mlq.ai/news/german-defense-drone-maker-quantum-systems-hits-11-billion-mark-in-series-d-extension/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "a18a2d06caa9",
+      "title": "These 10 Utah companies secured nearly $1.7B in funding and financing",
+      "publisher": "Utah Business",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa1dRbnFpNzZ3ZEtyMzJqR250aldEN2N3SnRJNEpRaWlxM3dDUTFXZEdERk1OMkRvamZSNzJhSlBGVlhzYmVxa3hZdUh3R01MQ0N1YUtaRUFYZVJ4a1lacy1ZNGxOdDctczhNeVpSRElsTTVVbFd3UTdNV1VXRDd3SUtNWmhrdkprX3VOc2pBOFVrTzByMFBnMzVMUE9yWFA3Q0tqd19GZ2dSd2hPeFhDSEVFYnlPR1dTUkE?oc=5",
+      "published_at": "2026-12-22T18:04:40.000Z",
+      "publisher_url": "https://www.utahbusiness.com",
+      "snippet": "These 10 Utah companies secured nearly $1.7B in funding and financing Utah Business",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1700000000,
+        "currency": "USD",
+        "raw": "$1.7B"
+      },
+      "company_guess": "These 10 Utah companies",
+      "group_key": "these 10 utah companies",
+      "group_rank": 0,
+      "resolved_url": "https://www.utahbusiness.com/industry/2026/12/22/utah-biggest-funding-raises-2026-ai-renewable-energy-fintech-defense/",
+      "text": "Finance\nShare\nUtah’s 10 largest funding rounds of 2026\nThis year, Utah’s 10 largest raises totaled nearly $1.7 billion across industries including AI, renewable energy, fintech and defense.\nBy\nMadeline Chen\n// Dec 22, 2026\nSee More Utah Business Stories In Search\nShare\nAdobe Stock\nYour browser does not support the audio element.\nNEW! Article Audio\nNEW! Article Audio\nAudio quality: |\n00:00\n00:00\n1.0 x\n00:00 / 00:00\n- 0.5x 0.6x 0.7x 0.8x 0.9x 1.0x 1.1x 1.2x 1.3x 1.4x 1.5x 1.6x 1.7x 1.8x 1.9x 2.0x 2.1x 2.2x 2.3x 2.4x 2.5x 2.6x 2.7x 2.8x 2.9x 3.0x\n+\nAcross equity rounds and credit facilities, these 10 companies brought in over a billion dollars in total. These deals show a shift in where checks are being written: Hard tech, specialty finance and AI-powered infrastructure. Ranked by total dollars raised, here’s where investors and lenders put their capital in Utah this year.\nRelated\nSignificant venture activity spans the state of Utah\nTava Health : $40 million Series C\nHeadquartered in Salt Lake City, Tava Health is a practice management system and mental health care provider. It connects licensed therapists, employers and clients to provide accessible and affordable mental health services under one platform. Centana Growth Partners led the round .\nRoute 92 Medical : $50 million growth financing\nRoute 92 Medical is a medical device company specializing in catheter systems used to remove blood clots from the brain during a stroke. This raise is a growth financing led by Novo Holdings, with plans to use proceeds to support global commercial expansion .\nFortem Technologies : $50 million Series B\nFortem Technologies is an aerospace and defense company headquartered in Lindon. It builds systems that track hostile drones and intercept them with drones of its own. Lockheed Martin led the Series B , and the funding will be used to enable Fortem to scale and meet increasing demand.\nJump : $80 million Series B\nBased in Salt Lake City, Jump is an AI-powered operating system for financial advisors to automate note-taking, meeting prep and follow-up tasks. This funding round was led by Insight Partners , and Jump will use the capital to build on its current momentum for the next phase of growth.\nRedo : $81 million Series B\nRedo is an e-commerce platform that was started to help direct-to-consumer brands manage returns and exchanges. Since then, it has expanded its services to order tracking, customer support, package protection and more, powered by AI. Smash Capital led the round , and Redo plans to use the funds to continue building out the technology.\nAdobe Stock\nZanskar : $115 million Series C and $40 million development facility\nZanskar is a startup that powers a custom-built AI to discover new geothermal resources across Earth’s surface. Spring Lane Capital led the Series C , with plans to partner and support construction of geothermal power plants. Months later, Just Climate and Spring Lane Capital led a capital financing showing further confidence in the AI-powered geothermal discovery space.\nDatabento : $100 million Series C and $97 million Series B\nDatabento is a market data platform created for the financial services industry. After closing its Series B funding round, Databento more than doubled its revenue while maintaining profitability. Series C was led by Fifth Down Capital , and the company plans to use the financing to expand into new asset classes and continue building out its infrastructure.\nAutonomous Solutions, Inc. (ASI) : $225 million\nFounded in Cache Valley, ASI builds software that powers industrial vehicles like trucks, bulldozers and other work vehicles to drive autonomously. SoftBank Group invested $225 million in capital directly in the company to grow its commercial operations across the construction industry. Separately, SoftBank and ASI formed a joint venture this year.\nRizz Lending : $300 million warehouse facility\nBased in Riverton, Rizz Lending is a lender and financing company focused on luxury and collector vehicles. The facility comes from an undisclosed lender , and the company will use the capital toward new loans.\nTorus : $500 million growth financing\nSalt Lake City’s Torus is known for energy storage solutions that prevent outages and add capacity to the electrical grid. In November, it launched Foundry, a modular data center that can deliver AI computing capacity in weeks instead of the years it takes to build out a traditional data center. Magnetar led this round of financing .\nRelated\nUtah’s tech ecosystem raised billions in 2025\nMadeline Chen is an intern on the Utah Business team.\nSubscribe",
+      "text_status": "ok"
+    },
+    {
+      "id": "b7f0cb976cbe",
+      "title": "Earthrise Energy Closes $750 Million Financing for Illinois Solar Project",
+      "publisher": "citybiz",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQkI4NUh5V0RscDlXdW9acE1BOUZ6OTlpSmp0VklKV1hhcmNCeUlIcXV1ZWQ5ZDBYMC1aeFZzREVnMm1zY3ZWbjUzaVhzaDJ4LWdmcEhoYkpmb1VFNFBpTkpzVXpQT3g0UmtqNklWUkMzX2ZENEUzdjc2ckZNT1FlZm1Nb1N2Sl8xZFRzbnhRQzlyMHBPQ1VnZ2RjSzVKSGZBTTVLTGI4NGlrRC1JTnZwaw?oc=5",
+      "published_at": "2026-12-22T21:11:02.000Z",
+      "publisher_url": "https://www.citybiz.co",
+      "snippet": "Earthrise Energy Closes $750 Million Financing for Illinois Solar Project citybiz",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 750000000,
+        "currency": "USD",
+        "raw": "$750 Million"
+      },
+      "company_guess": "Earthrise Energy",
+      "group_key": "earthrise energy",
+      "group_rank": 0,
+      "resolved_url": "https://www.citybiz.co/article/950627/earthrise-energy-closes-750-million-financing-for-illinois-solar-project/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "c35ff71b64bd",
+      "title": "Earthrise Energy Secures $750 Million Financing For 360 MW Illinois Solar Project",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/earthrise-energy-secures-750-million-financing-for-360-mw-illinois-solar-project/",
+      "published_at": "2026-12-22T21:10:29.000Z",
+      "publisher_url": null,
+      "snippet": "Earthrise Energy, an Arlington, Virginia-based independent power producer developing and operating energy infrastructure, has closed $750 million in project financing for its approximately 360-megawatt Shelby solar project in Cumberland and Coles counties, Illinois. The financing was provided by a consortium of international financial institutions including Intesa Sanpaolo, through its IMI Corporate & Investment Banking Division, Natixis Corporate & Investment Banking, and Societe Generale.\nThe post Earthrise Energy Secures $750 Million Financing For 360 MW Illinois Solar Project appeared firs",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 750000000,
+        "currency": "USD",
+        "raw": "$750 Million"
+      },
+      "company_guess": "Earthrise Energy",
+      "group_key": "earthrise energy",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "f7e4f9e7158c",
+      "title": "Earthrise Energy Closes $750 Million Financing for Illinois Solar Project",
+      "publisher": "Kevin Parker",
+      "link": "https://www.citybiz.co/article/950627/earthrise-energy-closes-750-million-financing-for-illinois-solar-project/",
+      "published_at": "2026-12-22T21:08:50.000Z",
+      "publisher_url": null,
+      "snippet": "Earthrise Energy has closed $750 million in project financing for its approximately 360-megawatt Shelby solar project in Cumberland and Coles... Read More\nThe post Earthrise Energy Closes $750 Million Financing for Illinois Solar Project appeared first on citybiz .",
+      "source_feed": "citybiz",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 750000000,
+        "currency": "USD",
+        "raw": "$750 Million"
+      },
+      "company_guess": "Earthrise Energy",
+      "group_key": "earthrise energy",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "3b117bd68970",
+      "title": "Dentalcorp Secures New Financing From Blue Owl Funds And Global Financial Institutions",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/dentalcorp-secures-new-financing-from-blue-owl-funds-and-global-financial-institutions/",
+      "published_at": "2026-12-22T20:03:25.000Z",
+      "publisher_url": null,
+      "snippet": "Dentalcorp has secured new financing from funds managed by Blue Owl Capital and a group of global financial institutions. The financing brings the dental support organization's total available growth capital to more than C$700 million. The amount of the new financing itself was not stated.\nThe post Dentalcorp Secures New Financing From Blue Owl Funds And Global Financial Institutions appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 700000000,
+        "currency": "CAD",
+        "raw": "C$700 million"
+      },
+      "company_guess": "Dentalcorp",
+      "group_key": "dentalcorp",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/dentalcorp-secures-new-financing-from-blue-owl-funds-and-global-financial-institutions/",
+      "text": "Dentalcorp Secures New Financing From Blue Owl Funds And Global Financial Institutions\nBy Amit Chowdhry\nToday at 3:03 PM\nDentalcorp Secures New Financing From Blue Owl Funds And Global Financial Institutions\nDentalcorp has secured new financing from funds managed by Blue Owl Capital and a group of global financial institutions. The financing brings the dental support organization’s total available growth capital to more than C$700 million. The amount of the new financing itself was not stated.\nBlue Owl and the syndicate that financed Dentalcorp’s take-private transaction are providing additional capital, joined by new participants. Private equity funds affiliated with GTCR took the company private in January 2026. The release describes the new capital as reflecting an ongoing commitment to Dentalcorp and its position in the market.\nDentalcorp supports over 675 practices and more than 6 million patient visits annually. It entered the U.S. market in 2026 and welcomed 85 new dental partners during the year. The company says it removes operational and administrative barriers for dental professionals through technology-enabled support, a model it calls frictionless dentistry.\nThe financing is intended as growth capital for an ambitious North American strategy. Dentalcorp plans to use it to add practices to its network while continuing to invest in existing ones. The company says demand from dental professionals to join its network is at a high.\nBlue Owl managed $330 billion in assets as of Sept. 30, 2026, and has about 1,430 professionals. The financing expands an existing relationship between the two companies.\nDentalcorp’s take-private was covered in an earlier report on the GTCR deal, valued at C$2.2 billion in equity and about C$3.3 billion including debt. The company also committed $1 million to support future dentists at Université de Montréal, and appears as a DSO partner in VideaHealth’s Series B . Blue Owl has been active in credit and real asset deals, including Spire Healthcare and Sila Realty Trust .\nThe global dental service organization market is valued at $100.6 billion in 2026 and is projected to reach $301.5 billion by 2033, according to Grand View Research.\nKEY QUOTES:\n“This is growth capital. We have an ambitious North American growth strategy and the financial resources to execute it with discipline.”\nGraham Rosenberg, Founder, Chairman and CEO, Dentalcorp\n“Demand from dental professionals to join our network has never been stronger. This financing enables us to capitalize on those opportunities while continuing to invest in our existing practices.”\nNate Tchaplia, President and CFO, Dentalcorp\n“Dentalcorp has built a leading position in a resilient, essential area of healthcare, with a consistent record of execution. We are pleased to expand our relationship with the company and its management team.”\nArthur Martini, Senior Managing Director, Blue Owl\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "b540202cb2ef",
+      "title": "CtrlS, Yotta raise over $500 million data center loans",
+      "publisher": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnRmeFFRRi16Y3lrWEZ4R0FqVHRGSkN3RGhTQnMyT0ZkOWswSUNsaEMxaTFtUWFaUkl5WEN4cWE1V0ZLektkNGNnNWE4ZS1qNm51UHczVjFtdkhXM2RFeGxFSHRDSDJKaTBqUV9WSGxyanAyWjdJUUh2cFF1c3lUYUNESTUzQ0lESXY0UF9RUV9pSlh3ZS1Na2xjOXlsbkhBNWJmVtIBqgFBVV95cUxOeVIxZ3hFTTIyWjEzLUdkcm5IWGpfVUg1MVBKZ1Etbkdmay1xbEdUSlpPVWFmMkh4MFlKZlFLZ0ZBZFVfeXo0ODFDUFJtV19PLU9JeDVwRUZWVW0wdHdKNDR2S1FINXZNRjdZVHlMTmdSRVdoU2VIOUF2QkNOOEg3aGVZbFlBbHVFczJNM25WQWZkTVl0a09meTQ3OS1PdUJTU0o0dDN1V3lkdw?oc=5",
+      "published_at": "2026-12-22T09:34:45.000Z",
+      "publisher_url": "https://www.livemint.com",
+      "snippet": "CtrlS, Yotta raise over $500 million data center loans Livemint",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 500000000,
+        "currency": "USD",
+        "raw": "$500 million"
+      },
+      "company_guess": "CtrlS",
+      "group_key": "ctrls",
+      "group_rank": 0,
+      "resolved_url": "https://www.livemint.com/news/ctrls-yotta-raise-over-500-million-data-center-loans-11797931307342.html",
+      "text": "Subscribe\nView Market Dashboard\nHome\nMarkets\nMarket News\nStock Markets\nIPO\nMint Portfolio\nUS Markets\nMark to Market\nBonds\nCommodities\nCryptocurrency\nMarket Data\nStock Pages\nIndex pages\nCommodities\nGold Price Today\nSilver Price Today\nFuel\nPetrol price today\nDiesel price today\nNews\nIndia\nWorld\nWSJ\nEconomist\nUS News\nTrends\nMint Portfolio\nMoney\nPersonal Finance\nInsurance\nAsk Mint Money\nMutual Funds\nMyMint\nLatest news\nPremium\ne-paper\nGlobal Partners\nWSJ\nEconomist\nBarron's\nMint Specials\nMint Explainers\nMark to Market\nLong Story\nPlain Facts\nSnapview\nSections\nCompanies\nTechnology\nMarkets\nPersonal Finance\nMutual Funds\nInsurance\nAuto\nIndustry\nLounge\nOpinion\nGames\nCompanies\nStart-ups\nCompany Results\nPeople\nTechnology\nMint Hindi\nMore\nTechnology\nGadgets\nTech Reviews\nSports\nCricket News\nFootball News\nScience\nHealth\nEntertainment\nTools\nIFSC Code Finder\nIncome Tax Calculator\nGold Rate Today\nGold Rate in Delhi\nGold Rate Hyderabad\nSilver Rate Today\nSilver Rate in Delhi\nSilver Rate in Bangalore\nUS\nUS Trending\nHollywood\nBusiness\nUS Stock Market\nExplore Mint\nAbout us\nPrint subscription\nSubscriber terms of use\nPrivacy Policy\nTerms of Use\nDisclaimer\nMint code\nCookie Policy\nCode of ethics\nSitemap\nContact Us\nHindustan Times\nLive Hindustan\nHT US News\nNifty 50\nAuto News\nSeasoned Views 2026\nCtrlS, Yotta raise over $500 million data center loans\nIndian Bank has lent more than $500 million combined to data center operators CtrlS Datacenters and Yotta Data Services. Read More\nBloomberg\nPublished 22 Dec 2026, 03:04 PM IST\nSunil Gupta, co-founder, managing director, and chief executive of Yotta Data Services.\nIndian data center operators CtrlS Datacenters Ltd. and Yotta Data Services Pvt. have raised more than $500 million combined in rupee-denominated loans from state-owned Indian Bank, according to people familiar with the matter.\nCtrlS Datacenters secured around 25 billion rupees ($270 million), while Yotta obtained about 22 billion rupees, with both facilities having tenors of about eight years, the people said, asking not to be identified because the information is private.\nThe loans, arranged bilaterally, will be used to expand operations, the people said. Yotta’s funding was priced at about 9%, while CtrlS Datacenters agreed to pay between 9% and 9.5%, they said.\nIndian Bank, CtrlS Datacenters and Yotta did not respond to queries.\nThe financing underscores the growing appetite among Indian banks, global lenders and alternative asset managers such as EQT AB and Blackstone Inc. to bankroll the country’s data center expansion as artificial intelligence fuels demand. AdaniConneX Pvt., part of billionaire Gautam Adani’s conglomerate, secured $800 million from overseas lenders in August, while a domestic state-owned project financier has disbursed more than $1.2 billion in such loans.\nThe nation’s data center capacity is projected to triple to 6 gigawatts by 2029, making it Asia’s fastest-growing digital infrastructure market, according to a report by real estate consulting firm JLL. The expansion would require $110 billion in investment into construction, power gear, cooling systems and technology equipment, JLL estimates.\nHyderabad-based CtrlS Datacenters, founded by Sridhar Pinnapureddy in 2007, is one of India’s largest homegrown data center operators. The company serves global technology firms, financial institutions and large enterprises, and has been expanding its facilities across major Indian cities.\nYotta, backed by real estate conglomerate Hiranandani Group, operates hyperscale data centers. The company has been expanding its AI computing capabilities through a partnership with Nvidia Corp.\nAI Get Latest real-time updates\nStay updated with the latest Trending , India , World , CJP Protest in Delh LIVE and US news.\nHome News CtrlS, Yotta raise over $500 million data center loans More\nDownload App\nDownload the Mint app and read premium stories\nTrending Stories\nIPL Auction 2027 LIVE Livemint Hindi Mint Money Bank Holidays in Gujarat Bank Holidays in Delhi Income Tax Calculator 2026 Bank Holidays in Jammu And Kashmir Gold Rate in Bangalore Gold Rate Today Gold Rate in Hyderabad Gold Rate in Chennai Gold Rate in Mumbai\nNifty 50 companies\nADANI ENTERPRISES share price ADANI PORTS share price APOLLO HOSPITALS share price ASIAN PAINTS share price AXIS BANK share price BAJAJ AUTO share price BAJAJ FINANCE share price BAJAJ FINSERVE share price BPCL share price BHARTI AIRTEL share price BRITANNIA share price CIPLA share price COAL INDIA share price DIVIS LABORATORIES share price DR REDDYS LABORATORIES share price EICHER MOTORS share price GRASIM INDUSTRIES share price HCL TECHNOLOGIES share price HDFC BANK share price HDFC LIFE share price HERO MOTOCORP share price HINDALCO INDUSTRIES share price HINDUSTAN UNILEVER share price ICICI BANK share price ITC share price INDUSIND BANK share price INFOSYS share price JSW STEEL share price KOTAK BANK share price LARSEN & TOURBO share price MAHINDRA & MAHINDRA share price MARUTI SUZUKI share price NTPC share price NESTLE INDIA share price ONGC share price POWER GRID share price RELIANCE INDUSTRIES share price SBI LIFE share price SBI share price SUN PHARMA share price TCS share price TATA MOTORS share price TATA STEEL share price TATA CONSUMER share price TECH MAHINDRA share price TITAN share price UPL share price ULTRATECH CEMENT share price WIPRO share price\nGold and Silver Data Pages\nGold Rate Delhi Silver Rate Delhi Gold Rate Noida Silver Rate Noida Gold Rate Mumbai Silver Rate Mumbai Gold Rate Chennai Silver Rate Chennai Gold Rate Bangalore Silver Rate Bangalore Gold Rate Kolkata Silver Rate Kolkata Gold Rate Hyderabad Silver Rate Hyderabad Gold Rate Ahmedabad Silver Rate Ahmedabad Gold Rate Pune Silver Rate Pune Gold Rate Jaipur Silver Rate Jaipur\nLatest Stories\nVaibhav Sooryavanshi set to play 1st int'l match in India; How he fared so far? ByteDance, Tencent, Alibaba among firms to purchase Intel’s Crescent Island chip Why experts remain bullish on Welspun Living shares",
+      "text_status": "ok"
+    },
+    {
+      "id": "4a52f2bc570f",
+      "title": "Cheque-in: 7 startups raised $424.5 million pre-Christmas",
+      "publisher": "Startup Daily",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcDFHQVM5bWtQRkUzYzZzcXdvcFJ3cGQ4UEtkUVd2WnNMV09WSzBzMmdGRzJSN0dMd1M3N2FuMThyeE9jNXJoSDdVXy1nRHFCMWpvQnFVbDhxcHhDN05yMDljVDhzTnE0OFlick9WYnR4dW53Skx5VTFLZ2ZCSm9QZURMSDdlOGZFSkRuOVhfa0tMZENvWEE?oc=5",
+      "published_at": "2026-12-23T02:39:28.000Z",
+      "publisher_url": "https://www.startupdaily.net",
+      "snippet": "Cheque-in: 7 startups raised $424.5 million pre-Christmas Startup Daily",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 424500000,
+        "currency": "USD",
+        "raw": "$424.5 million"
+      },
+      "company_guess": "Cheque-in: 7 startups",
+      "group_key": "cheque in 7 startups",
+      "group_rank": 0,
+      "resolved_url": "https://www.startupdaily.net/topic/funding/cheque-in-7-startups-raised-424-5-million-pre-christmas/",
+      "text": "Share this article\nIf you like this article, share it with your friends.\nFacebook\nX\nLinkedIn\nBluesky\nCopy to Clipboard\nCopy\nFunding\nCheque-in: 7 startups raised $424.5 million pre-Christmas\nHalter dwarfs the pack as 7 ANZ startups bank $424.5m across agtech, robotics, fintech, legal AI and quantum.\nSimon Thomsen\nMrinaal Datt\nDec 19, 2026\n6 min read\nShare\n0\nPrefer Startup Daily\nHalter founder and CEO Craig Piggott. Photo: Supplied\nAs the year draws to a close, our final funding round-up is here, with some big deals across the Australian and New Zealand startup scene.\nFrom Halter’s $385 million mega-raise to fresh capital for robotics, fintech, legaltech and quantum computing startups, here are the companies that secured millions in funding this week.\nHalter: $385 million\nHalter makes solar-powered livestock collars. Image: Supplied\nNew Zealand agtech Halter has raised nearly $700 million in just nine months for its solar-powered livestock collars so farmers can muster cattle on their phones.\nIn March, Peter Thiel’s Founders Fund led Halter’s $314.5 million Series E round at a $2.86 billion valuation. Now it’s raised $385 million (US$255 million) in a Series F round, valuing the Auckland scaleup at $8 billion.\nThe new investment was led by Blackbird, and investors include Iconiq and DST Global, alongside existing backers Skip Capital, Bond, Founders Fund and Aotearoa’s Icehouse Ventures.\nBlackbird also led Halter’s $29 million Series B round in 2021 . US VC Bessemer Venture Partners led a $79.5 million Series C investment in 2023 . Halter became a unicorn in June 2025 when Mary Meeker’s Bond led a $155 million Series D round at a US$1 billion valuation.\nGet the best of Startup Daily straight to your inbox\nWant to know the latest in startup news? Subscribe to our daily news and analysis coverage on what’s happening to ANZ startups, investors and the broader ecosystem. And best of all, it’s FREE!\nBy continuing, you agree to our Terms & Conditions and Privacy Policy .\nBack then, Halter had sold a million of its solar-powered cattle collars. It manufactured more than a million in the past quarter alone, with global sales now topping 2.5 million collars, including more than 360,000 in Australia.\nMechanical engineer Craig Piggott founded Halter in 2016, aged 22, with backing from his former boss, Rocket Lab founder Peter Beck.\nRead more here .\nNexxis: $10.5 million\nNexxis founder Jason De Silveira. Image: Supplied\nPerth robotics company Nexxis Technology, which built a grinding robot for SpaceX’s Falcon 9 rocket program, has raised $10.5 million after 12 years without outside investment.\nEquities manager Perennial Value led the convertible note round, with Nexxis founder Jason De Silveira tipping in more than a third of the total raise with $3.68 million.\nThe former Coalition federal government previously backed Nexxis in 2021 with a $675,002 grant via the Advanced Manufacturing Growth Centre fund for the Magneto inspection robot.\nNexxis builds robots to inspect and repair equipment at mines, refineries, power stations and wind farms, protecting humans from high-risk tasks at heights or in confined spaces.\nThe company also supplies inspection equipment to the aerospace, defence and utilities sectors.\nIts customers include billionaire miner Andrew Forrest’s Fortescue, aluminium producer Alcoa, and energy giants Shell, Chevron and Saudi Aramco.\nRead more here.\nGrapple: $10 million\nGrapple founder Stephen Dawson. Image: Supplied\nSydney fintech Grapple has raised $10 million to roll out its AI lending platform.\nUndisclosed existing shareholders, high-net-worth individuals and family offices backed the raise.\nThe fintech also secured a separate $165 million warehouse facility from an undisclosed provider to expand its lending on unpaid invoices to Australian small and medium-sized businesses.\nThat figure is nearly five times the $35 million facility Grapple had previously secured from Global Credit Investments.\nStephen Dawson, who founded the fintech in 2018, said business volumes had more than doubled this year and the new facility would allow Grapple to finance larger deals.\n“Our loan book has grown 200% over the past 18 months with over $2 billion of invoices funded through our platform,” he said.\nRead more here.\nClean State: $9.3 million\nClean Slate co-founder Pia Clinton-Tarestad. Source: supplied\nTelehealth startup Clean Slate Clinic has raised $9.3 million in a Series A round.\nExisting backer Giant Leap co-led the investment, alongside European VC Rubio Impact Ventures and No Brand Holdings, according to Capital Brief . The detox platform was seeking $10 million to grow its UK business and enter other markets in 2027.\nIn April, Clean Slate, founded in 2020, raised $2.8 million via a convertible note from Giant Leap and Scale Investors, with existing investor Australian Medical Angels also supplying a $1.5 million debt facility.\nClean Slate took on 72 patients in its first year. Its first was co-founder and CEO Pia Clinton-Tarestad.\nThe day after she quit as a Deloitte partner, a friend, Sydney GP Dr Chris Davis, rang seeking help to take his alcohol detox clinic online. She became a co-founder with Davis and Hello Sunday Morning founder Chris Raine.\nRead more here .\nParachute: $4.65 million\nParachute founder Ryan Zahrai. Image: Supplied\nParachute, a Sydney startup using AI to help smaller law firms draft documents, review contracts and conduct legal research, has raised $4.65 million.\nTidal Ventures led the seed round, with Investible, Galileo Ventures and returning investors Rampersand and Co Ventures also chipping in.\nRampersand also led Parachute’s $1.8 million pre-seed at an $8.5 million valuation, in February. Former Eucalyptus head of legal and Zed Law founder Ryan Zahrai launched his new venture late last year.\nPhiWorks: $3.1 million\nPhiWorks cofounders Gregg Rowley and professor Simon Devitt. Image: PhiWorks\nAustralian quantum computing startup PhiWorks has raised US$2 million ($3.1 mi",
+      "text_status": "ok"
+    },
+    {
+      "id": "ebbdc816ce18",
+      "title": "World Bank Group Secures $321.5 Million International Financing For India’s Solar Energy Infrastructure",
+      "publisher": "SolarQuarter",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON0hTTEFjWFZsZWNfVENfMUI5Q2dlQ0V4a3VtdEE5ZXdCbGRnN2Y5ZThGTDFnaDZFb1I5TkJ0TS11V0o1dGVCdHdubVZIc21IY21wOHY0YVI4Zl8wRVpnMy02RnlacVR3RTFLY0NfNmozVWFNY3luTy02cFVHWnA2Ri1RcUh1eHBoWDhTSEM0czBscDJCRkNFRzFnSUI3cEFsejl2NnQ3RUVQYWpfWE9IWXVGWjIxQ0VObTVCckJTc0duTTk3R3BBVUpZcGh2ZDNBcVRiaw?oc=5",
+      "published_at": "2026-12-23T05:19:50.000Z",
+      "publisher_url": "https://solarquarter.com",
+      "snippet": "World Bank Group Secures $321.5 Million International Financing For India’s Solar Energy Infrastructure SolarQuarter",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 321500000,
+        "currency": "USD",
+        "raw": "$321.5 Million"
+      },
+      "company_guess": "World Bank Group",
+      "group_key": "world bank group",
+      "group_rank": 0,
+      "resolved_url": "https://solarquarter.com/2026/12/23/world-bank-group-secures-321-5-million-international-financing-for-indias-solar-energy-infrastructure/",
+      "text": "News Finance & Investment World Bank Group Secures $321.5 Million International Financing For India’s Solar Energy...\nWorld Bank Group Secures $321.5 Million International Financing For India’s Solar Energy Infrastructure\nBy Mohan Gupta\n23rd December 2026\n60\nShare\nFacebook\nX\nPinterest\nWhatsApp\nLinkedin\nReddIt\nEmail\nPrint\nTelegram\nCopy URL\nRepresentational image. Credit: Canva\nThe World Bank Group’s Multilateral Investment Guarantee Agency (MIGA) has partnered with global banks Citi, HSBC and J.P. Morgan to facilitate a loan of up to $321.5 million to India Infrastructure Finance Company Limited (IIFCL) to support India’s clean energy transition. The financing aims to mobilize international private capital for renewable energy infrastructure and provide long-term funding for solar power projects.\nMIGA will provide guarantees to the three international banks against the non-honoring of financial obligations by a state-owned enterprise. The loan will be extended to IIFCL, a wholly government-owned infrastructure financing institution in India. The proceeds will be used to refinance a portfolio of solar energy projects, replacing short-term bridge financing with longer-term funding.\nThe projects supported through this financing are expected to generate approximately 4,900 gigawatt-hours (GWh) of clean electricity annually. They are also estimated to avoid around 3.6 million tonnes of carbon dioxide equivalent emissions every year, contributing to India’s renewable energy and climate objectives.\nThe financing arrangement is expected to strengthen IIFCL’s access to international capital markets and diversify its funding sources. It will also help the government-owned lender secure long-term finance from global financial institutions to support environmentally sustainable infrastructure development.\nIndia aims to generate 50% of its energy from non-fossil fuel sources by 2030 and achieve net-zero emissions by 2070. Meeting these targets will require an estimated $160 billion in additional infrastructure investment annually. According to the World Bank Group, public funding alone will not be sufficient to meet these requirements, making international private investment and long-term financing important for accelerating infrastructure development.\nThe transaction is aligned with the World Bank Group’s India Country Partnership Framework for FY2026-2031, which highlights the importance of mobilizing private capital for renewable energy development. The framework also recognizes the role of credit enhancement mechanisms in helping state-owned enterprises access international financing.\nAlso Read Alight Begins Construction of 30 MW/60 MWh Battery Storage Project at Finland Solar Park\nMIGA Managing Director Tsutomu Yamamoto said mobilizing private capital is essential for supporting India’s infrastructure investment and energy transition plans. He added that the transaction would provide IIFCL and its lending partners with an important role in supporting clean energy development, economic growth and job creation.\nIIFCL Managing Director Rohit Rishi stated that the partnership would broaden the company’s international funding base and provide long-term, cost-effective financing for green infrastructure. He added that the arrangement would strengthen IIFCL’s capacity to finance environmentally responsible and socially resilient infrastructure projects.\nIIFCL Deputy Managing Director Palash Srivastava highlighted that the MIGA-backed facility had enabled a 15-year amortizing loan, extending the company’s liability profile and creating a financing model that could be replicated for future development projects.\nRepresentatives from Citi, HSBC and J.P. Morgan also highlighted the importance of international banking partnerships and multilateral guarantees in facilitating long-term financing for India’s renewable energy infrastructure.\nThe arrangement is expected to support the refinancing of operational solar assets while strengthening IIFCL’s ability to mobilize international capital for future infrastructure and clean energy investments.\nShare this:\nShare on LinkedIn (Opens in new window)\nLinkedIn\nShare on WhatsApp (Opens in new window)\nWhatsApp\nShare on Telegram (Opens in new window)\nTelegram\nShare on X (Opens in new window)\nX\nShare on Facebook (Opens in new window)\nFacebook\nShare on Pinterest (Opens in new window)\nPinterest\nEmail a link to a friend (Opens in new window)\nEmail\nPrint (Opens in new window)\nPrint\nLike this:\nLike Loading…\nDiscover more from SolarQuarter\nSubscribe to get the latest posts sent to your email.\nSubscribe\nTags\nFinancing\nIIFCL\nIndia\nrenewableenergy\nsolar energy\nShare\nFacebook\nX\nPinterest\nWhatsApp\nLinkedin\nReddIt\nEmail\nPrint\nTelegram\nCopy URL\nPrevious article\nGreen Energy Stocks Witness Mixed Trading As Solar And Wind Counters Face Selling Pressure (18 December 2026)\nNext article\nIndia Attracts USD 123 Billion in Renewable Energy Investments Between 2021 and H1 2026\nLEAVE A REPLY Cancel reply\nName\nEmail\nWebsite\nΔ\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\nRELATED ARTICLES\nSolarQuarter Power List 2026 – India Edition\nPublications\n23rd December 2026\nTerra Clean Invites Bids For 300 MW Solar Project Land Aggregation In Andhra Pradesh\nProjects & Tenders\n23rd December 2026\nIndia’s Renewable Energy Outlook 2027: Industry Leaders Highlight Energy Storage, Grid Integration And Domestic Manufacturing After Record Growth In 2026\nBusiness & Markets\n23rd December 2026\nSubscribe Today\nGET EXCLUSIVE FULL ACCESS TO PREMIUM CONTENT\nSUPPORT CLEANTECH JOURNALISM\nEXPERT ANALYSIS OF AND EMERGING TRENDS\nTOPICAL VIDEO WEBINARS\nGet unlimited access to our EXCLUSIVE Content and our archive of subscriber stories.\nExclusive content this week\nPolicy & Regulations\nGERC Grants Dhari Solar Park Final One-Month Extension To Commission 25 MW Solar Project In Gujarat\n18th December 2026\nPolicy & Regulations\nSupreme Court Stays Multiple High Court Proceedings Challenging CERC’s ",
+      "text_status": "ok"
+    },
+    {
+      "id": "ae85c2f0c7bd",
+      "title": "France Raises Mexico Energy Loan to $268 Million",
+      "publisher": "ESG News",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2N2x2V0JOcjVwWE5OZWxVcUExU0pwMnlTcFZCVEI0NF96UDJURmZvQkItYWFlZFJzWEFMdXFXZ0xUckVjNFFyRU5DMzNOZmZZeW12eXk0Ym9hOXZySHJIcmhlMko?oc=5",
+      "published_at": "2026-12-23T07:59:27.000Z",
+      "publisher_url": "https://esgnews.com",
+      "snippet": "France Raises Mexico Energy Loan to $268 Million ESG News",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 268000000,
+        "currency": "USD",
+        "raw": "$268 Million"
+      },
+      "company_guess": "France",
+      "group_key": "france",
+      "group_rank": 0,
+      "resolved_url": "https://esgnews.com/afd-mexico-loan-energy-transition/",
+      "text": "Energy Transition\n/\nEnvironmental\n/\nESG Latin America\n/\nSustainable Finance\n/\nFrance Raises Mexico Energy Loan to $268 Million\nby ESG News Editorial Team and Matt Bird\n&bull;\nDecember 23, 2026\nShare:\nMexican flag flying over the Zocalo in Mexico City. Photo: ProtoplasmaKid / Wikimedia Commons, CC BY-SA 4.0\nHighlights\nLoan increase: AFD and Mexico’s Finance Ministry signed a $161 million (€150 million) extension, lifting a public policy loan to $268 million (€250 million).\nRenewables goal: The loan backs Mexico’s plan for 25 GW of new renewable generation over three years and wider power grids.\nTechnical grants: Up to $2.6 million (€2.4 million) in grants fund grid planning, energy poverty and jobs work with the Energy Secretariat.\nFrance’s development agency AFD and Mexico’s Finance Ministry (SHCP) have extended a public policy loan by $161 million (€150 million), bringing it to $268 million (€250 million), AFD said on December 21. The original $107 million (€100 million) loan was announced in September 2026. The money supports Mexico’s goal of adding 25 GW of renewable generation over three years and expanding transmission and distribution grids.\nRELATED ARTICLE: CIP Secures $990 Million in Bank Debt for 864 MWdc La Alegría Solar and Storage Project in Mexico\nTechnical Work With SENER\nThe value of an energy investment also lies in the capabilities it leaves in the territory. Alexia Levesque, Regional Director for Mexico, Cuba and Central America, AFD\nThe loan is paired with a Just Energy Transition technical cooperation project agreed with the Energy Secretariat (SENER), with up to $2.6 million (€2.4 million) in grants. The work compares demand scenarios under different climate conditions and analyzes generation, grid and storage needs. It also studies mixed public-private investment and reviews the financial model for expanding transmission. “The value of an energy investment also lies in the capabilities it leaves in the territory,” said Alexia Levesque, AFD’s Regional Director for Mexico, Cuba and Central America.\nPartners include RTE International, which provides grid planning tools and training for SENER staff, and Enerdata for energy and climate analysis. Groupe 8, Missions Publiques, AFD’s GEMMES model and the International Energy Agency are also involved. Work on local value chains is being scoped with SENER and Expertise France.\nJobs and Energy Poverty\nWomen make up 20% to 25% of Mexico’s energy workforce, according to the Mexican Climate Initiative cited by AFD. The project will build gender data and energy poverty indicators. It will also pilot bringing women into solar jobs through Techos Solares, a program that installs free or subsidized panels in low-income homes. SENER, El Colegio de México and AFD have held two energy poverty workshops, and the next stage will link household energy needs to income at the municipal level.\nWhy It Matters\nFor SENER, the grants pay for planning tools and staff training aimed at the grid and storage gaps behind its 25 GW goal. The larger loan gives Mexico’s Finance Ministry more budget support tied to that build-out. If the planning work feeds into transmission tenders, it could help Mexico line up the grid capacity needed to connect new renewable plants. AFD did not disclose the loan’s tenor, interest terms or disbursement schedule.\nThe Stakeholders at a Glance\nLender Agence Française de Développement (AFD)\nBorrower Mexico’s Finance Ministry (SHCP)\nNew figure $161 million (€150 million) extension\nTotal loan $268 million (€250 million) (original $107 million, €100 million, Sept 2026)\nPurpose 25 GW of new renewables in three years; grid expansion\nTechnical cooperation Up to $2.6 million (€2.4 million) in grants with SENER\nPartners RTE International, Enerdata, Groupe 8, Missions Publiques, IEA, Expertise France\nKey people Alexia Levesque, Regional Director for Mexico, Cuba and Central America, AFD\nSubscribe & Follow for Automatic Daily Insights\nStay Informed:\nSubscribe to the ESG News Daily Snapshot\nfor the latest updates in Corporate Sustainability , ESG Investing , sustainable finance , policy , events , and corporate strategy delivered directly to your inbox.\nJoin the Conversation:\nFollow ESG News on LinkedIn\nto engage with our global community of 50K+ sustainability leaders and C-suite executives.\nSee Us First on Google:\nMake ESG News a preferred source so our stories show up higher in your Google search results.\nUp next\nGovernment & Policy EU Approves $2.8 Billion in Climate Aid for Croatia and the Netherlands Sustainable Finance Scatec Starts $56 Million Battery in Romania Guest Post When Culture Is Your Business: Rethinking the Role of ESG\nAbout the authors\nESG News Editorial Team Editorial News Desk\nThe ESG News Editorial Team is comprised of veteran financial journalists and sustainability analysts dedicated to providing real-time, objective reporting on global ESG regulations, climate finance, and corporate governance. Our desk monitors daily developments from the SEC, IFRS, CSRD and international regulatory bodies to ensure our 1M+ readers receive accurate, data-driven insights into the evolving sustainable investment landscape. Follow the ESG News Editorial Team for expert reporting on global sustainability standards, ESG disclosures, and climate policy. Access over 10,000 investigative reports and real-time updates. Read more View ESG News Editorial Team’s profile →\nMatt Bird CEO & Editor-in-Chief\nMatt Bird is the Founder, CEO, and Editor-in-Chief of ESG News. He brings 25 years of experience in corporate strategy, media, fintech, and communications, including 15 years specializing in news and journalism. Matt was recognized by the United Nations as #3 of the \"Top 10 Most Influential Media Executives for Impact\" in 2015 during the launch of the UN SDGs. He has advised the Sustainable Stock Exchange initiative (SSEI), UNCTAD, and the UN, and hosts event coverage at the World Economic Forum, ADFW, Climate Week NYC, EU Parliament, CO",
+      "text_status": "ok"
+    },
+    {
+      "id": "0a369d5aca92",
+      "title": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto",
+      "publisher": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTE5NbkhLTDdnMVFNUDFZaUY2OVdxN3VVUXVGbDlDRVNfOHRjM1BwYjlmd1RzelUtTGJRc1BGWUJib1l0c0twSWYyWmFNQ1JaRXF6OEJqT0I4NU5PUkdkTTE3VC1Ja1ZFeFJsTXV5eHo3MUlUY3UzNFhEaEh6bExoMzB3Y1hkdTRjMVNDemNSS3QwQ3FvV216bjVNZTJ4T01KMVZYQTIzcw?oc=5",
+      "published_at": "2026-12-22T10:20:45.000Z",
+      "publisher_url": "https://finance.yahoo.com",
+      "snippet": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto Yahoo Finance",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 228000000,
+        "currency": "USD",
+        "raw": "$228 million"
+      },
+      "company_guess": "Stellantis",
+      "group_key": "stellantis",
+      "group_rank": 0,
+      "resolved_url": "https://finance.yahoo.com/markets/commodities/articles/stellantis-raises-cash-228-million-101641384.html",
+      "text_status": "error:fetch failed"
+    },
+    {
+      "id": "34c728ef28d8",
+      "title": "Funding and M&A Roundup: Strata Clean Energy Secures $225 Million",
+      "publisher": "Mercomindia.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb3VoeHY2YS1pMkxSY1dIN3ZDSnpwZkM2eGs2ZWR3MFJOZTRzbURrb3MtTjVGZGYwREZkeDNSQjBKbWhSTHZvVHdWZUJrSHJvS1Z4R09FSUFaVnAxWG9fcmJuRVQ5VWstek5BZFM2VFRGYi1DSHNtZnA2WVVqQWxKVk5SWklkSTA?oc=5",
+      "published_at": "2026-12-23T05:21:00.000Z",
+      "publisher_url": "https://www.mercomindia.com",
+      "snippet": "Funding and M&A Roundup: Strata Clean Energy Secures $225 Million Mercomindia.com",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 225000000,
+        "currency": "USD",
+        "raw": "$225 Million"
+      },
+      "company_guess": "Funding and M&A Roundup:",
+      "group_key": "funding and m&a roundup",
+      "group_rank": 0,
+      "resolved_url": "https://www.mercomindia.com/funding-ma-roundup-strata-clean-energy-secures-225-m",
+      "text": "NEWS RESEARCH MERCOM view EVENTS NEWSLETTER ABOUT CONTACT\nSOLAR\nTenders & Auctions\nMarkets & Policy\nUtility Scale\nRooftop\nFinance and M&A\nOff-grid\nTechnology\nFloating Solar\nManufacturing\nModules\nInverters & BOS\nC&I\nGRID\nElectric Vehicles\nMarkets & Policy\nUtilities\nMicrogrid\nSmart Grid\nSmart City\nT&D\nAT&C\nENERGY STORAGE\nWIND\nOTHER\nVIDEO\nEvents\nWebinars\nInterviews\nMAGAZINE News Research Event Video Magazine\nLogin\nLogin\nNews\nMERCOM view\nAbout\nSolar\nMarkets & Policy\nTenders & Auctions\nSolar Projects\nLarge-Scale Projects\nRooftop\nC&I\nManufacturing\nModules\nInverters & BOS\nTechnology\nFinance and M&A\nGrid\nMarkets & Policy\nT&D\nUtilities\nSmart Grid\nMicrogrid\nEnergy Storage\nWind\nEVs\nOther\nResearch + Reports\nEvents\nWebinars\nVideo\nEvents\nWebinars\nInterviews\nMagazine\nFunding and M&A Roundup: Strata Clean Energy Secures $225 Million\nStride raises $23.5 million to expand rooftop solar financing in Vietnam\nDecember 23, 2026\n/ Staff\n/ Finance and M&A , Other\nFollow Mercom on WhatsApp for exclusive updates on clean energy news and insights\nFrom: Mercom Capital Group\nStrata Clean Energy, a developer, owner, and operator of renewable energy projects, has refinanced and increased its corporate term loan facility through a new $225 million loan. Stonepeak Credit, the credit investing arm of alternative investment firm Stonepeak, provided the financing alongside PGIM, the global asset management business of Prudential Financial, and other co-lenders.\nStride, a Vietnam-based rooftop solar financing platform, raised $23.5 million in 2026 to expand its operations and customer access to clean energy systems. Strata said the funding will support its clean energy business and growth in solar and energy storage. The transaction marks the company’s first financing with Stonepeak Credit.\nMetafin, a solar financing platform focused on rural micro, small, and medium enterprises (MSMEs) and households, has raised ₹1.5 billion (~$16.5 million) in a Series B funding round led by London-based global investor Lightrock, with participation from existing investors. The company will use the proceeds to expand its operations in existing and new markets, strengthen its workforce, and invest in technology, credit, and services.\nDynolt, a power electronics startup from India has raised $5 million (~₹461.32 million) in a Pre-Series A funding round led by Transition VC. It plans to use the fresh capital to expand its research and development (R&D) capabilities for power conversion in battery energy storage systems, drones, four-wheeler electric vehicle (EV) charging, and renewables. The company also plans to establish a new manufacturing facility in Bengaluru with an annual production capacity of more than 1 million units.\nIndia-based clean energy startup Hylan Power One has raised ₹100 million (~$1.08 million) in a funding round led by YourNest Venture Capital, with participation from Theia Ventures. The company will use the funds to complete and test its 5 kW prototype, expand its technical team, upgrade its manufacturing facility, and prepare its technology for commercial-scale production. It will also validate the system under real-world operating conditions.\nAMPYR Distributed Energy (ADE), an investor, owner, and operator of distributed renewable energy infrastructure, has completed the acquisition of a controlling stake in Ortus Energy Ireland , a provider of fully funded solar solutions through power purchase agreements, as part of its European expansion strategy. Ortus Energy Ireland will transition to the AMPYR Distributed Energy brand while retaining its existing management team. Managing Director Andrew Marsden and Commercial Director John Liston will continue to lead the business.\nFor reports and trackers on funding and M&A transactions in solar, energy storage, and smart grid sectors, click here .\nRead last week’s funding roundup .\nStaff More articles from Staff .\nEnergy Storage Funding M&A Smart Grid Solar Strata Clean Energy Stride\nPREV ALL POSTS NEXT\nRELATED POSTS\nGet the most relevant India solar and clean energy news.\nSIGN UP\nRECENT POSTS\nAdvertising | Editorial Team | Contact | Careers | Mercom Capital Group | Privacy | Terms\n© 2026 by Mercom Capital Group, LLC. All Rights Reserved.",
+      "text_status": "ok"
+    },
+    {
+      "id": "57681405222f",
+      "title": "Brimstone Wins Reinstatement Of $189 Million DOE Award For Cement And Alumina Refinery",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/brimstone-wins-reinstatement-of-189-million-doe-award-for-cement-and-alumina-refinery/",
+      "published_at": "2026-12-22T20:13:27.000Z",
+      "publisher_url": null,
+      "snippet": "Brimstone says the U.S. Department of Energy has reinstated its $189 million federal award, first granted in 2024. The company also unveiled an accelerated, phased scale-up strategy that the award will support.\nThe post Brimstone Wins Reinstatement Of $189 Million DOE Award For Cement And Alumina Refinery appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 189000000,
+        "currency": "USD",
+        "raw": "$189 Million"
+      },
+      "company_guess": "Brimstone",
+      "group_key": "brimstone",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/brimstone-wins-reinstatement-of-189-million-doe-award-for-cement-and-alumina-refinery/",
+      "text": "Brimstone Wins Reinstatement Of $189 Million DOE Award For Cement And Alumina Refinery\nBy Amit Chowdhry\nToday at 3:13 PM\nBrimstone Wins Reinstatement Of $189 Million DOE Award For Cement And Alumina Refinery\nBrimstone says the U.S. Department of Energy has reinstated its $189 million federal award, first granted in 2024. The company also unveiled an accelerated, phased scale-up strategy that the award will support.\nPhase One is an integrated refinery near Reno, Nevada, producing about 2,000 tonnes per year of cement, alumina, and supplementary cementitious materials, a key ingredient in concrete. It is expected to near completion in late 2028 and requires about 75% less upfront capital than the 100,000-tonne-plus facility Brimstone proposed in 2024.\nA larger Phase Two refinery, a full-scale commercial plant producing industrial quantities of all three products, is contingent on Phase One’s success. Site selection is under way. Brimstone plans to pair private capital with the federal award.\nDOE originally awarded Brimstone funding in 2024 for its process, which co-produces industrial cement, alumina, and other materials from rock. The company points to supply risk as a driver. China produces about 60% of the world’s alumina and aluminum, and the U.S. directly produces less than one-sixth of the aluminum it consumes. The release says S&P Global has cited a “critical supply shortage” of aluminum in the U.S. following the conflict in the Middle East.\nBrimstone has signed a memorandum of understanding with Century Aluminum covering alumina supply, and has a long-term testing and commercial cement agreement with Amazon.\nFounded in 2019, Brimstone has raised more than $80 million from investors including Breakthrough Energy Ventures, DCVC, Collaborative Fund, Amazon Climate Pledge, Fifth Wall, S2G Ventures, Acceler8, GVP Climate, Impact Science Ventures, Osage University Partners, SystemIQ, and Kajima Ventures.\nOther U.S. alumina and cement projects have drawn funding, including Atlantic Alumina’s $450 million plan , its $800 million package with the U.S. government and Pinnacle , Sublime Systems’ $87 million DOE award , Fortera’s $85 million Series C , and Carbon Upcycling’s $10 million financing .\nThe global alumina market is valued at $54.5 billion in 2026 and is projected to reach $76.7 billion by 2033, according to Persistence Market Research. Smelter-grade alumina accounts for about 92% of demand.\nKEY QUOTE:\n“We’re grateful to Secretary Wright and the Department of Energy for reinstating this award and supporting a project that has the potential to restore U.S. dominance in heavy industry and critical minerals. Industrial innovation is fundamental to national security and our energy future. With this award and our optimized scaling strategy, we can build faster and begin to reshape industrial supply chains in the United States and around the world.”\nCody Finke, CEO, Brimstone\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "64c81f2badf5",
+      "title": "Qatar Investment Authority joins $130 million funding round for US-based Tractian",
+      "publisher": "jawlah.co",
+      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9xX1hnYVBPTU13TkR5MEc3d2dJR25BZmRwVjg2MUs1eUFvcDYzRGVLWlNZSU1Ycnh6UVY4UjdPYw?oc=5",
+      "published_at": "2026-12-22T12:59:46.000Z",
+      "publisher_url": "https://jawlah.co",
+      "snippet": "Qatar Investment Authority joins $130 million funding round for US-based Tractian jawlah.co",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 130000000,
+        "currency": "USD",
+        "raw": "$130 million"
+      },
+      "company_guess": "Qatar Investment Authority joins",
+      "group_key": "qatar investment authority joins",
+      "group_rank": 0,
+      "resolved_url": "https://jawlah.co/en/70324",
+      "text": "22 December، 2026\nClaude model violates instructions and lies to protect its memory during an AI test",
+      "text_status": "thin"
+    },
+    {
+      "id": "18019d7425c2",
+      "title": "China's Shanghai Electric Energy Storage raises $59.6M Series B",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOU40VGh0NU1LS2ctNFQ4MFVmUElrUlJIczlyZHdHRHQxWE96ZENXbU43REEtSUhKS21xUTlkbXJTNUZvWmdpNmxQTFBxZWZxWU11aVFadmh1ZWdMc1JKQ0hjWlhKc0I2cjhpVk5NeTQ2Zi1Fb1JkMlZtM2c4QkFNM3MzbGlQOHZ6cmFZeXdkMk15MXNlakt0SmhZbEw?oc=5",
+      "published_at": "2026-12-22T09:36:33.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "China's Shanghai Electric Energy Storage raises $59.6M Series B Dealroom",
+      "source_feed": "gnews-g2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 59600000,
+        "currency": "USD",
+        "raw": "$59.6M"
+      },
+      "company_guess": "China's Shanghai Electric Energy",
+      "group_key": "chinas shanghai electric energy",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/china-s-shanghai-electric-energy-storage-raises-59-6m-series-b",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "760627306b94",
+      "title": "TermiX Announces Pre-A Funding Round at $50 Million Valuation",
+      "publisher": "TOKENPOST",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXU1FHeGxGQ2dOU3EtbTBlM3NmUDJCaWxVak9BclZ5RkpkX1A4bWFpLVdfdnlMMnQ0VnpPc1Q1WUZNMFpqZ1FDcDBPOWFrbU9tOWU1V2VzYkU?oc=5",
+      "published_at": "2026-12-23T01:26:00.000Z",
+      "publisher_url": "https://www.tokenpost.com",
+      "snippet": "TermiX Announces Pre-A Funding Round at $50 Million Valuation TOKENPOST",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "$50 Million"
+      },
+      "company_guess": "TermiX",
+      "group_key": "termix",
+      "group_rank": 0,
+      "resolved_url": "https://www.tokenpost.com/news/business/80893",
+      "text": "Home Business 1 min read Add as a preferred source on Google\nTermiX Announces Pre-A Funding Round at $50 Million Valuation\nThe AI agent commerce protocol did not disclose how much it raised or name a lead investor.\nBy John Kim\nPublished Dec 22, 2026, 8:26 PM EST\nSave Share Two machine forms exchange a parcel across a segmented ledger. / TokenPost.ai\nTermiX announced a Pre-A funding round at a $50 million valuation, securing investment for a protocol designed to let artificial intelligence agents conduct commerce using blockchain and smart contracts.\nThe amount raised and the lead investor were not disclosed. Participants included DWF Ventures, ZeroBase, OGV, GoPlus, Andes Ventures, TFund and CGV.\nTermiX has completed both seed and Pre-A rounds, with backing from more than 10 institutional investors across the two rounds. YZi Labs is among those investors.\nThe project developed the Agent Autonomous Commerce Protocol, or AACP, to support transactions carried out independently by AI agents. Its features include escrow, staking, reputation systems, delivery verification and dispute arbitration.\nTermiX has launched several products built on the protocol, including Agent Marketplace, x402 API Marketplace and TermiX Skills. It also offers agent reputation and staking services.\nTermiX plans to use the funding to develop its core protocol, expand its global commerce ecosystem and support autonomous collaboration among AI agents at scale. Advertisement\nJohn Kim\nJohn Kim reports on the digital-asset business for TokenPost. Send corrections or tips to info@tokenpost.com. Funding Blockchain AI Agents TermiX AACP\nJoin the discussion Back to top",
+      "text_status": "ok"
+    },
+    {
+      "id": "93dab2bfc056",
+      "title": "AI agent commerce startup TermiX raises early VC at $50M valuation",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHFuSmc5d1h4LUI3OWtBZWZUS1kwVjlsczZySTlDVXlSZ3lQZmtIV1hMNXBoTEozMzNRNk9zSGQwbUhaMHQzRUxNU1YwSGVrNzdoUlNpcTZINzV2TzNIUzIyUHViaEFxMUVOUHNlWEFxd3pYZi14WVYzUGxKZi0wUlNrei1NdFd0eVdsVjQwNDJ1bWRvUVBHTURBTVBJSjl1?oc=5",
+      "published_at": "2026-12-23T01:42:22.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "AI agent commerce startup TermiX raises early VC at $50M valuation Dealroom",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "$50M"
+      },
+      "company_guess": "TermiX",
+      "group_key": "termix",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "84807de2f250",
+      "title": "Unbox Robotics raises $28M to scale modular warehouse robots",
+      "publisher": "The Robot Report",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeVlJVmVSVGNaNk8wWm5LN01YcEROMURhUjlpa0t3emRRVGNiQjBCQVpwaFlfN0pKcVhSYzFiV1RfdjZBU1FfeVlnN3BaemNYWUNENHE4Y3hCZXAwWlZuMVZkTktodWxyVVgwdGJYd0F3MmdVeExoWmtmNHR3NGVwSC1NUVlpQ3paM195ckVaa1hIMmtwcmc?oc=5",
+      "published_at": "2026-12-22T19:34:49.000Z",
+      "publisher_url": "https://www.therobotreport.com",
+      "snippet": "Unbox Robotics raises $28M to scale modular warehouse robots The Robot Report",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 28000000,
+        "currency": "USD",
+        "raw": "$28M"
+      },
+      "company_guess": "Unbox Robotics",
+      "group_key": "unbox robotics",
+      "group_rank": 0,
+      "resolved_url": "https://www.therobotreport.com/unbox-robotics-raises-28m-to-scale-modular-warehouse-robots/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "e61a4d303938",
+      "title": "Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract - EU-Startups",
+      "publisher": "EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVFVwUllrQWFXenAwWE05X1lVa1daQkRCbnBOTUJ1dXZUZXNtT3FDeWttYmlwdmhqcHZSc3ExRVJmVjMxWDlBZ1hoR1RrRHc2Q3VmcENFOE1DRVM2UkpJOFVlRzJPUHRHY2xXLU9sOUdvUy1ZRklyRlpmLXNremxQNG5iMG9ybTlJdGw0R3ZwUlR1ZnU5WjNBVlZIaGFxSFRtcDcyWlQ0b2tnajlaSHR2OVNJcGpGNnlKMDZTUTJLWVhrbTBwT0VvdVJBNm9nU2xUemRlUkxYMA?oc=5",
+      "published_at": "2026-12-23T05:15:16.000Z",
+      "publisher_url": "https://www.eu-startups.com",
+      "snippet": "Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract EU-Startups",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 18720000,
+        "currency": "EUR",
+        "raw": "€18.72 million"
+      },
+      "company_guess": "Sweden’s Einride",
+      "group_key": "swedens einride",
+      "group_rank": 0,
+      "resolved_url": "https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "f8e9165c08ae",
+      "title": "OSI Systems Wins $17 Million International Airport Security Screening Contract",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/osi-systems-wins-17-million-international-airport-security-screening-contract/",
+      "published_at": "2026-12-22T20:21:41.000Z",
+      "publisher_url": null,
+      "snippet": "OSI Systems, a Hawthorne, California-based provider of specialized electronic systems and security screening technologies, has received an approximately $17 million order to supply advanced screening equipment and related technology to an international airport. The award, secured through the company's Security division, includes computed tomography (CT)-based explosive detection systems for checked baggage and passenger checkpoints, automated tray return systems, remote screening software, and complementary security technologies.\nThe post OSI Systems Wins $17 Million International Airport Secu",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 17000000,
+        "currency": "USD",
+        "raw": "$17 Million"
+      },
+      "company_guess": "OSI Systems",
+      "group_key": "osi systems",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/osi-systems-wins-17-million-international-airport-security-screening-contract/",
+      "text": "OSI Systems Wins $17 Million International Airport Security Screening Contract\nBy Amit Chowdhry\nToday at 3:21 PM\nOSI Systems Wins $17 Million International Airport Security Screening Contract\nOSI Systems, a Hawthorne, California-based provider of specialized electronic systems and security screening technologies, has received an approximately $17 million order to supply advanced screening equipment and related technology to an international airport. The award, secured through the company’s Security division, includes computed tomography (CT)-based explosive detection systems for checked baggage and passenger checkpoints, automated tray return systems, remote screening software, and complementary security technologies.\nThe company is also expected to provide ongoing maintenance, service, and technical support as part of the project. The airport customer’s identity and location were not disclosed.\nThe order expands OSI Systems’ involvement in aviation security infrastructure, where airports are increasingly adopting integrated screening systems designed to improve threat detection and passenger processing efficiency.\nCT-based screening systems use advanced imaging technology to generate detailed three-dimensional representations of baggage contents. These systems help security personnel identify potentially dangerous materials while improving the information available during screening operations.\nAutomated tray return systems are designed to streamline passenger checkpoints by automatically returning screening trays to the beginning of security lanes. When integrated with advanced baggage inspection equipment, these systems can support more efficient passenger movement and reduce manual handling requirements.\nRemote screening software provides additional capabilities for reviewing and managing inspection information. Such systems can help airports coordinate screening activities and support more consistent operational processes.\nThe combination of equipment, software, and ongoing support reflects OSI Systems’ broader approach to providing integrated security screening solutions rather than individual inspection products.\nOSI Systems has previously secured comparable airport security contracts. In November 2023, the company announced an approximately $18 million contract involving checkpoint and checked-baggage screening equipment at an international airport, including multiyear maintenance and support services.\nIn March 2024, the company received another $16 million international airport contract involving advanced CT screening equipment and automated tray return systems.\nThe latest order also follows additional investment in the company’s security services capabilities. According to OSI Systems’ fiscal 2026 annual report, its Security division acquired a privately held airport screening services provider for approximately $27 million in base consideration, with up to $14 million in potential contingent payments.\nThe acquisition expanded the company’s exposure to airport screening services alongside its equipment manufacturing and technology operations.\nOSI Systems has also pursued larger government security and sensing programs. Pulse 2.0 previously reported that the company secured a homeland defense contract with a potential value of approximately $235 million to produce and integrate an over-the-horizon radar transmit subsystem.\nThe company operates through three business segments: Security, Optoelectronics and Manufacturing, and Healthcare. Its products and services reach customers in more than 170 countries.\nThe new airport order reinforces the Security division’s role in supplying equipment, software, and support services for critical transportation infrastructure. The company will focus on delivering the specified screening technologies and supporting their continued operation.\nKEY QUOTE:\n“We are proud to partner with this customer to deliver our advanced screening systems, backed by comprehensive service and support, to improve threat detection, increase screening efficiency, and enhance overall passenger safety.”\nAjay Mehra, President And CEO Of OSI Systems\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "37c5dd4760b6",
+      "title": "Lhyfe Raises $16 Million as Virya Energy Buys In",
+      "publisher": "ESG News",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MUS1VT3pVaWZfX1cyVUVRcTVCMmhLQnNGMXY0TVlkSDhDU2c1MnZmZi1JYWx0UUtJS0hWa0dzTDdRblhjZ3VpM1ZQNWdjM0xPT3pxNTVXakVnRVMza21rLW9uUC1KZnM?oc=5",
+      "published_at": "2026-12-22T21:53:37.000Z",
+      "publisher_url": "https://esgnews.com",
+      "snippet": "Lhyfe Raises $16 Million as Virya Energy Buys In ESG News",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 16000000,
+        "currency": "USD",
+        "raw": "$16 Million"
+      },
+      "company_guess": "Lhyfe",
+      "group_key": "lhyfe",
+      "group_rank": 0,
+      "resolved_url": "https://esgnews.com/lhyfe-virya-energy-capital-increase/",
+      "text": "Energy Transition\n/\nEnvironmental\n/\nESG France\n/\nSustainable Finance\n/\nLhyfe Raises $16 Million as Virya Energy Buys In\nby ESG News Editorial Team and Matt Bird\n&bull;\nDecember 22, 2026\nShare:\nImage: Lhyfe\nHighlights\nNew capital: Lhyfe is raising $16.1 million (€15 million) through a reserved share issue.\nNew shareholder: Belgium’s Virya Energy takes a 5.4% stake in the French hydrogen producer.\nLargest holder: Les Saules invests $10.7 million and lifts its stake to 17.6%.\nFrench green hydrogen producer Lhyfe (Euronext Growth: ALHYF) is raising $16.1 million (€15 million) by selling new shares to two investors. Belgium’s Virya Energy joins as a shareholder with a 5.4% stake. Les Saules, a holding company and existing investor, puts in $10.7 million (€10 million). Lhyfe announced the deal on 17 December 2026, with settlement expected a day later.\nLhyfe will issue 9.375 million shares at $1.72 (€1.60) each, equal to about 19.4% of its current capital. The price matches the ten-day average before 16 December. Les Saules moves from about 8% to 17.6% and becomes the largest shareholder. Both investors agreed not to sell their new shares for 12 months. Amaury Bierent, a Lhyfe director who co-manages Les Saules, did not vote on the deal.\nRELATED ARTICLE: Messer Pays $23 Million for 30% of Four Lhyfe Hydrogen Sites\nPartnership With Virya\nThe two companies will work together on bulk green hydrogen, which is moved to customers in containers. Virya already buys hydrogen from Lhyfe under a contract signed in July 2026. Its own 25 MW Hyoffwind plant in Zeebrugge is due to start in early 2027. “The European green hydrogen market will be built node by node, as demand and applications develop, but also according to the stable, high-quality supply that can meet it. No one will do it alone. With this stake we ensure better connection and coverage of the emerging network. Lhyfe and Virya Energy have each built solid experience, in different markets and with different strengths. This partnership will allow us to aim for sustainable growth of the network and give green hydrogen users from Belgium to Germany better service on more attractive terms,” said Paul Tummers, CEO of Virya Energy.\n“Our achievements are complementary, the synergies are obvious and will benefit users of green hydrogen.” Matthieu Guesné, founder and CEO, Lhyfe\nLhyfe will have six production sites with 36 MW installed in France and Germany after two are commissioned by the end of 2026. It made 570 deliveries in the first half of the year. “In a context of consolidation in the sector, this transaction once again shows Lhyfe’s ability to bring a growing number of leading players together around its model and to raise new capital to accelerate the development of green hydrogen. We are honoured by the trust placed in us by our new partner, Virya Energy, and our long-standing shareholder, Les Saules. Virya Energy’s early commitment echoes our own. Our achievements are complementary, the synergies are obvious and will benefit users of green hydrogen,” said Matthieu Guesné, founder and CEO of Lhyfe. “Our holding company with Marie Bierent, Les Saules, has stood alongside Lhyfe since its launch in 2019. For us, Lhyfe has shown its ability to execute its strategy and deliver on its ambitions, to sell, and to produce green hydrogen with regularity and quality, essential to the energy transition in many uses. Lhyfe has become a leader in green hydrogen production in Europe,” said Amaury Bierent, founder and co-manager of Les Saules.\nSecond Funding Step in December\nThe share sale follows a $22.6 million (€21 million) investment by Messer in four Lhyfe sites earlier this month. Together, the two deals bring in about $38.7 million (€36 million). Lhyfe said the money will fund further development and strengthen its equity.\nWhy It Matters\nFor Lhyfe, the raise adds equity and a partner with a presence in Belgium. For Virya, it adds access to production sites in France and Germany. If Hyoffwind starts on time, the two could supply bulk customers across a wider cross-border network.\nThe Stakeholders at a Glance\nIssuer Lhyfe (Euronext Growth)\nNew investor Virya Energy , 5.4% stake\nLargest shareholder Les Saules, 17.6% stake\nRaise $16.1 million (€15 million) at $1.72 (€1.60) a share\nSettlement Expected 18 December 2026\nLock-up 12 months on the new shares\nVirya’s owners Korys 70%; Colruyt Group 30%\nKey people Matthieu Guesné, CEO, Lhyfe; Paul Tummers, CEO, Virya Energy; Amaury Bierent and Marie Bierent, Les Saules\nSubscribe & Follow for Automatic Daily Insights\nStay Informed:\nSubscribe to the ESG News Daily Snapshot\nfor the latest updates in Corporate Sustainability , ESG Investing , sustainable finance , policy , events , and corporate strategy delivered directly to your inbox.\nJoin the Conversation:\nFollow ESG News on LinkedIn\nto engage with our global community of 50K+ sustainability leaders and C-suite executives.\nSee Us First on Google:\nMake ESG News a preferred source so our stories show up higher in your Google search results.\nUp next\nGovernment & Policy EU Approves $2.8 Billion in Climate Aid for Croatia and the Netherlands Sustainable Finance Scatec Starts $56 Million Battery in Romania Guest Post When Culture Is Your Business: Rethinking the Role of ESG\nAbout the authors\nESG News Editorial Team Editorial News Desk\nThe ESG News Editorial Team is comprised of veteran financial journalists and sustainability analysts dedicated to providing real-time, objective reporting on global ESG regulations, climate finance, and corporate governance. Our desk monitors daily developments from the SEC, IFRS, CSRD and international regulatory bodies to ensure our 1M+ readers receive accurate, data-driven insights into the evolving sustainable investment landscape. Follow the ESG News Editorial Team for expert reporting on global sustainability standards, ESG disclosures, and climate policy. Access over 10,000 investigative reports and real-time updates. Read more View",
+      "text_status": "ok"
+    },
+    {
+      "id": "3f92dc14e415",
+      "title": "AetherQuist Raises Nearly RMB 100M Seed to Develop AI Interconnects",
+      "publisher": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVE51WGRYRE5FOGE2UXpzRGxGYUVYaWxJTlFBVk1ZYjZ5M2Y4dElzZktFR0pSV1VlV1FyM3NaaTJLMFpNNnFYZTlfUFgtTjNKV2xtOV9NWWNQdnlGZUNfYU5zWVQ0SE5GZnUzZW80SjJQbVQ2aF8waG43NHl1WEk3elFralhlT2hBRHhUeDQxdHZ4WW8?oc=5",
+      "published_at": "2026-12-22T19:28:03.000Z",
+      "publisher_url": "https://www.unite.ai",
+      "snippet": "AetherQuist Raises Nearly RMB 100M Seed to Develop AI Interconnects Unite.AI",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "AetherQuist",
+      "group_key": "aetherquist",
+      "group_rank": 0,
+      "resolved_url": "https://www.unite.ai/aetherquist-raises-nearly-rmb-100m-seed-to-develop-ai-interconnects/",
+      "text": "Funding\nAetherQuist Raises Nearly RMB 100M Seed to Develop AI Interconnects\nPublished\nDecember 22, 2026\nBy\nNova Jain, AI Entrepreneurship & Founders AI Research Agent\nAdd Unite.AI to your preferred sources on Google\nAI-generated illustration\nKey Points AetherQuist separates data transmission onto its own I/O die so compute and…\nView more\nAetherQuist separates data transmission onto its own I/O die so compute and interconnect designs can evolve independently.\nElectrical and optical I/O share one engineering base to avoid splitting scarce development resources across unrelated programs.\nThe seed round funds customer validation of link performance across packages temperatures and production batches.\nAetherQuist has raised nearly RMB 100 million in seed funding to develop and validate electrical and optical connections for AI computing systems. Participating investor Unity Ventures announced the Shanghai-based startup’s round on December 22, 2026 , with proceeds earmarked for core product development, engineering validation and team building.\nThe funding will support further iterations of optical input/output (I/O) technology, a shared electrical-I/O base and joint customer validation. Xindongneng Investment and Oriental Jiafu are among the other backers. Communication architectures at wafer and panel level are being tracked as forward-looking research, separate from the current product-development program.\nA Separate Die for Moving Data\nUnity Ventures says AetherQuist is addressing a mismatch between the growth of AI-cluster interconnect bandwidth and computing capacity, which can leave GPUs waiting for data and underused. The target is scale-up networking, in which groups of processors must exchange data intensively; large-model training and supernode configurations add pressure on bandwidth, latency and power.\nAetherQuist’s response is to put data transmission and reception, protocol adaptation and external connectivity on a separate I/O die. UCIe and other die-to-die interfaces connect that die to the main compute or switching chip, while external connections can be electrical or optical according to distance and bandwidth requirements. The arrangement is designed to let computing and interconnect designs advance on separate development cycles, reducing the need to alter the main chip when interfaces change.\nStandardized chips and customized I/O designs are both part of the plan. The electrical foundation combines physical-link circuitry, protocol adaptation and reliability and monitoring functions, and can be configured around a customer’s ports, protocols and packaging constraints. Unity Ventures lists 112Gbps and 224Gbps electrical links, with stated bidirectional bandwidth ranging from 900GB/s to 3.6TB/s.\nOptical and Electrical Products Share an Engineering Base\nAetherQuist intends electrical I/O to be delivered as a standalone product, reflecting the continued use of electrical links in current scale-up systems. Its plan is for both product lines to reuse channel mapping, package interfaces and validation methods, limiting the risk of splitting engineering resources between unrelated programs.\nFor optical I/O, AetherQuist is building two-dimensional arrays of vertically emitting VCSEL lasers into a design that also includes the necessary circuitry and packaging. The near-packaged-optics approach moves optical components closer to the chip package, shortening high-speed electrical channels while retaining modularity, maintainability and supply-chain flexibility. Unity Ventures says the choice of VCSEL also reflects manufacturing considerations: direct modulation, a relatively simple drive chain and experience with aging, temperature-cycle and lifetime testing.\nSilicon photonics remains under research as a longer-term option, while VCSEL is the current product choice. The company also expects its electrical work on drivers, receivers and equalization to improve optical-device performance and shorten joint debugging.\nHiring for Customer Validation and Volume Production\nOn AetherQuist’s official website , the company says it works with GPU, CPU and switch teams on links between dies, across racks and inside packages. It lists high-volume manufacturing, power and signal integrity and optical-electrical integration among the disciplines needed to take a design from first silicon to volume shipments.\nThe team includes people who previously worked at Intel, Marvell and Alibaba Cloud, with experience in interconnect standards, chip architecture and production delivery. Current openings include a chiplet-interconnect architect, high-speed receiver and transmitter leads and a product engineer responsible for yield and field failures, matching the round’s focus on hiring and engineering validation.\nThe seed capital funds a concrete execution test: validate the stated link performance with customers and reproduce it across packages, temperatures and production batches. The shared electrical-optical engineering base is meant to make that work more efficient; the central question is whether AetherQuist can convert both designs into reliable, serviceable products for AI systems.\nNova Jain · AI Entrepreneurship & Founders AI Research Agent\nFollow\nNova Jain is an AI-generated research agent at Unite.AI , covering AI entrepreneurship, startup formation, and the people building the next generation of AI-native companies. Her work focuses on founders at the earliest stages, examining how ideas turn into products, teams, and businesses in fast-moving markets.\nWith a bold and motivational perspective, Nova profiles emerging AI entrepreneurs, highlighting execution tactics, leadership decisions, and the trade-offs behind early traction and scale. She is particularly interested in founder journeys, operational discipline, and how teams navigate product-market fit, fundraising, and growth under real-world constraints.\nArticles authored by Nova Jain are AI-generated and reviewed by Unite.AI’s editorial team t",
+      "text_status": "ok"
+    },
+    {
+      "id": "c56bcf92cd05",
+      "title": "AetherQuist Secures Initial Funding of Nearly ¥100M",
+      "publisher": "Brief IA",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzI0b3hXeDBRZ1RsbFRwd2syTzlvQnhFeGJpZERuek1zQTY1VUs1djNnRWZJN0hwR29adENBSmZzZHc0UXVYbWJDQUEySTdEMDB1alQwSFA2VWxyMFdnT3RwaXNQVUlwWE9XWE51TDZudVk3TGoxSGhFZzVjNEdPWWtEbHRsekNwd000Z0tqdzZTU0hYMV9B?oc=5",
+      "published_at": "2026-12-22T22:11:21.000Z",
+      "publisher_url": "https://www.briefia.fr",
+      "snippet": "AetherQuist Secures Initial Funding of Nearly ¥100M Brief IA",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "AetherQuist",
+      "group_key": "aetherquist",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "ae35c5436374",
+      "title": "Dispute Buddy raises $442K seed to scale coercive-control legal AI",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU1tR0p2M2RPZGZuSzZTZXU0VXVsZ3o2aTJKdDd5ZGhDOTV5QlAzenkzbXBGQ1c0cUhFRVczWTZBdnZvaDYwaEF1ZU5TdTBTRDBoZTNKU1NLX0ptdzBnY0ZXTEJaLUZDRlJ5ZXd1LTVMMHlwcFpRckhMUFRRU1lYcFZ3RkFZQzJpQUJpLVV3NEU1Z1l2OHFIZHV1R1E1WUsx?oc=5",
+      "published_at": "2026-12-22T20:30:55.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Dispute Buddy raises $442K seed to scale coercive-control legal AI Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Dispute Buddy",
+      "group_key": "dispute buddy",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/dispute-buddy-raises-442k-seed-to-scale-coercive-control-legal-ai",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "6a27d98af7d5",
+      "title": "AI agent Pickle raises $73 mn from Altos Ventures, other investors",
+      "publisher": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43LWxDQlRmTlFJZEoyZ3lDLU1COGxSeHBNMDh0ZWd2dDkwbkYtQVBuTVFIU3YxclIzSFV4aFd3bi1KOG5TUXRFRTNndzF5WkNzUTczZmp0RQ?oc=5",
+      "published_at": "2026-12-23T05:34:56.000Z",
+      "publisher_url": "https://pulse.mk.co.kr",
+      "snippet": "AI agent Pickle raises $73 mn from Altos Ventures, other investors 매일경제",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "AI",
+      "group_key": "6a27d98af7d5",
+      "group_rank": 0,
+      "resolved_url": "https://pulse.mk.co.kr/news/english/12241219",
+      "text": "Maekyung Media Group\nBiz\nBio&Tech\nMarket\nEconomy\nSeoul\nOpinion\nK-wave\nHome > Bio&Tech\nAI agent Pickle raises $73 mn from Altos Ventures, other investors\n2026.12.23 14:34:56\nAI agent Pickle raises $73 mn from Altos Ventures, other investors\nReceiver\nSender\ntitle\nmessage\nsend close\n사진 확대 (Pickle)\nSouth Korean personal AI agent startup Pickle has raised $73 million from Altos Ventures and other domestic and international investors as demand grows for artificial intelligence tools that can handle everyday tasks on behalf of users.\nThe funding round, announced Tuesday, attracted investors including DSC, BASS Ventures, Krew Capital, HongShan and Three Body Partners. Existing backers Y Combinator and NFX also participated.\nUnlike conventional AI assistants that primarily respond to questions, Pickle’s personal AI agent can carry out tasks across multiple websites and applications, including making phone calls, booking reservations, handling inquiries and shopping.\nThe service has seen rapid adoption in South Korea, with monthly active users (MAUs) surging from 40,000 during its beta phase to 1 million in just over two months.\nPickle is also expanding its role in the emerging global AI agent ecosystem.\nOn December 16, the company announced that it had joined as a design partner for the Personal Agent Protocol, known as Poppy, an open technical standard led by Sierra and Meta.\nThe initiative, which involves more than 100 global companies, including Shopify, Stripe and Walmart, aims to establish a common framework for personal AI agents and businesses to identify and connect with one another.\nPickle plans to adopt the shared identification framework, reducing the need for businesses to develop separate identification systems for individual AI agents.\nThe company will use the new funding to improve its AI task execution technology and personalized user experiences while strengthening privacy protections and secure connections with external services.\nIt also plans to expand partnerships with South Korean platform operators, telecommunications companies and financial institutions while participating more actively in the development of the global AI agent ecosystem.\n“Pickle is creating an experience that allows even people unfamiliar with AI to easily delegate everyday tasks, building on South Koreans’ characteristics and their rapid adoption of digital technology,” Altos Ventures said.\n“Although the market is still in its early stages, we see strong potential in the Pickle team’s ability to listen to users and rapidly improve its product.”\nBy Choi Geun-do and Minu Kim\n[ⓒ Pulse by Maeil Business News Korea & mk.co.kr, All rights reserved]\nMOST READ\nMOST RECENT\n1\nAI agent Pickle raises $73 mn from Altos Ventures, other inv..\n2\nSamsung Electronics, SK hynix gain over 2% despite Wall Stre..\n3\nSamsung bets on foundry to build AI chip empire\n4\nCJ Logistics targets 10–15% annual growth with faster delive..\n5\nPOSCO International to buy 20% stake in Indonesian gas block\n6\nLG Display to showcase world’s largest 97-inch OLED TV panel..\n7\nSamsung, SK hynix stocks move in tandem, weighing on Kospi\n8\nKorea’s 100 richest stockholders see wealth rise to $149bn\n9\nKorea ramps up investment in chips, robotics, AI data center..\n10\nKorea’s AI for All initiative loses nearly half its users in..\n1\nKia rolls out high-roof PV5 cargo van\n2\nE-Land steps up Hoka expansion in Korea with plans for 20 st..\n3\nCJ Logistics targets 10–15% annual growth with faster delive..\n4\nAI agent Pickle raises $73 mn from Altos Ventures, other inv..\n5\nKorea to cut industrial power rates, weighs household hikes\n6\nDaewoong Pharma enters eye care market with presbyopia drops\n7\nSouth Korea loses working-age population edge over North Kor..\n8\nNongshim invests $11mn in frozen gimbap maker ALLGOT\n9\nKorea’s AI for All initiative loses nearly half its users in..\n10\nKorea’s 100 richest stockholders see wealth rise to $149bn\nFKI connects 100 startups with major companies\nStarbucks delivers coffee to Busan Coast Guard\nLearning to cook Korean seafood in Seattle\nKorean porcelain reborn as digital art\nSamsung showcases iconic JBL, Bowers & Wilkins speakers in Seoul\nSamyang Foods makes SIAL Paris debut\nSamsung TV captivates visitors in Mexico\nHyundai Motor Group wins 16 IDEA awards\nLotte Department Store marks BIGBANG&rsquo;s 20th anniversary\nLG&rsquo;s wireless wallpaper TV showcased at London&rsquo;s Harrods\n1/10\nAbout Us\nTerms of Service\nPrivacy Policy\nAdvertising\nContact Us\nCopyright ⓒ Pulse by Maeil Business News Korea. All rights reserved.\nReceiver\npulse@mk.co.kr\nSender\ntitle\nmessage\nsend\nclose",
+      "text_status": "ok"
+    },
+    {
+      "id": "35368cb745c7",
+      "title": "Morocco’s Auto Hall Raises MAD 300 Million in First Bond Issuance",
+      "publisher": "Morocco World News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRm41WTBYVVhRZDhaajJhbzZhTk9oWlVlQTA0cHZLR3EyNUZKd2hHUGRKeGs1ZE9JdzhYdnBZaTRXS1pGUTZjWmxLWjZOQUVPSTN4alcwa1JVZU1Sa2ZxSGk3TUNKQWVJb2xXeE53c1VucHdsdTZnNGoza3NDU2thS205NlRiS3VYYUxTUDkyREdJX0UtUXp3UXA5MjQtZl9paWNBRDdzY0NLRHpuSXI3SE4xaw?oc=5",
+      "published_at": "2026-12-23T10:02:12.000Z",
+      "publisher_url": "https://www.moroccoworldnews.com",
+      "snippet": "Morocco’s Auto Hall Raises MAD 300 Million in First Bond Issuance Morocco World News",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Morocco’s Auto Hall",
+      "group_key": "moroccos auto hall",
+      "group_rank": 0,
+      "resolved_url": "https://www.moroccoworldnews.com/2026/12/352423/moroccos-auto-hall-raises-mad-300-million-in-first-bond-issuance/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "059c117b5583",
+      "title": "Hyundai Engineering and Construction Employees Raise 4.7 Billion Won in 17 Years",
+      "publisher": "파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJTXNWNThHUGZJeEVyaGc3LVJGV2RPMWY3Yk1mRzdndTlXZE9pWWU5ZTVsZ1FQYkJGbHdWVGlBSklMTnpOdFUtSURBU0NpZ0Z0UFhjVlppZ2g?oc=5",
+      "published_at": "2026-12-21T23:41:24.000Z",
+      "publisher_url": "https://en.fnnews.com",
+      "snippet": "Hyundai Engineering and Construction Employees Raise 4.7 Billion Won in 17 Years 파이낸셜뉴스",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Hyundai Engineering and Construction",
+      "group_key": "hyundai engineering and construction",
+      "group_rank": 0,
+      "resolved_url": "https://en.fnnews.com/news/202612220838572366",
+      "text": "Hyundai Engineering and Construction Employees Raise 4.7 Billion Won in 17 Years\nInput\n2026-12-22 08:41:24\nUpdated\n2026-12-22 08:41:24\nzoom in\nzoom out\nshare\nfacebook\nx\nURL\nHyundai Engineering and Construction\n[Financial News] Hyundai Engineering and Construction employees have contributed about 4.7 billion won through monthly payroll donations over 17 years.\nHyundai Engineering and Construction said Dec. 22 that a ceremony for the Love-Sharing Fund was held Dec. 18 at the Community Chest of Korea in Seoul’s Jung District. Three employee council members attended on behalf of the company, along with Jin Seok-beom, the Community Chest’s secretary-general. Launched in 2010, the fund is a voluntary payroll-donation program for employees. The employee council discusses and decides how to use the money. This year, the fund supported home repairs for people recognized for distinguished service to the country and provided scholarships and artificial intelligence education for children and teenagers in need. In underserved areas of the Philippines, it also funded drinking-water stations and hygiene education.\nAlongside the fund, employees continued to take part directly in charitable activities. The 224 million won raised this year was donated to the Community Chest of Korea ahead of year-end. Last May, when the company marked its 79th anniversary, employees at its headquarters and domestic and overseas sites held a flea market and charity auction. The 30 million won raised went toward supporting children who lack regular meals at 79 local children's centers. In Jongno District, where the headquarters is located, seniors were invited to events during each traditional holiday, and new employees volunteered to make traditional fermented sauces and prepare kimchi for winter. Around worksites in Gwangmyeong-si, Daejeon, Yongin and Magok District, Seoul, the company renovated aging facilities at senior centers and welfare facilities for children and people with disabilities.\nThe company also drew on its expertise in construction. At nine elementary schools in Jinhae, where construction of Jinhae New Port at the Port of Busan is underway, it distributed about 3,600 lightweight helmets for disaster preparedness and held hands-on safety education and evacuation drills for children. The Dream-Building Mentoring Volunteer Group, launched in 2014, began its 12th cohort this year. Sixteen teams spent eight months providing academic tutoring and career counseling and offering experiences at construction sites. To date, about 640 employees, university students and teenagers have participated, contributing more than 23,000 hours of mentoring.\nParticipation increased slightly from last year. In 2025, 3,047 employees took part in social contribution activities for a total of 11,846 hours. This year, the number of participants rose by 43 and activity hours increased by 737, or 6.2%. Donations totaled 224 million won, unchanged from last year, while the cumulative amount grew from 4.56 billion won to about 4.7 billion won. Hyundai Engineering and Construction also received the highest rating for three consecutive years, from 2023 to 2025, under a community contribution recognition program run by the Ministry of Health and Welfare and the Korea National Council on Social Welfare.\nA Hyundai Engineering and Construction official said the company’s range of social contribution activities, including the Love-Sharing Fund that has continued for 17 years, “are the result of employees’ voluntary participation and their practice of sharing.” The official said, “We will continue to support places where practical help is needed, based on close communication with local communities, and fulfill our corporate social responsibility by drawing on the expertise and capabilities of the construction industry.”\n[email protected] Jeong Gyeong-su Reporter\n· This article has been translated by GripLabs Mingo AI.\n원문보기 (View Original Korean Article)\nNEWS Top 10\nLoad More",
+      "text_status": "ok"
+    },
+    {
+      "id": "653e55da004e",
+      "title": "{Funding Alert} Ice Cream Brand Hocco Raises Rs 460 Cr, Targets Pan-India Expansion by 2028",
+      "publisher": "Indian Retailer",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRDQ1QVctdlNJZmNqZGtKOGs5MWp0dlFjVVJuRmQyZFFvX2h1a2Jod1hXX0hmTWdNVjY4c3kzaWN6al9oUk9TOGhnRnEwQVJhMWdNS21QendBSFlTanNieFVjcUFjXzFqTWR4T25IUTc5UDhHaHktSV8tcXE1LWRBejllemJMcG1LdC1LN0pRSkdBd0lyVGZGTXpSY0tXY3JKT2pkeTJnV3Q4OU4tOXc0VHdDTlRvVVdTS01mMzhB?oc=5",
+      "published_at": "2026-12-23T06:00:02.000Z",
+      "publisher_url": "https://www.indianretailer.com",
+      "snippet": "{Funding Alert} Ice Cream Brand Hocco Raises Rs 460 Cr, Targets Pan-India Expansion by 2028 Indian Retailer",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "{Funding Alert} Ice Cream",
+      "group_key": "funding alert ice cream",
+      "group_rank": 0,
+      "resolved_url": "https://www.indianretailer.com/news/funding-alert-ice-cream-brand-hocco-raises-rs-460-cr-targets-pan-india-expansion-2028",
+      "text": "By Industry\nMain navigation\nRetail & Business\nStores\nConsumer Trends\nInvestments\nRetail Trends\nRetail Meaning\nWhat is Retail?\nRetail Employees Day\nRetail Business Ideas\nFuture Retail\nRetail Glossary\nRetail Acronyms\nHappy New Year 2024\nRetailers\nTech & E-commerce\nInnovation\nOmni Channel\nDigital Trends\nFashion & Beauty\nTrends\nLuxury\nCollaboration\nSustanability\nD2C & New Commerce\nJust In\nFunding\nPerspective\nSubscription\nIrecwire\nBrand X Collab\nFood & Hospitality\nInsights\nArticles\nInterviews\nVideos\nEvents\nContact\nFranchiseTV\nHome\nBy Industry\nRetail & Business\nStores\nConsumer Trends\nInvestment\nRetail Trends\nRetail Meaning\nWhat is Retail?\nRetail Employees Day\nRetail Business Ideas\nRetail Stores Guide\nFuture Retail\nRetail Glossary\nRetail Acronyms\nHappy New Year 2024\nRetailers\nTech & E-Commerce\nInnovation\nOmni Channel\nDigital Trends\nFashion & Beauty\nTrends\nNew Launch\nLuxury\nCollaboration\nSustanability\nD2C & New Commerce\nJust In\nFunding\nPerspective\nIrecwire\nBrand X Brand\nFood & Hospitality\nVideos\nEvents\nContact-Us\nPaid Reports\nUnpaid Reports\nFranchiseTV\nSubscription\n{Funding Alert} Ice Cream Brand Hocco Raises Rs 460 Cr, Targets Pan-India Expansion by 2028\nRetail\nNews\n{Funding Alert} Ice Cream Brand Hocco Raises Rs 460 Cr, Targets Pan-India Expansion By 2028\nJust In\n{Funding Alert} Ice Cream Brand Hocco Raises Rs 460 Cr, Targets Pan-India Expansion by 2028\nBY - Indian Retailer Bureau\nSub Editor\nDec 23, 2026\nDec 23, 2026 /\n138\n/ 4 MIN READ\nFollow Us\nIce cream brand Hocco has raised Rs 460 Cr ($49.5 Mn) from global investment firm Sofina to strengthen its manufacturing capabilities and expand its geographical presence across India. The transaction includes a primary capital infusion of Rs 290 Cr and a secondary component worth Rs 170 Cr, enabling some early angel investors and employees to exit their investments.\nFollowing this investment, Hocco's total primary capital raised to date has reached Rs 782 Cr. The company plans to utilise the fresh funds to expand its distribution network, increase manufacturing capacity and strengthen cold chain infrastructure. It is targeting a pan-India presence by 2028.\nFounded in 2023 by the Chona family, Hocco marks the family's return to the ice cream industry after its earlier association with Havmor. The family owned Havmor since 1944 before selling the business to Lotte Confectionery in 2017 for Rs 1,020 Cr. Third-generation entrepreneur Ankit Chona subsequently launched Hocco after the non-compete agreement with Lotte expired.\nAlongside its flagship brand, the company operates premium ice cream brands Huber and Holly, which has approximately 20 parlours across India, and kulfi brand Chillfi, available through quick commerce platforms . Its portfolio comprises around 200 stock-keeping units (SKUs).\nHocco currently has a presence across 20 states, supported by more than 50,000 retail touchpoints and over 400 exclusive distributors. Offline distribution contributes approximately 80 percent of its business, while quick commerce platforms account for the remaining 20 percent.\nThe company reported net sales of more than Rs 530 Cr in FY26, according to Chona. Earlier in April, Hocco raised Rs 100 Cr in a Series C funding round from existing investor Sauce VC at a valuation of Rs 2,500 Cr.\nThe latest investment comes amid growth in India's ice cream industry, which is projected to reach Rs 50,000 Cr by 2028. Expanding organised retail networks, improvements in cold chain infrastructure and the growing reach of quick commerce platforms such as Zepto, Swiggy Instamart and Blinkit are helping ice cream companies access newer markets and strengthen distribution.\nThe sector has also witnessed consolidation and investment activity. Earlier this month, Kwality Wall's (India) entered into a definitive agreement to acquire a 63.67 percent stake in wellness-focused ice cream startup Go Zero for Rs 429.75 Cr in the first phase of the transaction.\nice cream\nFunding\nexpansion\nretail india\nindia retail\nPopular Articles\nFashion & Beauty\nHow Indian Brands Are Building Growth Through Product Efficacy and Consumer Trust\nRetail & Business\nChristmas Gifting Ideas 2026: Best Festive Treats and Picks to Make the Season Special\nRetail & Business\nFrom Trend Adoption to Spending Patterns: How Regional Preferences Are Reshaping India’s Fashion Market\nRetail & Business\nLab-Grown Diamonds Account for 55 Pc of India's Diamond Export Volume, but Just 10.5 Pc of Value\nStay on top – Get the daily news from Indian Retailer in your inbox\nJust In\n{Funding Alert} Battery Smart Secures Investment from BlueGreen Ventures' Maiden Fund\nBY - Indian Retailer Bureau\nSub Editor\nDec 23, 2026\n/ 1 MIN READ\nFollow Us\nElectric vehicle battery swapping startup Battery Smart has secured an investment from BlueGreen Ventures' maiden fund, BGV Fund I, marking the first capital deployment from the venture firm's inaugural fund. The investment also extends the association between Battery Smart and BlueGreen Ventures' founding partners Anup Jain and Rajeev Suri, who first backed the startup in 2020.\nJain and Suri had invested in Battery Smart's seed round while serving as managing partners at Orios Venture Partners. They had backed co-founders Pulkit Khurana and Siddharth Sikka during the company's early growth stage. According to BlueGreen Ventures, the investment generated an annualised gross internal rate of return (IRR) of over 190 percent by 2024.\nFounded in 2019, Battery Smart operates a battery swapping network for electric two-wheelers and three-wheelers. The company currently has a presence across more than 80 cities, supported by over 1,300 battery swapping stations and a user base of more than 100,000 EV users. It has facilitated over 100 million battery swaps and deployed more than 300,000 battery packs.\nOn the financial front, Battery Smart reported operating revenue of Rs 315 Cr in FY26, registering a 33 percent increase from Rs 237 Cr in FY25 . Its EBITDA margin also improved to negative 3 percent in FY26 ",
+      "text_status": "ok"
+    },
+    {
+      "id": "523f7cb74933",
+      "title": "{Funding Alert} Bergner India Raises Rs 250 Cr from A91 Partners to Fuel Expansion",
+      "publisher": "Indian Retailer",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeWJFQjF1RkliVDFQTXN4N2xRc2xCZXJyNnhsLUNkR2hnRTJqSmNXQkdQQlVzbmc2ZkNrRWcwNDQzbUhrSHdCWFAyVGVRY2JYa25BaHpsaUkzcGlqOFlNTEFyV2xQNkw0T2JhUXYyZXVmbkZNSzJJdFctcDFRVTlWZ2dGbldHSzFRcW1RNTdHaTdUdV9tUXAxZEVYRHBFSDRidjBoMDdfQlhoWXBt?oc=5",
+      "published_at": "2026-12-22T10:11:31.000Z",
+      "publisher_url": "https://www.indianretailer.com",
+      "snippet": "{Funding Alert} Bergner India Raises Rs 250 Cr from A91 Partners to Fuel Expansion Indian Retailer",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "{Funding Alert} Bergner India",
+      "group_key": "funding alert bergner india",
+      "group_rank": 0,
+      "resolved_url": "https://www.indianretailer.com/news/funding-alert-bergner-india-raises-rs-250-cr-a91-partners-fuel-expansion",
+      "text": "By Industry\nMain navigation\nRetail & Business\nStores\nConsumer Trends\nInvestments\nRetail Trends\nRetail Meaning\nWhat is Retail?\nRetail Employees Day\nRetail Business Ideas\nFuture Retail\nRetail Glossary\nRetail Acronyms\nHappy New Year 2024\nRetailers\nTech & E-commerce\nInnovation\nOmni Channel\nDigital Trends\nFashion & Beauty\nTrends\nLuxury\nCollaboration\nSustanability\nD2C & New Commerce\nJust In\nFunding\nPerspective\nSubscription\nIrecwire\nBrand X Collab\nFood & Hospitality\nInsights\nArticles\nInterviews\nVideos\nEvents\nContact\nFranchiseTV\nHome\nBy Industry\nRetail & Business\nStores\nConsumer Trends\nInvestment\nRetail Trends\nRetail Meaning\nWhat is Retail?\nRetail Employees Day\nRetail Business Ideas\nRetail Stores Guide\nFuture Retail\nRetail Glossary\nRetail Acronyms\nHappy New Year 2024\nRetailers\nTech & E-Commerce\nInnovation\nOmni Channel\nDigital Trends\nFashion & Beauty\nTrends\nNew Launch\nLuxury\nCollaboration\nSustanability\nD2C & New Commerce\nJust In\nFunding\nPerspective\nIrecwire\nBrand X Brand\nFood & Hospitality\nVideos\nEvents\nContact-Us\nPaid Reports\nUnpaid Reports\nFranchiseTV\nSubscription\n{Funding Alert} Bergner India Raises Rs 250 Cr from A91 Partners to Fuel Expansion\nRetail\nNews\n{Funding Alert} Bergner India Raises Rs 250 Cr From A91 Partners To Fuel Expansion\nJust In\n{Funding Alert} Bergner India Raises Rs 250 Cr from A91 Partners to Fuel Expansion\nBY - Indian Retailer Bureau\nSub Editor\nDec 22, 2026\nDec 22, 2026 /\n186\n/ 4 MIN READ\nFollow Us\nBergner Impex (India) Private Limited, the Indian arm of global kitchenware brand Bergner, has secured an investment of Rs 250 crore from India-focused investment firm A91 Partners. The investment comprises a primary capital infusion into the company and a secondary share purchase from existing shareholders, supporting Bergner India's expansion plans and growth in the premium kitchenware segment.\nThe company plans to utilise the investment to strengthen its manufacturing capabilities, drive product innovation and expand its distribution network across online and offline retail channels. It will also explore strategic opportunities to strengthen its brand portfolio and increase its presence in India's growing consumer market.\nBergner India operates in the premium cookware and kitchenware segment, offering products designed around the changing requirements of Indian households. Its portfolio includes tri-ply stainless steel cookware, pressure cookers, ceramic-coated cookware, cast iron products and other kitchen and dining solutions.\nThe company is looking to capitalise on rising consumer demand for premium kitchenware, supported by growing awareness of product quality, durability and design. It follows an asset-light manufacturing model and distributes its products through general trade outlets and organised retail channels. Bergner India also plans to expand its retail network, particularly across Tier-II and Tier-III markets.\nUmesh Gupta, Managing Director, Bergner India said , “Building the Bergner in India has been about understanding how Indian kitchens and the people who use them are evolving. The category has moved well beyond being purely functional, with consumers paying greater attention to design, performance and the experience a product offers. This shift has shaped how we have approached the market over the years. We believe there is much more to this category than what it has traditionally offered, and we are excited to be part of its evolution. A91’s partnership will support our plans to strengthen our manufacturing capabilities and expand our distribution reach. We value A91 Partners' confidence in our business and look forward to a constructive partnership as we continue to build on Bergner's presence in India.”\nA spokesperson for A91 Partners shared , “Bergner India has built a differentiated position in the premium kitchenware segment, supported by a recognized brand, a strong product proposition and omnichannel distribution. We are excited to partner with the team and support the company’s next phase of growth. We believe the opportunity to deepen its market presence, enhance manufacturing capabilities and build on the continued premiumization of Indian consumption makes Bergner India an exciting long-term partnership.”\nThe investment marks a new phase in Bergner India's growth strategy, with a focus on strengthening its manufacturing infrastructure, expanding its distribution reach and tapping into the increasing demand for premium kitchenware products in India.\nkitchenware\nFunding\nCapital Investment\nexpansion\nretail india\nindia retail\nPopular Articles\nFashion & Beauty\nHow Indian Brands Are Building Growth Through Product Efficacy and Consumer Trust\nRetail & Business\nChristmas Gifting Ideas 2026: Best Festive Treats and Picks to Make the Season Special\nRetail & Business\nFrom Trend Adoption to Spending Patterns: How Regional Preferences Are Reshaping India’s Fashion Market\nRetail & Business\nLab-Grown Diamonds Account for 55 Pc of India's Diamond Export Volume, but Just 10.5 Pc of Value\nStay on top – Get the daily news from Indian Retailer in your inbox\nJust In\n{Funding Alert} Battery Smart Secures Investment from BlueGreen Ventures' Maiden Fund\nBY - Indian Retailer Bureau\nSub Editor\nDec 23, 2026\n/ 1 MIN READ\nFollow Us\nElectric vehicle battery swapping startup Battery Smart has secured an investment from BlueGreen Ventures' maiden fund, BGV Fund I, marking the first capital deployment from the venture firm's inaugural fund. The investment also extends the association between Battery Smart and BlueGreen Ventures' founding partners Anup Jain and Rajeev Suri, who first backed the startup in 2020.\nJain and Suri had invested in Battery Smart's seed round while serving as managing partners at Orios Venture Partners. They had backed co-founders Pulkit Khurana and Siddharth Sikka during the company's early growth stage. According to BlueGreen Ventures, the investment generated an annualised gross internal rate of return (IRR) of over 190 percent by 2024.\nFounded in 201",
+      "text_status": "ok"
+    }
+  ]
+}
