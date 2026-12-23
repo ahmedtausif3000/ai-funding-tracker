@@ -1,5 +1,5 @@
 # Run 2026-12-23
-- Feed health: all gnews feeds returned HTTP 200 (see candidates.json stats).
+- Feed health: 26 of 27 feeds returned HTTP 200; 1 did not (see candidates.json stats).
 - Counts: 25 groups; 21 rows extracted; 17 inserted, 4 merged into existing rounds; 364 rounds in view (2278 total).
 - In-scope rounds added: none. All 17 inserted rows were excluded (non-US, debt/grants, public companies, or below $15M).
 - Notable out-of-scope: Halter (NZ, Series F, US$255M), Quantum Systems (DE, Series D extension, $11B valuation), Pickle (KR, $73M).
