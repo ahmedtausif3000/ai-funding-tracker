@@ -1,0 +1,215 @@
+{
+ "run_date": "2026-12-23",
+ "extractor": "claude-code routine",
+ "notes": "Utah Business year-end roundup (a18a2d06caa9) lists 2026 rounds with no announcement dates; skipped as likely already stored. Startup Daily roundup: only Halter extracted (ANZ, out of scope); other ANZ rows not reviewed. Quantum Systems article blocked (403); amount is valuation, not raise.",
+ "rows": [
+  {
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "is_ai_ml": true,
+   "confidence": 0.5,
+   "exclude_reason": null,
+   "evidence": {
+    "amount": "$11 billion valuation in Series D extension",
+    "round": "Series D extension",
+    "lead": null,
+    "investors": null
+   },
+   "group_key": "drone maker",
+   "candidate_ids": [
+    "46f83ec80cfe"
+   ],
+   "company": "Quantum Systems",
+   "round_type": "Series D",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-22",
+   "hq_country": "DE",
+   "ai_ml_rationale": "Defense drone maker (autonomy), but German.",
+   "description": "German defense drone maker; Series D extension at $11 billion valuation.",
+   "source_urls": [
+    "https://mlq.ai/news/german-defense-drone-maker-quantum-systems-hits-11-billion-mark-in-series-d-extension/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 750000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Arlington",
+   "hq_state": "VA",
+   "is_ai_ml": false,
+   "confidence": 0.9,
+   "exclude_reason": "not-funding",
+   "evidence": {
+    "amount": "has closed $750 million in project financing",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "group_key": "earthrise energy",
+   "candidate_ids": [
+    "c35ff71b64bd"
+   ],
+   "company": "Earthrise Energy",
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-22",
+   "hq_country": "US",
+   "ai_ml_rationale": "Solar project financing, no AI claim.",
+   "description": "Independent power producer; $750M project financing for 360 MW Illinois solar project.",
+   "source_urls": [
+    "https://pulse2.com/earthrise-energy-secures-750-million-financing-for-360-mw-illinois-solar-project/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "not-funding",
+   "evidence": {
+    "amount": "The amount of the new financing itself was not stated.",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "group_key": "dentalcorp",
+   "candidate_ids": [
+    "3b117bd68970"
+   ],
+   "company": "Dentalcorp",
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-22",
+   "hq_country": "CA",
+   "ai_ml_rationale": "Dental support organization, no AI claim.",
+   "description": "Dental support organization; new financing from Blue Owl funds, amount not stated.",
+   "source_urls": [
+    "https://pulse2.com/dentalcorp-secures-new-financing-from-blue-owl-funds-and-global-financial-institutions/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 270000000,
+   "amount_disclosed": true,
+   "currency_note": "25 billion rupees stated as $270 million",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Hyderabad",
+   "hq_state": null,
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "not-funding",
+   "evidence": {
+    "amount": "25 billion rupees ($270 million)",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "group_key": "ctrls",
+   "candidate_ids": [
+    "b540202cb2ef"
+   ],
+   "company": "CtrlS Datacenters",
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-22",
+   "hq_country": "IN",
+   "ai_ml_rationale": "Data center loan in India; non-US.",
+   "description": "Indian data center operator; rupee loan from Indian Bank.",
+   "source_urls": [
+    "https://www.livemint.com/news/ctrls-yotta-raise-over-500-million-data-center-loans-11797931307342.html"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 255000000,
+   "amount_disclosed": true,
+   "currency_note": "stated as US$255 million",
+   "lead_investors": [
+    "Blackbird"
+   ],
+   "investors": [
+    "Blackbird",
+    "Iconiq",
+    "DST Global",
+    "Skip Capital",
+    "Bond",
+    "Founders Fund",
+    "Icehouse Ventures"
+   ],
+   "hq_city": "Auckland",
+   "hq_state": null,
+   "is_ai_ml": false,
+   "confidence": 0.85,
+   "exclude_reason": null,
+   "evidence": {
+    "amount": "US$255 million",
+    "round": "Series F round",
+    "lead": "The new investment was led by Blackbird",
+    "investors": "investors include Iconiq and DST Global, alongside existing backers Skip Capital, Bond, Founders Fund and Aotearoa’s Icehouse Ventures"
+   },
+   "group_key": "cheque in 7 startups",
+   "candidate_ids": [
+    "4a52f2bc570f"
+   ],
+   "company": "Halter",
+   "round_type": "Series F",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-19",
+   "hq_country": "NZ",
+   "ai_ml_rationale": "Livestock collars; non-US.",
+   "description": "New Zealand agtech maker of solar-powered livestock collars.",
+   "source_urls": [
+    "https://www.startupdaily.net/topic/funding/cheque-in-7-startups-raised-424-5-million-pre-christmas/"
+   ]
+  },
+  {
+   "website": null,
+   "amount_usd": 225000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "not-funding",
+   "evidence": {
+    "amount": "through a new $225 million loan",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "group_key": "funding and m&a roundup",
+   "candidate_ids": [
+    "34c728ef28d8"
+   ],
+   "company": "Strata Clean Energy",
+   "hq_country": "unknown",
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-23",
+   "ai_ml_rationale": "Renewable energy developer loan, no AI claim.",
+   "description": "Renewable energy developer; $225M refinanced term loan.",
+   "source_urls": [
+    "https://www.mercomindia.com/funding-ma-roundup-strata-clean-energy-secures-225-m"
+   ]
+  }
+ ]
+}
