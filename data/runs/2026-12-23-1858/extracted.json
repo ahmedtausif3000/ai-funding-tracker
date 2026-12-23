@@ -1,0 +1,706 @@
+{
+ "run_date": "2026-12-23-1858",
+ "extractor": "parallel agents",
+ "notes": "[extracted.part-01.json] Skipped stats/analysis articles (India tech funding totals, Israel quantum, Crunchbase charts) and Outmarket (cumulative, round already stored), GroupSocial (valuation only), Foundry $19M NewsBytes duplicate of Foundry coverage.\n[extracted.part-02.json] Valkai $250M is cumulative; already stored Dec 9.\n[extracted.part-03.json] Skipped three truncated construction startups.",
+ "rows": [
+  {
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "confidence": 0.9,
+   "exclude_reason": "public-company",
+   "source_urls": [
+    "https://blockspace.media/insight/new-era-energy-price-target/"
+   ],
+   "group_key": "northland",
+   "candidate_ids": [
+    "616424e6a294"
+   ],
+   "company": "New Era Energy & Digital",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-23",
+   "description": "Public company; analyst price-target note after an AI lease, not a funding round.",
+   "ai_ml_rationale": "Public company, not a venture round.",
+   "evidence": {
+    "amount": "$5.2 billion AI lease",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 100000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [
+    "Circle"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "confidence": 0.6,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://cryptorank.io/insights/deals/variational-extended-series-b-2026-12-22",
+    "https://coincodex.com/article/97382/circle-invests-100m-in-variational-bringing-omni-trading-platform-to-its-arc-blockchain"
+   ],
+   "group_key": "circle commits 300m to",
+   "candidate_ids": [
+    "e2ded21b9c29"
+   ],
+   "company": "Variational",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-22",
+   "description": "Crypto derivatives trading venue (Omni) moving settlement to Circle's Arc blockchain.",
+   "ai_ml_rationale": "Crypto trading platform; no AI/ML claim in the text.",
+   "evidence": {
+    "amount": "including $100M Series B investment",
+    "round": "Series B",
+    "lead": null,
+    "investors": "Circle commits $300M to Variational"
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 250000000,
+   "amount_disclosed": true,
+   "currency_note": "$250M is cumulative Seed to Series B per company post",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.5,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://timesofindia.indiatimes.com/world/us/meet-vignesh-rajendran-the-29-year-old-indian",
+    "https://theailandscape.com/news/valkai-1-5-billion-valuation-series-b/"
+   ],
+   "group_key": "meet vignesh rajendran",
+   "candidate_ids": [
+    "5d29cf5c92e8"
+   ],
+   "company": "Valkai",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-09",
+   "description": "AI agent systems for life sciences: clinical trial design, evidence generation, regulatory filings.",
+   "ai_ml_rationale": "Builds AI agent systems for life sciences.",
+   "evidence": {
+    "amount": "has raised $250 million in less than two years",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 230000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "acquisition",
+   "source_urls": [
+    "https://tradersunion.com/news/institutions/show/4838146-serapha-bio-boundless-bio-merger-f"
+   ],
+   "group_key": "serapha bio completes boundless",
+   "candidate_ids": [
+    "586d87cca783"
+   ],
+   "company": "Serapha Bio",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-23",
+   "description": "Biotech merging with public Boundless Bio with $230M private financing.",
+   "ai_ml_rationale": "No AI claim; merger with a public company.",
+   "evidence": {
+    "amount": "closes $230 million in private financing",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 64000000,
+   "amount_disclosed": true,
+   "currency_note": "combined Series A and Series B",
+   "lead_investors": [
+    "Jump Capital"
+   ],
+   "investors": [
+    "CRV",
+    "Susa Ventures",
+    "Jump Capital"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.6,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://www.constructiondive.com/news/6-contech-firms-raise-188-million-2026/886724/"
+   ],
+   "group_key": "6 construction startups",
+   "candidate_ids": [
+    "565e68c55a1d"
+   ],
+   "company": "Pulley",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-18",
+   "description": "AI-enabled permitting service for builders and businesses.",
+   "ai_ml_rationale": "Uses AI-enabled tech for permitting.",
+   "evidence": {
+    "amount": "has raised a combined $64 million across both a Series A and Series B funding round",
+    "round": "Series A and Series B",
+    "lead": "Jump Capital led the Series B",
+    "investors": "Early-stage investors CRV and Susa Ventures led the Series A round, while Jump Capital led the Series B"
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 41000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "Invus Opportunities"
+   ],
+   "investors": [
+    "Invus Opportunities"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.8,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://www.constructiondive.com/news/6-contech-firms-raise-188-million-2026/886724/"
+   ],
+   "group_key": "6 construction startups",
+   "candidate_ids": [
+    "565e68c55a1d"
+   ],
+   "company": "Garage",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-10",
+   "description": "AI-enabled secondary marketplace for heavy and municipal equipment.",
+   "ai_ml_rationale": "AI-powered marketplace with AI appraisal engine.",
+   "evidence": {
+    "amount": "completed a $41 million Series B funding round",
+    "round": "Series B",
+    "lead": "Investment firm Invus Opportunities led the round",
+    "investors": "Investment firm Invus Opportunities led the round"
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 32000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "Future Energy Ventures"
+   ],
+   "investors": [
+    "Future Energy Ventures"
+   ],
+   "hq_city": "Austin",
+   "hq_state": "TX",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.8,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://www.constructiondive.com/news/6-contech-firms-raise-188-million-2026/886724/"
+   ],
+   "group_key": "6 construction startups",
+   "candidate_ids": [
+    "565e68c55a1d"
+   ],
+   "company": "AI Clearing",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-15",
+   "description": "AI-based software for infrastructure construction using drone, satellite and LiDAR data.",
+   "ai_ml_rationale": "Offers AI-based software with an agentic AI layer.",
+   "evidence": {
+    "amount": "raised $32 million in a Series B funding round led by Future Energy Ventures",
+    "round": "Series B",
+    "lead": "led by Future Energy Ventures",
+    "investors": "led by Future Energy Ventures"
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 160000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "public-company",
+   "source_urls": [
+    "https://www.streetinsider.com/Equity+Offerings/Southern+Cross+Gold+closes+%24160M+of+%2417"
+   ],
+   "group_key": "southern cross gold",
+   "candidate_ids": [
+    "4175d76e62a5"
+   ],
+   "company": "Southern Cross Gold",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-21",
+   "description": "Listed gold exploration company equity financing.",
+   "ai_ml_rationale": "Gold miner; public company.",
+   "evidence": {
+    "amount": "closes $160M of $175M financing round",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IT",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "public-company",
+   "source_urls": [
+    "https://pulse2.com/cerberus-to-invest-up-to-e134-million-in-bff-banks-e400-million-capital"
+   ],
+   "group_key": "cerberus to invest up",
+   "candidate_ids": [
+    "041aa74600ea"
+   ],
+   "company": "BFF Bank",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-23",
+   "description": "Listed bank raising capital via notes and rights issue.",
+   "ai_ml_rationale": "Public bank.",
+   "evidence": {
+    "amount": "€400 million capital raise",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 102000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "public-company",
+   "source_urls": [
+    "https://mlq.ai/news/sable-offshore-raises-102-million-at-70-cents-after-an-nyse-price-warn"
+   ],
+   "group_key": "sable offshore",
+   "candidate_ids": [
+    "353987c8804c"
+   ],
+   "company": "Sable Offshore",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-22",
+   "description": "NYSE-listed oil company equity raise.",
+   "ai_ml_rationale": "Public company.",
+   "evidence": {
+    "amount": "Sable Offshore raises $102 million at 70 cents",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 100000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Seattle",
+   "hq_state": "WA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "confidence": 0.6,
+   "exclude_reason": "public-company",
+   "source_urls": [
+    "https://www.geekwire.com/2026/seattle-biotech-sana-raises-100m-gets-fda-go-ahead-to-test-o"
+   ],
+   "group_key": "seattle biotech sana",
+   "candidate_ids": [
+    "1da2bead653b"
+   ],
+   "company": "Sana Biotechnology",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-22",
+   "description": "Seattle biotech developing one-time type 1 diabetes treatment.",
+   "ai_ml_rationale": "Biotech; no AI claim in the text.",
+   "evidence": {
+    "amount": "Seattle biotech Sana raises $100M",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 88000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CL",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "not-funding",
+   "source_urls": [
+    "https://pulse2.com/aip-capital-closes-88-million-pre-delivery-payment-facility-for-jetsmar"
+   ],
+   "group_key": "aip capital",
+   "candidate_ids": [
+    "4b568cf0faca"
+   ],
+   "company": "JetSMART",
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-23",
+   "description": "Airline receiving pre-delivery payment financing facility.",
+   "ai_ml_rationale": "Airline debt facility.",
+   "evidence": {
+    "amount": "closed an $88 million standalone Pre-Delivery Payment financing facility",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Bothell",
+   "hq_state": "WA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "public-company",
+   "source_urls": [
+    "https://www.globenewswire.com/news-release/2026/12/23/3426723/0/en/leonabio-announces-fina"
+   ],
+   "group_key": "leonabio",
+   "candidate_ids": [
+    "c6f7805e4396"
+   ],
+   "company": "LeonaBio",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-23",
+   "description": "Nasdaq-listed clinical-stage biopharma.",
+   "ai_ml_rationale": "Public biopharma.",
+   "evidence": {
+    "amount": "LeonaBio Announces Financing of over $80 Million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": true,
+   "confidence": 0.4,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://cryptorank.io/insights/deals/termix-pre-series-a-2026-12-22"
+   ],
+   "group_key": "6fd19ecb1379",
+   "candidate_ids": [
+    "6fd19ecb1379"
+   ],
+   "company": "TermiX",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-23",
+   "description": "AI agent commerce protocol.",
+   "ai_ml_rationale": "Title describes an AI agent commerce protocol.",
+   "evidence": {
+    "amount": "closes pre-Series A at $50 million valuation",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 40000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [
+    "Erebor Bank"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.8,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://www.citybiz.co/article/950860/foundry-robotics-secures-40-million-from-erebor-bank",
+    "https://www.businesswire.com/news/home/20261223127802/en/Foundry-Robotics-Secures-$40-Million-from-Erebor-Bank-for-its-Autonomous-Factory"
+   ],
+   "group_key": "foundry robotics",
+   "candidate_ids": [
+    "456a3d1bbb0d"
+   ],
+   "company": "Foundry Robotics",
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-23",
+   "description": "Autonomous contract manufacturing; owns and operates robotic factories.",
+   "ai_ml_rationale": "Robotics and autonomous manufacturing.",
+   "evidence": {
+    "amount": "Foundry Robotics Secures $40 Million From Erebor Bank",
+    "round": null,
+    "lead": null,
+    "investors": "Foundry Robotics Secures $40 Million From Erebor Bank"
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 38000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "not-funding",
+   "source_urls": [
+    "https://pulse2.com/qnity-electronics-to-acquire-taiwan-campus-in-38-million-investment-for"
+   ],
+   "group_key": "qnity electronics to",
+   "candidate_ids": [
+    "568791328dfa"
+   ],
+   "company": "Qnity Electronics",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-23",
+   "description": "Public semiconductor materials company buying a Taiwan campus.",
+   "ai_ml_rationale": "Public company; capex, not funding.",
+   "evidence": {
+    "amount": "$38 million strategic investment",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 27000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "Sofina"
+   ],
+   "investors": [
+    "Sofina",
+    "Eicher Motors",
+    "Razor Capital",
+    "Accel",
+    "B Capital"
+   ],
+   "hq_city": "Bengaluru",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://m.economictimes.com/tech/startups/bounce-raises-27-million-from-sofina-eicher-othe",
+    "https://www.cnbctv18.com/auto/eicher-motors-backs-electric-scooter-startup-bounce-in-27-mi"
+   ],
+   "group_key": "bounce",
+   "candidate_ids": [
+    "84860057f1c8",
+    "8a8e95147805",
+    "62d3d2dc839a",
+    "ceee710d8f7e"
+   ],
+   "company": "Bounce",
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-23",
+   "description": "Electric two-wheeler rental fleet for India's gig workers.",
+   "ai_ml_rationale": "No AI claim in the text.",
+   "evidence": {
+    "amount": "raised $27 million in an equity funding round led by Sofina",
+    "round": null,
+    "lead": "led by Sofina",
+    "investors": "led by Sofina, with strategic investment from Eicher Motors and participation from Razor Capital and existing investors Accel and B Capital"
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 4700000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [
+    "MH Ventures",
+    "Moonhill Capital",
+    "Smart IT Frame"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "AE",
+   "is_ai_ml": true,
+   "confidence": 0.8,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://thepaypers.com/crypto-web3-and-cbdc/news/byzanlink-raises-usd-47-mln-for-ai-driven"
+   ],
+   "group_key": "byzanlink",
+   "candidate_ids": [
+    "cd55cda966d5"
+   ],
+   "company": "Byzanlink",
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-23",
+   "description": "Blockchain infrastructure for tokenised real-world assets with AI agent execution.",
+   "ai_ml_rationale": "Develops AI agent execution capabilities.",
+   "evidence": {
+    "amount": "raised USD 4.7 million in seed funding",
+    "round": "seed funding",
+    "lead": null,
+    "investors": "from MH Ventures, Moonhill Capital, Smart IT Frame"
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 619000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "JP",
+   "is_ai_ml": false,
+   "confidence": 0.7,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://ventureburn.com/marutope-raises-619k-seed-smart-ev-charger/"
+   ],
+   "group_key": "marutope",
+   "candidate_ids": [
+    "4cda5c865cb3"
+   ],
+   "company": "marutope",
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-23",
+   "description": "Smart EV charger maker in Japan.",
+   "ai_ml_rationale": "No AI claim in the text.",
+   "evidence": {
+    "amount": "marutope Raises $619,000 Seed",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [
+    "Tata Capital"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "confidence": 0.6,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://www.indianretailer.com/news/funding-alert-d2c-lifestyle-brand-zouk-raises-rs-75-cr"
+   ],
+   "group_key": "funding alert d2c lifestyle",
+   "candidate_ids": [
+    "8bade622e82e"
+   ],
+   "company": "Zouk",
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-23",
+   "description": "D2C lifestyle brand.",
+   "ai_ml_rationale": "No AI claim.",
+   "evidence": {
+    "amount": "Raises Rs 75 Cr from Tata Capital",
+    "round": null,
+    "lead": null,
+    "investors": "Raises Rs 75 Cr from Tata Capital"
+   }
+  }
+ ]
+}

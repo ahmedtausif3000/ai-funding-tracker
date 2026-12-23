@@ -1,0 +1,355 @@
+{
+ "run_date": "2026-12-23-1858",
+ "extractor": "claude-code routine",
+ "notes": "Skipped stats/analysis articles (India tech funding totals, Israel quantum, Crunchbase charts) and Outmarket (cumulative, round already stored), GroupSocial (valuation only), Foundry $19M NewsBytes duplicate of Foundry coverage.",
+ "rows": [
+  {
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "confidence": 0.9,
+   "exclude_reason": "public-company",
+   "source_urls": [
+    "https://blockspace.media/insight/new-era-energy-price-target/"
+   ],
+   "group_key": "northland",
+   "candidate_ids": [
+    "616424e6a294"
+   ],
+   "company": "New Era Energy & Digital",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-23",
+   "description": "Public company; analyst price-target note after an AI lease, not a funding round.",
+   "ai_ml_rationale": "Public company, not a venture round.",
+   "evidence": {
+    "amount": "$5.2 billion AI lease",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 100000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [
+    "Circle"
+   ],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "confidence": 0.6,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://cryptorank.io/insights/deals/variational-extended-series-b-2026-12-22",
+    "https://coincodex.com/article/97382/circle-invests-100m-in-variational-bringing-omni-trading-platform-to-its-arc-blockchain"
+   ],
+   "group_key": "circle commits 300m to",
+   "candidate_ids": [
+    "e2ded21b9c29"
+   ],
+   "company": "Variational",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-22",
+   "description": "Crypto derivatives trading venue (Omni) moving settlement to Circle's Arc blockchain.",
+   "ai_ml_rationale": "Crypto trading platform; no AI/ML claim in the text.",
+   "evidence": {
+    "amount": "including $100M Series B investment",
+    "round": "Series B",
+    "lead": null,
+    "investors": "Circle commits $300M to Variational"
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 250000000,
+   "amount_disclosed": true,
+   "currency_note": "$250M is cumulative Seed to Series B per company post",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.5,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://timesofindia.indiatimes.com/world/us/meet-vignesh-rajendran-the-29-year-old-indian",
+    "https://theailandscape.com/news/valkai-1-5-billion-valuation-series-b/"
+   ],
+   "group_key": "meet vignesh rajendran",
+   "candidate_ids": [
+    "5d29cf5c92e8"
+   ],
+   "company": "Valkai",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-09",
+   "description": "AI agent systems for life sciences: clinical trial design, evidence generation, regulatory filings.",
+   "ai_ml_rationale": "Builds AI agent systems for life sciences.",
+   "evidence": {
+    "amount": "has raised $250 million in less than two years",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 230000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "acquisition",
+   "source_urls": [
+    "https://tradersunion.com/news/institutions/show/4838146-serapha-bio-boundless-bio-merger-f"
+   ],
+   "group_key": "serapha bio completes boundless",
+   "candidate_ids": [
+    "586d87cca783"
+   ],
+   "company": "Serapha Bio",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-23",
+   "description": "Biotech merging with public Boundless Bio with $230M private financing.",
+   "ai_ml_rationale": "No AI claim; merger with a public company.",
+   "evidence": {
+    "amount": "closes $230 million in private financing",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 64000000,
+   "amount_disclosed": true,
+   "currency_note": "combined Series A and Series B",
+   "lead_investors": [
+    "Jump Capital"
+   ],
+   "investors": [
+    "CRV",
+    "Susa Ventures",
+    "Jump Capital"
+   ],
+   "hq_city": "San Francisco",
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.6,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://www.constructiondive.com/news/6-contech-firms-raise-188-million-2026/886724/"
+   ],
+   "group_key": "6 construction startups",
+   "candidate_ids": [
+    "565e68c55a1d"
+   ],
+   "company": "Pulley",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-18",
+   "description": "AI-enabled permitting service for builders and businesses.",
+   "ai_ml_rationale": "Uses AI-enabled tech for permitting.",
+   "evidence": {
+    "amount": "has raised a combined $64 million across both a Series A and Series B funding round",
+    "round": "Series A and Series B",
+    "lead": "Jump Capital led the Series B",
+    "investors": "Early-stage investors CRV and Susa Ventures led the Series A round, while Jump Capital led the Series B"
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 41000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "Invus Opportunities"
+   ],
+   "investors": [
+    "Invus Opportunities"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.8,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://www.constructiondive.com/news/6-contech-firms-raise-188-million-2026/886724/"
+   ],
+   "group_key": "6 construction startups",
+   "candidate_ids": [
+    "565e68c55a1d"
+   ],
+   "company": "Garage",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-11-10",
+   "description": "AI-enabled secondary marketplace for heavy and municipal equipment.",
+   "ai_ml_rationale": "AI-powered marketplace with AI appraisal engine.",
+   "evidence": {
+    "amount": "completed a $41 million Series B funding round",
+    "round": "Series B",
+    "lead": "Investment firm Invus Opportunities led the round",
+    "investors": "Investment firm Invus Opportunities led the round"
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 32000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [
+    "Future Energy Ventures"
+   ],
+   "investors": [
+    "Future Energy Ventures"
+   ],
+   "hq_city": "Austin",
+   "hq_state": "TX",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "confidence": 0.8,
+   "exclude_reason": null,
+   "source_urls": [
+    "https://www.constructiondive.com/news/6-contech-firms-raise-188-million-2026/886724/"
+   ],
+   "group_key": "6 construction startups",
+   "candidate_ids": [
+    "565e68c55a1d"
+   ],
+   "company": "AI Clearing",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-15",
+   "description": "AI-based software for infrastructure construction using drone, satellite and LiDAR data.",
+   "ai_ml_rationale": "Offers AI-based software with an agentic AI layer.",
+   "evidence": {
+    "amount": "raised $32 million in a Series B funding round led by Future Energy Ventures",
+    "round": "Series B",
+    "lead": "led by Future Energy Ventures",
+    "investors": "led by Future Energy Ventures"
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 160000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "public-company",
+   "source_urls": [
+    "https://www.streetinsider.com/Equity+Offerings/Southern+Cross+Gold+closes+%24160M+of+%2417"
+   ],
+   "group_key": "southern cross gold",
+   "candidate_ids": [
+    "4175d76e62a5"
+   ],
+   "company": "Southern Cross Gold",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-21",
+   "description": "Listed gold exploration company equity financing.",
+   "ai_ml_rationale": "Gold miner; public company.",
+   "evidence": {
+    "amount": "closes $160M of $175M financing round",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IT",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "public-company",
+   "source_urls": [
+    "https://pulse2.com/cerberus-to-invest-up-to-e134-million-in-bff-banks-e400-million-capital"
+   ],
+   "group_key": "cerberus to invest up",
+   "candidate_ids": [
+    "041aa74600ea"
+   ],
+   "company": "BFF Bank",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-23",
+   "description": "Listed bank raising capital via notes and rights issue.",
+   "ai_ml_rationale": "Public bank.",
+   "evidence": {
+    "amount": "€400 million capital raise",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  },
+  {
+   "website": null,
+   "amount_usd": 102000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "confidence": 0.8,
+   "exclude_reason": "public-company",
+   "source_urls": [
+    "https://mlq.ai/news/sable-offshore-raises-102-million-at-70-cents-after-an-nyse-price-warn"
+   ],
+   "group_key": "sable offshore",
+   "candidate_ids": [
+    "353987c8804c"
+   ],
+   "company": "Sable Offshore",
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-22",
+   "description": "NYSE-listed oil company equity raise.",
+   "ai_ml_rationale": "Public company.",
+   "evidence": {
+    "amount": "Sable Offshore raises $102 million at 70 cents",
+    "round": null,
+    "lead": null,
+    "investors": null
+   }
+  }
+ ]
+}
