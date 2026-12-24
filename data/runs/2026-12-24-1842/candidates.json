@@ -1,0 +1,843 @@
+{
+  "run_date": "2026-12-24-1842",
+  "generated_at": "2026-12-24T18:43:39.403Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 59
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 59
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 47
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 57
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 64
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 1
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 21
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 18
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 28
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 54
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 47
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 36
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 12
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 65
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 120
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 896,
+    "prefiltered": 84,
+    "dropped": {
+      "not_funding": 347,
+      "no_ai_hint": 107,
+      "below_min": 118,
+      "fund_close": 20,
+      "seen": 130,
+      "duplicate_link": 83,
+      "known_round": 60,
+      "noise": 7
+    },
+    "groups": 61,
+    "selected_groups": 23,
+    "candidates": 24,
+    "articles_fetched": 16,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "quantum systems",
+      "company_guess": "Quantum Systems",
+      "amount_hint_usd": 11000000000,
+      "candidate_ids": [
+        "b377bfe2dc75",
+        "e30c2cf716ad"
+      ]
+    },
+    {
+      "key": "three indian origin",
+      "company_guess": "Three Indian-origin AI",
+      "amount_hint_usd": 7000000000,
+      "candidate_ids": [
+        "ff5a33666d6b"
+      ]
+    },
+    {
+      "key": "palo alto to buy",
+      "company_guess": "Palo Alto To Buy",
+      "amount_hint_usd": 550000000,
+      "candidate_ids": [
+        "8119359f8710"
+      ]
+    },
+    {
+      "key": "haveli investments to",
+      "company_guess": "Haveli Investments To",
+      "amount_hint_usd": 380000000,
+      "candidate_ids": [
+        "53866d3e153e"
+      ]
+    },
+    {
+      "key": "boulder tech",
+      "company_guess": "Boulder tech company",
+      "amount_hint_usd": 355000000,
+      "candidate_ids": [
+        "ef4968264712"
+      ]
+    },
+    {
+      "key": "bank of america",
+      "company_guess": "Bank of America",
+      "amount_hint_usd": 200000000,
+      "candidate_ids": [
+        "fdcca32a5d07"
+      ]
+    },
+    {
+      "key": "ziegler",
+      "company_guess": "Ziegler",
+      "amount_hint_usd": 152520000,
+      "candidate_ids": [
+        "7022c5f086ba"
+      ]
+    },
+    {
+      "key": "ettech deals digest",
+      "company_guess": "ETtech Deals Digest",
+      "amount_hint_usd": 141000000,
+      "candidate_ids": [
+        "335acf272f14"
+      ]
+    },
+    {
+      "key": "boundless bio",
+      "company_guess": "Boundless Bio",
+      "amount_hint_usd": 138000000,
+      "candidate_ids": [
+        "f6e68df4db2f"
+      ]
+    },
+    {
+      "key": "donald trump defends red",
+      "company_guess": "Donald Trump Defends Red",
+      "amount_hint_usd": 111000000,
+      "candidate_ids": [
+        "c0d89ea0eb13"
+      ]
+    },
+    {
+      "key": "garanti bbva leasing",
+      "company_guess": "Garanti BBVA Leasing",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "a6dd5d1a319f"
+      ]
+    },
+    {
+      "key": "entech",
+      "company_guess": "Entech",
+      "amount_hint_usd": 86000000,
+      "candidate_ids": [
+        "b8595a237972"
+      ]
+    },
+    {
+      "key": "prime focus",
+      "company_guess": "Prime Focus",
+      "amount_hint_usd": 65000000,
+      "candidate_ids": [
+        "f539a40f232e"
+      ]
+    },
+    {
+      "key": "plux ventures",
+      "company_guess": "Plux Ventures",
+      "amount_hint_usd": 51000000,
+      "candidate_ids": [
+        "50fad79d7b6f"
+      ]
+    },
+    {
+      "key": "sible ceo reveals",
+      "company_guess": "Sible Labs CEO Reveals",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "5f16b2a62fb7"
+      ]
+    },
+    {
+      "key": "tycoon hassanein hiridjees yas",
+      "company_guess": "Tycoon Hassanein Hiridjee's Yas",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "8f9a843f72ff"
+      ]
+    },
+    {
+      "key": "ebrd",
+      "company_guess": "EBRD",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "3025f737a89c"
+      ]
+    },
+    {
+      "key": "brazils cadoma",
+      "company_guess": "Brazil's Cadoma",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "8a52ff24efe8"
+      ]
+    },
+    {
+      "key": "oori",
+      "company_guess": "OORI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "48454cca6087"
+      ]
+    },
+    {
+      "key": "sonosilicon",
+      "company_guess": "SonoSilicon",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "0a9dda349c93"
+      ]
+    },
+    {
+      "key": "five lasercut",
+      "company_guess": "Five Lasercut",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "cff493e41c89"
+      ]
+    },
+    {
+      "key": "texas 988 crisis hotline",
+      "company_guess": "Texas 988 crisis hotline",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "9f5c9ca93670"
+      ]
+    },
+    {
+      "key": "3e76e4e8e819",
+      "company_guess": "AI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "3e76e4e8e819"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "b377bfe2dc75",
+      "title": "Quantum Systems raises additional capital to accelerate global growth and become the global leader in hardware, software and AI for unmanned systems.",
+      "publisher": "sUAS News",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPVkRBck1QTmNHYXpnWlo3Zm44QXNMMXl5N2NMcS03Mlp3Vllka3d0WHpkS0IzMW1UZFI1bzFGSlhjWGxSNGZXdG5vSHRQby1oMGZ0WmVKZC14VU5McEt3OENSeC1kaHNNejA2ZUFTNkpSUUh5emRwcm1CY2FBZUZZSjJrMW9Ya0ZCSThCLTJ0Mk8wall0QlExZ0JCblB2aUVLMUdTZkwybzVLOTJ1Tk9pSHJ3aW5xQ0tnbE1rUmh1Y29fSXVtZEZqRHFIQ09CM2pUWUFJN3FLeEp6X2dtZG1CY3NiUzFsNmxpcWNGaVl5M1phWkVXNDhoSkN4d3NzR25zam9UX1gwNXMxeWJuSXc?oc=5",
+      "published_at": "2026-12-23T00:58:14.000Z",
+      "publisher_url": "https://www.suasnews.com",
+      "snippet": "Quantum Systems raises additional capital to accelerate global growth and become the global leader in hardware, software and AI for unmanned systems. sUAS News",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Quantum Systems",
+      "group_key": "quantum systems",
+      "group_rank": 0,
+      "resolved_url": "https://www.suasnews.com/2026/12/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "e30c2cf716ad",
+      "title": "Quantum Systems reaches $11 billion valuation in Series D extension",
+      "publisher": "Robotics & Automation News",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUlQOXlULVpSbVc0VkxXUks1a2NwdUVlS3Y0T2xacTdUeUpzenlFV2tDTFBlNHVISmJXeFF4SDU2Y3JNeWNBbFdSZWdPZ2xGTnFEbVFkbTc4YXFselNnOEwtSWJwdVdUM056bS1VTlRxU1JDQ3N1MWdackFINWtFeXhOaDJ0U1ZNbWRVZ0ZCbXI4WkNRdzdndWs2R1VhSHpKU0RtYWdKZEdETEVoVWNrRlZfQ2xHLWZqYWViV0tjamw?oc=5",
+      "published_at": "2026-12-23T01:54:34.000Z",
+      "publisher_url": "https://roboticsandautomationnews.com",
+      "snippet": "Quantum Systems reaches $11 billion valuation in Series D extension Robotics & Automation News",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 11000000000,
+        "currency": "USD",
+        "raw": "$11 billion"
+      },
+      "company_guess": "Quantum Systems reaches $11",
+      "group_key": "quantum systems",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "ff5a33666d6b",
+      "title": "Three Indian-origin AI founders lead US startups to $7bn in funding",
+      "publisher": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWE84NkhRbVNGRTk5bl8yNFBmZHNMZVYwSDFweFJvRm9hRUxrQ29La3NFcXo3U1UwYlpaNUpYN0JqNnBwWmxJNFdTczI1MzVvTkFaZEhqUFhONC01U3V0RDlVX3YwemxYS0tuZlptTldoVnRMeXZ2bWxuNERENXpaU2lUci0wNXZmdDlNa2ZrU0ZjQVllbnZpU3BYLVZGRFNKN1R6OE9YOVdvR2otOEo2UVUzWjM4ZWFZekgtdmNMTWhjcWtkY0hieHdqZWRrNThPNlRuWGZ6MmI1UTk5WWFJSzlMUjBPQmPSAewBQVVfeXFMUEdTeGZlOGhwR3NSUkFTRTN1djIwS3dQZ3lKS2ZGRnJNVzY5TUlaZVRzbV9wNmcyS2RGc1RzbkNPWkRNcjBnWnh5WEIwa3huOTMwelk5VExvNWpHR1N0Z2tUTlEtSDVvRHBHYk9LOWJLMkp1blU2ZVRPbXBTZ1pDSHpmNDFuQ2hQTGhGZExSZDl6TkNvUFFTVWxxbGtKbDFsYmhobVJZeDdaeW1yZ0dtMHpEMTNjQVZFRjhTVDFTRXlOaTJTUVVzdUE0czUtYWpwNFFxM2NFOWxaWV9NeDFNQ0prZ2FHZ0RBNW1DRFQ?oc=5",
+      "published_at": "2026-12-22T23:43:00.000Z",
+      "publisher_url": "https://timesofindia.indiatimes.com",
+      "snippet": "Three Indian-origin AI founders lead US startups to $7bn in funding The Times of India",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 7000000000,
+        "currency": "USD",
+        "raw": "$7bn"
+      },
+      "company_guess": "Three Indian-origin AI",
+      "group_key": "three indian origin",
+      "group_rank": 0,
+      "resolved_url": "https://timesofindia.indiatimes.com/business/india-business/three-indian-origin-ai-founders-lead-us-startups-to-7bn-in-funding/articleshow/136961056.cms",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "8119359f8710",
+      "title": "Palo Alto To Buy Terra Security For A Reported $550M | Terra Raised $38M",
+      "publisher": "Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GckdfcXlUb3k3UmlKdElLMEh2U05fQXZ6eWZ2TE1naGhUZWp0YXJEcDZyNDNwYkZGdnAw?oc=5",
+      "published_at": "2026-12-24T12:08:26.000Z",
+      "publisher_url": "https://t.co",
+      "snippet": "Palo Alto To Buy Terra Security For A Reported $550M | Terra Raised $38M Howl.link",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 550000000,
+        "currency": "USD",
+        "raw": "$550M"
+      },
+      "company_guess": "Palo Alto To Buy",
+      "group_key": "palo alto to buy",
+      "group_rank": 0,
+      "resolved_url": "https://t.co/n0WTMo53aS",
+      "text": "https://valueaddvc.com/pulse/palo-alto-networks-terra-security-550m-acquisition-2026",
+      "text_status": "thin"
+    },
+    {
+      "id": "53866d3e153e",
+      "title": "Haveli Investments To Acquire Commerce For $4.15 Per Share In Cash In $380 Million Deal",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/haveli-investments-to-acquire-commerce-for-4-15-per-share-in-cash-in-380-million-deal/",
+      "published_at": "2026-12-24T18:21:33.000Z",
+      "publisher_url": null,
+      "snippet": "Commerce, the parent company of BigCommerce, Feedonomics, and Makeswift, has entered into a definitive agreement to be acquired by Haveli Investments, a technology-focused private equity firm, in an all-cash transaction valued at an enterprise value of about $380 million. Commerce shareholders will receive $4.15 per share in cash. The price is a premium of about 28% to Commerce's closing stock price and about 34% to its 90-trading-day volume-weighted average price, each as of the agreement date. After completion, Commerce will become a privately held company.\nThe post Haveli Investments To Acq",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 380000000,
+        "currency": "USD",
+        "raw": "$380 Million"
+      },
+      "company_guess": "Haveli Investments To",
+      "group_key": "haveli investments to",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/haveli-investments-to-acquire-commerce-for-4-15-per-share-in-cash-in-380-million-deal/",
+      "text": "Haveli Investments To Acquire Commerce For $4.15 Per Share In Cash In $380 Million Deal\nBy Amit Chowdhry\nToday at 1:21 PM\nHaveli Investments To Acquire Commerce For $4.15 Per Share In Cash In $380 Million Deal\nCommerce, the parent company of BigCommerce, Feedonomics, and Makeswift, has entered into a definitive agreement to be acquired by Haveli Investments, a technology-focused private equity firm, in an all-cash transaction valued at an enterprise value of about $380 million. Commerce shareholders will receive $4.15 per share in cash. The price is a premium of about 28% to Commerce’s closing stock price and about 34% to its 90-trading-day volume-weighted average price, each as of the agreement date. After completion, Commerce will become a privately held company.\nUnder the merger agreement, a Haveli affiliate will commence a tender offer for all issued and outstanding shares of Commerce common stock. After the tender offer closes, Haveli will acquire the remaining shares through a second-step merger under Section 251(h) of the Delaware General Corporation Law, converting them into the right to receive the same $4.15 per share. The merger will be completed shortly after the tender offer closes and will not require a shareholder vote.\nThe transaction is expected to close in the first quarter of 2027. Conditions include the tender of shares representing a majority of the voting power of Commerce’s outstanding common stock and the expiration or termination of the Hart-Scott-Rodino waiting period. Commerce’s board unanimously approved the agreement and recommends that shareholders tender their shares. Once the deal closes, the common stock will no longer be listed on any public market.\nCommerce is based in Austin, Texas, and provides an open, AI-driven commerce ecosystem for merchants. Haveli, also Austin-based, invests in technology companies with a focus on software, data, gaming, and adjacent industries through control, minority, and structured equity investments, as well as debt investments.\nHaveli has been active in take-privates and majority deals. It agreed to acquire Tecsys for C$897 million at C$60 per share, and took a majority stake in Sirion , a contract lifecycle management provider. It also agreed to buy Budge Studios from General Atlantic , and earlier bought ZeroFox for about $350 million .\nEarlier deals include Haveli’s acquisition of AppViewX and its $150 million investment in Blend Labs . A former Commerce executive also appears in Cart.com’s $180 million raise , where Russell Klein, previously chief commercial officer at the company when it was BigCommerce, joined the board.\nSupport: Morgan Stanley is serving as exclusive financial advisor to Commerce and Latham & Watkins as legal counsel. Atlas Technology Group is serving as financial advisor to Haveli, and Paul, Weiss, Rifkind, Wharton & Garrison as legal counsel.\nKEY QUOTES:\n“We have deliberately repositioned Commerce to address the increasingly complex needs of manufacturers, distributors, retailers and businesses operating in regulated industries. As commerce becomes more distributed and AI reshapes how customers discover and transact, our open architecture and product intelligence capabilities become increasingly valuable. This transaction represents a natural next step in our evolution. Haveli shares our strategic vision and brings the resources, operational expertise and long-term perspective to accelerate investment in our platform, product intelligence and agentic commerce capabilities, while enabling us to execute with greater speed and focus.”\nTravis Hess, Chief Executive Officer, Commerce\n“Our Board carefully evaluated the Company’s standalone opportunities, as well as potential organic and inorganic alternatives and determined that the Haveli go-private transaction maximizes value for Commerce shareholders and is the best path forward for the Company. The transaction will deliver a certain, immediate and compelling premium for shareholders while also creating exciting future opportunities for Commerce’s employees and customers.”\nEllen Siminoff, Chair of the Board of Directors, Commerce\n“Agentic AI is reshaping the ecommerce landscape and how buyers and merchants transact online. This is creating new opportunities for Commerce’s mission-critical infrastructure engine, which can be deployed in both a traditional and headless manner. We look forward to unlocking the Company’s full potential as AI continues to reshape the industry.”\nSumit Pande, Senior Managing Director, Haveli Investments\n“Commerce sits at the center of how merchants sell, tied into their ERP, payments and partner ecosystem. We’re committed to the customers who depend on the Company’s product offerings, and our focus is on their success, and the open ecosystem they value. With Haveli’s significant AI resources, we’ll help Commerce become faster on product development and agentic innovation.”\nKristin Weston, Senior Managing Director, Haveli Investments\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "ef4968264712",
+      "title": "Boulder tech company raises $355 million, approaches $6B valuation",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTjhoS1RMNFdNRkFOQ29Ha0hUZnozaVIwbHRkWFBFeHVkT1c5OXlQSTZ4ekc2ZTJHYVpxZlVoTFJyYjYtYTgyVThlRjdTMHFPZkFkYjJKTTV4OW82c1N3Q2NYcFNCX1ozc1VWUGw2RWZXeUM4OFNPVkZwNUU3Um80VVVNaWdxQTJrVlVPc05POEUtOVBYdHJDaXhyeDBnUTdZck5uZE1LV0s?oc=5",
+      "published_at": "2026-12-24T14:56:00.000Z",
+      "publisher_url": "https://www.bizjournals.com",
+      "snippet": "Boulder tech company raises $355 million, approaches $6B valuation The Business Journals",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 355000000,
+        "currency": "USD",
+        "raw": "$355 million"
+      },
+      "company_guess": "Boulder tech company",
+      "group_key": "boulder tech",
+      "group_rank": 0,
+      "resolved_url": "https://www.bizjournals.com/denver/news/2026/12/24/boulder-atom-computing-raises-355-million-quantum.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "fdcca32a5d07",
+      "title": "Bank of America Raises Quarterly Cybersecurity Spending by $200 Million",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVmprVl9BMllXSWtWa1FGYWdPYjEtT01mTFVKN0x1VHlOclpYVlctbEE5THpsVHdYRnpBaWpBYjRrTHlMUS1IcVhKSjNsRXB3eXV6UGk5dXRYTnZPMzJNdDkyNEIxdnNaUzVfNXRfdmt2Y3JSZkFLVEpCeWFQUE91WjRsNjJPYTdFZ0Fib3gwNW5TMUF0cWVjZkIxaVhqVnlxVlJvSWZvNUVya2RQU2R4WVJiRldnSjYzbm55dTBIWkpTZ21HeFkxZ29YWDN3QQ?oc=5",
+      "published_at": "2026-12-22T20:45:54.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Bank of America Raises Quarterly Cybersecurity Spending by $200 Million TradingView",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 200000000,
+        "currency": "USD",
+        "raw": "$200 Million"
+      },
+      "company_guess": "Bank of America",
+      "group_key": "bank of america",
+      "group_rank": 0,
+      "resolved_url": "https://www.tradingview.com/news/binance_news:f8a29cfe7094b:0-bank-of-america-raises-quarterly-cybersecurity-spending-by-200-million/",
+      "text": "News\n/ Binance News\n/ Bank of America Raises Quarterly Cybersecurity Spending by $200 Million\nBank of America Raises Quarterly Cybersecurity Spending by $200 Million\nLess than 1 min read\nBAC\nAccording to ChainCatcher, Bank of America CEO Brian Moynihan said the bank’s quarterly spending to defend against cyberattacks has increased by $200 million compared with two quarters ago.\nAs AI models make it easier to exploit cybersecurity vulnerabilities, banks are racing to patch security flaws. Moynihan said the bank will address threats to cryptographic security from AI and quantum computing next year.\nBinance News US stocks\nRead more from Binance News\nBAC chart\nAnalyze on Supercharts\nLatest news\nMore news from Binance News",
+      "text_status": "ok"
+    },
+    {
+      "id": "7022c5f086ba",
+      "title": "Ziegler Closes $152.52 Million Series 2026 Financing For Forefront Living",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/ziegler-closes-152-52-million-series-2026-financing-for-forefront-living/",
+      "published_at": "2026-12-24T18:20:30.000Z",
+      "publisher_url": null,
+      "snippet": "Ziegler has closed the Forefront Living Obligated Group's $152.52 million Series 2026 financing. It consists of $86.02 million of Series 2026A fixed rate bonds and a $66.5 million Series 2026B tax-exempt draw-down loan placed directly with an affiliate of First Horizon Bank. The 2026A bonds are rated \"BBB-\" by Fitch Ratings and were issued through the New Hope Cultural Education Facilities Finance Corporation. The 2026B loan is expected to be repaid from initial entrance fees from The Landmark at PVN.\nThe post Ziegler Closes $152.52 Million Series 2026 Financing For Forefront Living appeared f",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 152520000,
+        "currency": "USD",
+        "raw": "$152.52 Million"
+      },
+      "company_guess": "Ziegler",
+      "group_key": "ziegler",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/ziegler-closes-152-52-million-series-2026-financing-for-forefront-living/",
+      "text": "Ziegler Closes $152.52 Million Series 2026 Financing For Forefront Living\nBy Amit Chowdhry\nToday at 1:20 PM\nZiegler Closes $152.52 Million Series 2026 Financing For Forefront Living\nZiegler has closed the Forefront Living Obligated Group’s $152.52 million Series 2026 financing. It consists of $86.02 million of Series 2026A fixed rate bonds and a $66.5 million Series 2026B tax-exempt draw-down loan placed directly with an affiliate of First Horizon Bank. The 2026A bonds are rated “BBB-” by Fitch Ratings and were issued through the New Hope Cultural Education Facilities Finance Corporation. The 2026B loan is expected to be repaid from initial entrance fees from The Landmark at PVN.\nForefront Living operates four retirement communities, a foundation, and a specialized in-home care provider in the Dallas-Fort Worth Metroplex. The Obligated Group consists of Presbyterian Village North (PVN), a Life Plan Community that opened in 1980 on a campus of about 66 acres in Dallas, and St. Joseph’s Village (SJV), an independent and assisted living community in Coppell, Texas. Forefront Living acquired SJV from CHRISTUS Health in October 2025. Together the two communities include 512 independent living residences, 169 assisted living residences, 24 memory support suites, and 74 skilled nursing beds.\nProceeds, together with other available funds, will primarily fund development of The Landmark at PVN, an expansion that will feature a five-story building with 81 new independent living apartments, underground parking, a fifth-floor sky lounge, a new dining venue and lifestyle center, an expansion and renovation of the Landings Café, and a new park with water features. Forefront Living and Greenbrier Development are Co-Development Consultants. Presales reached 79% in less than four months.\nThe proceeds will also partially refinance a bank loan used for the SJV acquisition and renovation, fund routine capital expenditures at PVN, support renovations at SJV, provide about 29 months of capitalized interest, and pay costs of issuance.\nSenior living finance and investment activity continues. Ziegler also served as investment banker when Westminster-Canterbury of the Blue Ridge closed $70.25 million of bonds for campus modernization, and as financial advisor to HealthSnap on a $25 million growth financing . Its Link-age Fund took part in Cascala Health’s $8.6 million seed round and Precise Behavioral’s $14.2 million venture round .\nOn the real estate side, Investcorp made a $200 million acquisition across senior living and multifamily, and Clarion Partners acquired a senior living community in Franklin, Tennessee .\nSupport: Ziegler served as investment banker for the Series 2026 financing, led the bank solicitation process for the short-term debt component and the Fitch rating process, and identified solutions to refinance a bank loan. An affiliate of First Horizon Bank placed the Series 2026B loan.\nKEY QUOTES:\n“Forefront Living is pleased with the results of The Landmark at PVN financing. The Ziegler team provided many options to deliver attractive rates in an increasing rate environment. The team led the bank solicitation process for the short-term debt component as well as the Fitch rating process and identified creative solutions to refinance a bank loan, eliminating interest rate and renewal risk. Ziegler has provided significant support and guidance over the past eight years, which empowered Forefront Living to achieve its growth objectives.”\nSteven Ailey, Chief Financial Officer, Forefront Living\n“Ziegler is proud to continue its longstanding partnership with Forefront Living. This financing represents an important milestone for the organization. Given the complexity of the transaction, we worked closely with the Forefront Living team to develop and execute a comprehensive financing solution tailored to its needs. The result provides the organization with an attractive cost of capital and the flexibility to advance its strategic priorities. We greatly value the trust Forefront Living continues to place in Ziegler and are pleased to have played a role in bringing this important transaction to a successful conclusion.”\nBrandon Powell, Managing Director, Senior Living Finance Practice, Ziegler\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "335acf272f14",
+      "title": "ETtech Deals Digest: Hocco, Bergner lead as weekly funding falls to $141 million, up 1% on-year",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaTZJcElxX0NxN1V1c0hCc2pPcTFNMDBJLXh4WjFEeTEwNjlfelA4M29RV0JCZmoyZS1uX0prN0hudXZCcndhbkhxMHg0dkptc0ZHaTh2OEM4LU1tUlZzVWd5NU9LbW02aldXVWpWbXJlclZ1THloYXBhck1hay11VXd6WUYtWDY1RFpFOUFPWm5JTVFUTmlSbE5JTkV4d0JscVZPZnZlVmpfUEdSdVdwUjZ3UW16SzNmNTFlVlFsMG52YU9PT1U4QWJlZ0xPbzFBREhqRkh0d1VrTnJPbWNacjVTOGVnRWJRRllZMzhKRdIB9AFBVV95cUxNX25QbHBDVHdpbzhkSGZoSzB6UnVqWGNRakJZYTVqOVpPZUlvYnZnQ3YzMjQ2ci14MFp2SWJxel96ZWh3MDJ2bUZMd0NtN2trNW45SERrN0xKSUZPZWZ4NEI2VFhqQUNRSVVaNDhEQzI3THYwblB2OGNoeWhOY3hoaklnem1wampzVHFUbGlhTWRZYVBZWnU3NWpkaDRIRzNtLXNQVjFWRXJBX3BEdmlyLU5ob1RMLXBZWFlnN3R4N3RNRnd5MGNHUVhIS3R0NmtodEo2dzZVeVRMX3g2aGJQazcwZ3B3QS1jTmVDU2l4aW1yQzZ4?oc=5",
+      "published_at": "2026-12-24T13:53:24.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "ETtech Deals Digest: Hocco, Bergner lead as weekly funding falls to $141 million, up 1% on-year The Economic Times",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 141000000,
+        "currency": "USD",
+        "raw": "$141 million"
+      },
+      "company_guess": "ETtech Deals Digest",
+      "group_key": "ettech deals digest",
+      "group_rank": 0,
+      "resolved_url": "https://m.economictimes.com/tech/startups/ettech-deals-digest-hocco-bergner-lead-as-weekly-funding-falls-to-141-million-up-1-on-year/articleshow/137017952.cms",
+      "text": "Synopsis\nHocco led deal activity with $31.3 million, followed by Bergner India and Bounce at $27 million each, and Metafin and Traya at $16.2 million each. Sofina was among the most active investors, backing Hocco and Bounce. Aavishkaar Capital invested in Atomgrid, while Ikemori Ventures participated in Decapods' round.\nListen to this article in summarized format Listen\nETtech\nIndian tech and startup funding fell to $140.7 million across 15 rounds during the week ended December 24, down 41.7% from the previous week's tally, per data from Tracxn. However, this was 0.9% higher than the same period last year.\nETtech\nHocco led deal activity with $31.3 million, followed by Bergner India and Bounce at $27 million each, and Metafin and Traya at $16.2 million each. Sofina was among the most active investors, backing Hocco and Bounce. Aavishkaar Capital invested in Atomgrid, while Ikemori Ventures participated in Decapods' round.\nETtech\nLate-stage deals accounted for 58.7% of the capital raised, while early-stage transactions made up 33.7%. Seed-stage companies comprised the remaining 7.6%.\nTop deals this week\nHocco : Ice cream brand Hocco raised Rs 460 crore from Belgian investment firm Sofina, including Rs 290 crore ($31.3 million) in fresh capital and Rs 170 crore through secondary share sales. The transaction valued the Ahmedabad-based company at Rs 4,000-4,500 crore, people aware of the matter told ET. Existing investors, including Sauce.vc, sold part of their holdings. The company plans to use the fresh funds to increase manufacturing capacity, enter new markets and expand distribution.\nBergner India : Premium kitchenware maker Bergner Impex, the Indian arm of global brand Bergner, raised Rs 250 crore ($27 million) from private equity firm A91 Partners through a mix of primary and secondary transactions. The company, which sells cookware, pressure cookers and kitchen accessories, plans to invest in manufacturing and product development, besides expanding its online and offline retail presence, particularly in tier-II and tier-III cities.\nBounce : Electric mobility startup Bounce raised $27 million in a round led by Sofina, with participation from Royal Enfield parent Eicher Motors , Razor Capital and existing investors Accel and B Capital. The company plans to expand its fleet of electric scooters rented to gig and delivery workers from 15,000 to 50,000 over the next 12 months and to 100,000 over two years. Eicher will also work with Bounce on manufacturing and supply chain operations.\nTraya : Haircare startup Traya closed a Rs 500 crore transaction with global investment firm Verlinvest, valuing the Mumbai-based company at Rs 3,000-3,200 crore, people aware of the matter told ET. About Rs 150 crore ($16.2 million) of the transaction was primary capital, with the remainder going towards secondary share purchases. Founded in 2019 by Saloni Anand and Altaf Saiyed, the company offers personalised hair loss treatments combining dermatology, Ayurveda and nutrition.\nOther notable deals this week included Metafin's $16.2 million fundraise, Zouk's $8.1 million round, Lymph Labs' $4.1 million funding and Kharesiya Brands' $2.2 million raise, according to Tracxn.\nAdd as a Reliable and Trusted News Source\nAdd Now!\nRead more news on\nIndian startup funding weekly startup funding deals Hocco funding Bergner India funding Bounce funding round eicher motors accel\n(Catch all the Technology News News , and Latest News Updates on The Economic Times .)\n...more\nAdd Comment",
+      "text_status": "ok"
+    },
+    {
+      "id": "f6e68df4db2f",
+      "title": "Boundless Bio closes Serapha merger, $138M Series A, 1-for-30 split",
+      "publisher": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVUI0Vk1mVnFMeE9NbEhJekRfVC1RTUFmXzJjdUpBMFhCTVRNRFQ2RXZOamR0SnQ5T0YydVJmelVtSnZfVXJEcmFFbjF6NzJjc2Z3XzEwcnNjNUMzYUhCZTVuR09KSVAzVGl5TFRMeGc3Ni1SQXpHWVBOLUNjeXk4R0JZZHBTelIzanNYT0pR?oc=5",
+      "published_at": "2026-12-23T15:24:19.000Z",
+      "publisher_url": "https://mlq.ai",
+      "snippet": "Boundless Bio closes Serapha merger, $138M Series A, 1-for-30 split MLQ.ai",
+      "source_feed": "gnews-g7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 138000000,
+        "currency": "USD",
+        "raw": "$138M"
+      },
+      "company_guess": "Boundless Bio",
+      "group_key": "boundless bio",
+      "group_rank": 0,
+      "resolved_url": "https://mlq.ai/news/boundless-bio-closes-serapha-merger-138m-series-a-1-for-30-split/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "c0d89ea0eb13",
+      "title": "Donald Trump Defends Red Cross Sale as $111 Million Valuation Raises Questions",
+      "publisher": "Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRElKczg4NVZxdmpwY0ZjLWdhQzdDYzhZSzN3NTFzTFZlVkJtSk9xaWlOcE1adVZNQ0NiU0NtVWtDV20yVG9idllEWDZGN2NXR182bl92WU9EVFluNW9qOEZHdjIyMWRpcWJFTHU4em9hOFo1TE9oeWhLcV9mMmZibl9OZ21qdi1fRTg0WDY3YS03NWdE?oc=5",
+      "published_at": "2026-12-23T08:05:29.000Z",
+      "publisher_url": "https://www.yahoo.com",
+      "snippet": "Donald Trump Defends Red Cross Sale as $111 Million Valuation Raises Questions Yahoo",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 111000000,
+        "currency": "USD",
+        "raw": "$111 Million"
+      },
+      "company_guess": "Donald Trump Defends Red",
+      "group_key": "donald trump defends red",
+      "group_rank": 0,
+      "resolved_url": "https://www.yahoo.com/news/politics/articles/donald-trump-defends-red-cross-080529877.html",
+      "text": "Follow\nDonald Trump Defends Red Cross Sale as $111 Million Valuation Raises Questions\nDevanshi Basu\nWed, December 23, 2026 at 8:05 AM UTC\n2 min read\nAdd Yahoo as a preferred source to see more of our stories on Google.\nPhoto Credit: SAUL LOEB / AFP via Getty Images\nA century-old landmark near the White House could soon change hands for $25 million. Donald Trump says the deal will reportedly solve a space problem, but the Red Cross headquarters $111 million tax assessment and a 1913 law have given his opponents plenty to challenge.\nDonald Trump's reasons for selling the American Red Cross headquarters\nFor Donald Trump, location is the major draw. The Red Cross headquarters sits across from the White House's main entrance, and he wants to bring it within the presidential complex. That, he argues, would ease the West Wing's tight quarters without changing the White House itself. \"There could be no better place for this significant, and very badly needed, expansion,\" Trump wrote on Truth Social .\nCost forms the second part of his case. Trump described the building as being in \"very poor condition\" and called it \"a very big burden\" on taxpayers and the government. His presidential library foundation has signed a contract to buy the property. Trump later told reporters that he would donate the building to the government once he completes the purchase, though he did not explain this two-step arrangement.\nAdvertisement\nAdvertisement\nAdvertisement\nAdvertisement\nThe numbers have become a central issue. D.C.'s Office of Tax and Revenue estimates the property will be worth $111 million in 2027. The General Services Administration (GSA), which manages federal property, sees a benefit in the $25 million offer. Spokesperson Michael Tammero said the site has earned taxpayers nothing in more than 100 years. The agency also contends that the Red Cross's ongoing presence reduces the property's potential value (via AP News ).\nThat question could shape what happens next. Congress granted the Red Cross permanent use of the site, and the amended statute says \"the United States Government shall retain ownership\" of the organization's permanent headquarters there. The GSA insists it has followed all applicable laws. The National Trust for Historic Preservation disagrees and says the agency needs congressional approval.\nDemocrats also want answers. Sen. Maggie Hassan has requested records about the agreement, while House Democratic leader Hakeem Jeffries has condemned it. The sale is not yet final, and the agreement includes a standard 90-day due diligence period.\nThe post Donald Trump Defends Red Cross Sale as $111 Million Valuation Raises Questions appeared first on Reality Tea .\nView comments\nAdvertisement\nAbout Our Ads\nAbout Our Ads",
+      "text_status": "ok"
+    },
+    {
+      "id": "a6dd5d1a319f",
+      "title": "Garanti BBVA Leasing raises €100M from IFC for SMEs, women-led firms",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVjlwN0w4UGlqSW83cXhOZXFiSFNXVVAxTTNtVEVEdmV0eDFJeTQxdnpUM2tRanU0bEV4ZklTd2hobTJuMmk2bHlabnFKN0hSckFBZjNxOGw3dkVXZDZPQ3N5VE9KSUxyZUQ2Vjg3MVdKSEo4RDVjWno4MlVxVEhPWC1fMnNRZHFUWERHZXQ5YUxlTEJDYTE4RHpzQnZ3cVJKb2c?oc=5",
+      "published_at": "2026-12-24T08:55:09.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Garanti BBVA Leasing raises €100M from IFC for SMEs, women-led firms Dealroom",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "EUR",
+        "raw": "€100M"
+      },
+      "company_guess": "Garanti BBVA Leasing",
+      "group_key": "garanti bbva leasing",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/garanti-bbva-leasing-raises-100m-from-ifc-for-smes-women-led-firms",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "b8595a237972",
+      "title": "Entech Secures $86 Million for Solar and Storage",
+      "publisher": "ESG News",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wMktFNTRGcndmNTJRMzNUbzlEMnFWMnBjVjlsTi1uV28tNUkzd2ZFNzdiMF80MHIyX3YyakwwYlp0SnFnelFDVm1NMFNEMHdHOUhLVFhfWlhrS0dkRXBCS2g5bUJYQkdZNldR?oc=5",
+      "published_at": "2026-12-23T10:31:59.000Z",
+      "publisher_url": "https://esgnews.com",
+      "snippet": "Entech Secures $86 Million for Solar and Storage ESG News",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 86000000,
+        "currency": "USD",
+        "raw": "$86 Million"
+      },
+      "company_guess": "Entech",
+      "group_key": "entech",
+      "group_rank": 0,
+      "resolved_url": "https://esgnews.com/entech-syndicated-credit-solar-storage/",
+      "text": "Environmental\n/\nESG France\n/\nRenewable Energy\n/\nSustainable Finance\n/\nEntech Secures $86 Million for Solar and Storage\nby ESG News Editorial Team and Matt Bird\n&bull;\nDecember 23, 2026\nShare:\nSolar park at Neoules, France. Photo: Phoenix Solar AG / Wikimedia Commons, CC BY-SA 4.0\nHighlights\nNew facility: Ten banks provide $86 million (€80 million), which can rise to $150 million.\nBigger pool: Four lenders join, including Société Générale and La Banque Postale.\nUse of funds: The money backs project guarantees and working capital for solar and storage builds.\nFrench solar and battery builder Entech has signed an $86 million (€80 million) syndicated credit deal with ten banks. The total can grow to $150 million (€140 million) if contract conditions are met. Entech announced the deal from Quimper, Brittany, on 17 December 2026. It replaces a $64.5 million (€60 million) facility agreed in December 2025.\nThe financing has two parts. A letter-of-credit line of up to $107 million (€100 million) covers the bank guarantees that projects require, with $64.5 million available at signing. A revolving credit line of up to $43 million (€40 million) covers working capital, with $21.5 million available at signing. It bridges the gap between paying for equipment and collecting client payments.\nRELATED ARTICLE: Bpifrance, UI Investissement Back IT Refurbisher Printerre\nConditions for the Increase\nThe facility should step up twice in 2027, first to $118 million (€110 million) and then to the full $150 million. Both steps depend mainly on Entech’s financial performance. The initial term runs to 31 December 2029, with two possible one-year extensions. However, each extension needs the approval of every lender. The company did not disclose interest terms or its order backlog.\nWho Is Lending\nBanque Palatine, Banque Populaire Grand Ouest, La Banque Postale and Société Générale are the new lenders. They join Crédit Agricole du Finistère, CIC Ouest, Arkéa, BNP Paribas, Caisse d’Epargne Bretagne-Pays de Loire and LCL. Separately, Entech obtained $7.5 million (€7 million) in guarantee lines from two insurers and a $5.4 million (€5 million) short-term credit line from Bpifrance. Benoît Mahé, Chief Financial Officer of Entech, said the long-term financing will support the company’s growth over the next three years.\nFounded in 2016, Entech has completed more than 400 projects and employs about 250 people. It builds ground-mounted and rooftop solar plants and battery systems for clients. It also owns and operates some plants itself. The company will report 2026 revenue on 23 February 2027.\nWhy It Matters\nFor Entech, the deal adds guarantee capacity, which it needs before it can take on larger construction contracts. It also extends its bank funding to the end of 2029. If it meets the performance conditions in 2027, Entech could bid for large solar and storage projects without a partner.\nThe Stakeholders at a Glance\nBorrower Entech (solar and storage builder, Quimper)\nFacility €80 million ($86 million), up to €140 million ($150 million)\nNew lenders Banque Palatine, Banque Populaire Grand Ouest, La Banque Postale, Société Générale\nAgent bank Crédit Agricole Mutuel du Finistère\nTerm To 31 December 2029, two one-year extensions possible\nOther funding €7 million insurer guarantees; €5 million from Bpifrance\nFocus Solar, battery storage and power conversion in France\nKey people Benoît Mahé, Chief Financial Officer, Entech\nSubscribe & Follow for Automatic Daily Insights\nStay Informed:\nSubscribe to the ESG News Daily Snapshot\nfor the latest updates in Corporate Sustainability , ESG Investing , sustainable finance , policy , events , and corporate strategy delivered directly to your inbox.\nJoin the Conversation:\nFollow ESG News on LinkedIn\nto engage with our global community of 50K+ sustainability leaders and C-suite executives.\nSee Us First on Google:\nMake ESG News a preferred source so our stories show up higher in your Google search results.\nUp next\nGovernment & Policy EU Approves $2.8 Billion in Climate Aid for Croatia and the Netherlands Sustainable Finance IEEFA Finds 80% of Assessed India Battery Bids Below Break-Even Guest Post When Culture Is Your Business: Rethinking the Role of ESG\nAbout the authors\nESG News Editorial Team Editorial News Desk\nThe ESG News Editorial Team is comprised of veteran financial journalists and sustainability analysts dedicated to providing real-time, objective reporting on global ESG regulations, climate finance, and corporate governance. Our desk monitors daily developments from the SEC, IFRS, CSRD and international regulatory bodies to ensure our 1M+ readers receive accurate, data-driven insights into the evolving sustainable investment landscape. Follow the ESG News Editorial Team for expert reporting on global sustainability standards, ESG disclosures, and climate policy. Access over 10,000 investigative reports and real-time updates. Read more View ESG News Editorial Team’s profile →\nMatt Bird CEO & Editor-in-Chief\nMatt Bird is the Founder, CEO, and Editor-in-Chief of ESG News. He brings 25 years of experience in corporate strategy, media, fintech, and communications, including 15 years specializing in news and journalism. Matt was recognized by the United Nations as #3 of the \"Top 10 Most Influential Media Executives for Impact\" in 2015 during the launch of the UN SDGs. He has advised the Sustainable Stock Exchange initiative (SSEI), UNCTAD, and the UN, and hosts event coverage at the World Economic Forum, ADFW, Climate Week NYC, EU Parliament, COP, the Vatican, NASDAQ, NYSE, and more. Matt is a founding board member of the Humanity 2.0 Foundation, a Vatican-based NGO focused on identifying and removing impediments to human flourishing. He previously rang the NASDAQ Closing Bell in honor of his partnership with NASDAQ OMX to launch the world's first retail investor targeting and newswire monitoring platform with the NASDAQ Financial Services Group. Matt launched ESG News in 2021, leadin",
+      "text_status": "ok"
+    },
+    {
+      "id": "f539a40f232e",
+      "title": "Prime Focus Secures $65 Million In First Tranche Of $150 Million Brahma AI Investment",
+      "publisher": "Sahi",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONUszZkdMVmc2cWNFN0lXejI3NWRrNl81dlNWM2x6eVNnc2tXV0ExdFczdkdnQ2ptWEN5YlZ4U3R4Qnh3ZFRPMTB6aXh2SGs3cUhtcjJDVzF2aTlPcGhUVHl1ZFc3RjByaE9rMHJ1N011amJEVmpqUG9ueGRuT2pUc3hlMDNFdDlXNUNpaUg3VlpubWZSVjlULWJVYnl2SEZkTnVvbXpqUk5acUp0WkE?oc=5",
+      "published_at": "2026-12-24T07:05:28.000Z",
+      "publisher_url": "https://www.sahi.com",
+      "snippet": "Prime Focus Secures $65 Million In First Tranche Of $150 Million Brahma AI Investment Sahi",
+      "source_feed": "gnews-5",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 65000000,
+        "currency": "USD",
+        "raw": "$65 Million"
+      },
+      "company_guess": "Prime Focus",
+      "group_key": "prime focus",
+      "group_rank": 0,
+      "resolved_url": "https://www.sahi.com/news/prime-focus-secures-65-million-in-first-tranche-of-150-million-brahma-ai-investment",
+      "text": "News\nBreaking News\nPrime Focus Secures $65 Million In First Tranche Of $150 Million Brahma AI Investment\nPrime Focus Secures $65 Million In First Tranche Of $150 Million Brahma AI Investment\nPrime Focus associate Brahma AI finalized the first tranche of a $150 million funding round led by Multiples Private Equity, raising $65 million across its offshore and domestic entities. The remaining $85 million is unconditionally scheduled to close by January 31, 2027, supporting international expansion and enterprise audio-visual AI adoption.\nSahi Markets\nPublished: 24 Dec 2026, 12:31 PM IST (11 hours ago)\nLast Updated: 24 Dec 2026, 12:31 PM IST (11 hours ago)\n2 min read\nReviewed by Pratyush Dubey\nShare\nMarket snapshot: Prime Focus Limited backed associate Brahma AI has completed the first closing of its $150 million equity investment round led by Multiples Private Equity. The initial closing secured $65 million on December 23, 2026, with the remaining $85 million scheduled for completion by January 31, 2027.\nData Snapshot\nBrahma AI completed first closing of $65 million on December 23, 2026, as part of a $150 million total round led by Multiples Private Equity.\nFirst tranche includes $35.33 million in Brahma AI Holdings Limited by Multiples Gift Fund IV and $29.67 million in Brahma AI Services India Limited by Multiples Domestic Fund.\nRemaining $85 million balance is unconditionally scheduled for second closing on or before January 31, 2027.\nPost-funding, Prime Focus maintains majority economic ownership of approximately 66% in Brahma AI through subsidiary DNEG at a $2 billion post-money valuation.\nWhat's Changed\nTransitioned from definitive agreement phase announced in September 2026 to execution of first tranche closing on December 23, 2026.\nSecured $65 million of direct capital inflows split across offshore holding and domestic service entities.\nFormalized second closing deadline of January 31, 2027 for the remaining $85 million balance under unconditional contractual obligations.\nKey Takeaways\nExecution of the first $65 million funding tranche validates Multiples Private Equity's commitment to Brahma AI's $2 billion valuation framework.\nStructure divides capital between Brahma AI Holdings Limited ($35.33 million) and Brahma AI Services India Limited ($29.67 million).\nPrime Focus retains strong economic upside via its ~66% economic ownership through subsidiary DNEG while allowing Brahma AI to operate independently.\nSAHI Perspective\nThe successful closing of Brahma AI's first $65 million funding tranche reinforces Prime Focus's strategic pivot toward high-margin enterprise AI content generation. By securing institutional backing from Multiples Private Equity at a $2 billion valuation without diluting controlling economic interest, Prime Focus establishes a dual growth structure anchored by core DNEG visual effects services and scalable software-led AI applications.\nMarket Implications\nThe cash infusion accelerates Brahma AI's product development and global deployment across media, sports, and healthcare sectors. For Prime Focus, successful execution of private equity funding at the subsidiary/associate level crystallizes asset value while preserving balance sheet flexibility for parent operations.\nTrading Signals\nMarket Bias: Bullish\nPrime Focus has successfully executed the first $65 million tranche of its $150 million institutional capital raise in Brahma AI led by Multiples Private Equity. Capital confirmation validates the underlying $2 billion valuation while ensuring full second-tranche execution by January 31, 2027.\nOverweight: Media & Entertainment Technology, Enterprise AI Platforms\nTrigger Factors:\nCompletion of second closing ($85 million) on or before January 31, 2027\nCommercial scaling of digital human platforms and enterprise content workflows\nTime Horizon: Near-term (0-3 months)\nIndustry Context\nEnterprise audiovisual production is experiencing accelerated adoption of generative AI and synthetic media engines to streamline dubbing, localization, and digital asset management. Major media technology groups are securing dedicated growth equity to commercialize proprietary AI models for global enterprise clients.\nKey Risks to Watch\nExecution timeline risks associated with completing the second $85 million tranche by January 31, 2027\nTechnology adoption rates for generative enterprise AI in traditional media workflows\nRecent Developments\nIn December 2026, Prime Focus completed key structural approvals, converting share classes in Brahma AI Holdings to cap voting rights at 24.99% to facilitate the Multiples transaction. This follows the initial September 2026 announcement establishing Brahma AI's $2 billion post-money valuation.\nClosing Insight\nThe execution of Brahma AI's $65 million first closing converts preliminary funding commitments into operational capital, positioning Prime Focus to capture upside from AI-driven enterprise content transformation.\nHigh Performance Trading with SAHI.\nDisclaimer: This news section may include AI-generated or AI-assisted news, summaries, drafts, or insights. All content is subject to human review before publication. While we aim for accuracy, readers should independently verify information before relying on it. Open Free Account\nRelated\nGabriel India Completes Faurecia Automotive Seating Joint Venture Agreements\nDalmia Bharat Extinguishes 6.95 Lakh Buyback Shares to Reduce Equity Capital\nAjax Engineering To Buy 85% Stake In Vira For ₹913 Crore\nSomany Ceramics To Acquire 25% Stake In Somany Sanitary Ware For ₹18.43 Crore\nRecent\nGabriel India Completes Faurecia Automotive Seating Joint Venture Agreements\nDalmia Bharat Extinguishes 6.95 Lakh Buyback Shares to Reduce Equity Capital\nAjax Engineering To Buy 85% Stake In Vira For ₹913 Crore\nSomany Ceramics To Acquire 25% Stake In Somany Sanitary Ware For ₹18.43 Crore\nRamky Infrastructure Subsidiary Signs ₹1,947 Crore PM Mitra Textile Park Agreement In Lucknow\nFrequently Asked Questions (FAQs)\nWhat are th",
+      "text_status": "ok"
+    },
+    {
+      "id": "50fad79d7b6f",
+      "title": "Plux Ventures Raises $51 Million Across Three New Venture Funds, Pushing AUM Above $88 Million",
+      "publisher": "HedgeCo.Net",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT0UtV0ZqNk00aEdqaFVaYXMyR2djVE5ua3JYVVU5Q3FzVDhXa3V0cEZDYTdhUGlSUngxcFR2SXViZE1iY1ZQRGxROEpJaUZBX1Rla09Ga3kxWVhDeFZfR1BfLVgwcEhlS0JiajZHX0pyX0g5XzYzSmc4Y3dzbXZvLXJZamlhbjNCd01aVE1vUndpNjNGSnpfWi0zUFRJOFVKZG41elh4enNLTWpfa20tdVlfZFZ2QXRKSENGa3BQQ1ZTYWFHYkhkeQ?oc=5",
+      "published_at": "2026-12-24T11:50:19.000Z",
+      "publisher_url": "https://hedgeco.net",
+      "snippet": "Plux Ventures Raises $51 Million Across Three New Venture Funds, Pushing AUM Above $88 Million HedgeCo.Net",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 51000000,
+        "currency": "USD",
+        "raw": "$51 Million"
+      },
+      "company_guess": "Plux Ventures",
+      "group_key": "plux ventures",
+      "group_rank": 0,
+      "resolved_url": "https://hedgeco.net/news/12/2026/plux-ventures-raises-51-million-across-three-new-venture-funds-pushing-aum-above-88-million.html",
+      "text": "(HedgeCo.Net) South Korean venture capital firm Plux Ventures said on December 23 that it had formed three new blind funds this year, pushing its assets under management above KRW 130 billion, or about $88 million.\nThe three funds carry combined commitments of KRW 75 billion, or about $51 million, Dealroom reported. Including uninvested capital remaining in existing funds, Plux has secured a total of KRW 85 billion in investment capacity, according to Maeil Business Newspaper (MK).\nIn February, Plux Ventures and Shinhan Investment & Securities were selected for Korea Venture Investment Corp.’s regional investment program, with Shinhan Asset Management participating as a major limited partner and the firm planning to identify and foster promising companies in South Chungcheong Province. Plux was subsequently selected for the Rookie League category of Korea Venture Investment Corp.’s first regular investment commitment program, a fund primarily targeting early-stage companies with Shinhan Asset Management, Hana Ventures, and Korea Growth Investment Corp. as major limited partners, and existing investors Dongil Industries and The One Group also joining.\nIn August, Plux Ventures and GS Ventures jointly applied for and were selected for Korea Growth Investment Corp.’s Growth Ladder Fund 2 investment program. That fund plans to invest in companies supported by the Banks Foundation for Young Entrepreneurs (d·camp) and in key industries of the future, including semiconductors, artificial intelligence, and robotics, and to support portfolio companies through open innovation with GS Group.\nExits from existing funds are also gathering pace: Plux Technology Innovation Fund No. 2, which invested in Blackyak I&C, has completed its liquidation, and Plux Technology Innovation Fund No. 1 is due to be liquidated early next year after portfolio company EST listed in November. Chief Executive Officer Bae Sang-cheol said that with venture investment capital concentrated in large and late-stage investments, the firm is focused on growth opportunities for early-stage startups and promising regional companies.\nThis entry was posted in Venture Capital and tagged early-stage , fundraising , Plux Ventures , South Korea , venture capital . Bookmark the permalink .\n&larr; Deutsche Asset Management Prepares Tokenized Euro Money Market Fund With State Street After Luxembourg Approval:",
+      "text_status": "ok"
+    },
+    {
+      "id": "5f16b2a62fb7",
+      "title": "Sible Labs CEO Reveals $50 Million Funding, $1 Billion Valuation and New AI Wearable - Hokanews",
+      "publisher": "Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBDOXAyUU9teXctZGNUM2hRYTBkX0l5UnZuaXZpeWlTVnZNLS1neHFoZkt5RjRPM0pSZUNj?oc=5",
+      "published_at": "2026-12-24T12:53:00.000Z",
+      "publisher_url": "https://t.co",
+      "snippet": "Sible Labs CEO Reveals $50 Million Funding, $1 Billion Valuation and New AI Wearable - Hokanews Howl.link",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "$50 Million"
+      },
+      "company_guess": "Sible Labs CEO Reveals",
+      "group_key": "sible ceo reveals",
+      "group_rank": 0,
+      "resolved_url": "https://t.co/yxSO9ezRR6",
+      "text": "https://hoka.news/2026/12/sible-labs-ceo-reveals-50-million.html",
+      "text_status": "thin"
+    },
+    {
+      "id": "8f9a843f72ff",
+      "title": "Tycoon Hassanein Hiridjee's Yas raises €50m via EBRD loan",
+      "publisher": "Billionaires.Africa",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2d0aUZxQkNjRGdNT3hrTE0yaHRIODh0RnNkWFRPRm5icXZvemh0dTd6end1SzFzSlk0cFAxNkUtaEtRcE42VWFad1JvQl9HSVRTcHkzYW1VTWtMUlluX3NUTW8zR3ZfSi1MRnQ1bkNsbmhqQXp4SndOSXJzbXRyRURyM3ZZX09ZVUZUNG51ZzNkZkIzZTYyRHNIZ2swQmhDRGx1b25UcWNpdTZjRE9mZi1YSENvRi16TVlWZE1nTGRLSWVzVDFUU3FwZkdkRTJQWTVnZU1Cbw?oc=5",
+      "published_at": "2026-12-24T02:52:27.000Z",
+      "publisher_url": "https://www.billionaires.africa",
+      "snippet": "Tycoon Hassanein Hiridjee's Yas raises €50m via EBRD loan Billionaires.Africa",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "EUR",
+        "raw": "€50m"
+      },
+      "company_guess": "Tycoon Hassanein Hiridjee's Yas",
+      "group_key": "tycoon hassanein hiridjees yas",
+      "group_rank": 0,
+      "resolved_url": "https://www.billionaires.africa/2026/12/24/malagasy-tycoon-hassanein-hiridjees-yas-raises-eur50-million-for-senegal-and-kenya-networks-meta/",
+      "text": "Table of Contents\nYas, the telecom group controlled by Malagasy tycoon Hassanein Hiridjee's Axian, has raised €50 million ($58 million) from three private lenders to expand its mobile and fiber networks in Senegal and Kenya, in the European Bank for Reconstruction and Development's first loan syndication in sub-Saharan Africa.\nThe EBRD said on Dec. 21 that it had completed the syndicated B loan, which carries a nine-year term. ILX, an Amsterdam-based impact credit fund, took €27.5 million ($31.9 million) in September. Britain's Legal & General committed €12.5 million ($14.5 million) and BCP Bank (Mauritius) Ltd., a unit of Morocco's Groupe Banque Centrale Populaire, put in €10 million ($11.6 million) this month.\n\"Completing our first syndication in sub-Saharan Africa is an important milestone for the EBRD,\" said Christian Kleboth, the bank's head of debt mobilisation.\nPart of a €270 million package\nThe B loan is part of a senior financing package of up to €270 million ($313 million) that the EBRD agreed with Yas in July, its first investment in Senegal. The committed portion of up to €170 million ($197 million) includes a €100 million ($116 million) loan from the EBRD itself, the €50 million syndicated tranche and a local-currency facility of up to €20 million equivalent in Kenyan shillings. A further €100 million ($116 million) is available, though not committed, for future acquisitions and capital spending.\nYas Group Chief Executive Officer Hassan Jaber called it \"the largest financing our group has ever raised\" when the deal was signed.\nIn Senegal, the money will help expand and modernize Yas's 4G and 5G networks and speed up fiber rollout. In Kenya, it will fund upgrades to the fiber network of Wananchi, the cable and broadband group behind the Zuku brand that Yas bought in 2025.\nA growing balance sheet\nThe new money adds to the $596.9 million Yas raised from a $600 million bond sale last year. The group had $620.2 million of bank loans outstanding at the end of September, when it owned 5,336 telecom towers, up from 4,702 a year earlier.\nYas, which changed its name from Axian Telecom in September, runs mobile and broadband businesses in Madagascar, Tanzania, Senegal, Togo, Kenya, Uganda, Malawi and Comoros. Its Togo unit was recently picked by the government in Lomé, alongside a consortium of France's Engelvin and local internet provider Teolis, for a CFA51.7 billion ($91.5 million) public digital infrastructure project.\nHiridjee's group\nHiridjee, whose family has done business in Madagascar for more than a century, runs Axian Group, which has interests in telecoms, energy, financial services and real estate across Africa and the Indian Ocean. Axian Energy secured a $50 million loan for African solar projects earlier this month, and Hiridjee's Fondation H runs a contemporary art center in a restored colonial post office in Antananarivo.\nHe also holds a stake in Jumia Technologies AG, the African e-commerce company listed in New York.\nFigures were converted at €1 = $1.16 and CFA565 to the dollar.\nThe intelligence satisfies curiosity. The paid briefings satisfy strategy.\nEvery Monday, Elite subscribers receive an Investor Memo breaking down the deal, the structure and the positioning behind the week's most consequential African wealth story — the kind of analysis that doesn't appear anywhere else.\nTwice a month, a Wealth Intelligence brief profiles a single billionaire's holdings, cash flows and expansion pipeline in detail no public source matches.\n→ Executive ($25/mo): Daily newsletter + Deep-Dive Reports\n→ Elite ($75/mo): Everything above + Investor Memos + Wealth Intelligence + Quarterly Analyst Briefings\nSubscribe now",
+      "text_status": "ok"
+    },
+    {
+      "id": "3025f737a89c",
+      "title": "EBRD Raises €50m For Telco In First Sub-Saharan African Loan Syndication",
+      "publisher": "New Telegraph",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONGlXYThqbGtXR01paG5oMzBxazk1Vksxd2JEd3RjTm8wODEwSWs5ZEliWjJtNnpVV2JGY01nbXpPYjhoZXdiOVlJMGdEQjZCQUFaUW9hcEV3NER2UVhYLVlUcGxKT09hVEZGaUZkZ0paMkVfNFNtQ2dFMEstaDFfZk16U0RCMjlwWEFvdEtFb3h1Y0t2UmRweXgtenpDOUJ4U3c?oc=5",
+      "published_at": "2026-12-23T06:19:26.000Z",
+      "publisher_url": "https://newtelegraphng.com",
+      "snippet": "EBRD Raises €50m For Telco In First Sub-Saharan African Loan Syndication New Telegraph",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "EUR",
+        "raw": "€50m"
+      },
+      "company_guess": "EBRD",
+      "group_key": "ebrd",
+      "group_rank": 0,
+      "resolved_url": "https://newtelegraphng.com/ebrd-raises-e50m-for-telco-in-first-sub-saharan-african-loan-syndication/",
+      "text": "The European Bank for Reconstruction and Development (EBRD) has completed its first loan syndication in sub-Saharan Africa, raising €50 million for Yas Group.\nThe funding will support the telecom operator’s infrastructure expansion in Senegal and Kenya. Three private investors participated in the transaction, namely ILX Fund, Legal & General (L&G) and BCP Bank Mauritius. The loan is part of a €270 million credit facility agreed in July 2026.\nThe funding will help Yas expand its 4G and 5G networks in Senegal and build out its fiber infrastructure in Kenya. The investments are expected to improve connectivity, expand access to reliable digital services and strengthen competition. As of September 2026, the group owned 5,336 telecom towers, up from 4,702 a year earlier.\n“Completing our first syndication in sub-Saharan Africa is an important milestone for the EBRD. It demonstrates the value of our model for attracting private co-financing, including from institutional investors, into our new markets,” Christian Kleboth, head of debt mobilization at the EBRD, said when the bank announced the transaction on December 21.\nThe €270 million financing package includes up to €170 million in committed financing for Yas’s capital expenditures. This consists of a €100 million A loan from the EBRD, a syndicated B loan of up to €50 million from the three private investors and a local-currency facility equivalent to up to €20 million in Kenyan shillings.\nYas Group, which changed its name from Axian Telecom in September 2026, operates in Madagascar, Kenya, Comoros, Senegal, Togo, Tanzania, Uganda and Malawi.\nThe group plans to use the remaining €100 million in uncommitted financing for eligible acquisitions and capital expenditures in selected sub-Saharan African countries where the EBRD operates. The EBRD arranged the nine-year, €50 million loan under its A/B loan structure.\nUnder this arrangement, the EBRD remains the lender of record, while participating investors share the economic and credit risks of the loan and benefit from the bank’s preferred creditor status. ILX Fund, a private credit fund managed by ILX Management B.V., committed €27.5 million in September 2026.\nIn December, UK investment firm Legal & General committed €12.5 million in its first participation in an EBRD loan syndication. BCP Bank (Mauritius) Ltd., a subsidiary of Groupe Banque Centrale Populaire, committed the remaining €10 million in December.\nThe transaction marked the bank’s first participation in an EBRD B loan and its entry into new markets. BCP Bank Mauritius CEO Sangeetha Ramkelawon said the partnership with the EBRD reinforced the bank’s growing role in cross-border financing and its ambition to contribute to Africa’s development.\nPlease follow and like us:",
+      "text_status": "ok"
+    },
+    {
+      "id": "8a52ff24efe8",
+      "title": "Brazil's Cadoma raises $177K to put AI-driven fish feeders at sea",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNEtmMXdtRnQ3ZXhLSUpmU1Y0YkdEQ3RqS2xHMFRfbkt3WmtJbkstc25uT3ZlSi1FTFBkU3JMVHA5a1Z0SEpfYjhHQmpLU0o5ZUtGbDdrV18wMy0xT3hpSGhIbGtCT1J2R0xDMUlVQVlNNHhfSWtQT05oNk96VkRJWDNlMlQ1VWhrZWRqQ1pnTDZ3VkVSa1lDVmRsVXl6V3c?oc=5",
+      "published_at": "2026-12-23T06:25:01.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Brazil's Cadoma raises $177K to put AI-driven fish feeders at sea Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Brazil's Cadoma",
+      "group_key": "brazils cadoma",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/brazil-s-cadoma-raises-177k-to-put-ai-driven-fish-feeders-at-sea",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "48454cca6087",
+      "title": "OORI Raises Seven-Figure Round to Open Saudi Private Markets to More Investors",
+      "publisher": "Arageek",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcmtEamwxTVRZZUctSlI5NWdXOHFGdXIyWFVibXNXRDE3MWhENmZmNGJmSTVkV3lyWGJTcW1JTlE5UHFfZV9VX0JkSmtMLW1aTzJ5dE9hN2FDNG5UUE5jRW5qU1ltRHk3cnY5Sm5CVE14bFMwY1BOdndKNldGRnY2dW03cXhJN0xSMUtrSzVnS3UwUjYzbzk4dlh0OGs0cDR2R3lnZ3lyYXU?oc=5",
+      "published_at": "2026-12-23T05:54:58.000Z",
+      "publisher_url": "https://www.arageek.com",
+      "snippet": "OORI Raises Seven-Figure Round to Open Saudi Private Markets to More Investors Arageek",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "OORI",
+      "group_key": "oori",
+      "group_rank": 0,
+      "resolved_url": "https://www.arageek.com/en/oori-raises-seven-figure-round-to-open-saudi-private-markets-to-more-investors",
+      "text": "Funding And Investment\nOORI Raises Seven-Figure Round to Open Saudi Private Markets to More Investors\nSaudi private markets platform OORI closes a seven-figure seed round co-led by Bunat Ventures and Ibtikar Holding to widen Shariah-compliant access.\nBy Malaz Madani Last updated 22 December 2026 · 3 min read\nSummary\nOORI has closed a seven-figure seed round for its Saudi private markets platform.\nBunat Ventures and Ibtikar Holding co-led, with Triatlum Advisors, family offices and angels joining.\nThe money goes into go-to-market, technology infrastructure and its deal pipeline.\nIts first focus is Shariah-compliant stakes in tech firms, from venture to pre-IPO.\nLater plans include AI-driven analytics, secondary liquidity and wider GCC expansion.\nاقرأ بالعربية\nOORI, the Saudi-based platform built around private market investing, has closed a seven-figure seed round co-led by Bunat Ventures and Ibtikar Holding. Triatlum Advisors joined the round too, alongside a group of family offices and strategic angel investors.\nThe new capital will back OORI's go-to-market push in Saudi Arabia and the expansion of its technology infrastructure in the Kingdom. It will also fund the build-out of a pipeline of Shariah-compliant private market opportunities, starting with technology companies across venture, growth and pre-IPO stages.\nFounded in 2023 by Elie Nasr and Naif Al-Ajmi, OORI is licensed by the Capital Market Authority (CMA) for arranging and advising activities, under licence No. 26341-30. It describes itself as a private markets platform focused on technology and alternative assets, with a mission to widen access through regulated, technology-enabled infrastructure. In plain terms, it wants to tackle three long-standing headaches of private investing: access, affordability and liquidity.\nThis is not the company's first cheque. OORI previously raised a seven-figure pre-seed round in 2024 from strategic investors, family offices and angels in Saudi Arabia, the GCC and Europe, with Bunat Ventures among the backers then as well.\nThe pitch is simple enough. Private companies tend to do much of their growing before they ever list, and the chance to buy into them has traditionally sat with a fairly small crowd.\n“We built OORI to bring private market investment opportunities to a broader range of investors, starting in Saudi Arabia. Historically, these opportunities have been shared within closed circles of fund managers, wealth managers, and high-net-worth individuals. But with today's technology and economies of scale, there's no reason access should remain so exclusive.”\nThe company added that it wants to give more investors the opportunity to participate in the growth of some of the world's leading private companies and build long-term wealth.\nOn the investor side, the round's backers said what attracted them wasn't simply the idea of making private markets more accessible, but the team's ambition to build the infrastructure that makes it possible at scale. “Saudi Arabia has the capital, investor appetite, and regulatory environment to support a new generation of investment platforms,” they said, adding that they believe OORI has the potential to become an important part of that ecosystem.\nLooking further ahead, OORI plans to develop AI-driven analytical capabilities and explore secondary market liquidity, subject to applicable regulatory requirements, as part of an ambition to expand across the GCC. Its longer-term vision also includes smart contracts and more efficient digital investment rails built on its own Layer 1 chain on Avalanche. The name itself, meaning “to show” or “to guide” in Arabic, is meant to capture that purpose: making the previously invisible, visible.\nAround Arageek, we often talk about how the region's capital has plenty of appetite but not always the plumbing to reach younger companies. That said, a licence and a seed round are only the start; the hard part is building a steady flow of quality deals and earning investors' trust over time. To be fair, few markets in the region are better placed for this experiment than Saudi Arabia.\nI reckon this one is worth watching. If OORI can make secondary liquidity work within the rules, it would tackle one of the biggest reasons ordinary investors stay away from private markets in the first place.\n🚀 Got exciting news to share?\nIf you're a startup founder, VC, or PR agency with big updates—funding rounds, product launches 📢, or company milestones 🎉 — AraGeek English wants to hear from you!\n✉️ Send Us Your Story 👇\nhttps://www.arageek.com/en/send-us-your-story-or-a-news-tip\nDeal Tracker 2026\nMENA startups raised $5.24B across 457 rounds this year, led by Fintech . See OORI and every other deal of 2026 →\nFollow Arageek on Google\nAdd Arageek to your favorites, so our news shows first in your search results. Add to favorites\nNewsletter\nGet the Arageek newsletter\nJoin more than 60,000 subscribers and get the AI and tech news that matters, straight to your inbox. Your email Subscribe\nFree. Unsubscribe at any time. Read our privacy policy .\nLatest\n1\nZiina Data Shows 62% of Surveyed UAE Small Businesses Had a Stronger 2026\n2\nGoogle to test ads in which Gemini explains why a product suits you\n3\nWhatsApp begins rolling out quantum-resistant encryption for one-to-one chats\n4\nOpenAI’s Compute Bill Could Hit $90bn in 2027, Adding Pressure for an IPO\nDiscover more\nDeal Tracker\nGITEX Dubai\nAi Everything\nLEAP26\nTech And AI\nSaudi Arabia\nUAE\nEgypt\nMasterMinds\nRelated\nHow Raghim AI Brings Enterprise Agents Inside the Company Firewall?\nSAIB Completes $381M Sale of Its 50% Stake in American Express Saudi Arabia\nTradoor Secures $3.2M for Revolutionary Token-Powered Trading Platform on TON\nUAE Titans Dominate Forbes’ 2025 Middle East Real Estate Rankings\nBirdEye Secures SAR 2.2M to Turbocharge Saudi Retail Tech Revolution\nStandard Chartered’s Women in Tech Accelerator Returns to UAE with New Partners\nGaw Capital and GFH Launch UAE Industrial Platform, Eye",
+      "text_status": "ok"
+    },
+    {
+      "id": "0a9dda349c93",
+      "title": "SonoSilicon raises hundreds of millions of yuan in back-to-back Series A rounds",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWZ4UHhfN1NYNkEyamN5bG1qSXBtcXV6YVR2aTJWUGlsQVJTcEhubzBjYk9DZnZ1Q0xXZHlmaUZJVzJ6WUFHR1pYcWtrWVBadGxDV0MtMWZDMThhbjg2RXU2UkwwNWRTbVFOaWtadUJnS3I5VGtSLVM1UFppcU9MOXVZOXA3ZHMzSVRXT0czVmd2akhMSjNBWW1pLXFwWnoyYzFhNDFrYnRjQjVNSjNKaVRUdw?oc=5",
+      "published_at": "2026-12-23T04:26:46.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "SonoSilicon raises hundreds of millions of yuan in back-to-back Series A rounds Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "SonoSilicon",
+      "group_key": "sonosilicon",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/sonosilicon-raises-hundreds-of-millions-of-yuan-in-back-to-back-series-a-rounds",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "cff493e41c89",
+      "title": "Five Lasercut Raises Rs 20 Crore From Negen Capital To Make Lighter Trailers",
+      "publisher": "Bharat Fast",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdUQyWkd3X0g4bnJ2MGpIbXRFb3hRQ0hZRE1tLTRnMTliMXVxc3BlNVN4cGlUSjFXUmJ0UEcwaktvQ25EUDcySzFWVC1lcDNWSDFsS2N6WmlSTzF5T1U3S2RLM3VydEtLeXc1YlJQcGJYMXpEdHNPM1dWMGdOeU4wQndTRDlkaDhMU1p1OHJ0ekluSGI3OHp6YjdGd0NBSzg?oc=5",
+      "published_at": "2026-12-24T08:39:18.000Z",
+      "publisher_url": "https://bharatfast.com",
+      "snippet": "Five Lasercut Raises Rs 20 Crore From Negen Capital To Make Lighter Trailers Bharat Fast",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Five Lasercut",
+      "group_key": "five lasercut",
+      "group_rank": 0,
+      "resolved_url": "https://bharatfast.com/english/start-up/funding/five-lasercut-raises-20-crore-negen-capital/38995/",
+      "text": "Funding\nFive Lasercut Raises Rs 20 Crore From Negen Capital To Make Lighter Trailers\nShare\nX (Twitter)\nFacebook\nWhatsApp\nLinkedIn\nCopy link\nSudip Kumar\n24 Dec 2026\n2:09 pm\n4 min read\nFive Lasercut Metal Technology raised Rs 20 crore led by Negen Undiscovered Value Fund on December 24, 2026.\nFive Lasercut Metal Technology has raised Rs 20 crore from Negen Undiscovered Value Fund, managed by Negen Capital. The fund put in Rs 15 crore, and high-net-worth individuals brought the remaining Rs 5 crore. The Pithampur-based company makes lightweight trailers, tipper trolleys and wear-resistant engineering parts. Entrackr reported the round on Thursday, December 24.\nThe proceeds will go into land, plant and machinery, plus working capital. That is a capacity order, not a hiring plan. Five Lasercut runs its plant at Pithampur in Madhya Pradesh, and its LinkedIn page puts the facility at about 2.17 lakh square feet. The company’s website says it is an authorised wear partner for Hardox steel from SSAB of Sweden. It lists Metso, Mahindra, Bharat Forge, UltraTech Cement, JSW and JK Cement among its customers.\nThe company was founded in 2022 by Akhil Shrimal and Ishwar Singh Rathore. Its leadership page lists three co-founders, with Arpit Kumar Dixit as the third. Shrimal, the chief executive, spent 23 years in supply chain roles at UltraTech Cement, Grasim and General Motors. Rathore is chairman. Five Lasercut is a sister concern of Impact Infra Equipment, incorporated in October 2019.\nRead More: Atomberg Innovation Raises Rs 82 Crore From Mirae Asset, Jungle Ventures\nWhat Five Lasercut makes\nThe product that matters most is the trailer. Five Lasercut holds an Indian patent for its transverse beam chassis design. The company says the design trims the trailer’s own weight, so the same truck can haul more material each trip. That is where its 10% to 12% freight saving claim comes from. A trailer’s own weight counts against the load a truck may carry, so dead weight is payload lost on every trip. It also exports parts to the US and Europe, and trailer parts to the UAE.\nWhy a lighter trailer sells\nThis is small money for a capital-heavy business. Rs 20 crore buys land, plant, machines and working capital. Five Lasercut sells into mining, agriculture, railways, defence, cement and steel, according to the company. Those industries buy metal in bulk and care how long a part lasts. Wear-resistant steel is the other half of the sales pitch. As an authorised Hardox partner, the company sits inside the maintenance budget of a cement or mining plant.\nThere is a second reason the trailer matters. India’s freight fleet runs on tight margins, and every extra tonne of body weight is capacity the operator cannot sell. A lighter tipper also cuts wear on tyres and suspension. That is why bulk movers care about a 10% saving, even when the trailer costs more up front. Whether Five Lasercut can prove that claim at scale is a separate question. Metal fabrication at Five Lasercut. Photo: company website\nThe investor\nThe lead investor is a fund built for small, overlooked companies. Negen Undiscovered Value Fund is a Category III alternative investment fund run by Mumbai-based Negen Capital. Its website lists special situations, pre-IPO bets and IPO anchor allocations as core strategies. A fund that buys under-covered firms and waits for a corporate event is a patient investor, not a quick flip. The Rs 5 crore from high-net-worth individuals sits beside it, and those names are not public.\nRead More: Bounce Raises $27 Million Led By Sofina, Eicher Motors Joins\nWhat the announcement does not say\nFour things are missing. The company has not disclosed its revenue, profit or valuation. It has not named the high-net-worth investors, nor said what stake the fund has bought. The 160% compound annual growth rate it quotes comes with no base year, so nobody can check it against absolute revenue. It also does not split the Rs 20 crore by instrument, or say where the new land goes.\nWhat to watch\nThree things will decide how this round reads in a year. First, whether the new land turns into deliveries, not just a press note. Second, whether the customer list broadens, since the big names come from the company’s own statement and need audited numbers. Third, whether Negen pushes it toward a listing, since pre-IPO bets are what its fund is built for. Rs 20 crore will not take it public alone, but it starts that clock.\n#Five Lasercut\n#funding news\n#manufacturing\n#Negen Capital\nSudip Kumar\nSudip Kumar is a Writer at Bharat Fast, contributing to the platform for more than six months. With an interest in startups, entrepreneurship, digital media and graphics designing, he enjoys exploring emerging businesses and sharing informative stories with readers.\nMore from this section\nFunding\nCentre Commits Rs 1,214 Crore To 23 Deeptech Companies Under RDI Scheme\n24 Dec 2026 4 min read",
+      "text_status": "ok"
+    },
+    {
+      "id": "9f5c9ca93670",
+      "title": "Texas 988 crisis hotline sees calls jump nearly 34%, raising concerns about staffing and funding",
+      "publisher": "Click2Houston",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNFN1UHh3V0F4VEhlREhjNlBzbkRRNUcwak96WE12RE5uaWRZRW4ydDZwNFFiM01NSDFTNlViVlR1b1BXa09tQ2lCOGZYYV85bkdBeUh3NEFXOHZBcXYxNzc3Y0tmN2MtMVFQMlpRcS1oN281WmpZT1MwYVVGOUlPQ0ZXY3d1OEhBdHB6ZlJyRUhiN3N5bVNXa1Q1cm5xRHdzVlFETmlaUnFwREVrMXY2WjhxRWdXaDRTcnE1T1ZzTEtGenh0dEdma0Y4MmoxaVF5Z1hVNDYyVHpjc3JIbU9sZkhaTXlsYnNyRXc?oc=5",
+      "published_at": "2026-12-22T20:41:36.000Z",
+      "publisher_url": "https://www.click2houston.com",
+      "snippet": "Texas 988 crisis hotline sees calls jump nearly 34%, raising concerns about staffing and funding Click2Houston",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Texas 988 crisis hotline",
+      "group_key": "texas 988 crisis hotline",
+      "group_rank": 0,
+      "resolved_url": "https://www.click2houston.com/news/local/2026/12/22/texas-988-crisis-hotline-sees-calls-jump-nearly-34percent-raising-concerns-about-staffing-and-funding/",
+      "text": "13 watches in effect for 9 regions in the area",
+      "text_status": "thin"
+    },
+    {
+      "id": "3e76e4e8e819",
+      "title": "AI boom props up global growth but raises debt, funding and market risks, warns RBI",
+      "publisher": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb254RzY1WmJxN0lHeUpsa0FKLXRtbXRadGdoSHRlenpGdmNfcm1uUzhuWXdwZ2NVVTVFcy0zNzVCWXY3S2N1UEhhM2J2UzVfcnQ2OVE1TTJMcENzUGtfR2pkT3UzWUI0MVQ1T0Q5SWwybC1MaWtteXpHMUNyV3JoRGs1SGhvWm9kellqbEEtU2dhSkJpQXN4QTZXejFwWGFfYXQyRXFQeFl6ajloZFh0V2J5U3ZwdnUyWXk0UnRCc2R0Q0ttSmZfQlVqUGhyM0lrejd2QXZPdWhvYVU10gHiAUFVX3lxTE1fd2JCQmh6STFFeGRWWW1LNGhNOFhUejNEam8xZUVCZ0VhZ3pNdzFZeHhEQnVidFZsWW44TVFXZDRpWU9SZmtVdDA3empwSnU1YjkwLURBblBBdkhqeHFCWGJ0aUZka2tpbkIxcUpfUUtRSlRmbnpXTnR4alU5RjctLTlEZEtlU09wcnVZRDdLdXh2RS11dm1QR1JleU1GYVdSRF8zUXAwc2dsQVVLVUI5R1UzUE1nQXFKbTRfbWNIMExaRXQ5RndISlpzTUczVTdKSC1YekN2eVFRWFJvdEVWNEE?oc=5",
+      "published_at": "2026-12-24T14:35:55.000Z",
+      "publisher_url": "https://www.moneycontrol.com",
+      "snippet": "AI boom props up global growth but raises debt, funding and market risks, warns RBI Moneycontrol.com",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "AI",
+      "group_key": "3e76e4e8e819",
+      "group_rank": 0,
+      "resolved_url": "https://www.moneycontrol.com/news/business/banks/ai-boom-props-up-global-growth-but-raises-debt-funding-and-market-risks-warns-rbi-14111105.html",
+      "text": "Select language English\nHindi\nGujarati\nSpecials\nSearch Quotes, News, Mutual Fund NAVs\nQuotes\nMutual Funds\nETFs\nCommodities\nFutures & Options\nUnlisted Shares\nCurrency\nNews\nTopic\nCryptocurrency\nForum\nNotices\nVideos\nGlossary\nAll\nMy Alerts\nGo Ad-Free\nHello, Login\nHello, Login\nLog-in or Sign-Up\nMy Account\nMy Profile\nMy Portfolio\nMy Watchlist\nMy Alerts\nMy Messages\nPrice Alerts\nMy Profile\nMy PRO\nMy Portfolio\nMy Watchlist\nMy Alerts\nMy Messages\nPrice Alerts\nLogout\nLoans up to ₹50 LAKHS\nFixed Deposits\nCredit Cards Lifetime Free\nCredit Score\nLoan against MFs\nChat with Us\nDownload App\nFollow us on:\n->->MC_ENG_DESKTOP/MC_ENG_NEWS/MC_ENG_BUSINESS_AS/MC_ENG_ROS_NWS_BUS_AS_ATF_728\nGo PRO Now PRO\nAdvertisement\nRemove Ad\nPRO\nMarkets\nHOME\nINDIAN INDICES\nGLOBAL MARKETS\nSTOCK ACTION\nAll Stats\nTop Gainers\nTop Losers\nOnly Buyers\nOnly Sellers\n52 Week High\n52 Week Low\nPrice Shockers\nVolume Shockers\nMost Active Stocks\nTECHNICAL TRENDS\nASSET CLASS RETURNS\nOPEN INTEREST TRENDS\nTRENDING STOCKS\nTECHNICAL ANALYSIS\nUNLISTED SHARES\nCORP LENS\nECONOMIC CALENDAR\nECONOMIC INDICATORS\nSTOCK SCANNER\nFundamental Scanner\nTechnical Scanner\nEARNINGS\nSECTOR ANALYSIS\nIPO\nUS MARKETS\nINDEX CONTRIBUTION\nPRE MARKET\nMARKET ACTION\nF&O\nFII & DII Activity\nMarket Turnover\nCorporate Action\nCorporate Filings\nPRO STOCK LISTS\nSEASONALITY ANALYSIS\nETFs\nBIG SHARK PORTFOLIOS\nBUSINESS GROUPS\nSTOCK IDEAS\nBONDS\nDEALS (Bulk, Block & Intraday)\nCOMMODITY\nCURRENCY\nCRYPTOCURRENCY\nNews\nLATEST NEWS\nElections 2027\nBudget 2027\nBUSINESS\nEconomy\nCompanies\nMutual Funds\nPersonal Finance\nIPO\nStartup\nDeals & Mergers\nBank Holidays 2026\nBanking\nNATION & WORLD\nIndia\nCity\nWorld\nPolitics\nDefence\nMARKETS\nStocks\nTechnical Analysis\nEquity Research\nCommodities\nCurrency\nGold Rate\nSilver Rate\nAQI\nEarnings\nSPECIAL\nTrends\nOpinion\nExplainers\nMC Buzz\nMC Features\nTECHNOLOGY\nPersonal Tech\nAuto\nFintech\nMEDIA\nPodcast\nPhotos\nVideos\nWeb Stories\nCRYPTO DASHBOARD\nIFSC CODE FINDER\nPETROL PRICE IN INDIA\nDIESEL PRICE IN INDIA\nECO PULSE\nMC LEARN\nOTHERS\nEntertainment\nSports\nLifestyle\nHealth and Fitness\nEducation\nJobs\nScience\nAstro\nReligion\nTravel\nEditor’s Picks\nTech\nIndia\nGamechangers\nPortfolio\nWatchlist\nCommodities\nMutual Funds\nEXPLORE\nHome\nTop Rated Funds\nCategory-wise MFs\nETFs\nLoan Against Mutual Funds\nGold Loan\nNFO\nLearn\nTOOLS\nReturns Calculator\nLumpsum SIP Balancer\nDelay Cost Calculator\nDISCOVER\nLong Term Wealth Generators\nNifty Outperformers\nSIP Leaders\nMF FORUM\nTRACK\nYour MF Investment\nMF Prices\nPersonal Finance\nEXPLORE\nHome\nInvesting\nInsurance\nBanking\nFinancial Planning\nProperty\nTools\nVideo\nAsk Expert\nExplainer\nNPS\nFIXED DEPOSIT\nFDs @ 8.15% p.a.\nFixed Deposit Comparison\nFixed Deposit Interest Calculator\nCorporate Deposits\nTAX\nIncome tax Filing Guide\nIncome Tax Calculator\nLTCG Tax on Property\nBANK HOLIDAYS 2026\nLOANS & CREDIT CARDS\nLoans\nLoans up to ₹50 LAKHS\nPick your Loan Amount\n₹50K Personal Loan\n₹1L Personal Loan\n₹2L Personal Loan\n₹5L Personal Loan\n₹10L Personal Loan\n₹15L Personal Loan\nTop Loan Providers\nRING\nPREFR\nL&T Finance\nFIBE\nCASHE\nBajaj Finserv\nAditya Birla Finance\nPersonal Loan\nLoan Against Mutual Funds\nGold Loan\nInstant Loan\nEMI Calculator\nPersonal Loan Articles\nTOOLS\nProvident Fund Calculator\nAssets Allocation Planning\nDebt Reduction Planner\nDebt Evaluation Calculator\nCurrent Expense Calculator\nMore Calculators →\nCREDIT CARDS LIFETIME FREE\nCredit Score\nFINANCE TRACKER\nREAL ESTATE : TRENDS & ANALYTICS\nGOLD PRICE TODAY\nUpcoming Chat | Previous Transcripts\nAll Schedule | Previous Transcript\nForum\nEXPLORE FORUM\nHomepage\nMembership Rules\nForum Topics\nAsk the Expert\nTop Boarders\nUSER PROFILE\nFORUM TOPICS\nLatest Threads\nStocks\nIndex\nGold\nPersonal Finance\nJust Posted\nMF FORUM\nPOLLS\nLatest Polls\nHistorical Polls\nMarket Sentiments\nSUPPORT\nFAQs\nCode of Conduct\nFeedback\nWrite to us\nVideos\nVIDEOS\nHomepage\nVideo on Demand\nMarkets With Moneycontrol\nMC Specials with Nalin Mehta\nWealth Formula\nLatha and the Leaders\nPolitical Economy\nInternational\nPODCAST\nHomepage\nPodcast on Demand\nThe Week on Dalal Street\nMarket Minutes\nMC Special Podcast\nSimply Save\nPolicy Talks\nLIVE TV\nHindi\nGujarati\nInvest Now\nWealth Review\nPowered By\nYour portfolio. Reviewed by experts.\nA complementary check for gaps and risk.\nStart Free review\nInvest in U.S. Stocks & ETFs\nPowered By\nBuild a Global Portfolio. Diversify Beyond India\nInvest in Apple, Nvidia, Microsoft, Tesla and 9,000+ U.S. stocks & ETFs. Start from just ₹1.\nInvest Now\nBusiness\nMarkets\nStocks\nEconomy\nCompanies\nTrends\nIPO\nOpinion\nEV Special\nEco Pulse\n15\nHome\nNews\nBusiness\nBanks\nAI boom props up global growth but raises debt, funding and market risks, warns RBI\nTrending Topics\nSensex Today\nBank Holidays 2027\nCarlsberg Share Price\nAnjali Labtech IPO Allotment\nGold and Silver Price Today\nAI boom props up global growth but raises debt, funding and market risks, warns RBI\nLarge investments in artificial intelligence and related infrastructure are cushioning the impact of the energy crisis, but uncertainty over valuations and funding could amplify volatility across global financial markets, the RBI’s December Bulletin says.\nAnupreksha Jain\nDecember 24, 2026 / 20:05 IST\nRBI, RBI news, Reserve Bank of India\nAI investments boost global growth but raise financial risks.\nRBI warns of debt sustainability, funding costs, and volatility.\nStretched AI valuations spark sell-offs in global markets.\nDid our AI summary help?\n50+ Live Trades a month\nLive Trades 50+ calls/month\n1-6 Months ACTIVE\nPotential upside* 25.24%\nView all Trades *Illustrative Trade\nThe global artificial intelligence (AI) investment boom is emerging as both a support for economic growth and a potential source of financial instability, with large infrastructure spending helping economies absorb the impact of the energy crisis even as concerns over valuations, debt and funding costs unsettle markets.\nThe Reserve Bank of India (RBI), in its December Bulletin’s State of the Economy chapter, flagged the growing influence of AI-related investments on the global economic outlook. It said the scale of investmen",
+      "text_status": "ok"
+    }
+  ]
+}
