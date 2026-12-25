@@ -1,0 +1,505 @@
+{
+  "run_date": "2026-12-25",
+  "generated_at": "2026-12-25T11:32:21.079Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-2",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-3",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 40
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 36
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 50
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 41
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 3
+      },
+      {
+        "id": "gnews-g1",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-g2",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 16
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 23
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 52
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 40
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 42
+      },
+      {
+        "id": "gnews-g8",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 65
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 80
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 552,
+    "prefiltered": 49,
+    "dropped": {
+      "not_funding": 257,
+      "no_ai_hint": 96,
+      "below_min": 38,
+      "fund_close": 5,
+      "seen": 68,
+      "duplicate_link": 35,
+      "known_round": 37,
+      "noise": 4
+    },
+    "groups": 38,
+    "selected_groups": 12,
+    "candidates": 12,
+    "articles_fetched": 10,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "european tech funding surges",
+      "company_guess": "European Tech Funding Surges",
+      "amount_hint_usd": 89600000000,
+      "candidate_ids": [
+        "5ed6becca1b6"
+      ]
+    },
+    {
+      "key": "10 european funding rounds",
+      "company_guess": "10 European funding rounds",
+      "amount_hint_usd": 1200000000,
+      "candidate_ids": [
+        "0b787e821291"
+      ]
+    },
+    {
+      "key": "nbe",
+      "company_guess": "NBE",
+      "amount_hint_usd": 480000000,
+      "candidate_ids": [
+        "34da0f6d8342"
+      ]
+    },
+    {
+      "key": "whitefiber",
+      "company_guess": "WhiteFiber",
+      "amount_hint_usd": 200000000,
+      "candidate_ids": [
+        "0243184df96f"
+      ]
+    },
+    {
+      "key": "scimplify in talks to",
+      "company_guess": "Scimplify in talks to",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "d43a708f55c2"
+      ]
+    },
+    {
+      "key": "northwind group provides 77 5",
+      "company_guess": "Northwind Group Provides $77.5",
+      "amount_hint_usd": 77500000,
+      "candidate_ids": [
+        "6d7915c9de86"
+      ]
+    },
+    {
+      "key": "africa and middle east",
+      "company_guess": "Africa and Middle East",
+      "amount_hint_usd": 35960000,
+      "candidate_ids": [
+        "4a42adf38f67"
+      ]
+    },
+    {
+      "key": "friend ceo",
+      "company_guess": "Friend CEO",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "750ac42a22f4"
+      ]
+    },
+    {
+      "key": "guosheng quantum",
+      "company_guess": "Guosheng Quantum",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "25e535132b0f"
+      ]
+    },
+    {
+      "key": "aokefu",
+      "company_guess": "Aokefu",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "e8686a0979b2"
+      ]
+    },
+    {
+      "key": "atomgrid",
+      "company_guess": "Atomgrid",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "9d3a4ba07ffe"
+      ]
+    },
+    {
+      "key": "pettichat",
+      "company_guess": "PettiChat",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "970be1b61a7b"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "5ed6becca1b6",
+      "title": "European Tech Funding Surges to $89.6 Billion in 2026 Record Run",
+      "publisher": "n24.com.tr",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzhPaW5NckRWa3pIb3dJTGpRNkswc094d2k3UmpyWUxRYzhFbVY3LUVPSGpLQkdaQVJLc0lXNTRlMzN4dGpGSFREUV9OUXllNTRMcGg5aWVwYnp2SjJkS0E4ZFJpSVlFTjNQTkNCYVdTREpsNmZkM3hjMWtBS3BPWGNnRFVGektrNEFiQUZZZVRjXzlzdjVuMjYxMA?oc=5",
+      "published_at": "2026-12-24T13:15:00.000Z",
+      "publisher_url": "https://n24.com.tr",
+      "snippet": "European Tech Funding Surges to $89.6 Billion in 2026 Record Run n24.com.tr",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 89600000000,
+        "currency": "USD",
+        "raw": "$89.6 Billion"
+      },
+      "company_guess": "European Tech Funding Surges",
+      "group_key": "european tech funding surges",
+      "group_rank": 0,
+      "resolved_url": "https://n24.com.tr/en/technology/european-tech-funding-surges-to-896-billion-in-2026-record-run",
+      "text": "Technology\nEuropean Tech Funding Surges to $89.6 Billion in 2026 Record Run\nDealroom data projects European venture capital investment will reach $89.6 billion across 2026, driven by record capital injections in artificial intelligence.\nSilas Davenport\n·\n24 December 2026 16:15\n·\n3 min read\n·\n7,637 reads\nGoogle'a Ekle\nDealroom research released on Thursday showed European venture capital investment was on track to reach $89.6 billion across 2026, marking an increase of 34% from 2025 after startups across the continent secured $67.2 billion during the first nine months of the year.\nThe expansion in capital deployment was driven primarily by large-scale transactions in compute infrastructure, generative artificial intelligence systems, robotics, and commercial energy generation, according to transaction records compiled by PitchBook .\nN24 VERİ KARŞILAŞTIRMA\nMajor European Financing Rounds in 2026\nPitchBook and company disclosures, in millions of dollars\nİnteraktif\nBillion-Dollar Facilities Dominate Software and Compute\nBerlin -based energy software provider Cloover completed one of the largest single transactions of the year on January 21, securing a $1.2 billion debt facility alongside a $22 million Series A equity round led by MMC Ventures and QED Investors , backed by a €300 million guarantee from the European Investment Fund .\nIn Italy , enterprise computing firm Domyn , formerly operating as iGenius, accumulated approximately $1.1 billion in combined debt and equity by August 20, with founder and chief executive Uljan Sharka stating that the capital would fund supercomputer facilities and large language models tailored for regulated industries such as banking and manufacturing.\nArtificial intelligence research firm AMI Labs , established in Paris by former Meta Platforms Inc chief AI scientist Yann LeCun following his departure from the US technology conglomerate, raised $1.03 billion in a seed transaction on March 10 at a pre-money valuation of $3.5 billion, drawing support from Cathay Innovation , Greycroft , and Bezos Expeditions .\nCapital Shifts Toward Robotics and Commercial Fusion\nDual-headquartered in Paris and Palo Alto , humanoid robotics developer Genesis AI announced a $500 million Series A financing round on November 18 at a post-money valuation of $3.5 billion, with co-leads Premji Invest , Khosla Ventures , and Eclipse joined by semiconductor manufacturers NVIDIA Corp and AMD Ventures .\nEuropean clean energy initiatives also attracted institutional financing, as Munich -based stellarator developer Proxima Fusion raised €411 million on July 7 from a consortium including XTX Ventures , Google LLC , and German utility provider RWE AG to build an experimental demonstration unit in Gundremmingen , Germany .\nThe investment followed a $240 million Series A round announced on May 27 by Darmstadt -based laser fusion developer Focused Energy , which received capital backing from Germany's federal innovation agency SPRIND and the European Innovation Council Fund .\nSemiconductor and Cloud Hardware Attract Corporate Backers\nSpecialised semiconductor designers captured significant allocations as data centre capacity constraints intensified, with Eindhoven -based processor startup Euclyd raising more than €200 million on September 15 in a financing co-led by Samsung Electronics Co and EQT .\nSwiss connectivity developer Kandou AI , based in Saint-Sulpice , completed a $225 million strategic round on March 23 led by Maverick Silicon with participation from SoftBank Group Corp , Synopsys Inc , and Cadence Design Systems Inc to accelerate chip interconnect manufacturing.\nNordic infrastructure operator Verda , headquartered in Helsinki , concluded the high-value transactions on September 22 by raising $189 million in Series B financing led by Emergence Capital , pushing the company's valuation above $1 billion to support GPU data centre operations across Finland and Iceland .\nShare This News\nBildir\nX\nWhatsApp\nFacebook\nSimilar Content\nTech.eu Review Outlines European Tech Trends and AI Growth in 2026\n24 December 2026\nKintai Secures €250M Facility as European Tech Deals Top €348M\n23 December 2026\nIsomorphic Labs Leads Record 2026 British Venture Funding Surge\n22 December 2026\nMighty Capital, Accel lead tailored funding strategies in B2B\n22 December 2026\nSablefell secures $7M pre-seed round for European cyber defence\n21 December 2026\nSablefell Secures $7 Million To Build European Cyber AI Defences\n20 December 2026",
+      "text_status": "ok"
+    },
+    {
+      "id": "0b787e821291",
+      "title": "10 European funding rounds of 2026 to know: from Cloover’s $1.2B financing to Verda’s $189M Series B",
+      "publisher": "Tech Funding News",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTHcxU0dSYVN2U185T1ZOVl9TdXZMSmp5dm5aenJielo2aG90eWtRYW9UcW5vaG5BT05ZeUhzenI4Sk1EOHI3MTg1eDlyWndZZEs0ZHZ4R0ZXNk94Qm9BUEUzXy1WbFptcjhFZllUUE94bVlpVWt3TVdyN1p5NGN0Vnh5WnJQVG5PdS1yQmFZSEJEMm5uUGQzM3NMLTNmblI3UDM0UGFRbHVDUDBqQUtmOExqZlFJY0FrNmk0aVMyNXg0UQ?oc=5",
+      "published_at": "2026-12-24T08:01:00.000Z",
+      "publisher_url": "https://techfundingnews.com",
+      "snippet": "10 European funding rounds of 2026 to know: from Cloover’s $1.2B financing to Verda’s $189M Series B Tech Funding News",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1200000000,
+        "currency": "USD",
+        "raw": "$1.2B"
+      },
+      "company_guess": "10 European funding rounds",
+      "group_key": "10 european funding rounds",
+      "group_rank": 0,
+      "resolved_url": "https://techfundingnews.com/10-european-funding-rounds-of-2026-to-know-from-cloovers-1-2b-financing-to-verdas-189m-series-b/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "34da0f6d8342",
+      "title": "NBE secures over $480M in syndicated financing deal with AFC",
+      "publisher": "آراب فاينانس",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWElLYUhZWUpYTE9PeGpXVEZ4NjctZXZxdC1EeFEwak9taFkzTEFkZ3NoTENaVnRMVmdLVzhXUkppUExqa0lzUFBsZnJYQkxPeUY2NmlxZWR2dG1uTTdrNlBfNUF4QVZSalNLcmV2X2ZGM3N4UVF2WVY2Rlp5c3hVTm5tN1dhdV92ZUVVVXZWUXR0dGQ0MmhPOHp6enBlZ1JfdlFwQVh3Q0Fqb1BOUm84YVJtaE5BcmZW?oc=5",
+      "published_at": "2026-12-24T06:59:22.000Z",
+      "publisher_url": "https://www.arabfinance.com",
+      "snippet": "NBE secures over $480M in syndicated financing deal with AFC آراب فاينانس",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 480000000,
+        "currency": "USD",
+        "raw": "$480M"
+      },
+      "company_guess": "NBE",
+      "group_key": "nbe",
+      "group_rank": 0,
+      "resolved_url": "https://www.arabfinance.com/en/news/newdetails/nbe-secures-over-usd-480-million-in-syndicated-financing-deal-with-afc",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "0243184df96f",
+      "title": "WhiteFiber Secures $200 Million Initial Term Loan Led By Stonepeak Credit For NC-1 Data Center",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/whitefiber-secures-200-million-initial-term-loan-led-by-stonepeak-credit-for-nc-1-data-center/",
+      "published_at": "2026-12-24T18:45:41.000Z",
+      "publisher_url": null,
+      "snippet": "WhiteFiber has received $200 million in initial term loan funding for its NC-1 data center in Madison, North Carolina. The loan went to Enovum NC-1 Bidco, an indirect wholly owned subsidiary of WhiteFiber, and was led by Stonepeak Credit, with participation from two other institutional investors. WhiteFiber provides artificial intelligence infrastructure solutions.\nThe post WhiteFiber Secures $200 Million Initial Term Loan Led By Stonepeak Credit For NC-1 Data Center appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 200000000,
+        "currency": "USD",
+        "raw": "$200 Million"
+      },
+      "company_guess": "WhiteFiber",
+      "group_key": "whitefiber",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/whitefiber-secures-200-million-initial-term-loan-led-by-stonepeak-credit-for-nc-1-data-center/",
+      "text": "WhiteFiber Secures $200 Million Initial Term Loan Led By Stonepeak Credit For NC-1 Data Center\nBy Amit Chowdhry\nToday at 1:45 PM\nWhiteFiber Secures $200 Million Initial Term Loan Led By Stonepeak Credit For NC-1 Data Center\nWhiteFiber has received $200 million in initial term loan funding for its NC-1 data center in Madison, North Carolina. The loan went to Enovum NC-1 Bidco, an indirect wholly owned subsidiary of WhiteFiber, and was led by Stonepeak Credit, with participation from two other institutional investors. WhiteFiber provides artificial intelligence infrastructure solutions.\nThe funding falls under a credit agreement signed in November 2026. It provides $300 million in total term loan commitments, made up of the $200 million initial term loan and a $100 million delayed-draw term loan facility. WhiteFiber expects to draw on the delayed-draw facility in early Q2 2027, subject to the conditions in the credit agreement.\nNC-1 is already operating and delivers 40 MW of IT load under a long-term customer contract. WhiteFiber is also pursuing multiple leasing opportunities for its North Carolina expansion, with a focus on investment-grade credit.\nWhiteFiber owns high-performance computing data centers and provides cloud services to customers. Its model combines specialized colocation, hosting, and cloud services built for generative AI workloads. Stonepeak Credit is the credit investing arm of Stonepeak, an alternative investment firm specializing in infrastructure with about $98 billion in assets under management. The credit arm targets investments across transportation and logistics, energy and energy transition, digital infrastructure, and social infrastructure.\nThe loan follows a series of financings and site deals at WhiteFiber. The company secured a $100 million delayed draw term loan facility from Bit Digital Capital, which was described as a bridge until permanent financing for NC-1 was completed. Bit Digital separately announced that it originated the facility for a WhiteFiber subsidiary, and WhiteFiber later closed a $310 million convertible notes offering as it targeted more than 100 MW of new capacity in 2027.\nWhiteFiber also acquired two North Carolina properties for $60 million , designated NC-2 and NC-3, with potential for about 200 MW of capacity. The company’s customers include Clockwork.io , which is expanding its fault-tolerance platform across WhiteFiber’s GPU-as-a-service infrastructure.\nStonepeak Credit has been active in private credit across sectors. It refinanced and upsized a term loan to $225 million for Strata Clean Energy and co-led a $250 million debt facility for BIG Fiber with La Caisse. It also provided incremental debt to Omni Fiber alongside Oak Hill Advisors.\nAI data center debt financing keeps growing. Nscale closed about $3 billion across two delayed draw term loan facilities for campuses in Texas and Madison County, North Carolina, and Core Scientific closed a $1.125 billion delayed-draw bridge facility with Morgan Stanley Senior Funding as administrative agent. CoreWeave closed a $4.3 billion investment-grade delayed-draw term loan facility to expand AI cloud capacity.\nSupport: Morgan Stanley Senior Funding served as sole bookrunner. Morgan Stanley, Goldman Sachs Bank USA, and JPMorgan Chase Bank served as joint lead arrangers.\nKEY QUOTES:\n“The initial funding at NC-1 advances our capital recycling flywheel, creating a path to redeploy equity from the project into our next development. We are seeing substantial demand for our North Carolina expansion and are advancing multiple leasing opportunities, with a focus on investment-grade credit. The depth of that demand gives us the flexibility to pursue the combination of lease economics and credit protections that best supports cost-effective project financing. Stonepeak Credit has been a thoughtful and creative partner in structuring the financing for NC-1.”\nSam Tabar, Chief Executive Officer, WhiteFiber\n“WhiteFiber has successfully brought NC-1 into operation in a complex overall market environment, and the site is already delivering 40 MW of IT load under a long-term customer contract. That discipline in execution is exactly what we value in a partner, and we look forward to supporting WhiteFiber’s current and future projects.”\nAriana Batori, Managing Director, Stonepeak\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "d43a708f55c2",
+      "title": "Scimplify in talks to raise $100 million from Just Climate, existing backers: Sources",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOVNqUDVVaDUxbDRtTG5GLVoyNldjUHM5TzZpcXdybFJjeko1ZzVPM3B6b2JIczZBTDc5TUt2bDFjRXJyMUp5MWVuLXFpd2wxMDg5TkFRdU1ucEVFelVBYTlpSVJObVluQTROM0d6NXlDOXhfeGlVbGJrb19lUkdZN1Y4V0lSSDlzaU9wSTNXNTVMdTVGNUoyM1QybXNqcUFzSVF1azcyZTI0TVhZV3RXbGI3cEhBRDMtSUpfckhLa3N5X2wtclJVLWlHZGwweUp1LWJrSU4xSzlBTHhDQ1RTdDZEaTDSAeoBQVVfeXFMUFp5MTI3U2o3VFg5WXM0TGROblJYMDVFYzZOQ3l3T3ZtLUI4Yl84ZUtaWW1OcWdVZWozZklJbUZYSFd0VUtfb202LXZ1UmVMSkljN2NHQWxlalB1TnphM2FhMTJHQUhrekVhUUxNTGxqeV91c3hkSHJFdUhmcW5ZZlFERHZtMERmdk5jd2NwWWhla0twMGFaOHlyV05BZmtyd3JMZEtTblhWdlFSTlFPcExSNDlEYTUwRlVya0szOW5xY3NtR2IxYnNLTlMzalB4d01aNkRwTzVHQlUwQ1QzTWJrNk1UMkZoVEJR?oc=5",
+      "published_at": "2026-12-25T00:30:00.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "Scimplify in talks to raise $100 million from Just Climate, existing backers: Sources The Economic Times",
+      "source_feed": "gnews-g5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100 million"
+      },
+      "company_guess": "Scimplify in talks to",
+      "group_key": "scimplify in talks to",
+      "group_rank": 0,
+      "resolved_url": "https://m.economictimes.com/tech/startups/scimplify-in-talks-to-raise-100-million-from-just-climate-existing-backers-sources/articleshow/137021840.cms",
+      "text": "Specialty chemicals and advanced materials startup Scimplify is in talks to raise around $100 million in a round led by UK-based impact investor Just Climate, valuing the Bengaluru-based company at over $500 million, people aware of the discussions told ET. The company was last valued at around $300 million.Just Climate, an investment fund established by Generation Investment Management, which was cofounded by former US vice president Al Gore,",
+      "text_status": "ok"
+    },
+    {
+      "id": "6d7915c9de86",
+      "title": "Northwind Group Provides $77.5 Million Loan For 146 Biscayne Tower In Downtown Miami",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/northwind-group-provides-77-5-million-loan-for-146-biscayne-tower-in-downtown-miami/",
+      "published_at": "2026-12-23T15:37:16.000Z",
+      "publisher_url": null,
+      "snippet": "Northwind Group, a Manhattan-based real estate private equity firm and debt fund manager, has closed a $77.5 million first mortgage predevelopment loan for 146 Biscayne, an approximately 25,000-square-foot waterfront site in Downtown Miami with frontage on Bayfront Park and Biscayne Bay. Loan proceeds refinanced the property's existing debt and will also fund predevelopment costs while the sponsor advances the proposed tower.\nThe post Northwind Group Provides $77.5 Million Loan For 146 Biscayne Tower In Downtown Miami appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 77500000,
+        "currency": "USD",
+        "raw": "$77.5 Million"
+      },
+      "company_guess": "Northwind Group Provides $77.5",
+      "group_key": "northwind group provides 77 5",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/northwind-group-provides-77-5-million-loan-for-146-biscayne-tower-in-downtown-miami/",
+      "text": "Northwind Group Provides $77.5 Million Loan For 146 Biscayne Tower In Downtown Miami\nBy Amit Chowdhry\nYesterday at 10:37 AM\nNorthwind Group Provides $77.5 Million Loan For 146 Biscayne Tower In Downtown Miami\nNorthwind Group, a Manhattan-based real estate private equity firm and debt fund manager, has closed a $77.5 million first mortgage predevelopment loan for 146 Biscayne, an approximately 25,000-square-foot waterfront site in Downtown Miami with frontage on Bayfront Park and Biscayne Bay. Loan proceeds refinanced the property’s existing debt and will also fund predevelopment costs while the sponsor advances the proposed tower.\nThe planned 75-story, 1.6-million-square-foot tower would include approximately 350 branded condominium residences and a 200-key hotel. It was designed by Foster + Partners. RFR Holding, the New York-based real estate firm founded by Aby Rosen and Michael Fuchs, is leading the project and began assembling the site in 2022. Bayfront Park’s public parkland permanently protects views of Biscayne Bay from the property.\nNorthwind originated the loan through its discretionary debt fund platform, as part of its continued expansion in South Florida and its strategy of financing well-located residential developments in supply-constrained markets across the U.S. The financing brings Northwind’s 2026 loan origination volume to $2.3 billion, a record for the firm in a single year. It follows the final close of Northwind Debt Fund III with $1 billion in capital commitments, double its original $500 million target.\nNorthwind has been active across several property types. Pulse 2.0 profiled the firm and its founder , and the firm closed Northwind Debt Fund III , which targets bridge, predevelopment, and construction loans. Its recent loans include $219 million for the 100 Wall Street office-to-residential conversion , $30 million for a 52-unit condominium development near Manhattan’s Union Square , and $132 million for a Los Angeles office tower acquisition .\nOther Miami towers are also moving through financing. Oak Row Equities closed $210 million in construction financing for 2900 Terrace , and One United Properties and its co-investors put $43 million into the ORA tower in Brickell . According to Condo Blackbook, Miami’s luxury condo market recorded 424 closed sales in the first quarter of 2026, up 15.2% from a year earlier.\nSupport: Matthew DeAtley and Grant Frankel of Eastdil Secured Savills arranged the financing.\nKEY QUOTE:\n“We are pleased to continue and expand our presence in South Florida with the financing of this rare site on Bayfront Park, with permanently protected views of Biscayne Bay. RFR is one of New York’s most established real estate owners, and we are proud to partner with Aby Rosen and his team as they advance this project toward construction. Excellent work by our team in executing this financing. We bring our experience financing complex residential developments to every transaction as we continue to grow and expand our credit platform.”\nRan Eliasaf, Founder and Managing Partner, Northwind Group\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "4a42adf38f67",
+      "title": "Africa and Middle East Startups Raise $35.96M This Week",
+      "publisher": "Techloy",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfUTJZcWRFc2xOZ29YVm9sNEFfZWdtaWM2N1h1OFNRZy1GVTg5TnVzbVV2YnJoVllVQVF0TlNuYW5iZUkyWkdGTEwybTF3RWJ3UGhEa0dWb1FhdlN3SjFTYnY5VlRuT3BXVU5zV013WUgzN1VZNVg4UUwwSU8?oc=5",
+      "published_at": "2026-12-25T09:33:20.000Z",
+      "publisher_url": "https://www.techloy.com",
+      "snippet": "Africa and Middle East Startups Raise $35.96M This Week Techloy",
+      "source_feed": "gnews-g5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 35960000,
+        "currency": "USD",
+        "raw": "$35.96M"
+      },
+      "company_guess": "Africa and Middle East",
+      "group_key": "africa and middle east",
+      "group_rank": 0,
+      "resolved_url": "https://www.techloy.com/africa-middle-east-startup-funding-week-52-2026/",
+      "text": "/ Startups\n/ Startups\nTech in Africa\nTech in Africa\nTech in the Middle East\nTech in the Middle East\nWeek 52: Africa and Middle East Startups Raise $35.96M in Funding, Led by Elixrbio\nAn Israeli biotech startup led the week, but the year is ending on a quieter note.\nOnly for members\nDec 25, 2026\nby\nDavid Adubiina\nStartup funding across Africa and the Middle East appears to be slowing as the year draws to a close, with startups in the region disclosing US$35.96 million in funding and financing this week. The total represents a 73.8% drop from the US$137.4 million Techloy tracked last week.\nA biotech startup developing a treatment for gray hair accounted for the week's largest funding round, with money also flowing to a dining platform, fintech companies, and healthtech.\nThe Week's Largest Startup Funding Rounds\nHere are the biggest startup funding rounds disclosed across Africa and the Middle East this week.\nSubscribe for free to continue reading this article\nSubscribe\nSubscribe\nAlready have an account?\nLog in\n&times;\nBy subscribing, you agree to receive emails from Techloy. You can unsubscribe at any time.\n/ Startups\n/ Startups\nTech in Africa\nTech in Africa\nTech in the Middle East\nTech in the Middle East\nOnly for members\nDec 25, 2026\nby\nDavid Adubiina\nDid you enjoy this story?\nShare it with others and make quality stories reach more people.\nBy signing up, I agree to the terms of service and community guidelines .\nRead Next\nLEGO The Incredibles Delisted, With 8 More Xbox Games to Follow",
+      "text_status": "ok"
+    },
+    {
+      "id": "750ac42a22f4",
+      "title": "Friend CEO raises AI pendant price to $999 a month, says investors aren’t concerned",
+      "publisher": "The American Bazaar",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMC1WRDZybFpqcWRuWUtpamloTl9HTEZjR2ppV2otVjczVnlfYjVHVV9mcDRzMUtkWFhyNlkxWHF0enV4T05yeVJPN1FTU3ZwUVFlQkJ1RldDQ3NFMVJIS24waTk2UHZHY1puckNiUE1UYm5oSUl0ZDhETnZKRVFTRUllZHBsZUo4c2lXN2tYTEdCbUNGaGV5RENacXFwakVwcmh3RXRfNjcyaHU4OFRZRGpBZw?oc=5",
+      "published_at": "2026-12-24T22:35:36.000Z",
+      "publisher_url": "https://americanbazaaronline.com",
+      "snippet": "Friend CEO raises AI pendant price to $999 a month, says investors aren’t concerned The American Bazaar",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Friend CEO",
+      "group_key": "friend ceo",
+      "group_rank": 0,
+      "resolved_url": "https://americanbazaaronline.com/2026/12/24/friend-ceo-avi-schiffmann-raises-ai-pendant-price-999-monthly-495359/",
+      "text": "Share\nFacebook\nTwitter\nLinkedIn\nPinterest\nEmail\nAvi Schiffmann, CEO of AI startup Friend, has raised the price of its AI pendant from a one-time payment of $249 to a $999 monthly subscription. While the steep price increase has drawn attention, investors do not appear particularly concerned, according to Business Insider.\n“I don’t think they care much what happens to Friend,” Schiffmann said. “Most of my investors are from years ago, I think they mostly have more shiny ponies now that are probably making trillions for them.”\nSchiffmann said Friend has now been redesigned as a “much more premium experience.” The service can browse the internet and make purchases on users’ behalf, proactively send them text messages and offer what Schiffmann describes as “greater intelligence and emotion than before.”\nREAD: OpenAI resumes AI agent experiment after security breach (December 24, 2026)\nThe pendant hardware has also received several upgrades, including 40 hours of battery life, improved speaker recognition and onboarding, and five colored accessories. The company also offers free replacements and upgrades when required.\n“I am confident this is now the most advanced ‘AI wearable’ on the market,” Schiffmann said on X. “I expect inference costs to go down overtime, but I think if someone really wants friend in their life, this is the cost today.”\nSchiffmann is a Harvard dropout who previously built an early COVID-19 tracker and a website connecting Ukrainian refugees with housing. He later pivoted to Friend, a personal AI companion that uses a necklace-mounted device to respond to conversations and interact with users.\nHowever, the product has also drawn criticism from technology reviewers, some of whom have raised concerns that AI companions such as Friend could make people more socially isolated.\nAccording to PitchBook, the startup has raised $9.71 million in total funding. Its backers include prominent technology executives and investors such as Perplexity CEO Aravind Srinivas, Google DeepMind’s Logan Kilpatrick and Vercel CEO Guillermo Rauch. The company has also received funding from venture capital firms including Caffeinated Capital, Pace Capital and Abstract Ventures.\nSchiffmann told Business Insider that he is not particularly concerned about what investors think. He said assets he owns, including the company’s domain, trademark and social media handles, are worth “far more” than the venture capital Friend has raised, estimating their value at “at least $60m+ to the right buyer.”\nREAD: Why PETA wants NORAD to replace Santa’s reindeer with an electric sleigh (December 23, 2026)\nSchiffmann reportedly expects to raise another funding round in the spring of 2027 if the new pricing model proves sustainable. However, he said he would prefer to avoid additional venture capital, describing the demands associated with it as “very annoying.”\nFriend faces competition from other AI wearable products, including Meta’s Muse Charm, as well as an anticipated AI device being developed by OpenAI in collaboration with former Apple design chief Jony Ive, which is expected to emerge in the coming year.\nFacebook\nShare on X\nLinkedIn\nWhatsApp\nEmail\nCopy Link\nAI Companion AI pendant AI Wearables artificial intelligence Avi Schiffmann Friend AI tech startups venture capital",
+      "text_status": "ok"
+    },
+    {
+      "id": "25e535132b0f",
+      "title": "Guosheng Quantum Raises Nearly 100 Million Yuan For Diamond Sensors",
+      "publisher": "Quantum Zeitgeist",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtN3VIdDJzUjhmUC1zdjhjaUh4NlBOMFBZN1hRT2doRE1DT3hKUXVPekN6V2IzRlZUdjFPaDlWZjZwWkRDX21Fdk10d0k0TE9TSVFvc0lLaW8zdk5BT0hBYXVoTWxSZFlWcEZtLUg5ZGF5WHdlTjZlS19PTHctQQ?oc=5",
+      "published_at": "2026-12-24T18:08:17.000Z",
+      "publisher_url": "https://quantumzeitgeist.com",
+      "snippet": "Guosheng Quantum Raises Nearly 100 Million Yuan For Diamond Sensors Quantum Zeitgeist",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Guosheng Quantum",
+      "group_key": "guosheng quantum",
+      "group_rank": 0,
+      "resolved_url": "https://quantumzeitgeist.com/guosheng-quantum-nearly-million-yuan-series/",
+      "text": "Quantum Funding , Quantum Sensors\nGuosheng Quantum raises nearly 100 million yuan for diamond sensors\nDecember 24, 2026 by Rusty Flint\nGuosheng Quantum, a company in Hefei that makes sensors from diamond, has raised nearly 100 million yuan in a Series A funding round. It announced the deal on 24 December and says that the money will go towards better technology, a wider range of products and more production capacity.\nThe investors it names are Shenzhen Capital Group, the Guochuang Yuegangao Fund, Chuanchuang Investment, Huagong Technology and Zero2IPO Holdings. The company does not say who led the round, and its wording suggests that there may be others.\nFlaws in diamond that sense magnetism\nThe sensors rely on nitrogen-vacancy centres, tiny flaws in diamond where a nitrogen atom sits beside a gap in the crystal. Their quantum state responds to magnetic fields, and it can be read out at room temperature, which avoids the heavy cooling that some other quantum devices need.\nGuosheng Quantum says that it developed the first commercially available quantum diamond magnetometer in China. Its other products include devices that measure electric current, instruments that look for hidden flaws in materials, and diamond microscopes and scanning probes.\nFrom power grids to chip testing\nThe company is aiming at industrial customers and has already set out why it wants to move quantum measurement into factories . It lists energy and power, chip testing, non-destructive testing and magnetic surveys from the air as the areas it will concentrate on next.\nEarlier this month it showed its range at an industry conference . The new announcement gives no sales figures, customer names or valuation, so it is hard to judge how far the products have spread beyond early users.\nWhat to watch next\nQuantum sensors can be useful as single devices, without the large numbers of qubits that a quantum computer needs. The next test for Guosheng Quantum will be whether the extra capacity turns into regular orders from power companies and chip makers.\nSource: https://www.gshqt.com/news_detail/347.html\nMore like this\nDeep Tech Quantum X Labs plans an all-optical gyroscope to navigate without GPS\nQuantum Sensors Ultra-steady laser shrinks from a tabletop to a single photonic chip\nQuantum Sensors Quantum batteries and engines take shape in a review of thermodynamics\nQuantum Physics A bow-tie of mirrors could sharpen sensors that use falling atoms\nStay current\nSee today&rsquo;s quantum computing news on Quantum Zeitgeist for the latest breakthroughs in qubits, hardware, algorithms, and industry deals.\nTags:\ndiamond NV center\nGuosheng Quantum\nindustrial measurement\nquantum sensing\nRusty Flint\nRusty is a quantum science nerd. He's been into academic science all his life, but spent his formative years doing less academic things. Now he turns his attention to write about his passion, the quantum realm. He loves all things Quantum Physics especially.\nRusty likes the more esoteric side of Quantum Computing and the Quantum world. Everything from Quantum Entanglement to Quantum Physics.\nRusty thinks that we are in the 1950s quantum equivalent of the classical computing world. While other quantum journalists focus on IBM's latest chip or which startup just raised $50 million, Rusty's over here writing 3,000-word deep dives on whether quantum entanglement might explain why you sometimes think about someone right before they text you. (Spoiler: it doesn't, but the exploration is fascinating)\nLatest Posts by Rusty Flint:\nMagnetic fields of 120 tesla reveal a new plateau in a kagome magnet\nDecember 24, 2026\nOptical quantum platform runs optimisation task until noise caps the gains\nDecember 24, 2026\nTheorists design a full set of gates for qubits stored in atomic motion\nDecember 24, 2026\nSearch Search\nThe Quantum Newsletter\nQuantum computing's breakthroughs, deals, and research, delivered straight to your inbox.\nSubscribe &rarr;\nRead by quantum researchers, engineers, developers, and business professionals worldwide.\nThe Quantum Ecosystem\nExplore the Quantum Navigator\nA living directory of the global quantum industry, plus public quantum stocks and the investors funding them.\n1,597 Companies\n62 Countries\nOpen the Navigator &rarr;\nCounts as of October 2026\nLatest Quantum News\nGuosheng Quantum raises nearly 100 million yuan for diamond sensors\nOne extra message can slash the cost of checking a proof, unless it is quantum\nSturdier quantum state transfer comes at the cost of speed\nTiny disturbance turns a two-step quantum chain into an endless one\nOnly four simple networks let a quantum walk spread out perfectly evenly\nPopular Quantum News Articles\nOpenAI proves Beal’s conjecture, linking it to Fermat’s Last Theorem\nResearchers Widen Gap Between Quantum & Classical Graph Coloring\nRazborov–Smolensky bound now proves quantum speedup, researchers show\nPhison puts quantum-safe security into SSD controllers in mass production\nQuantum test reduces complexity for composite hypothesis problems\n13 Years’ Data Fuels NASA’s Prithvi AI Model\nFalcon signature scheme’s quantum safety is now fully proven, hints at resilience\nAmazon Ergo scores 70.0 on the independent AA leaderboard\nFractional quantum mechanics would lower the minimum neutrino mass sum to 0.055 eV\nQuantum Computing Sold the Wrong Fear as AI Labs Close In on RSA\nWandering Black Hole Disrupts Star, Validates Models\nBlack Holes & Life: AGN Radiation Shields Planets\nBrowse the Quantum Landscape\nTop Quantum Hardware Companies\nTop Quantum Software Companies\nQuantum Cloud Providers\nPost-Quantum Cryptography Guide\nQuantum Navigator (1,000+ Companies)\nBest Quantum Computing Books\nHistory of Quantum Computing\nQuantum Computing Glossary",
+      "text_status": "ok"
+    },
+    {
+      "id": "e8686a0979b2",
+      "title": "Aokefu raises tens of millions of yuan seed round for climbing robots",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdEpWZUgzb1Q4bWJPOEhkOTVaUjN0Z2dScEx3TmQtbm9wLXd4S0pRMjNZdWQ4ZVkybThaQWgxM3NDcEtyb0tNN01EOGU2WVcxaWRTdmEtNWRpNmRsSHhLZDc3THJIamMyYkMycTJhRmxvQjRRcVhGRWpXakE2U1ljZFBFN2RsN3BaTXBUYzRYdnhxN2JQd0VjMUFKOXUta211TUhpd2pB?oc=5",
+      "published_at": "2026-12-25T11:11:17.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Aokefu raises tens of millions of yuan seed round for climbing robots Dealroom",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Aokefu",
+      "group_key": "aokefu",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/aokefu-raises-tens-of-millions-of-yuan-seed-round-for-climbing-robots",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "9d3a4ba07ffe",
+      "title": "Specialty chemicals startup Atomgrid raises Rs 20 crore from Aavishkaar Capital",
+      "publisher": "Indian Startup News",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQmFRWG5xWXJRSGFUWXBQa1NsVmtFeXVzSmQzbk16dG02ZDl0YzI1Z0RWYlNLdG1oS01iYUJ4SHNZUkhjdTRTb0RjS0drMVp4dXJvZ0ZNejdCdFpoX2RpTkdnY0xuYUl1WkdHbXU4TzM4aGpIbTkwNWlMT3FzZ3ZrRXk3ZUVZRk1idDBYU1VZd191T0dEeEtwUWtmQi1pU3BqVnZZcXNMY1o3R1BjUk1WYS13eVdEbm1aYmk0RkZuUG5zbVV00gHEAUFVX3lxTE5CYVFYbnFZclFIYVRZcFBrU2xWa0V5dXNKZDNuTXp0bTZkOXRjMjVnRFZiU0t0bWhLTWJhQnhIc1lSSGN1NFNvRGNLR2sxWnh1cm9nRk16N0J0WmhfZGlOR2djTG5hSXVaR0dtdThPMzhoakhtOTA1aUxPcXNndmtFeTdlRVlGTWJ0MFhTVVl3X3VPR0R4S3BRa2ZCLWlTcGpWdllxc0xjWjdHUGNSTVZhLXd5V0RubVpiaTRGRm5QbnNtVXQ?oc=5",
+      "published_at": "2026-12-24T11:53:18.000Z",
+      "publisher_url": "https://indianstartupnews.com",
+      "snippet": "Specialty chemicals startup Atomgrid raises Rs 20 crore from Aavishkaar Capital Indian Startup News",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Atomgrid",
+      "group_key": "atomgrid",
+      "group_rank": 0,
+      "resolved_url": "https://indianstartupnews.com/funding/specialty-chemicals-startup-atomgrid-raises-rs-20-crore-from-aavishkaar-capital-12937399",
+      "text": "Funding Fusion\nNews\nSpecialty chemicals startup Atomgrid raises Rs 20 crore from Aavishkaar Capital\nSumit Vishwakarma\n24 Dec 2026\n17:23\nIST\nFollow Us\nNew Update\nAtomgrid co-founders Lakshit Bansal and Siddharth Gupta\nBengaluru-based specialty chemicals startup Atomgrid has secured an investment commitment of Rs 20 crore (about $2.1 million) from Aavishkaar Capital.\nThe funding comes from Aavishkaar's Global Supply Chain Support Fund (GSCSF), and is the fund's tenth transaction.\nT he startup said it will use the capital for its next phase of growth, including strengthening its research and development (R&D) capabilities, expanding its product portfolio and increasing its international presence.\nThe investment marks Atomgrid's second fundraise this year, following a $7 million pre-Series A round in January that comprised a mix of equity and debt.\nWhat Atomgrid does\nCo-founded in 2023 by Siddharth Gupta and Lakshit Bansal, Atomgrid runs an asset-light specialty chemicals business. Rather than investing heavily in its own manufacturing infrastructure, it handles R&D, product development, quality control and exports itself, and gets products made through a network of third-party small and medium manufacturers.\nThe startup said this lets it use existing production capacity while keeping control of product development, quality assurance and customer relationships. It said it works with more than 10 MSME manufacturing partners and serves customers across four continents.\nAtomgrid describes itself as offering contract development and manufacturing (CDMO), scaled manufacturing and strategic sourcing for pharmaceuticals, agrochemicals, personal care, and flavour and fragrance companies.\nIt lists manufacturing locations at Ankleshwar, Dahej, Sachin, Bharuch and Hyderabad with a combined reactor volume of 1,131 kilolitres.\nThe chemistry it offers includes bromination, sulfonation, nitration, amination, Grignard and cryogenic reactions, along with flow, continuous and batch processes, according to the startup.\nFunding so far\nAtomgrid raised Rs 10 crore in a Seed round in May 2024, led by Merak Ventures. Dexter Ventures, Upsparks, Point One Capital, and Uni Cards co-founders Nitin Gupta and Prateek Jindal also took part.\nAt the time, Sheetal Bahl of Merak Ventures said, &ldquo; Atomgrid stands out by maximizing underused MSME capacities. &rdquo;\nThe $7 million pre-Series A round in January 2026 was led by A99, with Sadev Ventures, CDM Capital and Merak Ventures investing in the equity portion. The debt came from Trifecta, SIDBI and RevX.\nThe fund behind the deal\nThe Global Supply Chain Support Fund is Aavishkaar Capital 's eighth fund and its first focused on the wider Global South. The $220 million structured credit fund provides non-dilutive capital to small and medium-sized businesses across Africa, India and Southeast Asia, with typical investment sizes ranging from $2 million to $5 million.\nIts earlier investments include cashew processor Robust International, Horizon Group in spice processing, POSHS Metals in steel processing, macadamia processor Privamnuts, Bangladesh's Midland Bank, Jumps Auto Industries and INI Farms in India, and Balaji EPZ and Hela Apparel Holdings in Kenya.\nIndia's specialty chemicals makers are expected to gain as global buyers spread their supply chains beyond a few countries. But smaller manufacturers often lack the R&D, product development, quality systems and access to overseas customers needed to sell abroad, which is the gap Atomgrid's model is built around.\nSimilar gaps are evident across India's wider chemicals sector, with a NITI Aayog report released on 3 July 2025 highlighting the country's limited presence in global chemical value chains.\nIndia accounted for just 3.5% of these value chains and recorded a chemical trade deficit of $31 billion in 2023, driven by heavy dependence on imported feedstock and specialty chemicals.\nThe report also said the sector spends only 0.7% on R&D against a global average of 2.3%. It set out a path for India to build a $1 trillion chemical industry with a 12% share of global value chains by 2040.\nFunding\nBengaluru\nSubscribe to our Newsletter!\nBe the first to get exclusive offers and the latest news\nSubscribe Now\nRelated Articles\nRead the Next Article",
+      "text_status": "ok"
+    },
+    {
+      "id": "970be1b61a7b",
+      "title": "iFLYTEK-Backed Pet AI Startup PettiChat Secures Multi-Million-Yuan Angel Round Financing | 36Kr Exclusive",
+      "publisher": "36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IeWVUMUxoUTlQZDF2WS1Ubktna05HZzd1QVBxb2VYdDVQLXlNa09wR1JVYXJSWE1fT0F3MHVkNWRLMnE0WlVKanl5Wl9ZQ2lPXzBr?oc=5",
+      "published_at": "2026-12-25T09:33:41.000Z",
+      "publisher_url": "https://eu.36kr.com",
+      "snippet": "iFLYTEK-Backed Pet AI Startup PettiChat Secures Multi-Million-Yuan Angel Round Financing | 36Kr Exclusive 36Kr",
+      "source_feed": "gnews-g4",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "PettiChat",
+      "group_key": "pettichat",
+      "group_rank": 0,
+      "resolved_url": "https://36kr.com/p/4126212773829120?f=rss",
+      "text": "火山引擎\n正在进行安全检测...\n为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待",
+      "text_status": "thin"
+    }
+  ]
+}
