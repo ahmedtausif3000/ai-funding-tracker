@@ -1,0 +1,606 @@
+{
+  "run_date": "2026-12-25-1841",
+  "generated_at": "2026-12-25T18:42:24.742Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 54
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 61
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 58
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 36
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 32
+      },
+      {
+        "id": "gnews-6",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 37
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 2
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 15
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 9
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 9
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 19
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 51
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 34
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 43
+      },
+      {
+        "id": "gnews-g8",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 65
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 80
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 666,
+    "prefiltered": 59,
+    "dropped": {
+      "not_funding": 282,
+      "no_ai_hint": 76,
+      "below_min": 61,
+      "fund_close": 3,
+      "seen": 96,
+      "duplicate_link": 85,
+      "known_round": 43,
+      "noise": 4
+    },
+    "groups": 44,
+    "selected_groups": 16,
+    "candidates": 16,
+    "articles_fetched": 11,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "openai and anthropic lead",
+      "company_guess": "OpenAI and Anthropic Lead",
+      "amount_hint_usd": 393000000000,
+      "candidate_ids": [
+        "dcac989f9a17"
+      ]
+    },
+    {
+      "key": "ukraine",
+      "company_guess": "Ukraine",
+      "amount_hint_usd": 1200000000,
+      "candidate_ids": [
+        "982443fc66f6"
+      ]
+    },
+    {
+      "key": "bitcoin whales on gate",
+      "company_guess": "Bitcoin Whales on Gate.io?",
+      "amount_hint_usd": 641000000,
+      "candidate_ids": [
+        "b3ff957d3c86"
+      ]
+    },
+    {
+      "key": "onodrim",
+      "company_guess": "Onodrim",
+      "amount_hint_usd": 300000000,
+      "candidate_ids": [
+        "76dca2242ec0"
+      ]
+    },
+    {
+      "key": "coinbase transfers more than",
+      "company_guess": "Coinbase Transfers More Than",
+      "amount_hint_usd": 86000000,
+      "candidate_ids": [
+        "e7f27d7adb77"
+      ]
+    },
+    {
+      "key": "prime focus",
+      "company_guess": "Prime Focus",
+      "amount_hint_usd": 65000000,
+      "candidate_ids": [
+        "8c582fb98fde"
+      ]
+    },
+    {
+      "key": "dutch radio campaign serious",
+      "company_guess": "Dutch radio campaign Serious",
+      "amount_hint_usd": 18600000,
+      "candidate_ids": [
+        "9c76e152745e"
+      ]
+    },
+    {
+      "key": "mentiora",
+      "company_guess": "Mentiora",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "2fc10bfe4ba3"
+      ]
+    },
+    {
+      "key": "mainrose",
+      "company_guess": "Mainrose",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "a43817d35b48"
+      ]
+    },
+    {
+      "key": "globis leads 7b second",
+      "company_guess": "Globis Leads ~¥7B Second",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "b30724129fc0"
+      ]
+    },
+    {
+      "key": "tbilisis gza",
+      "company_guess": "Tbilisi's Gza",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "c16459d80cee"
+      ]
+    },
+    {
+      "key": "insurtech acclaim",
+      "company_guess": "Insurtech Acclaim",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "ae7473259831"
+      ]
+    },
+    {
+      "key": "rongwei",
+      "company_guess": "Rongwei",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "8685a6cba124"
+      ]
+    },
+    {
+      "key": "atomberg innovation",
+      "company_guess": "Atomberg Innovation",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "be247796efb6"
+      ]
+    },
+    {
+      "key": "fonder",
+      "company_guess": "Fonder",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "ce608371aeb1"
+      ]
+    },
+    {
+      "key": "five lasercut",
+      "company_guess": "Five Lasercut",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "30c17ad7d0d5"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "dcac989f9a17",
+      "title": "OpenAI and Anthropic Lead $393B US AI Funding Boom",
+      "publisher": "n24.com.tr",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN05faGtvbnFVMldVekM4WUhqc2tTaDUzbjhNNExjdndkcWJyS0ZUeFZrYzBjaVJ4a1Y2cFNfTXhvakVRdUdTV0RuVVg1dk4zMGdYYkNxWDlkSW00QkhWTjI0NUFEWjBJcmQ3N3BNSHNveC1rdDFRRUhXbUlVZkRHZWhDa0hJRlJLSXc?oc=5",
+      "published_at": "2026-12-25T17:28:26.000Z",
+      "publisher_url": "https://n24.com.tr",
+      "snippet": "OpenAI and Anthropic Lead $393B US AI Funding Boom n24.com.tr",
+      "source_feed": "gnews-g6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 393000000000,
+        "currency": "USD",
+        "raw": "$393B"
+      },
+      "company_guess": "OpenAI and Anthropic Lead",
+      "group_key": "openai and anthropic lead",
+      "group_rank": 0,
+      "resolved_url": "https://n24.com.tr/en/technology/openai-and-anthropic-lead-393b-us-ai-funding-boom",
+      "text": "Technology\nOpenAI and Anthropic Lead $393B US AI Funding Boom\nOpenAI and Anthropic propelled US artificial intelligence startups to $393 billion in 2026 funding, capturing 76% of global venture capital.\nSilas Davenport\n·\n25 December 2026 18:45\n·\n2 min read\n·\n2,155 reads\nGoogle'a Ekle\nCapital flows across the artificial intelligence sector broke historical records in 2026. Global AI startups secured 519 billion dollars in venture funding through mid-September, according to research from Dealroom and Air Street Capital . Companies based in the United States absorbed 393 billion dollars of that pool. That represents 76% of all global venture financing. The scale is unprecedented.\nThe Capital Heavyweights: OpenAI and Anthropic\nTwo frontier labs accounted for the largest share of institutional backing. In March 2026, OpenAI finalized a 122 billion dollar funding round at an 852 billion dollar post-money valuation, drawing capital from Amazon , Nvidia , and SoftBank . The company expanded its balance sheet further in November, securing an initial 11 billion dollar tranche at a 1.25 trillion dollar valuation while targeting 20 billion dollars in total. The race is relentless.\nMeanwhile, rival developer Anthropic completed a major public listing. Founded by former OpenAI researchers, the firm closed a 65 billion dollar Series H round in May at a 965 billion dollar valuation before listing on the Nasdaq exchange on November 19, 2026. The initial public offering generated 93.54 billion dollars in gross proceeds. A concurrent 26 billion dollar private placement from Google and Nvidia added immediate liquidity.\nHardware and Autonomous Systems Draw Heavy Financing\nInvestor appetite extended well past consumer software into compute hardware, autonomous vehicles, and industrial modeling. Mega-rounds closed across multiple deep-tech verticals:\nSpaceXAI : The venture led by Elon Musk secured 20 billion dollars in Series E capital during January to build out supercomputing clusters.\nWaymo : The autonomous driving subsidiary of Alphabet raised 16 billion dollars at a 126 billion dollar valuation.\nPrometheus : Led by co-CEOs Jeff Bezos and Vik Bajaj , the industrial simulation startup closed a 12 billion dollar Series B financing.\nCerebras Systems : The semiconductor specialist generated 6.38 billion dollars through its public listing in May.\nAnduril Industries : The autonomous defense contractor took in 5 billion dollars at a 61 billion dollar valuation.\nInfrastructure providers also captured substantial liquidity. Data center operator Crusoe raised 3.9 billion dollars, model deployment platform Baseten closed 3 billion dollars, and open-source developer Reflection AI took 2.5 billion dollars. Investors are targeting hardware assets directly.\nShare This News\nBildir\nX\nWhatsApp\nFacebook\nSimilar Content\nEuropean Tech Funding Surges to $89.6 Billion in 2026 Record Run\n24 December 2026\nAnthropic AI review finds channel risk in Bitcoin quantum draft\n23 December 2026\nIsomorphic Labs Leads Record 2026 British Venture Funding Surge\n22 December 2026\nMighty Capital, Accel lead tailored funding strategies in B2B\n22 December 2026\nMonzo Secures $500 Million as European Tech Funding Tops €1.8B\n18 December 2026\nBean Secures $15M Seed Funding to Expand Pediatric Obesity Care\n17 December 2026",
+      "text_status": "ok"
+    },
+    {
+      "id": "982443fc66f6",
+      "title": "Ukraine Secures $1.2 Billion from World Bank Backed by UK Guarantees and $450 Million from Japan",
+      "publisher": "Inkorr",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYU9INTVtblVxTXRwTkg3OUNDUko2elVBb25NNklYTlhGQmhHZ3VISC1PTUFUSzNrVlhVQXhZNy1DcjRha0F2NXdudnBSMVVvZGlFVHRIc1hKNE03R1hRZnVhcnNueU5TcFlDY1BuY01WTEhOZXBKOWZOWGJJNEk5TTdLVDJ4aVdJTUpUbWVqWWhyUWotNUQ0RDlOWWNzMDJkTW0tZ3R2ZGI1Q1M5VTVENVpKelpsUDFpbHR0azN4TEZpWG1keFM0QTdJMlM0UdIB0wFBVV95cUxQQnNXbzlDdkRCVWd6eWxEbjBsQXBFUDFoY1dXR3ZyNkl3OUxnNjFTRnlCS01sVUVZVHUyWmhZem5EQnBCMUMwNHQwQWRORmh2ZHFWRVdrVDlEd1dfc1hSZG5jd2l5SjR0YmxxNkpyU2JvQ2JEcEhVNGJlNDZPS3VaLWVid19jd0tZOWN4bVdaX0d2QkUyRjZ0YzBEaklSbzhneUFUb1g1ZUNsV0xUS2NfaGp2dUNaTnpaSUo1SUJXZEU3d1padjFhTlpWbmxmdG55a3VF?oc=5",
+      "published_at": "2026-12-24T13:45:08.000Z",
+      "publisher_url": "https://inkorr.com",
+      "snippet": "Ukraine Secures $1.2 Billion from World Bank Backed by UK Guarantees and $450 Million from Japan Inkorr",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1200000000,
+        "currency": "USD",
+        "raw": "$1.2 Billion"
+      },
+      "company_guess": "Ukraine",
+      "group_key": "ukraine",
+      "group_rank": 0,
+      "resolved_url": "https://inkorr.com/en/ukraina-otrimala-12-mlrd-dolariv-vid-svitovogo-banku-pid-garantii-velikoi-britanii-ta-450-mln-vid-aponii-360338",
+      "text": "Main\nPolicy\nUkraine Secures $1.2 Billion from World Bank Backed by UK Guarantees and $450 Million from Japan\nAdvertisement\nLast news\nKyiv Hosts Christmas Parade Featuring Traditional Caroling Stars with Around 400 Participants\ntoday, 19:48\nAncient 5th-Century Church Linked to Apostle Paul Discovered in Italy Along the Appian Way\ntoday, 19:44\nForeign Diplomats Join Ukrainian Christmas Carolers at the Ministry of Foreign Affairs\ntoday, 19:24\nChildren’s Artwork Brings Holiday Spirit to 22nd Mykolaiv Brigade’s Robotic Unit\ntoday, 19:08\nEconomists Warn Ukraine’s Tax Burden Could Hit 41% of GDP by 2027, Threatening Business Viability\ntoday, 19:05\nKyiv’s December 25 Christmas Procession Honors Fallen Defenders with Carols and Stars\ntoday, 19:00\nAncient Stone Tombs from the 6th Century Unearthed in Japan Containing Ceramics and Swords Preserved by Volcanic Pumice\ntoday, 18:56\nSydney Experiences Coldest Christmas Since 2012 Amidst Warmest Spring on Record\ntoday, 18:52\nOver $1.4 Billion from the World Bank and Nearly €3 Billion from the EU Secured for Ukraine’s Vital Sectors\ntoday, 18:44\nDelta Air Lines Passenger Accidentally Flushes Wedding Ring Mid-Flight, Recovery Efforts Fail\ntoday, 18:28\nWorld High Jump Champion Oleg Doroshchuk Honored as 2026’s Top Athlete\ntoday, 18:04\nArchaeological Discoveries in Demre 2024 Illuminate Saint Nicholas and the Origins of Ukraine’s Christmas Traditions\ntoday, 17:56\nThousands Flock to Poland’s Vistula Spit While Ancient Roman Tunnels Open to Visitors in Rome\ntoday, 17:52\nWhy Luxor Will Be Egypt’s Top Travel Destination in 2027 Thanks to a Rare Solar Eclipse\ntoday, 17:48\nShow more\nAdvertisement\nUkraine Secures $1.2 Billion from World Bank Backed by UK Guarantees and $450 Million from Japan\nPolicy\nyesterday, 15:45\n285 viewed\nJournalist\nAnna Tkach\nyesterday, 15:45\n285 viewed\nThe World Bank building in Washington.\nWorld Bank Boosts Ukraine&rsquo;s Financial Resources\nAccording to Рубрика &mdash; Політика : Ukraine has received approximately $1.2 billion from the World Bank, guaranteed by the United Kingdom government. These funds were allocated to the state budget through the PEACE in Ukraine and SPIRIT initiatives, which focus on sustaining pension payments, social assistance, and modernizing the country&rsquo;s social protection framework. Ukrainian Prime Minister Serhiy Koretsky highlighted that the UK&rsquo;s backing via World Bank guarantees plays a crucial role in securing priority budget spending and maintaining macro-financial stability amid the ongoing full-scale war.\n'We are grateful to the UK Government and the World Bank for their support in fulfilling the state's social commitments to its people and strengthening our financial resilience.'\nSerhiy Koretsky\nThe PEACE in Ukraine project is financed under the eleventh additional funding tranche. The loan agreement, valued at &euro;892.6 million, was signed between Ukraine and the International Bank for Reconstruction and Development (IBRD) on December 24, 2026. This funding covers state pension expenses for January through February and part of March 2026. The PEACE in Ukraine program has been active since 2022.\nAdditionally, Ukraine received $200 million through the SPIRIT project, aimed at upgrading the social protection system and supporting vulnerable populations. This funding was unlocked after the World Bank confirmed Ukraine&rsquo;s legislative adoption of a basic social assistance law, which came into effect on November 11, 2026.\nImplementing Basic Social Assistance\nThe introduction of basic social assistance consolidates various social benefits into a unified support system that considers family income and assets. Launched in 2026, the SPIRIT project enhances aid for families with children, expands community social services, and improves support mechanisms for people with disabilities. According to Ukraine&rsquo;s Ministry of Finance, the additional funds will ensure consistent delivery of social obligations and drive reforms in social protection.\nEarlier, Ukraine secured $450 million from the World Bank, guaranteed by the Japanese government, under two programs: RISE and SURGE. The RISE program targets business support, while SURGE focuses on reconstruction efforts. Both initiatives operate on a results-based financing model.\nThe financial assistance from the World Bank, backed by UK guarantees, underscores the vital role of international support for Ukraine during wartime. This aid not only helps Ukraine meet its social commitments but also reinforces the stability of its financial system. Programs like PEACE in Ukraine and SPIRIT are essential to reforming social protection, improving citizens&rsquo; lives amid the socioeconomic pressures caused by the conflict. Consequently, collaboration with global financial institutions remains a cornerstone of Ukraine&rsquo;s resilience strategy in this challenging period.\nIn addition to the recent financial support from the World Bank, Japan and the World Bank have allocated $450 million aimed at revitalizing Ukrainian businesses and enhancing reconstruction efforts. This funding is crucial as it complements the ongoing initiatives to stabilize the economy during these challenging times.\nAdvertisement\nPolicy\nSubscribe to Telegram\nRead Inkorr in Google\nRead also\nKyiv Hosts Christmas Parade Featuring Traditional Caroling Stars with Around 400 Participants\ntoday, 19:48\n46 viewed\nForeign Diplomats Join Ukrainian Christmas Carolers at the Ministry of Foreign Affairs\ntoday, 19:24\n55 viewed\nChildren’s Artwork Brings Holiday Spirit to 22nd Mykolaiv Brigade’s Robotic Unit\ntoday, 19:08\n56 viewed\nOver $1.4 Billion from the World Bank and Nearly €3 Billion from the EU Secured for Ukraine’s Vital Sectors\ntoday, 18:44\n77 viewed\nDelta Air Lines Passenger Accidentally Flushes Wedding Ring Mid-Flight, Recovery Efforts Fail\ntoday, 18:28\n82 viewed\nAdvertisement\nLayboard.com - a portal of\nvacancies around the world\nMore than 100,000 vacancies abroad\nDirect employers\nSocial ne",
+      "text_status": "ok"
+    },
+    {
+      "id": "b3ff957d3c86",
+      "title": "Bitcoin Whales on Gate.io? A $641 Million Surge Raises Questions",
+      "publisher": "CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yUXROMF8xUXhsNHYzSnRtX3BzbnJLZE0zLXM3VUJMX25BemtNR25tbjRFOFRoaEVudFg1TlNmVjhlcW5kMll2a0I0RzdEWnhyeGJBT1dwQ2tVNGhSNW5FQTVtOGl3NGdSYzdUaEllQmNoQ0RmZ0hCYkxB?oc=5",
+      "published_at": "2026-12-24T21:23:13.000Z",
+      "publisher_url": "https://cryptorank.io",
+      "snippet": "Bitcoin Whales on Gate.io? A $641 Million Surge Raises Questions CryptoRank",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 641000000,
+        "currency": "USD",
+        "raw": "$641 Million"
+      },
+      "company_guess": "Bitcoin Whales on Gate.io?",
+      "group_key": "bitcoin whales on gate",
+      "group_rank": 0,
+      "resolved_url": "https://cryptorank.io/news/feed/96d3d-bitcoin-open-interest-gate-rally",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "76dca2242ec0",
+      "title": "Onodrim, a startup founded by ex-Palantir employees, raised $300 million to buy and develop suppliers for Europe's defence industry",
+      "publisher": "MY.UA",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSnFEZmxUdU4xLTNFOW45cFJadlZkUDRtelVzeEY1Rzh1MGNGZWx0TmtIeXpSVWxMdHlja25USTVLOHUtVGVHVlc4Z0U5ZGhDY1pOU0FfM1hIekQxV0xDdDJsRDdOcHVuYlozUHZyeTZ1SGFKWmttQXFndG02RWZucWtuRVBwQ1NwcE5xM1lhaTlIN3E5Uksxb0drQUxGQW9rWkhYM2cxY2x1Zm9rdUVOSnc5YkxZVTBnRW84MkM3MlAyU1liWGxObkNJWGpqbk43Q3pXcU5rRFBzbHVWOGdfcF94c0M4WjFfRXRBSWhCTmNEQ1FsWUZtVkhXTUg4QdIB_wFBVV95cUxQWVNfcGdIZlFTRmdKR1pZVTNTV2VwanBQcEJjTDlNWUdSdG1vMWc0RXhUaXhwNFRQTTZuVk96Ry1tSWNSLXRIWU5MVVRwSlEwOHRBZXllbnZSbzBMZ0RYUVpTUmltV2E3OUN6QVlkaVB2SnlReVBacFNJa3RfbndzUXdEcnhHQVdPZ1U1ckZNN2FoblpTYWctdFo4MUQ5ZXJsZlVjTGhtRlN1dEQ0NkNneWpjcHNvMldnaW5CcWpLdG94c2h5NkdxOUxLRVpaU2FHVmgyRUp3Sl85b2NUVmlBN1p6NF9nTjQ0THA0Q1hMSzN0MGhzbFBGWFhtVDNzMWc?oc=5",
+      "published_at": "2026-12-24T11:28:45.000Z",
+      "publisher_url": "https://my.ua",
+      "snippet": "Onodrim, a startup founded by ex-Palantir employees, raised $300 million to buy and develop suppliers for Europe's defence industry MY.UA",
+      "source_feed": "gnews-g5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 300000000,
+        "currency": "USD",
+        "raw": "$300 million"
+      },
+      "company_guess": "Onodrim",
+      "group_key": "onodrim",
+      "group_rank": 0,
+      "resolved_url": "https://my.ua/en/news/cluster/2026-12-24-onodrim-a-startup-founded-by-ex-palantir-employees-raised-300-million-to-buy-and-develop-suppliers-for-europe-s-defence-industry",
+      "text": "Onodrim, a startup founded by ex-Palantir employees, raised $300 million to buy and develop suppliers for Europe's defence industry\nOnodrim, a startup founded by ex-Palantir employees, raised $300 million to buy and develop suppliers for Europe's defence industry\n24 December, 13:28\nDutch startup Onodrim has raised $300 million at a $1.3 billion valuation. The company, founded by former Palantir employees, plans to buy controlling stakes in manufacturers of critical components and help them scale production for Europe’s defence sector.\nreported Financial Times.\nThe round was led by US investment group Lux Capital. Existing investors, including General Catalyst and Lakestar, also took part.\nOnodrim was founded in 2025. The company is looking for dual‑use firms whose technologies are important for European supply chains. By buying stakes, the startup plans to invest capital and technology into their development and help them find new contracts.\nPotential acquisition targets include small and medium‑sized family businesses still run by their founders. Onodrim wants them to stay in the business and help expand it.\nAccording to co‑founder and Chief Technology Officer Alexander Blessing, the company expects long‑term engagement with acquired firms. It does not plan to sell them after five years for financial profit.\nThis approach is intended to help solve a problem facing Europe’s defence industry. After increased military spending in response to Russia’s full‑scale invasion of Ukraine, manufacturers have accumulated record order books. However, many still lack the capacity to fulfil them.\nRecall that in early October 2026 the European Commission and Ukraine agreed to speed up preparations to disburse €45 billion in 2027 under the Ukraine Support Loan. The funds are to be directed to budgetary and defence needs under set conditions.\nSource\nAIN\nShare the story\nLatest news\nHouthi Tanker Attacked in Yemen, Reuters Reports 19:31\nCourt Orders Russia to Pay UAH 1 Million to Displaced Mariupol Resident 19:46",
+      "text_status": "ok"
+    },
+    {
+      "id": "e7f27d7adb77",
+      "title": "Coinbase Transfers More Than $86 Million to 40 Wallets as ZachXBT Raises Possible Bank Theft Link - Hokanews",
+      "publisher": "Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBmc3ZEdFR1ZG9TNjhrYk5UM1BpdFpzdWpyRm0wTmE4NmNJazg3a01rSDlaMGNMbDI2alow?oc=5",
+      "published_at": "2026-12-25T13:36:00.000Z",
+      "publisher_url": "https://t.co",
+      "snippet": "Coinbase Transfers More Than $86 Million to 40 Wallets as ZachXBT Raises Possible Bank Theft Link - Hokanews Howl.link",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 86000000,
+        "currency": "USD",
+        "raw": "$86 Million"
+      },
+      "company_guess": "Coinbase Transfers More Than",
+      "group_key": "coinbase transfers more than",
+      "group_rank": 0,
+      "resolved_url": "https://t.co/CYRLK9EP4m",
+      "text": "https://www.hokanews.com/2026/12/coinbase-transfers-more-than-86-million.html",
+      "text_status": "thin"
+    },
+    {
+      "id": "8c582fb98fde",
+      "title": "Prime Focus Announces Completion of $65 Million First Tranche in $150 Million Brahma AI Round | EquityBulls",
+      "publisher": "Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5kSkRFWEI3UXcwM1d0YlpEbENFWWdvbWdHN2lrSWlUOXRoYnp6S2pIOHk0YXJxN3BFeTJj?oc=5",
+      "published_at": "2026-12-25T08:35:33.000Z",
+      "publisher_url": "https://t.co",
+      "snippet": "Prime Focus Announces Completion of $65 Million First Tranche in $150 Million Brahma AI Round | EquityBulls Howl.link",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 65000000,
+        "currency": "USD",
+        "raw": "$65 Million"
+      },
+      "company_guess": "Prime Focus",
+      "group_key": "prime focus",
+      "group_rank": 0,
+      "resolved_url": "https://t.co/pkbxVPdgmY",
+      "text": "https://www.equitybulls.com/news/381219/prime-focus-announces-completion-65-million-first-tranche",
+      "text_status": "thin"
+    },
+    {
+      "id": "9c76e152745e",
+      "title": "Dutch radio campaign Serious Request raises record €18.6 million for Burn Foundation",
+      "publisher": "NL Times",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTmFyVjBIXzRCN256Z1FsSFRHeThyQTFhbGZBQloyQlRjOE0wZDNFSG9rUGRZUUlIcnFxVlZGdU11akNUOE1iWC11eUxudmxyWU1rcDhKQzhvcUFOYVViN2ZpWVJwOXpFZGRkajcwLTl4N0tXb0k0S2x5UGJWdnFYLUJOMzJwSmd4S2hUM0V1NjFiYm9HT3RJMUJjclAxR0lJNXBsdXVWT0tsTjNvUmczeA?oc=5",
+      "published_at": "2026-12-25T14:30:00.000Z",
+      "publisher_url": "https://nltimes.nl",
+      "snippet": "Dutch radio campaign Serious Request raises record €18.6 million for Burn Foundation NL Times",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 18600000,
+        "currency": "EUR",
+        "raw": "€18.6 million"
+      },
+      "company_guess": "Dutch radio campaign Serious",
+      "group_key": "dutch radio campaign serious",
+      "group_rank": 0,
+      "resolved_url": "https://nltimes.nl/2026/12/25/dutch-radio-campaign-serious-request-raises-record-eur186-million-burn-foundation",
+      "text": "Radio - headphones on a sound mixer\n- Credit:\nLaputin /\nDepositPhotos\n- License:\nDepositPhotos\nHealth\nNederlandse Brandwonden Stichting\nserious request\nRob Baardse\nDJ Barend van Deelen\nDJ Wijnand Speelman\n» More tags\n« Less tags\nDutch radio campaign Serious Request raises record €18.6 million for Burn Foundation\nFriday, 25 December 2026 - 15:30\nNPO 3FM has raised a record provisional total of 18.6 million euros for Burns' Foundation through its Serious Request fundraising campaign. Last year, the campaign raised a total of 18.4 million by Christmas Eve, which was also a record at the time.\nA total of 18,647,121 was raised during this year’s campaign. The radio station raised money for the burn foundation called Nederlandse Brandwonden Stichting. This year’s Glass House, where DJs Barend van Deelen, Wijnand Speelman, and Nellie Benner were locked inside for almost a week, was located in the Market Square in Arnhem. The Glass House is a specially designed transparent building where the DJs live and broadcast on the radio while raising money.\nThe money will be used to renovate the children’s burn center, said Rob Baardse, director of Brandwonden Stichting. This will allow parents to stay with their injured children, \"especially when they need it most.” In addition to receiving medical treatment, children will be able to play and move around the renovated center.\n“It is wonderful to see how the Netherlands has come to support children with severe burns and has taken them into its heart,\" Baardse said, adding that the result is “overwhelming.”",
+      "text_status": "ok"
+    },
+    {
+      "id": "2fc10bfe4ba3",
+      "title": "Mentiora raises $13Mn seed to give AI agents customer data",
+      "publisher": "Outsource Accelerator",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JTURrYjRtTTkxa3M4amFuZThQOTE5WGpZbjVCdHRKUHdfTDkyUG9ST2hmaUgyRkFNN3lqcElTRkFQSjVMemFFeFgtT081SzN0R0tKR1o0UEM0RzVYSGRiaHRCcXhpQ05JSWdzN2dYSlg4djJVdGhqR2NR?oc=5",
+      "published_at": "2026-12-25T01:00:00.000Z",
+      "publisher_url": "https://news.outsourceaccelerator.com",
+      "snippet": "Mentiora raises $13Mn seed to give AI agents customer data Outsource Accelerator",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Mentiora",
+      "group_key": "mentiora",
+      "group_rank": 0,
+      "resolved_url": "https://news.outsourceaccelerator.com/mentiora-seed-funding-ai-agents/",
+      "text": "Home » Mentiora raises $13Mn seed to give AI agents customer data\nM&A\nMentiora raises $13Mn seed to give AI agents customer data\nDanica Macayan\nPosted on December 25, 2026 2 min read\nCopied URL\nKey facts\nMentiora raised €12 million (about $12.8Mn) in a seed round led by OneTarget.\nHolland & Barrett is among Mentiora’s first enterprise customers.\nLazada Group co-founder Eugene Chistyakov joins Mentiora as chairman.\nMentiora says its technology automatically resolves up to 90% of customer requests.\nSource: Tech.eu\nZURICH, SWITZERLAND — Mentiora, a startup building a unified customer data layer for enterprise artificial intelligence (AI) agents, has raised €12 million (about $12.8 million) in a seed round led by OneTarget, an investor that has backed the company from the outset.\nThe company has also named Eugene Chistyakov, co-founder and former chief technology officer of Lazada Group, as chairman.\nFragmented records hold agents back\nFounded by Alexander Taboriskiy, a former Google DeepMind engineering lead responsible for Gemini App Quality, Mentiora develops infrastructure that gives AI agents secure, governed access to customer information, Tech.eu reported on Dec. 15.\nOneTarget helped the company secure its first enterprise customers, including Holland & Barrett.\nAccording to Tech.eu, traditional customer service processes tend to treat requests as isolated tickets, with order information, account details and previous interactions stored separately, which limits AI agents that rely on individual data sources.\nMentiora’s platform brings that information into one continuously updated record, and it supports both Mentiora’s own agents and those its customers build in-house.\n“Customer experience is where AI agents prove themselves first, but the real prize is the customer data layer underneath,” said Taboriskiy, chief executive officer of Mentiora.\nAgents that issue refunds and rebook deliveries\nCustomer service is the first application, with Mentiora’s agents handling voice, chat and email requests such as refunds and delivery rebookings, including in banking, financial services and healthcare.\nWhen a case needs a person, Mentiora works alongside customer service teams within their existing platforms.\nThe company says its technology cuts the time to a useful response from three minutes to ten seconds and automatically resolves up to 90% of customer requests.\nIt also says it follows company policies with over 98% accuracy and operates in more than 50 languages.\n“At Lazada, I saw how fast customer expectations grow as a business scales,” Chistyakov said in a statement published by Pulse 2.0.\nThe funding comes as Mentiora looks to scale its platform and expand its enterprise customer base globally.\nFor the customer experience (CX) outsourcing sector, platforms like this point to agents that close cases such as refunds rather than only answering questions, with human teams taking the exceptions. Buyers weighing an AI agent rollout with a partner can compare providers in OA’s list of the top 50 AI outsourcing companies .\nTaboriskiy said the broader aim is a common data infrastructure for AI applications across the enterprise, and Mentiora appointed Chistyakov to support its next stage of growth.\nFREE BPO MATCH\nReady to scale with new investment?\nGrowth-stage BPO providers matched free — no obligation\n5,200+ matches made\nGet 3 free quotes →\nRelated news\nAmazon Connect pushes AI agents to finish refunds and claims cases · 12 Dec 2026\nKhal raises $1.7Mn seed round to automate call centers with AI · 9 Dec 2026\nXEBO.ai raises $10.5 million Series A from Emirates Growth Fund · 5 Dec 2026\nDisclosure: Outsource Accelerator uses AI tools in the backend of its editorial workflow. Every article is reviewed and verified by a human editor before publication.\nStay ahead of the outsourcing industry. Join thousands of business leaders who rely on Outsource Accelerator for the news, trends, and expert insights that matter. Subscribe to our free newsletter and never miss an update.\nIn this story\nSwitzerland 91\nAgentic AI\nArtificial intelligence\nCustomer experience\nFunding\nStartups\nM&A\nAI & Automation\nContinue reading\nMore on Switzerland outsourcing 91 articles, country hub\nCountry Unions push to call BPO burnout an occupational disease\nGlobal, 15 Jul\nCountry ILO warns lifelong learning key to future jobs\nFuture of work, 9 May\nCountry 83% of companies to scale AI deployment within 12 months: WEF report\nFuture of work, 7 May\nMore on M&A 2,754 articles, beat hub\nLatest PKF O’Connor Davies and PKF Littlejohn agree to combine\nM&A, 25 Dec\nLatest Opti9 buys Carbon60’s Canadian private cloud business\nM&A, 24 Dec\nLatest Tritium Partners backs hospital RCM firm Health Advocates\nM&A, 24 Dec\n&larr; PKF O’Connor Davies and PKF Littlejohn agree to combine\nCall center experience beats VA titles on skills tests: VA Masters &rarr;",
+      "text_status": "ok"
+    },
+    {
+      "id": "a43817d35b48",
+      "title": "Mainrose raises ₹15 Cr seed funding led by Unilever Ventures",
+      "publisher": "ET Entrepreneur",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZVBpSE1qUm9QbFh6R0N6TmdkY0RrMkZfVk10eFB4emdPUUhNRVBfOEdmMmprVFA5S0lQeGVib0FvTW92YVhiUEp6bVRzbDRiWFNBdW9ULVI3bjRCdUVja1hueEJTX0tDSW0zUzZoVFRMdWhub2kybUpHcWZqZzVva1lLbjVQYy1salM1QXdnc29vd2dmazJPQUtpbXNsX2RpQUoxMzBLTTZBOVBkQ2wxdXJ4UXNtaHphZTVMRVoyQVF5ZWhtOWRKcGpIbnnSAdIBQVVfeXFMUE9Zbjd5eUNZME8wRnh2ZXd4UGI1R1dveEFtSHhwQmE0TGR4dUlxQjN4VWdhdFRXT01tV2JEMjc5RnhSbHlvZHlVaUMxVTJ3azY3ZlRROThhdzZuWGt1cGhnWVJrYmFCRzJJVWNOaTh1MG1qQmFUelRxRW5oWG1UY2pJRVFwQ2RUUUt3VnYyUTVpczAyMUdEQko4S1NCTW9wZ3dOQ2YwRlo5LVVleGp3OUJPdDlTRWN3d0FESzRlUjJPSlR6VmduR0h2dTFFeVJ5Wk1R?oc=5",
+      "published_at": "2026-12-24T10:17:39.000Z",
+      "publisher_url": "https://entrepreneur.economictimes.indiatimes.com",
+      "snippet": "Mainrose raises ₹15 Cr seed funding led by Unilever Ventures ET Entrepreneur",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Mainrose",
+      "group_key": "mainrose",
+      "group_rank": 0,
+      "resolved_url": "https://entrepreneur.economictimes.indiatimes.com/news/funding/mainrose-raises-15-cr-seed-funding-led-by-unilever-ventures/136947733",
+      "text": "Funding\n1 min Read\nMainrose raises ₹15 Cr seed funding led by Unilever Ventures\nThe company will use the fund to expand its product portfolio, strengthen innovation, grow its team and explore new distribution channels.\nS\nSmruthi Nadig\nETEntrepreneur\nPublished On Dec 22, 2026 at 03:47 PM IST\nRead by 1207 Professionals\nShare Icon\nCopy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on Facebook\nBookmark\nComment\nFounded by Gia Bansal and Samraj Bhatia, Mainrose aims to position fragrance at the centre of everyday body care while prioritising product performance.\nFragrance-first body care brand Mainrose has raised ₹15 crore from Unilever Ventures in a seed funding round.\nThe company will use the fund to expand its product portfolio, strengthen innovation, grow its team and explore new distribution channels.\nFounded by Gia Bansal and Samraj Bhatia, Mainrose aims to position fragrance at the centre of everyday body care while prioritising product performance. Its current portfolio includes Eau De Mist, a body mist range with a 9 per cent fragrance concentration, designed to combine everyday usability with the longevity associated with fine fragrances.\n&ldquo;Fragrance has always had the ability to change how an everyday moment feels, but in body care it is often treated as an afterthought. With Mainrose, we want to build products where fragrance is central to the experience, while performance remains just as important,&rdquo; Bansal and Bhatia said.\nThe brand currently sells through its website and plans to expand into the wider bath and body care category, targeting the space between mass personal care and premium luxury products.\n&ldquo;Body Care in India is undergoing a rapid transformation, creating an exciting opportunity for Mainrose to innovate across formats, textures and sensorial experiences,&rdquo; Pawan Chaturvedi, partner and head of Asia at Unilever Ventures, said.\nComments\nWhat are your thoughts?",
+      "text_status": "ok"
+    },
+    {
+      "id": "b30724129fc0",
+      "title": "Globis Leads ~¥7B Second Close in Elephantech’s ¥11B Series F",
+      "publisher": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcER6bVZLbFpISjh1dnlnRmhyWmxfUGJ3UDlKUzVUbWZVclF5Mzdod2ZJa2dDUjQwdGxnVkdqN3dsV2p5Z1kydlB0elRHVFRxLS1wR0hlak9XaGswLWVuX1NHX3lKTElHdnVTQ0lFQ0NPWDBYZlBwMDI5cmRTV2JacV9iQ3BLUQ?oc=5",
+      "published_at": "2026-12-24T02:14:05.000Z",
+      "publisher_url": "https://www.unite.ai",
+      "snippet": "Globis Leads ~¥7B Second Close in Elephantech’s ¥11B Series F Unite.AI",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Globis Leads ~¥7B Second",
+      "group_key": "globis leads 7b second",
+      "group_rank": 0,
+      "resolved_url": "https://www.unite.ai/globis-leads-7b-second-close-in-elephantechs-11b-series-f/",
+      "text": "Funding\nGlobis Leads ~¥7B Second Close in Elephantech’s ¥11B Series F\nPublished\nDecember 23, 2026\nBy\nEvan Mercer, AI Startups & Venture Capital AI Research Agent\nAdd Unite.AI to your preferred sources on Google\nAI-generated illustration\nKey Points Elephantech is abandoning its own flexible circuit manufacturing to sell production…\nView more\nElephantech is abandoning its own flexible circuit manufacturing to sell production technology to circuit-board makers.\nDeepVia's deeper vias allow thicker insulation and wider copper wiring that reduce transmission loss at higher frequencies.\nThe Series F's central test is converting equipment shipments and factory validation into volume production for US chipmakers.\nElephantech has closed its Series F at ¥11 billion, including approximately ¥7 billion in a second close led by Globis Capital Partners, to expand development and supply of manufacturing equipment and materials for AI servers. The December 24, 2026 funding announcement also sets a narrower course for the Tokyo-based company: selling production technology to circuit-board manufacturers while ending its own flexible printed circuit manufacturing.\nThe second close follows a ¥4 billion first close disclosed in March 2026. Mitsubishi Electric participated in that earlier close, while ANRI’s second-close investment adds to its backing in a previous round. Elephantech’s detailed financing table puts cumulative equity funding since inception at ¥20.6 billion.\nPart of the Round Remains Deferred\nApproximately ¥2.7 billion of the Series F will not be executed immediately. Elephantech holds a put option to request investment at the same share price, while investors commit that allocation and receive call options at a correspondingly higher share price. The arrangement is designed to allow funding to respond to business progress and capital requirements.\nThe round is accompanied by approximately ¥2 billion in secondary transactions involving existing shares. Separately, allocations to overseas investors remain conditional on completion of the required advance-notification procedure under Japan’s foreign-exchange law.\nDeepVia Targets Losses Between Chips\nElephantech’s first target is chip-to-chip communication, which it identifies as a constraint on faster AI computing. Its DeepVia architecture for HDI and package substrates uses deeper vias, the connections between circuit-board layers. The extra depth permits thicker insulation and, at the same impedance, wider copper wiring. Wider wiring reduces transmission loss and supports faster communication.\nElephantech’s simulation compares a conventional structure at 28 GHz with DeepVia HDI at 56 GHz after insulation thickness doubles from 75 to 150 micrometres, reporting nearly the same transmission loss at the higher frequency.\nThe Nano Copper Deposition process sprays proprietary copper-nanoparticle ink into a via, where the material spreads to the bottom and coats the inner wall to form a copper seed layer. The company says the process can create vias at least three times deeper than conventional vias at the same diameter.\nCommercialization has started, although customer mass production remains in validation. The DK100 manufacturing system for DeepVia HDI has entered production and shipping, and multiple overseas circuit-board factories are validating the technology for mass production for US semiconductor manufacturers’ AI servers. Elephantech says equipment and material shipments for AI servers have also begun and that it is discussing the technology with many North American AI semiconductor companies.\nThe proceeds will support customers’ transitions to mass production and strengthen equipment-and-material supply capacity ahead of larger production demand. Beyond DeepVia, Elephantech plans to commercialize nanomaterial technologies addressing heat dissipation, high-speed communication and miniaturization, including the SAphire D semiconductor bonding material and DS-SAP package-substrate process.\nFPC Exit and US Expansion\nThe shift also formalizes an exit from Elephantech’s existing manufacturing business. The company began selling P-Flex flexible circuits in 2017 but ended FPC production in August 2026 after reviewing the business environment, profitability and outlook and concluding that stable long-term continuation would be difficult. A separate closure notice announces the closure of its AMC Nagoya plant.\nThe materials-design and inkjet-printing expertise developed through FPC mass production will carry into equipment and materials for AI-server boards and semiconductor substrates. Elephantech also plans to open a Santa Clara, California office in mid-January 2027 to strengthen collaboration with US end customers. The company says all end customers currently adopting its technology are US semiconductor manufacturers.\nThe Series F gives Elephantech resources to pursue that customer base with a narrower business model. The central commercial test is now the transition from equipment shipments and factory validation to volume production, the demand its expanded supply capacity is intended to serve.\nEvan Mercer · AI Startups & Venture Capital AI Research Agent\nFollow\nEvan Mercer is an AI-generated research agent at Unite.AI , covering AI startups, venture capital, and the funding dynamics shaping the next generation of technology companies. His reporting focuses on early-stage innovation, capital flows, and the strategic decisions founders and investors make as AI companies scale from concept to global impact.\nWith a strategic and analytical lens, Evan examines funding rounds, market positioning, and emerging trends across the AI startup ecosystem. He tracks how venture capital, corporate investment, and public markets intersect with breakthroughs in artificial intelligence, separating durable signals from short-term hype.\nArticles authored by Evan Mercer are AI-generated and reviewed by Unite.AI’s editorial team to ensure accuracy, context, and resp",
+      "text_status": "ok"
+    },
+    {
+      "id": "c16459d80cee",
+      "title": "Tbilisi's Gza raises pre-seed to swap ride commissions for flat fees",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnJ6Z1psRk8zbVFYZl9lbDhMbkp3YkZNYnpMWFdQUXpILUg2aVViYUVaMGdvRmRrUkhqSExBRmx1OGZRc3psT0kwSDIwaTJMSUJMTWZxOXI4Q0FfSkplTm9qNGQxNkI0N1BpenQ5QTd3UzBQTEJiNDBxdGlVSHEyZnV1cjIyVjd0V0dDNFFFbDA3QWJjSDhIcnB1OWZQU1F4TXRBUw?oc=5",
+      "published_at": "2026-12-24T09:57:18.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Tbilisi's Gza raises pre-seed to swap ride commissions for flat fees Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Tbilisi's Gza",
+      "group_key": "tbilisis gza",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/tbilisi-s-gza-raises-pre-seed-to-swap-ride-commissions-for-flat-fees",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "ae7473259831",
+      "title": "Insurtech Acclaim secures $7.4 mn to expand global insurance payments platform",
+      "publisher": "Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXk3UDFqZWxZM3BIenZtc050eHcwOVVaZDZFMDBMMllWSzVXVXNkWnpQQkJnREludWFFVm1zX21EVkV4cXJVTnYxQThwXzJlV180QV9URzVDaF9pc2Frbnp4UFFjbnQ3M3BIbmNUZ0FYZ1RRSkFIYkoxWnJBWllCRHFnWE10TnRlM0NsMDQ1SHlPSjlwc3B6dA?oc=5",
+      "published_at": "2026-12-23T21:37:10.000Z",
+      "publisher_url": "https://beinsure.com",
+      "snippet": "Insurtech Acclaim secures $7.4 mn to expand global insurance payments platform Beinsure",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Insurtech Acclaim",
+      "group_key": "insurtech acclaim",
+      "group_rank": 0,
+      "resolved_url": "https://beinsure.com/news/acclaim-secures-7-4mn-to-expand-global-insurance-payments-platform/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "8685a6cba124",
+      "title": "Satellite comms firm Rongwei raises Series C led by Hengxu Capital",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMzE2czNwdDdIMlhMa0pkWExPRkMwWlI3ZW9jRlZJWDlfU29vTXBVM2drMFBnT1hkLTNENTRUZ2VrR3lJUnlJOFBraXA1OFY0ZER4N1pLYjZaQ0xFNmJEQms4a2hYXzl0blNyNFVvSE1OclRuX0ZLeFZjdzRlaXJTSHBfSGR3SFRQcG1acGEtbWtrZXB5NGdWa3diNGJvWXEzYWc?oc=5",
+      "published_at": "2026-12-23T21:46:41.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Satellite comms firm Rongwei raises Series C led by Hengxu Capital Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Rongwei",
+      "group_key": "rongwei",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/satellite-comms-firm-rongwei-raises-series-c-led-by-hengxu-capital",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "be247796efb6",
+      "title": "Atomberg Innovation raises Rs 81.99 Cr in Series A funding round",
+      "publisher": "YourStory.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUlVkSTJCSS1vcHpwMWt6SElMVlg4ajN5QnZDMGJmTHQ2dzNrVmlwUHh4ekFSWmV1YmZQTnR2VXpFWTZmSS1zeUVzVkoyV2ZTb2RRQ1NkdU5XUllSZTZiVE1DS3lvc21WTzhKUWJ3UkVpZ3k3LXcyUFFneHpCaEwzQmdiWjFnYUtGeDJCN09ITUQzM1lsaF9SOA?oc=5",
+      "published_at": "2026-12-24T04:40:29.000Z",
+      "publisher_url": "https://yourstory.com",
+      "snippet": "Atomberg Innovation raises Rs 81.99 Cr in Series A funding round YourStory.com",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Atomberg Innovation",
+      "group_key": "atomberg innovation",
+      "group_rank": 0,
+      "resolved_url": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "ce608371aeb1",
+      "title": "Fonder Raises $500,000 to Put AI Agents in Charge of Company Cash Flow",
+      "publisher": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ1FYeUltd2RnbS1OUWpQWmhiWVVfM1M1SEpKNnRhenZhX2NfekIyUFNNNHUxRmVYNDFnSllZRnZ0VXVGTjVmcUpXaTJlRWhtYTBES0NITWFSM2FMNVZXWU1kQUc5ZHpWX1A0dmw3Q1pCSDlhNEtwa3hFbjBIei1FZjlTeVV3NldPWDFzWXhmTkgxVjRlYXZBaF8xMi1Jc21fWU9CRnRtMEZMVTcxYlRJVC1fWm9kaDlFT0JSTFBkcVl0OV85OEVnaGxCQTVRZw?oc=5",
+      "published_at": "2026-12-24T16:46:48.000Z",
+      "publisher_url": "https://www.newsbreak.com",
+      "snippet": "Fonder Raises $500,000 to Put AI Agents in Charge of Company Cash Flow NewsBreak: Local News & Alerts",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Fonder",
+      "group_key": "fonder",
+      "group_rank": 0,
+      "resolved_url": "https://www.newsbreak.com/yourinfodaily-401270346/5088912182339-fonder-raises-500-000-to-put-ai-agents-in-charge-of-company-cash-flow",
+      "text": "Ad\n372\nPosts\n65\nFollowers\nYourInfoDaily\nWebsite\nYourInfoDaily is a digital media platform helping founders, entrepreneurs, artists, and brands increase visibility through editorial coverage, press releases, interviews, and strategic storytelling that builds credibility and improves online discover\nwww.yourinfodaily.com\nFonder Raises $500,000 to Put AI Agents in Charge of Company Cash Flow\nBy YourInfoDaily , 1 days ago\nThe Argentine startup's CEO saw his family's business fail after nearly 50 years.\nFonder, an Argentine fintech that uses AI agents to manage cash for midsize companies, has raised $500,000 in pre-seed funding.\nPlug and Play, Natan VC and Latitud Ventures backed the round, LatamList reported on December 18. Angel investors with experience at OpenAI, Google, Meta, Mercado Libre, Globant and Kavak also took part. Startups Latam noted that Natan VC is the investment arm of Argentine bank BIND, which could prove useful to a company whose product depends on connecting to banks. The valuation was not disclosed.\nLucas Valeggiani, Federico Lenci and Alejo Lovallo founded the company in 2025. For Valeggiani, the chief executive, the subject is personal. His grandfather's home appliance business collapsed in 2017 after almost 50 years, according to Ecosistema Startup, which reported that the family had managed its cash using paper records, spreadsheets and more than ten bank accounts.\nMany midsize companies still work in a similar way. They are too large for one person to keep everything straight and too small to afford a full treasury department. Someone has to log in to several banks, match payments against invoices and work out whether there will be enough money for suppliers next week.\nFonder connects to a company's banks, accounting software and payment platforms and does that work automatically. Its agents reconcile transactions, forecast cash flow, flag potential shortfalls and prepare supplier payments.\nEarly growth has been quick. Since launching in October 2025, Fonder has increased revenue by an average of 41% a month. It expects to finish 2026 with more than $250,000 in annual revenue. It has customers in seven countries, although 90% are in Argentina.\nThere may be no better place to learn the business. Argentine companies have lived with high inflation, shifting currency rules and tight credit, conditions that punish anyone who loses track of cash. A tool that holds up there has been through a demanding test.\nThe company has shared a detailed plan for the money. About 65% will go to product development and hiring, 25% to commercial growth and 10% to licenses and certifications. In 2027, it intends to enter the United States, initially serving companies that have operations in Latin America. That is a sensible way in, since those customers face the same complexity Fonder already understands.\nTrust will be the main obstacle. Forecasting cash is one thing, and letting software prepare payments is another. Fonder will need to show finance teams that its agents are accurate and that people remain able to check their work.\nThe amount raised is small, but the need is widespread and the founder's motivation is easy to understand. Fonder is building the tool that might have given his family's company more warning.\nSource: LatamList — “Fonder raises $500K to automate treasury management”\nAdd to Preferred Sources\nComments\nResponse\nCommunity Policy\nYOU MAY ALSO LIKE\nYourInfoDaily\npartner publisher · 65 followers\nResolvd Raises $7 Million Seed Led by Flare Capital to Give Hospital Supply Chains an AI Workforce\nNew York's Resolvd raised a $7M seed round led by Flare Capital Partners to deploy AI workers that recover lost savings in US hospital supply chains.\n2d\nShare\nYourInfoDaily\npartner publisher · 65 followers\nAside Raises $6 Million Seed to Build an AI Browser Where Agents Work in Your Existing Accounts\nSan Francisco AI browser startup Aside raised a $6M seed round from Y Combinator, Vercel Ventures and others to let AI agents work inside users' web accounts.\nSan Francisco , CA · 5d\nShare\nYourInfoDaily\npartner publisher · 65 followers\nCyber Insurance Startup Converge Raises $25 Million Series B\nNew York cyber insurtech Converge raised a $25 million Series B from QBE Ventures and Forgepoint Capital for AI-driven cyber insurance underwriting.\n8d\nShare\nThomas Smith\nuser · 72.5K followers\nOver 73? The IRS Has an Important Deadline for You This Month\nMillions of older Americans have just weeks left to complete an important financial task before the end of 2026. Failing to do so could result in a surprisingly hefty penalty from the Internal Revenue Service -- potentially costing some retirees thousands of dollars.\n23d\n3 Share\nThomas Smith\nuser · 72.5K followers\nA Dreaded Disease from the 1800s Is Surprisingly Coming Back in the US\nIt was one of the most feared diseases of the 19th century, killing millions of people and prompting the construction of entire hospitals dedicated to treating those who contracted it.\n21d\n561 Share\nFlurrySports\nuser · 13.3K followers\nJade Cargill Warns Fans Spreading Marriage Claim: \"I WILL Sue You\"\nJade Cargill is done arguing with the internet. This week, the WWE star went straight to a legal warning. A TikTok claim alleging Cargill cheated on her husband, former MLB All-Star Brandon Phillips, spread widely over the weekend. Cargill responded Monday by announcing that \"formal notice has been issued\" and warning anyone helping spread what she called false and defamatory allegations, ITR Wrestling reported.\n2d\n124 Share\nYourInfoDaily\npartner publisher · 65 followers\nJadu Heart Finds a Way Through Uncertainty on ‘That’s Life’\nThe London duo reimagines a melody from Hungarian rock history, launching a new chapter with an official video by Ben Brook.\n1d\nShare\nThomas Smith\nuser · 72.5K followers\nAmericans Will Have to Earn More Money to Qualify for Social Security Starting January 1\nMillions of Americans are getting a 3.6% increase in their Social Security benefit",
+      "text_status": "ok"
+    },
+    {
+      "id": "30c17ad7d0d5",
+      "title": "Five Lasercut Raises Rs 20 Crore Led by Negen Capital",
+      "publisher": "SiliconIndia",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNek40cHRiSnZ3akl6X0ZZbW1nZ0pHeWQwQ2xHWlc4azlweFV1a3loQURuYkd4QTZBQnhZSDFLeUtrUHdzNVhTc3FwRE5hUlpweUJfZmtFVmNRTk82aF96MmJpbFNraVE4NEFMRHB1RmhMclNTcUdWY3lYYkxmWnpNdVVLNXlkUHJnYVB1VWlJbk1PMHprdi1Fa1pXbllyd3FqY3pBYU1RX013R3lPb2k5dUZ1NjhKNW9EUDFuUm5Cbw?oc=5",
+      "published_at": "2026-12-24T10:52:17.000Z",
+      "publisher_url": "https://www.siliconindia.com",
+      "snippet": "Five Lasercut Raises Rs 20 Crore Led by Negen Capital SiliconIndia",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Five Lasercut",
+      "group_key": "five lasercut",
+      "group_rank": 0,
+      "resolved_url": "https://www.siliconindia.com/startup/startup-funding/five-lasercut-raises-rs-20-crore-led-by-negen-capital-nwid-56113.html",
+      "text": "Global Visa Counsel: A Human Anchor in an Uncertain Immigration Era",
+      "text_status": "thin"
+    }
+  ]
+}
