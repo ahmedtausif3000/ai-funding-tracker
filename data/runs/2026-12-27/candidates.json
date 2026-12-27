@@ -1,0 +1,563 @@
+{
+  "run_date": "2026-12-27",
+  "generated_at": "2026-12-27T11:10:42.163Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 53
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 53
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 35
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 17
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 30
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 22
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 1
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 9
+      },
+      {
+        "id": "gnews-g2",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 9
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 28
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 21
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 26
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 3
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 80
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 512,
+    "prefiltered": 43,
+    "dropped": {
+      "not_funding": 263,
+      "no_ai_hint": 50,
+      "below_min": 27,
+      "fund_close": 4,
+      "seen": 65,
+      "duplicate_link": 51,
+      "known_round": 28,
+      "noise": 9
+    },
+    "groups": 31,
+    "selected_groups": 12,
+    "candidates": 15,
+    "articles_fetched": 9,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "25 billion xrp burn",
+      "company_guess": "$25 Billion XRP Burn",
+      "amount_hint_usd": 25000000000,
+      "candidate_ids": [
+        "2b656ba0ae48"
+      ]
+    },
+    {
+      "key": "kraft heinz gains 2 8",
+      "company_guess": "Kraft Heinz Gains 2.8%",
+      "amount_hint_usd": 700000000,
+      "candidate_ids": [
+        "d27c3784ee84"
+      ]
+    },
+    {
+      "key": "enel completes 355 million",
+      "company_guess": "Enel Completes $355 Million",
+      "amount_hint_usd": 355000000,
+      "candidate_ids": [
+        "697fd4180b46"
+      ]
+    },
+    {
+      "key": "rockville based space",
+      "company_guess": "Rockville-Based Space Company",
+      "amount_hint_usd": 300000000,
+      "candidate_ids": [
+        "58b5b4af3587"
+      ]
+    },
+    {
+      "key": "chinas chengdu gaotong isotope",
+      "company_guess": "China's Chengdu Gaotong Isotope",
+      "amount_hint_usd": 89700000,
+      "candidate_ids": [
+        "b359088f6bb7"
+      ]
+    },
+    {
+      "key": "xpeng president sold hk 79",
+      "company_guess": "XPeng Co-President Sold HK$79",
+      "amount_hint_usd": 79000000,
+      "candidate_ids": [
+        "2099129336e2"
+      ]
+    },
+    {
+      "key": "yen stablecoin issuer jpyc",
+      "company_guess": "Yen stablecoin issuer JPYC",
+      "amount_hint_usd": 41000000,
+      "candidate_ids": [
+        "5960ec20a22f",
+        "4da0fb7ec5dd"
+      ]
+    },
+    {
+      "key": "jpyc operator",
+      "company_guess": "JPYC Operator",
+      "amount_hint_usd": 40750000,
+      "candidate_ids": [
+        "fa18568058f6"
+      ]
+    },
+    {
+      "key": "chinas xilian",
+      "company_guess": "China's Xilian",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "ecfab35c24d2"
+      ]
+    },
+    {
+      "key": "puchkaman",
+      "company_guess": "Puchkaman",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "b32384a82e0c",
+        "a36fd4e9e7d0",
+        "e77bd98e9d59"
+      ]
+    },
+    {
+      "key": "dragonfly wing qt2000 full tilt",
+      "company_guess": "Dragonfly Wing QT2000 Full-Tilt",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "b15c0b721b8b"
+      ]
+    },
+    {
+      "key": "sirius has",
+      "company_guess": "Sirius has",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "7f738f7a8b12"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "2b656ba0ae48",
+      "title": "$25 Billion XRP Burn Proposal Draws Skepticism",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZGdWTVRnZWJuWE5BQWktdC02NC1aX0R2d2NNWkJZNTBHXzFmUWsxVk9GV1JDcEZvbGtZMmhGS1pDbWVaeGNUbDF5N056RzlLbUF3TkppNXNZVUx5ZURVN0FoM1BpdG9lajJpSndxaUFkMHJtdFBJcHNKQTFnaHBmOXhmRzh5YnRFRWNESFRYb2xwcEE5V2RBUFFDRUx4NkRuTEhTXzVR?oc=5",
+      "published_at": "2026-12-27T07:22:00.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "$25 Billion XRP Burn Proposal Draws Skepticism TradingView",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25000000000,
+        "currency": "USD",
+        "raw": "$25 Billion"
+      },
+      "company_guess": "$25 Billion XRP Burn",
+      "group_key": "25 billion xrp burn",
+      "group_rank": 0,
+      "resolved_url": "https://www.tradingview.com/chart/XRP/BuMZ68QT-Xrp/",
+      "text": "Market Cap XRP, $\nLong 34 minutes ago\nXrp\n0 Grab this chart\n8\nXRP market capitalization is showing a potential bearish setup after approaching the strong high resistance zone near 53.05B. Price may experience a rejection from this area, followed by a possible downward move towards 49.42B and 48.42B.\nIf bearish momentum continues, the next major downside target could be the weak low around 45.56B.\nWatch for confirmation around key resistance before making any trading decisions. Always manage your risk carefully.\ngolden_girls\nFollow\nFollowing\nJoin my community now and Enjoy\nTelegram link👇🏽👇🏽\nt.me/+yB9DxjNYssUzMzVk\nAlso on :\nTrend Analysis\nDisclaimer\nThe information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use .\nTrend Analysis\ngolden_girls\nFollow\nFollowing\nJoin my community now and Enjoy\nTelegram link👇🏽👇🏽\nt.me/+yB9DxjNYssUzMzVk\nAlso on :\nDisclaimer\nThe information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use .",
+      "text_status": "ok"
+    },
+    {
+      "id": "d27c3784ee84",
+      "title": "Kraft Heinz Gains 2.8% as $700 Million Plan Raises Stakes",
+      "publisher": "JournalArta",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbVZ5TXlCSTgwcEs1MjZJV05Uc0xkM2ZnbjNkc19nVFd3Wk01bmVWMFRJTzlMN0FDVENyVmc5N1ZNazdhVlpWMWVzaFNCVDY4TXo2WHdiMHE5YUtOLXR2cjZGRTg3Wl9sRlJnQ01GWmdHamgxcWxsd2dOd2UyaVV5b0x4eGw1WEVZeUtTVWJKLW15dUJxaXpfTHRJVUZfU2V2NmdFR05zNG5lVnhCMUJ1TQ?oc=5",
+      "published_at": "2026-12-27T10:57:00.000Z",
+      "publisher_url": "https://journalarta.com",
+      "snippet": "Kraft Heinz Gains 2.8% as $700 Million Plan Raises Stakes JournalArta",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 700000000,
+        "currency": "USD",
+        "raw": "$700 Million"
+      },
+      "company_guess": "Kraft Heinz Gains 2.8%",
+      "group_key": "kraft heinz gains 2 8",
+      "group_rank": 0,
+      "resolved_url": "https://journalarta.com/en/2026/12/27/kraft-heinz-gains-2-8-as-700-million-reinvestment-raises-dividend-stakes/",
+      "text": "Markets · Stocks\nKraft Heinz Gains 2.8% as $700 Million Reinvestment Raises Dividend Stakes\nKraft Heinz's latest advance accompanies a $700 million investment commitment and more than 400 new North American roles. The question is whether stronger brands can support demand while preserving cash for dividends and debt.\nBy JournalArta Markets Desk\nDec 27, 2026, 5:57 AM ET · 5 min read\nFollow us on Google\nWhat Is Behind Kraft Heinz\nKraft Heinz’s recovery may depend on its $700 million reinvestment delivering stronger demand, with shares gaining 2.8% over one day. The commitment, including more than 400 new North American roles, provides a business backdrop to the advance as attention turns to brand spending and dividend funding.\nAdvertisement\nThe latest cited close was $24.57, with the seven-day share-price gain reaching 4.6%. Those advances followed a 7.3% decline over 30 days, leaving the recovery inside a weaker monthly performance. The investment announcement gives that rebound a concrete corporate development, although it does not establish that spending alone caused the move. Read also Ethereum Gains 2.94%; Bitmine’s 5% Stake Raises the Stakes for BMNR\nThe distinction matters for an income-oriented consumer staples company. Additional spending can strengthen products and brands, but it also competes for cash with dividends, interest and debt obligations. Whether the commitment improves that balance depends on the demand and cash generation it eventually produces.\nAdvertisement\nRelated analysis: Sainsbury’s Trades Near Sector Earnings Multiple After 14.58% Retreat\nA $700 million commitment raises the execution stakes\nKraft Heinz has committed $700 million of incremental investment into its business. The word incremental matters: this is additional investment, increasing the resources committed to operations. More than 400 new roles in North America add a staffing component alongside the financial commitment, extending the effort beyond a spending announcement. Read also Vistry Gains 0.45% as £500 Million Funding Plan Frames Recovery Risks\nThe brands associated with the reinvestment include Heinz, Kraft and Philadelphia. These are the businesses through which stronger execution would need to reach customers. If the additional resources improve demand, the company could strengthen the operating foundation supporting its payout; spending without a demand response would leave a harder cash allocation problem.\nAdvertisement\nRecent leadership changes and the multiyear plan outlined at Kraft Heinz’s Investor Day also form part of the backdrop. Together, they place the commitment within a broader operating agenda. The share-price response can develop faster than that agenda delivers results, making implementation a separate question from the initial market reception.\nFurther reading: Vistry Gains 0.45% as £500 Million Funding Plan Frames Recovery Risks\nThe new roles represent a practical commitment.\nAdding people gives the investment an organizational dimension, but a headcount announcement is not evidence of stronger sales. The relevant business outcome would be improved demand for the company’s brands. Until that emerges in operating performance, the commitment remains an input into the recovery scenario rather than proof of its success.\nAdvertisement\nThe multiyear horizon also matters for interpreting a short share-price advance. A one-day gain measures an immediate market response; a business plan unfolds over a longer period. Expectations could strengthen before reported results improve, but that would also leave the shares sensitive to any gap between promised execution and subsequent performance.\nMeasure Figure Period or context\nIncremental business investment $700 million Company commitment\nNew North American roles More than 400 Investment program\nLatest cited share close $24.57 Recent trading\nShare-price return 2.8% One day\nShare-price return 4.6% Seven days\nShare-price return −7.3% 30 days\nTotal shareholder return 8.8% One year\nTotal shareholder return −21.1% Three years\nTotal shareholder return −11.5% Five years\nPrice-to-sales multiple About 1.2 times December 2026\nUS food industry price-to-sales multiple 0.6 times Industry comparison\nDividend funding depends on cash, not the rebound\nKraft Heinz reported annual revenue of $24.8 billion. That gives the reinvestment a substantial operating business behind it, but revenue alone cannot establish dividend capacity. Cash remaining after business requirements and financing obligations is the relevant consideration when additional brand spending and a shareholder payout draw on the same resources.\nAdvertisement\nOperating cash flow was described as comfortably covering debt and interest, while cash flows covered roughly a quarter of total borrowings. Those measures support the cash-generation argument behind the stock’s appeal. They do not mean that borrowings disappear or that the full operating cash inflow is available for dividends.\nThe balance sheet carried a high net debt-to-equity ratio alongside an investment-grade credit profile. Both belong in the analysis. The credit standing supports the financing picture, while leverage makes the effectiveness of incremental spending more consequential if operating conditions weaken or the anticipated improvement takes longer to arrive.\nAdvertisement\nRecent losses of $3.5 billion complicate the picture further. Forecasts point to a return to profitability over the next three years, but those forecasts describe an expected recovery. They are distinct from the cash generation already reported and from the business outcomes still required to sustain that recovery.\nThe dividend argument therefore rests on several connected conditions: brands need adequate support, cash generation needs to withstand that spending, and financing obligations still need servicing. A high stated yield does not resolve those conditions. It makes the durability of the underlying payout especially relevant to shareholders fol",
+      "text_status": "ok"
+    },
+    {
+      "id": "697fd4180b46",
+      "title": "Enel Completes $355 Million Purchase Of White Creek Wind Project From Excelsior Energy Capital",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/enel-completes-355-million-purchase-of-white-creek-wind-project-from-excelsior-energy-capital/",
+      "published_at": "2026-12-26T21:40:50.000Z",
+      "publisher_url": null,
+      "snippet": "Enel has completed its purchase of the White Creek wind project, a 205 MW wind farm in Klickitat County, Washington, from Excelsior Energy Capital for approximately $355 million. Enel acquired the project through subsidiaries. The transaction closed on December 11, 2026, after all required regulatory approvals and third-party consents were received.\nThe post Enel Completes $355 Million Purchase Of White Creek Wind Project From Excelsior Energy Capital appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 355000000,
+        "currency": "USD",
+        "raw": "$355 Million"
+      },
+      "company_guess": "Enel Completes $355 Million",
+      "group_key": "enel completes 355 million",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/enel-completes-355-million-purchase-of-white-creek-wind-project-from-excelsior-energy-capital/",
+      "text": "Enel Completes $355 Million Purchase Of White Creek Wind Project From Excelsior Energy Capital\nBy Amit Chowdhry\nToday at 4:40 PM\nEnel Completes $355 Million Purchase Of White Creek Wind Project From Excelsior Energy Capital\nEnel has completed its purchase of the White Creek wind project, a 205 MW wind farm in Klickitat County, Washington, from Excelsior Energy Capital for approximately $355 million. Enel acquired the project through subsidiaries. The transaction closed on December 11, 2026, after all required regulatory approvals and third-party consents were received.\nThe closing completes the transaction under the agreements Excelsior and Enel signed in February 2026. The two companies closed the Faraday and Skyhawk solar plants, totaling 625 MW, on September 10, 2026. With White Creek, the portfolio acquired by Enel totals 830 MW. When the agreements were signed, Enel put the consideration for the full portfolio at approximately $1 billion and its enterprise value at about $1.3 billion , taking into account a tax partnership agreement.\nExcelsior acquired White Creek in 2022 as an operating wind farm that was placed in service in 2007. Over the following years, the Excelsior team executed a two-part plan to extend the project’s life and strengthen its revenue profile.\nThe first part was repowering and refurbishment. Excelsior invested in a major upgrade program for the facility between 2022 and 2023, which included replacement of most major equipment at the site. The work renewed the project’s eligibility for federal production tax credits and extended its useful life. Excelsior then originated and executed a financing agreement to monetize the new stream of tax credits.\nThe second part was long-term recontracting. In 2026, Excelsior originated and executed a new 15-year power purchase agreement with an investment grade offtaker. The term begins in 2027, at the expiration of the existing PPA term, and provides long-term contracted revenue for the project’s output. The agreement was assigned to Enel at closing. Excelsior said these steps transformed White Creek from a legacy operating asset into a repowered, long-term contracted project well suited for a strategic owner.\nThe project was sold by Excelsior Renewable Energy Intermediate Fund I, a $504 million fund that closed in 2020. Excelsior later closed its second fund at just over $1 billion in 2025. Fund I’s first exit was the sale of 38 solar and solar-plus-storage projects to BlackRock’s Evergreen Infrastructure Partners Fund . Excelsior’s Fund II backs Lydian Energy, which secured $689 million in financing for solar and battery storage projects and a $300 million credit facility from Infranity .\nEnel has said the full portfolio is expected to add about $145 million a year to its consolidated ordinary EBITDA, and that it funded the White Creek purchase from operating cash flow. The company expects the wind farm to generate around 560 GWh a year on average. Enel is adding U.S. capacity elsewhere as well. energyRe agreed to sell Enel Green Power a 317 MW South Carolina solar portfolio , with closing expected in the first quarter of 2027.\nOther investors are also buying operating renewables in North America. Northview Energy was launched by BCI, Norges Bank, and Brookfield to buy North American solar and wind assets, and InfraRed Capital Partners agreed to acquire a 220 MW New York wind portfolio from Northland Power .\nSupport: Morgan Stanley and KeyBanc Capital Markets acted as financial advisors, and Akin Gump Strauss Hauer & Feld as legal counsel, to Excelsior.\nKEY QUOTE:\n“White Creek is a great case study for how we approach investing: acquire a solid asset, invest to make it better, and contract it for the long term. The repower and the new 15-year power purchase agreement extended the life and the contracted revenue of the project, and Enel is a natural long-term owner. We appreciate the Enel team and everyone who worked to bring this transaction to a close.”\nAlex Ellis, Co-Founder and Partner, Excelsior Energy Capital\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "58b5b4af3587",
+      "title": "Rockville-Based Space Company Goes Public, Raises $300 Million - The MoCo Show -",
+      "publisher": "The MoCo Show -",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWxYVU50MC1pWGZlMmtCMThud3k0R1Y5UEw0UktlLW5EX3RsZElDcEExT0VIek9wQ0NuMTZUcFR1X19rUVVFUUgzemRKT2Q1dldsMHdOUENrT0h1cFUxQUJmRWozRlhQbFlta2VtcHhvOFVSbDgyVThZeTlwY0lTZTVmeExreDB4Z0xUeGFERkdkN01RNnlSQw?oc=5",
+      "published_at": "2026-12-26T20:00:42.000Z",
+      "publisher_url": "https://mocoshow.com",
+      "snippet": "Rockville-Based Space Company Goes Public, Raises $300 Million The MoCo Show -",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 300000000,
+        "currency": "USD",
+        "raw": "$300 Million"
+      },
+      "company_guess": "Rockville-Based Space Company",
+      "group_key": "rockville based space",
+      "group_rank": 0,
+      "resolved_url": "https://mocoshow.com/2026/12/26/rockville-based-space-company-goes-public-raises-300-million/",
+      "text": "Business\nRockville-Based Space Company Goes Public, Raises $300 Million\nBy MCS Staff\nPublished December 26, 2026 at 3:00PM\nCourtesy Google Maps\nA Rockville-based aerospace company developing advanced spacecraft for national security and commercial missions recently began trading on the New York Stock Exchange (NYSE), raising approximately $300 million in new capital in connection with its public listing.\nQuantum Space, headquartered at 801 Thompson Ave. in Rockville, began trading under the ticker symbol “QSPC” on November 24 following the completion of its business combination with Inflection Point Acquisition Corp. VI, a special purpose acquisition company.\nThe company is led by CEO Jim Bridenstine, who previously served as NASA administrator from 2018 to 2021.\n“Publicly listing gives Quantum Space the scale and visibility to match the urgency of the mission in front of us,” Bridenstine said in the company’s announcement.\nQuantum Space plans to use proceeds from the transaction to accelerate production of its Ranger and Scout spacecraft, a coordinated system designed to support operations in space. The company is developing technology for a variety of applications, including satellite refueling, extending the operational life of satellites, communications, and transporting satellites between orbits.\nAccording to Quantum Space, the company has secured approximately $110 million in contracts with government agencies, including NASA, the U.S. Space Force, and the Department of War. It also estimates its pipeline of potential business opportunities at approximately $7.5 billion, though that figure does not represent secured contracts.\nAdditional information about the Rockville-based company and its spacecraft technology is available at quantumspaceinc.com .\nAuthor\nMCS Staff",
+      "text_status": "ok"
+    },
+    {
+      "id": "b359088f6bb7",
+      "title": "China's Chengdu Gaotong Isotope raises $89.7M to expand nuclear isotope business",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmNOWEQ4SmJsZE9DeVI3QmRJeGluczBzX281ei1rc1ptVVpRSGFtUC1KdE5yM1AwWi0wX0M5ejF6aEhOU29YTEdrV0IxWEZKXzF0TU5OOEpxUmE0YUtKTDl0M0xjOFJUVjlLQlFQRVNrcjhXby1pby0xdzFXRERTVGJNbnNUNk12ZEJQNU1aYnBMQVhHV21oNTlRUDJ3ZTJERnZiWkVkUGtZeXdWaWFaMzVXYw?oc=5",
+      "published_at": "2026-12-26T04:21:52.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "China's Chengdu Gaotong Isotope raises $89.7M to expand nuclear isotope business Dealroom",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 89700000,
+        "currency": "USD",
+        "raw": "$89.7M"
+      },
+      "company_guess": "China's Chengdu Gaotong Isotope",
+      "group_key": "chinas chengdu gaotong isotope",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/china-s-chengdu-gaotong-isotope-raises-89-7m-to-expand-nuclear-isotope-business",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "2099129336e2",
+      "title": "XPeng Co-President Sold HK$79 Million in Shares Days Before Robotics Funding Deadline",
+      "publisher": "International Business Times",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mYUNyTkpJc1BmRjAxMHFXSVZuSDkxd3ZJRGN1OWNZZG03Vk50S0NCQV94eWR5d3VPY29HYnU0NnZLVkxZUXlsV0tnTDRoQ1h3WTFNQmFmaEdhNlhCVzBVMVBRaExPTFRnWUVhUGxXcjhWdw?oc=5",
+      "published_at": "2026-12-26T21:11:59.000Z",
+      "publisher_url": "https://mx.ibtimes.com",
+      "snippet": "XPeng Co-President Sold HK$79 Million in Shares Days Before Robotics Funding Deadline International Business Times",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 79000000,
+        "currency": "USD",
+        "raw": "$79 Million"
+      },
+      "company_guess": "XPeng Co-President Sold HK$79",
+      "group_key": "xpeng president sold hk 79",
+      "group_rank": 0,
+      "resolved_url": "https://mx.ibtimes.com/xpeng-gu-share-sale-robotics-funding-9132",
+      "text": "By\nGary zhou\nPublished 12/26/26 AT 3:11 PM CST\nShare on Facebook\nShare on Twitter\nShare on LinkedIn\nShare on Reddit\nShare on Flipboard Share on Pocket\nBrian Gu, XPeng's vice chairman and co-president, speaks at the World Governments Summit.\nXPeng co-president Brian Gu sold 2 million shares in the carmaker on Dec. 21, three days before the deadline set in August for him to complete a US$20 million investment in its robotics business.\nThe sale raised about HK$79.3 million (US$10.1 million), roughly half the amount he had agreed to invest. It took place as XPeng shares closed 13.23% higher at HK$39.72.\nGu&rsquo;s US regulatory filing, dated Dec. 23, did not say what the money was for. XPeng Vice-President Yu Tao addressed the matter on Weibo on Dec. 25, saying the proceeds would go toward Gu&rsquo;s personal subscription for shares in the robotics business. He described the sale as a normal financial arrangement.\nThe commitment dates to Aug. 24, when XPeng announced a US$900 million funding round for its robotics subsidiary, Dogotix. Epic Win Group, a company wholly owned by Gu, agreed to buy 9,867,520 ordinary shares for US$20 million. A company belonging to Chairman and Chief Executive He Xiaopeng committed US$80 million.\nUnder the agreement, the two executives&rsquo; companies had up to four months to complete their purchases, unless another date was agreed. That set the deadline at Dec. 24.\nYu&rsquo;s statement did not specify how much Gu had paid or which stage of the closing the money was intended to cover.\nGu sold the shares in two blocks of 1 million: one at HK$39.56 per share and the other at prices ranging from HK$39.48 to HK$39.92. The sale represented about 5.3% of his disclosed holdings. He still owns 3.25 million shares directly and a further 32.2 million through Quack Holding Limited.\nThe rally that day followed a 36Kr report that XPeng planned to spin off its Turing chip business, a move the company has not confirmed. Other Chinese electric-vehicle stocks also rose. By Dec. 24, XPeng shares had slipped to HK$38.48.\nOriginally published on IBTimes Hong Kong",
+      "text_status": "ok"
+    },
+    {
+      "id": "5960ec20a22f",
+      "title": "Yen stablecoin issuer JPYC raises about $41M in Series B led by Pegasus Tech Ventures",
+      "publisher": "Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yd29jUzNGN3d1Vmw1WFpzb3p3TVE0bkVKaVZMWndycW1lSUxMRy1tVE9mckppOGJQS2JISnZsQjFlaVgzcm1LWGhaa3hWZjNwSjh2NU5LYUNnYTg2VXpaRlM0akN1QS1scTNncHBmejVidw?oc=5",
+      "published_at": "2026-12-26T14:34:48.000Z",
+      "publisher_url": "https://cryptobriefing.com",
+      "snippet": "Yen stablecoin issuer JPYC raises about $41M in Series B led by Pegasus Tech Ventures Crypto Briefing",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 41000000,
+        "currency": "USD",
+        "raw": "$41M"
+      },
+      "company_guess": "Yen stablecoin issuer JPYC",
+      "group_key": "yen stablecoin issuer jpyc",
+      "group_rank": 0,
+      "resolved_url": "https://cryptobriefing.com/jpyc-yen-stablecoin-series-b-pegasus/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "4da0fb7ec5dd",
+      "title": "JPYC Raises Additional Series B Funding From US VC, Total Reaches 6.6 Billion Yen",
+      "publisher": "bloomingbit",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PTjFVY1c3UXFET2IteU5xWE5RS2NMZ3Y0OFlpNVJpVGlPdi1FSUtMVEUtZlFwelpkaURNY0xHRmFiOXVsek9qcXE2aTBOeHZ3bFYzZg?oc=5",
+      "published_at": "2026-12-26T00:16:06.000Z",
+      "publisher_url": "https://en.bloomingbit.io",
+      "snippet": "JPYC Raises Additional Series B Funding From US VC, Total Reaches 6.6 Billion Yen bloomingbit",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "JPYC",
+      "group_key": "yen stablecoin issuer jpyc",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "fa18568058f6",
+      "title": "JPYC Operator Raises Series B Total to About $40.75 Million",
+      "publisher": "TOKENPOST",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jRGRsb1ROMWo2WGxzTHFhS1VGVWZvRFdmSWF0T1pMYWg4Q3JtSm5ualM4X3M4TzBkSUJpeHJKOW01Tl85bHRRNzJ0OS05OGZwVWF5TUZhX0k?oc=5",
+      "published_at": "2026-12-26T11:13:03.000Z",
+      "publisher_url": "https://www.tokenpost.com",
+      "snippet": "JPYC Operator Raises Series B Total to About $40.75 Million TOKENPOST",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 40750000,
+        "currency": "USD",
+        "raw": "$40.75 Million"
+      },
+      "company_guess": "JPYC Operator",
+      "group_key": "jpyc operator",
+      "group_rank": 0,
+      "resolved_url": "https://www.tokenpost.com/news/business/82485",
+      "text": "Home Business 1 min read Add as a preferred source on Google\nJPYC Operator Raises Series B Total to About $40.75 Million\nPegasus Tech Ventures participated in the additional financing, which will support the yen stablecoin operator’s expansion plans.\nBy John Kim\nPublished Dec 26, 2026, 6:13 AM EST\nSave Share A metallic token rests beside a narrow channel. / TokenPost.ai\nThe operator of Japanese yen stablecoin JPYC has completed additional Series B financing, bringing the round’s total to approximately $40.75 million as it seeks to expand the token’s use and reach overseas.\nPegasus Tech Ventures participated in the additional financing. The total represents the cumulative amount raised in the Series B round.\nThe operator plans to use the funds to broaden partnerships across finance and Web3, develop low-cost remittance services and pursue listings on overseas exchanges. Advertisement\nJohn Kim\nJohn Kim reports on the digital-asset business for TokenPost. Send corrections or tips to info@tokenpost.com. Series B Stablecoins Japan JPYC Pegasus Tech Ventures\nJoin the discussion Back to top",
+      "text_status": "ok"
+    },
+    {
+      "id": "ecfab35c24d2",
+      "title": "China's Xilian raises $15M angel round for invasive brain implants",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3l3ekUtcm1NS1FQSl92REF3c3c2V2wtbUtsSVF5dGg2S1FRX200c3ZtYkRDVVdNMnNCZjNuVVBTMExIam0waEdWRUxxSUFEV1RkVWFQVjVMbWZyV3hRNy1FWkxSWHV6WU8yNUdHQ3VPLWlYZ1Bwd0dveXNmZTEwR3p3ZkNTU25jbHZDbWRTMl9pb3NOWDdvTlJFTXVUVWk2?oc=5",
+      "published_at": "2026-12-25T20:21:51.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "China's Xilian raises $15M angel round for invasive brain implants Dealroom",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "China's Xilian",
+      "group_key": "chinas xilian",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/china-s-xilian-raises-15m-angel-round-for-invasive-brain-implants",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "b32384a82e0c",
+      "title": "Pani Puri Startup Puchkaman Raises ₹1.85 Crore Seed Funding to Expand Across Eight States",
+      "publisher": "PUNE PULSE",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLV9BTmxUZHFtc0J4RWFCU2lDQVptRm9CMTFlQVVIajhvOTdmTmltbk5vYzgwWUJySGtTS0xGX0lQTEEyQjJ0QTFabVRaQnp2YUZxdlV4X0hiQTRxV3R1WTNTZHhPWXVLS0ZZYzQ1R0V5V2FueG1Zb1VZczBwaEJiWkRtTnBIc2Y1TE03VWpmOGtBMW1TU2R4OGc1Z3U2cHlCamRCRUMzMGtVOWdDTXJkWDFHR29qYmROUTNYRmJLQQ?oc=5",
+      "published_at": "2026-12-27T06:30:21.000Z",
+      "publisher_url": "https://mypunepulse.com",
+      "snippet": "Pani Puri Startup Puchkaman Raises ₹1.85 Crore Seed Funding to Expand Across Eight States PUNE PULSE",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Puchkaman",
+      "group_key": "puchkaman",
+      "group_rank": 0,
+      "resolved_url": "https://mypunepulse.com/pani-puri-startup-puchkaman-raises-%e2%82%b91-85-crore-seed-funding-to-expand-across-eight-states/",
+      "text": "Business\nPani Puri Startup Puchkaman Raises ₹1.85 Crore Seed Funding to Expand Across Eight States\nPunepulse\nDecember 27, 2026\nPani Puri Startup Puchkaman Raises ₹1.85 Crore Seed Funding to Expand Across Eight States\nShare This News\nThe Kolkata-based street food chain will use the funds to expand its outlets, automate puchka production and develop packaged snacks for the FMCG market.\nBy Vidhi Lalla\nKolkata-based quick-service restaurant (QSR) chain Puchkaman Foods has raised ₹1.85 crore in a seed funding round led by BeyondSeed. The company plans to use the funds to expand its outlet network, strengthen manufacturing facilities and improve its supply chain.\nWhatsApp Image 2026-08-21 at 10.58.36 AM\nVTP image\nFounded by Sujoy Kumar Bose and Sk Saikat, Puchkaman offers a standardised street food menu featuring puchka, pani puri, churmur, samosa chaat, aloo tikki chaat, pav bhaji and vada pav. The brand currently operates more than 25 outlets across Eastern India and also has an international presence in Canada.\nWhatsApp Image 2026-08-21 at 10.59.27 AM\nWhere Will the Funding Be Used?\nThe company plans to invest the fresh capital in expanding its retail and franchise network. It will also strengthen its central kitchens and manufacturing facilities, with a focus on automated puchka production.\nOther key areas of investment include improving cold chain facilities, storage, transportation and distribution. Puchkaman also plans to develop ready-to-eat packaged street food products for the fast-moving consumer goods (FMCG) market.\nThe company aims to use technology and centralised production to maintain consistent taste, quality and customer experience across its outlets while keeping its products affordable.\nExpansion Plans Across Eight States\nPuchkaman has entered into a strategic collaboration with Hindustan Petroleum Corporation Limited (HPCL) to expand through retail outlets at fuel stations.\nIts domestic expansion plans cover eight states and regions: West Bengal, Assam, Sikkim, Punjab, Delhi, Himachal Pradesh, Bihar and Jharkhand. The company is also exploring further opportunities in Canada and the UAE.\nIndustry Veterans Participate in Funding Round\nBeyondSeed led the funding round, which also saw participation from several industry veterans. These include Anant Daga, former managing director of TCNS Clothing; Arnab Basu, former president of the Bengal Chamber of Commerce and Industry; and Binod Kumar Homagai, co-founder of Wow! Momo.\nRadhika, co-founder and CEO of BeyondSeed Middle East, said the investment would support Puchkaman’s efforts to bring greater structure and scalability to India’s street food sector.\nWith this funding, Puchkaman aims to build a technology-enabled business model supported by centralised kitchens, automated production and standardised operations. The company hopes to take traditional Indian street food to more markets while retaining its regional appeal and affordability.\nReverse Tower Defense Tier List: All 24 Units Ranked\nMarvel Rivals December 24 Update Brings Winter Gift Event and New Costumes\nGTA 6 Christmas House Guide: How to Unlock the Rudolph Tao Boat\nMicrosoft Windows Server 2016 Support Ends January 13, 2027\nMicrosoft 365 SoftSeal Flaw Allowed Hackers to Spoof Over 100 Global Brands\n10 Software Tools Shaping AI, Automation and Enterprise Development in 2026\nCisco Makes Fourth Acquisition Deal of 2026 With AI Security Startup Crimson Ray\nYouTube to Stop Subscription Revenue Payouts for Fully AI-Generated Music\nYouTube Now Supports Apple’s MV-HEVC Spatial Video Format\nDhabriya Polywood Subsidiary Bags ₹13.05 Crore Order From M3M Group\nE To E Transportation Infra Wins Lowest Bid for Signalling Project\nAPAR Strengthens Middle East Presence With Luberef Agreement\nAdvit Jewels IPO Opens Today; Key Details Investors Should Know\nPenny Stock Rallies After Fox Petroleum Group Announces Investment Plan\nAirtel Increases Holding in Airtel Africa to Nearly 79%\nQ-Line Biotech Plans Product Launches and Capacity Ramp-Up in FY27\nGHV Infra Projects Wins ₹213 Crore Railway Infrastructure Contract\nBirla Corporation Starts Commercial Production at Bikram Coal Mine\nHAL, L&T Among Stocks to Watch After PSLV Technology Transfer Plan\nIMG-20250820-WA0009\nIMG-20261203-WA0001\nPost navigation\nPrevious: Pune to Get Water on Alternate Days from December 30; PMC Announces Fines of Up to ₹10,000 for Misuse\nNext: Bank of Maharashtra Cyber Fraud: Pune Police Arrest Shruti Bafna and Mayur Bafna in ₹92.54 Crore Case\nMore Stories\nBusiness\nAnanya Birla-Led Svatantra Microfin Lists at Rs 112 on BSE, NSE: Analyst View & Target Strategy\nPune Pulse Desk\nDecember 25, 2026\nBusiness\nTechnology\nHow Does Industrial Technology Connect Operational Data Across a Factory?\nPune Pulse Desk\nDecember 23, 2026\nBusiness\nIndia-US Trade Deal: From Almonds And Cooking Oil To American Wine, What Could Become Cheaper For Indian Consumers?\nPune Pulse Desk\nDecember 15, 2026",
+      "text_status": "ok"
+    },
+    {
+      "id": "a36fd4e9e7d0",
+      "title": "Puchkaman Raises Rs 1.85 Crore Seed Round",
+      "publisher": "Bharat Fast",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2N5ZG9EVllwU2VKWjJBY2xqRlhnanJoR3NBakx0R0NtZnNqc0kxVW1wUmlob3U1X0EyQmdkUGlJNTJUWnZMY3JaeV9aaXN4NS1OUDJTMmppUE1JeTBmdTFoWUxPalM1V2xkajY0bVpNazBfbnl3TzZkTUcyNXpOQ3VFTm4zZzlCYmQ4Nk9xZng?oc=5",
+      "published_at": "2026-12-27T08:50:48.000Z",
+      "publisher_url": "https://bharatfast.com",
+      "snippet": "Puchkaman Raises Rs 1.85 Crore Seed Round Bharat Fast",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Puchkaman",
+      "group_key": "puchkaman",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "e77bd98e9d59",
+      "title": "Puchkaman Foods Raises Rs 1.85 Cr Funding to Expand QSR Network",
+      "publisher": "Indian Retailer",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZXdRZG44RU43dlhvX1lNZ1F4eF9NMnBRSEZZcWtRLU5DNDVMSUd2a0FGR3pteERHVWNwVWhhd29EU2x6QTNDamlyS09GMDJ5V0J2OWhlamh0OGVWOTFmTW5vZ3hqanRYbkJ5UmZGLWcyUGMyMDlxOERTMDN1a19BUlhfRG1MVUNHUmlCNFdDWEJyQ3hhaEpiQTFqMA?oc=5",
+      "published_at": "2026-12-26T05:26:50.000Z",
+      "publisher_url": "https://www.indianretailer.com",
+      "snippet": "Puchkaman Foods Raises Rs 1.85 Cr Funding to Expand QSR Network Indian Retailer",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Puchkaman Foods",
+      "group_key": "puchkaman",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "b15c0b721b8b",
+      "title": "Dragonfly Wing QT2000 Full-Tilt eVTOL Raises Pre-A+",
+      "publisher": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUg0V1NiTENrQzlyczVvOS1sVTdPZEFnSmFNMHdlTHAta0lDTDEwdmhxN2tUbG5VejhySDNObWRwNDlndlBrQzl5akg0ZGNsQ21sOUVrNkZPSU45RWFtVDJQcHFGaTk0T1F4bmtOenNBN1VsTnZpQWxST29kaEYwTGlyX19MbklBNFEwc284OC1oZlBzVjhoZXZqVmJUeGs1NlJvWQ?oc=5",
+      "published_at": "2026-12-27T04:18:20.000Z",
+      "publisher_url": "https://shattered.io",
+      "snippet": "Dragonfly Wing QT2000 Full-Tilt eVTOL Raises Pre-A+ shattered.io",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Dragonfly Wing QT2000 Full-Tilt",
+      "group_key": "dragonfly wing qt2000 full tilt",
+      "group_rank": 0,
+      "resolved_url": "https://shattered.io/dragonfly-wing-dynamics-qt2000-full-tilt-evtol-three-investors-zero-specs-dec-27/",
+      "text": "Home\nHardware & Chips\nDragonfly Wing eVTOL: 3 Investors, 0 Specs Confirmed\nDaniel Roth\nUpdated Dec 27, 2026 &middot; 15 min read\nPhoto: July 12, 2015, Public domain, via Wikimedia Commons\nA Beihang University-linked startup has closed a fresh funding round for an aircraft that tilts its way from hover to cruise. According to Dealroom News , Dragonfly Wing Dynamics (蜻蜓翼行) raised a Pre-A+ round worth tens of millions of RMB for its full-tilt eVTOL, the QT2000. The 36Kr report that broke the story, a HardKr exclusive, says the team is benchmarking Joby Aviation on the same technical route.\nTable of Contents\nWhat Dragonfly Wing Dynamics Announced\nThe Pre-A+ Round: Three Investors and One Adviser\nWhy Full-Tilt eVTOL Is a Hard Hardware Problem\nThe transition problem\nWhy teams still choose it\nQT2000: What a Prototype Label Tells You\nBenchmarking Joby Aviation: Ambition or Positioning?\nWhere the Money Goes: R&D, Hiring and Test Flights\nConfirmed Versus Unconfirmed: A Reader’s Scorecard\nBeihang Roots and China’s Aviation Talent Pipeline\nMarket Impact: What Tens of Millions of RMB Buys\nCompetitive Comparison: Dragonfly Wing, Joby and Worthy AeroTech\nHistorical Context: From Tilt Concepts to Funded Startups\nThe Hardware Stack Behind a Tilt Airframe\nBatteries and power electronics\nMotors, actuators and flight control\nRisks and What Investors Will Watch\nPredictions: What to Expect Next\nFrequently Asked Questions\nWhat is Dragonfly Wing Dynamics?\nHow much did the company raise?\nWho invested in the round?\nWhat is a full-tilt eVTOL?\nIs the QT2000 as good as Joby’s aircraft?\nHas the QT2000 been certified?\nWhat will the funding pay for?\nCan I book a flight on a QT2000?\nRelated Coverage\nThat is the whole confirmed picture, and it is thinner than the headline suggests. The reports name three investors, one financing adviser and a list of planned work. They do not publish performance specifications, an exact dollar figure or a certification timeline. This analysis separates what the coverage supports from what readers might assume, and it asks what the round means for China’s eVTOL hardware race. Battery chemistry also matters to any electric aircraft, and our explainer on solid-state batteries and their three electrolyte families covers the cell side of that story.\n·\nGoogle · Preferred Sources\nDon't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions. Add now\nWhat Dragonfly Wing Dynamics Announced\nDragonfly Wing Dynamics completed a Pre-A+ financing round, according to 36Kr’s HardKr desk. The round is worth “数千万元,” which translates to tens of millions of RMB. The company’s official Chinese name is 蜻蜓翼行, and English-language coverage renders it as Dragonfly Wing Dynamics. The exact registered legal name is not confirmed in the reports, so this article uses the trade names only.\nThe Shattered Newsletter\nThe week's biggest stories in tech, gaming and security, in one email.\nEmail address\nSubscribe\nFree, once a week. Unsubscribe any time.\nThe headline on the 36Kr English edition frames the funding as arriving “within half a year” of an earlier raise. That framing signals momentum, but the exact closing date of this round is not disclosed. Neither is the exact amount. “Tens of millions of RMB” covers a wide band, and readers should treat any single converted dollar figure as an estimate rather than a reported number.\nThe product at the center of the round is the QT2000, which the coverage describes as a prototype. The company plans further iteration and key test flights. Published specifications for speed, range, seating, price and certification status are not confirmed in the cited reports. For a hardware startup, that gap is normal at this stage, but it limits how much outsiders can judge the aircraft today.\nYou may like\nSamsung Watch Leak: 2 Model Numbers, 0 Specs Confirmed\nHonor Wide Foldable: Feb 2027 Tip, 0 Specs Confirmed\nMotorola Teases Jan. 6 Flex Reveal: 0 Specs Confirmed\nThe Pre-A+ Round: Three Investors and One Adviser\nThree institutions invested in this round. They are 中关村资本 (Zhongguancun Capital), 航投集团 (Aviation Investment Group) and 顺德科创 (Shunde Kechuang). Maple Pledge 枫承资本 served as the financing adviser. The reports also name earlier investors: 普华资本, 祥峰投资 and 梅花创投. Individual check sizes and the dates of those earlier commitments are not confirmed.\nThe mix of backers tells a story even without amounts. A Beijing-linked capital platform, an aviation-focused investment group and a regional science-and-technology vehicle together cover capital, industry access and local manufacturing ties. That pattern is common in Chinese hardware rounds, where municipal and industry money often sits beside venture funds. It does not prove a production site or an order book. It shows who chose to back the story.\nParty Role reported Amount or date confirmed?\n中关村资本 Investor in this round No\n航投集团 Investor in this round No\n顺德科创 Investor in this round No\nMaple Pledge 枫承资本 Financing adviser No\n普华资本 Earlier investor No\n祥峰投资 Earlier investor No\n梅花创投 Earlier investor No\nEvery row in that table shows the same blank. The coverage gives names and roles but no allocations. Analysts who want to size the round will need a filing or a company statement, and neither has surfaced in the sources reviewed for this piece.\nWhy Full-Tilt eVTOL Is a Hard Hardware Problem\nA full-tilt eVTOL lifts off like a helicopter and then rotates its lifting surfaces to fly like an airplane. That single idea hides most of the difficulty. The aircraft must hold stable hover, survive the messy transition phase, and then cruise efficiently on a wing. Every extra moving part adds mass, failure modes and certification questions.\nCompare that with simpler layouts. A lift-plus-cruise design uses separate rotors for vertical flight and a fixed wing with its own propeller for forward flight. It avoids tilting mechanisms but carries dead weight in each phase. A tilt design reuses the same propulso",
+      "text_status": "ok"
+    },
+    {
+      "id": "7f738f7a8b12",
+      "title": "Moldovan start-up Sirius has raised €500,000 to enter the Romanian market - logos-pres",
+      "publisher": "logos-pres",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYXZ4Q0dkbWluMUU3Z2dCbXBSNzE1aVdrRGFwY0FkZF85a2h3UGN1UEVQenVaeGZaZVRseDFtSUw3M2toSEdfOUZnUm9LMUxOem9qbDR1Yk5Ca0ZWR0tlWDFFNnFlQnhCbWFmYVBqUG51dXo5V3J4bFZnZ0V3Z1Q0cnZ1cDFuWmFhR2liS3d5YWluQ053aWhiYTZqelJ4ckZYZVllenRR?oc=5",
+      "published_at": "2026-12-26T12:46:18.000Z",
+      "publisher_url": "https://logos-pres.md",
+      "snippet": "Moldovan start-up Sirius has raised €500,000 to enter the Romanian market logos-pres",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Sirius has",
+      "group_key": "sirius has",
+      "group_rank": 0,
+      "resolved_url": "https://logos-pres.md/en/news/moldovan-start-up-sirius-has-raised-e500000-to-enter-the-romanian-market/",
+      "text": "Send us a message, and we will definitely consider your suggestions and comments.\nWebsite\nEmail for a reply (optional)\nYour message\nAllow functional cookies to use the anti-spam check. Cookie settings\nLeave feedback",
+      "text_status": "thin"
+    }
+  ]
+}
