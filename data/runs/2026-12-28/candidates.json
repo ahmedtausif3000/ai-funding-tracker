@@ -1,0 +1,1119 @@
+{
+  "run_date": "2026-12-28",
+  "generated_at": "2026-12-28T13:07:42.592Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 57
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 65
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 49
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 42
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 18
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 47
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 37
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 2
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 9
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 9
+      },
+      {
+        "id": "gnews-g3",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 16
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 40
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 34
+      },
+      {
+        "id": "gnews-g7",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 4
+      },
+      {
+        "id": "gnews-g9",
+        "status": 429,
+        "items": 0
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 490,
+    "prefiltered": 62,
+    "dropped": {
+      "not_funding": 209,
+      "no_ai_hint": 33,
+      "below_min": 60,
+      "fund_close": 3,
+      "seen": 27,
+      "duplicate_link": 94,
+      "known_round": 28,
+      "noise": 2
+    },
+    "groups": 53,
+    "selected_groups": 32,
+    "candidates": 34,
+    "articles_fetched": 22,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "us ipos",
+      "company_guess": "US IPOs",
+      "amount_hint_usd": 230000000000,
+      "candidate_ids": [
+        "b9af030b04b8"
+      ]
+    },
+    {
+      "key": "tower",
+      "company_guess": "Tower",
+      "amount_hint_usd": 4000000000,
+      "candidate_ids": [
+        "4f1bc721f5f3"
+      ]
+    },
+    {
+      "key": "mena fintech",
+      "company_guess": "MENA Fintech",
+      "amount_hint_usd": 2200000000,
+      "candidate_ids": [
+        "a589aa40f89a"
+      ]
+    },
+    {
+      "key": "byd to invest up",
+      "company_guess": "BYD to invest up",
+      "amount_hint_usd": 780000000,
+      "candidate_ids": [
+        "474fddd795ef"
+      ]
+    },
+    {
+      "key": "nbis stock 778 million",
+      "company_guess": "NBIS Stock: $778 Million",
+      "amount_hint_usd": 778000000,
+      "candidate_ids": [
+        "99d45aa9be9a"
+      ]
+    },
+    {
+      "key": "1c815d2d6f9b",
+      "company_guess": "AI",
+      "amount_hint_usd": 701500000,
+      "candidate_ids": [
+        "1c815d2d6f9b"
+      ]
+    },
+    {
+      "key": "ondas dzyne",
+      "company_guess": "Ondas’ DZYNE Technologies",
+      "amount_hint_usd": 500000000,
+      "candidate_ids": [
+        "956e125513e1"
+      ]
+    },
+    {
+      "key": "d016fd8034d1",
+      "company_guess": "AI",
+      "amount_hint_usd": 446000000,
+      "candidate_ids": [
+        "d016fd8034d1"
+      ]
+    },
+    {
+      "key": "indian bank gift city",
+      "company_guess": "Indian Bank GIFT City",
+      "amount_hint_usd": 300000000,
+      "candidate_ids": [
+        "a7badaa4bd71",
+        "60e8ac21eeb5"
+      ]
+    },
+    {
+      "key": "tencent and ant group",
+      "company_guess": "Tencent and Ant Group",
+      "amount_hint_usd": 200000000,
+      "candidate_ids": [
+        "47ddf3400486"
+      ]
+    },
+    {
+      "key": "lg backs sima ais",
+      "company_guess": "LG Backs SiMa.ai’s",
+      "amount_hint_usd": 150000000,
+      "candidate_ids": [
+        "07d105c0b614"
+      ]
+    },
+    {
+      "key": "lithuanias 130m",
+      "company_guess": "Lithuania’s €130m AI",
+      "amount_hint_usd": 130000000,
+      "candidate_ids": [
+        "8ac20ce3e5fa"
+      ]
+    },
+    {
+      "key": "tanzania startups",
+      "company_guess": "Tanzania Startups",
+      "amount_hint_usd": 90000000,
+      "candidate_ids": [
+        "8b26eda0dab4"
+      ]
+    },
+    {
+      "key": "equitas small finance bank",
+      "company_guess": "Equitas Small Finance Bank",
+      "amount_hint_usd": 80000000,
+      "candidate_ids": [
+        "ca32af20dc7c"
+      ]
+    },
+    {
+      "key": "cypher games",
+      "company_guess": "Cypher Games",
+      "amount_hint_usd": 75000000,
+      "candidate_ids": [
+        "824874f5eb53"
+      ]
+    },
+    {
+      "key": "algerian startup",
+      "company_guess": "Algerian Startup",
+      "amount_hint_usd": 53000000,
+      "candidate_ids": [
+        "85d19cb989cd"
+      ]
+    },
+    {
+      "key": "equitas small finance bank",
+      "company_guess": "Equitas Small Finance Bank",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "7039a2646477",
+        "7c3d0a011e07"
+      ]
+    },
+    {
+      "key": "byd to",
+      "company_guess": "BYD to",
+      "amount_hint_usd": 50000000,
+      "candidate_ids": [
+        "a60144453497"
+      ]
+    },
+    {
+      "key": "15dde2af440a",
+      "company_guess": "AI",
+      "amount_hint_usd": 32000000,
+      "candidate_ids": [
+        "15dde2af440a"
+      ]
+    },
+    {
+      "key": "mena startup",
+      "company_guess": "MENA Startup",
+      "amount_hint_usd": 20960000,
+      "candidate_ids": [
+        "4796ee94aa90"
+      ]
+    },
+    {
+      "key": "quintiles",
+      "company_guess": "Quintiles",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "50a236bf361e"
+      ]
+    },
+    {
+      "key": "weijing",
+      "company_guess": "Weijing",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "f28c02647def"
+      ]
+    },
+    {
+      "key": "tradomate",
+      "company_guess": "Tradomate",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "585e3d10f17a"
+      ]
+    },
+    {
+      "key": "kleenest",
+      "company_guess": "KleeNest",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "8bc4bc271b09"
+      ]
+    },
+    {
+      "key": "korean biotech biod",
+      "company_guess": "Korean biotech BioD",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "429e756367e9"
+      ]
+    },
+    {
+      "key": "qijia",
+      "company_guess": "Qijia",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "abd274e785a7"
+      ]
+    },
+    {
+      "key": "regalo hair place",
+      "company_guess": "Regalo Hair Place",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "bd15d8cbe2cd"
+      ]
+    },
+    {
+      "key": "nanotrix",
+      "company_guess": "NanoTrix",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "83cc0099652b"
+      ]
+    },
+    {
+      "key": "uppercase",
+      "company_guess": "Uppercase",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "b6252a96df43"
+      ]
+    },
+    {
+      "key": "lexa",
+      "company_guess": "LEXA",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "c9797ce9949f"
+      ]
+    },
+    {
+      "key": "funding alert d2c travel",
+      "company_guess": "{Funding Alert} D2C Travel",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "6e42b3ef65cd"
+      ]
+    },
+    {
+      "key": "nexgram ends mandate to",
+      "company_guess": "Nexgram ends mandate to",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "090b7f0e3a35"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "b9af030b04b8",
+      "title": "US IPOs Raised A Record $230 Billion. Three Deals Made Up Nearly 80%",
+      "publisher": "The Tech Buzz",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdm9TV0VSZm1TMXpuYkVLNXlDU3FLUGZjM2Rua2dBUTk0SnA4RXdHQ2hCRmRVMTcxVWZiTE1OakZVSGFJOElESEJEMEc0cUNUVy1hOW1mNFh4M0hSVy1sVWwwNlktb0ozX3hPcmJCcDZTemVPb0dJMF96RjNLNW1zRUpXeWpGaFlfOEt1TDAtVEc0TTNNTmc?oc=5",
+      "published_at": "2026-12-28T09:00:00.000Z",
+      "publisher_url": "https://www.techbuzz.ai",
+      "snippet": "US IPOs Raised A Record $230 Billion. Three Deals Made Up Nearly 80% The Tech Buzz",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 230000000000,
+        "currency": "USD",
+        "raw": "$230 Billion"
+      },
+      "company_guess": "US IPOs",
+      "group_key": "us ipos",
+      "group_rank": 0,
+      "resolved_url": "https://www.techbuzz.ai/newsletters/new-post-4212-post-ea81877f-4c81-442e-ae57-cecafaf91495",
+      "text": "US IPOs Raised A Record $230 Billion. Three Deals Made Up Nearly 80%\nAnthropic, SpaceX and SK hynix led a $230.3B US IPO market\nThe Tech Buzz\nDecember 28, 2026\nIN PARTNERSHIP WITH\nWhat's inside\nFeature: record $230.3B US IPOs; 125 listings, down 38%; Anthropic, SpaceX, SK hynix take ~80%; rest still $47.5B, best since 2021; can smaller firms follow?\nThe Year In Three Numbers: $515B H1 and $679B through Q3 global venture; US deal value $515.8B, 44% above 2021 record; AI takes 82.7%; $726.9B globally\nMega-Rounds: OpenAI $122B at $852B, then $1.25T; Anthropic $30B at $380B, $65B at $965B; xAI $20B; Waymo $16B at $126B\nBy The Numbers: $679B Q3 YTD global venture; $849B for 2026 (Dealroom); 179 new US unicorns; $2.3T US exit value; $230.3B from 125 IPOs; $224B acquisitions\n2027 Watch List: OpenAI $20B at $1.25T, IPO mid-to-late 2027; DeepSeek, Moonshot, T-Head list in China; Plaid, PhonePe, Kraken; 125-185 US IPOs\nEditor's Picks: Anthropic $30B at $380B; OpenAI $122B; SpaceX buys Cursor for $60B, tops $2.3T; Nvidia-Hugging Face; $5T AI selloff; DeepSeek $250B IPO target\nAppendix: Defense tech $38.6B, triple prior record; biotech $45B+; space $20.3B; nuclear $6B+; security $10.6B H1; aerospace, chips, energy $10B+ each in Q3\nIN PARTNERSHIP WITH FINANCEBUZZ\nStill Using a Personal Card for Business Expenses?\nHere's a question worth asking: is your card actually working for your business, or just keeping up with it?\nFinanceBuzz's experts came across one that lets you earn $1000 just for using it the way you already do — apply and if you get approved, hit a spending threshold within the set timeframe, and the bonus lands in your account.\nAdd unlimited cash back with no categories or caps, a $0 annual fee , and free employee cards , and the math starts to look pretty good.\nFEATURE\nUS IPOs Raised A Record $230 Billion. Three Deals Made Up Nearly 80%\nUS IPOs raised a record $230.3 billion in 2026, even as the number of listings fell 38% to 125. Anthropic, SpaceX and SK hynix accounted for nearly four dollars in five. Take them out and the other listings still raised $47.5 billion, the most since 2021. The question for 2027 is whether smaller companies can follow them through the door.\nThe Year In Three Numbers\nCrunchbase counted $515B in global venture funding in the first half alone , a record, and $679B through Q3 . PitchBook puts US deal value at $515.8B through Q3, about 44% above 2021's full-year record of $357.9B , with AI taking 82.7% of it ( PitchBook-NVCA Venture Monitor ). Globally, PitchBook counts $726.9B through Q3, up 90.8% year over year. The money did not spread out. It piled into a few dozen companies, and the biggest of them went public.\nThe Biggest Deals Of 2026\nMega-Rounds\nOpenAI: $122B committed at $852B post-money. Led by SoftBank, a16z, D. E. Shaw Ventures, MGX, TPG and T. Rowe Price-advised accounts, it was what Crunchbase calls the largest private financing on record ( Apr 6 ). In November it closed an $11B first tranche at $1.25T ( Nov 9 ) and it is still raising $20B at that price ( Dec 21 ).\nAnthropic: $30B at $380B, then $65B at $965B. The February Series G was led by GIC and Coatue ( Feb 16 ). The May Series H, led by Altimeter, Dragoneer, Greenoaks and Sequoia, came with $47B of annualized revenue ( Jun 1 ).\nxAI: $20B Series E , reported at over $200B , though xAI did not disclose a valuation. Valor, Fidelity, QIA, Nvidia and Cisco backed it in January ( Jan 12 ), weeks before SpaceX and xAI unveiled plans to merge ( Feb 2 ).\nWaymo: $16B at $126B post-money , led by Dragoneer, DST Global and Sequoia, to expand to cities like London and Tokyo ( Feb 9 ).\nDeepSeek: $15.9B at $90B , the largest private funding by a Chinese tech company on record ( Crunchbase, October ).\nProject Prometheus: $12B at $41B for the Bezos-backed physical AI startup (TechCrunch).\nBlue Origin: $10B+ at $140B , its first outside round, led by Coatue and Bezos with Nvidia joining ( Dec 14 ).\nDatabricks: $5B in Q3, then $4B at $236B led by TPG, Clearlake, J.P. Morgan Asset Management and T. Rowe Price, with its run rate past $8B ( Dec 21 ).\nSafe Superintelligence: $5B in Q3, alongside $3B+ rounds for Crusoe, Moonshot AI, Mistral AI, Nscale, The Boring Co. and Kling AI ( Crunchbase Q3 ).\nIsomorphic Labs raised the largest biotech round on record in November. Shield AI, Sierra, Zipline and Mirendil also raised $1B+ rounds that month ( Crunchbase, November ).\nIPOs\nA record year for US IPOs. 125 US IPOs raised $230.3B , beating 2021's $142.4B and more than five times 2025's $44.0B . Deal count fell 38% , yet Anthropic, SpaceX and SK hynix ( $26.5B , July) made up nearly 80% of proceeds. The rest still raised $47.5B , the most since 2021. 15 IPOs raised $1B+, also the most since 2021, the median deal hit a record $256M , and 87 raised $100M+ ( Renaissance Capital ).\nAfter the top three: Cerebras Systems ( $5.55B ), INNIO ( $2.43B ), Madison Air Solutions ( $2.23B ), Fervo Energy ( $1.89B ), Blackstone Digital Infrastructure Trust ( $1.75B ), Bending Spoons ( $1.68B ) and Quantinuum ( $1.68B ) rounded out the 10 largest US IPOs (Renaissance Capital).\nSpaceX, June. Priced at $135 a share to raise $75B at about $1.77T , or $86.25B once underwriters bought their extra shares, then topped $2.3T in intraday trading on its June 12 debut ( Jun 15 ).\nAnthropic, November. The year's biggest IPO at $81.3B at pricing, or $93.5B gross including the underwriters' extra shares and selling shareholders. Separately, Google and Nvidia put $10B each into a $26B private placement ( November data ). Priced at $83 , it closed day one up 17% at $97.17 ( Nov 23 ). By day four it had dipped to $75.61 , below the issue price ( Nov 30 ), but by Dec 17 it was up 66% from its offer (IBD, citing Renaissance).\nChangXin Memory raised $8.6B at $85.5B , the largest Q3 IPO. Shein, Enflame, Bending Spoons and Unitree Robotics also listed ( Crunchbase Q3 ).\nJio surged 21% after a record Indian $3.2B IPO at $131.9B ( Nov 2 ). Agility Robotics ",
+      "text_status": "ok"
+    },
+    {
+      "id": "4f1bc721f5f3",
+      "title": "Tower Bets $4 Billion on Silicon Photonics as AI Data Center Demand Reshapes Foundry Race",
+      "publisher": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CbF9RZFRyUVVKd2loZ0dBYWRNaTlKUmxLZHdheXlwZ1g2YVRKenZ3LVVJR3VqUko5MjRnRWl5NXEzZEFjTm1QLTVBQmVqQkdQTVJiRU5yanVrSjRKUlZ1eTJkNHRyS3dyUDhzbVRCVkQ3MjQtQVE?oc=5",
+      "published_at": "2026-12-27T04:32:38.000Z",
+      "publisher_url": "https://finance.biggo.com",
+      "snippet": "Tower Bets $4 Billion on Silicon Photonics as AI Data Center Demand Reshapes Foundry Race BigGo Finance",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 4000000000,
+        "currency": "USD",
+        "raw": "$4 Billion"
+      },
+      "company_guess": "Tower",
+      "group_key": "tower",
+      "group_rank": 0,
+      "resolved_url": "https://finance.biggo.com/news/04e60319-1428-4c0b-be54-28276b432dec",
+      "text": "Tower Bets $4 Billion on Silicon Photonics as AI Data Center Demand Reshapes Foundry Race\nAdd preferred source\nTower Semiconductor is investing roughly $4 billion, largely in Japan, to expand silicon photonics capacity as AI data centers shift toward optical connections. The chipmaker reported record third-quarter revenue of $526 million, with silicon photonics contributing $240 million, and guided fourth-quarter revenue to $600 million. It expects silicon photonics revenue of about $1.3 billion in 2027 and a $3.6 billion annualized revenue run rate by 2028. Tower faces intensifying competition from TSMC, GlobalFoundries, STMicroelectronics and Samsung, while export-control legislation and concerns about an AI investment slowdown weigh on semiconductor shares.\nKey Elements\nTower Semiconductor Russell Ellwanger TSMC GlobalFoundries Samsung Electronics Silicon photonics Yole Group Migdal HaEmek Fab 7 Arai\nTower Semiconductor is staking roughly $4 billion on silicon photonics capacity in Japan and elsewhere, wagering that demand for optical connections inside AI data centers will let it outgrow the broader analog foundry market while fending off much larger rivals.\nThe Migdal HaEmek, Israel-based chipmaker, led by CEO Russell Ellwanger, reported record third-quarter results with revenue of $526 million, gross profit of $179 million, operating profit of $127 million and GAAP net profit of $120 million. Silicon photonics accounted for $240 million of that quarterly revenue, or roughly 46%, and grew about 41% sequentially, according to TrendForce data on the top ten foundries.\nTower is guiding fourth-quarter revenue to $600 million, plus or minus 5%, with about $275 million expected from silicon photonics. Ellwanger has also projected steady revenue growth into 2027, including in the seasonally weak first quarter, a departure from the usual semiconductor cycle.\nAt the center of the strategy is a $920 million investment program across four manufacturing sites in Israel, the United States and Japan, aimed at expanding capacity for silicon photonics and silicon-germanium technologies. Roughly 65% of the spending had been paid by the end of September, with the balance due in the fourth quarter of 2026 and the first half of 2027. The expansion is underpinned by existing customer agreements and about $300 million in advance payments, with projected silicon photonics revenue of approximately $1.3 billion in 2027.\nBy the end of 2026, Tower expects its silicon photonics capacity to be twice the level that supported third-quarter shipments. A large share of the buildout is in Japan. The first phase raises 300mm wafer capacity at Fab 7 in Uozu, with full-scale production slated for the second half of 2027. Tower is also converting its former Arai facility to make 300mm silicon photonics wafers and provide advanced optical packaging, with full production expected in the fourth quarter of 2027.\nOn the company's investor call, Ellwanger said the expansions would lift silicon photonics production-start capacity by the third quarter of 2027 to three times the level that supported shipments in the same quarter a year earlier, enough to support quarterly revenue of about $720 million from the segment. A second phase in Japan, including a new 300mm plant, is scheduled to break ground in 2028 and come online in 2029. Total Japanese investment is expected to reach about $4 billion, including a $1 billion local government grant.\nTower has published a financial model for 2028, when it expects an annualized revenue run rate of $3.6 billion, gross profit of $1.63 billion, operating profit of $1.38 billion and net profit of $1.2 billion. Those targets depend on assumptions about factory utilization, product mix, pricing and margins, and the buildout raises exposure to overcapacity if demand cools.\nThe growth engine rests on a shift in how data moves. Silicon photonics uses light instead of electrical signals, allowing large volumes of data to travel at high speed with lower power consumption and latency. Tower makes chips for optical transceiver makers whose products currently connect servers and network switches inside data centers. The industry is moving from pluggable optics toward Near-Package Optics and, eventually, Co-Packaged Optics, which integrate optical components into or alongside the processor package.\nResearch firm Yole Group forecast in December 2026 that global revenue from silicon photonics photonic integrated circuit chips was about $1.13 billion in 2025 and would exceed $17 billion by 2031. The broader market for optical modules built around those chips is expected to reach roughly $210 billion by 2031.\nMetric Q3 2026 Q4 2026 guidance 2027 outlook\nTotal revenue $526 million $600 million (+/-5%) Steady growth\nSilicon photonics revenue $240 million ~$275 million ~$1.3 billion (full year)\nGross profit $179 million -- --\nOperating profit $127 million -- --\nGAAP net profit $120 million -- --\nOperating cash flow $185 million -- --\nCapital expenditures $191 million -- --\nNote: Figures are as reported by Tower Semiconductor.\nTower's competitive set includes TSMC , GlobalFoundries , STMicroelectronics and Samsung, all of which are pouring money into the same optical interconnect opportunity. GlobalFoundries said its communications infrastructure and data center revenue reached $316 million in the third quarter, up 81% year over year and 14% sequentially, and it expects silicon photonics revenue of $500 million in 2026 while targeting a $1 billion annualized run rate by the end of 2027, a year earlier than previously planned. It plans to roughly triple silicon photonics capacity by 2027 and is working with more than 50 silicon photonics customers, including seven of the world's ten largest optical transceiver suppliers.\nTower's advantages include close ties to leading customers, with some orders locked through 2029 and existing agreements extending through 2027 backed by advance payments. It holds $1.473 billi",
+      "text_status": "ok"
+    },
+    {
+      "id": "a589aa40f89a",
+      "title": "MENA Fintech Raises $2.2 Billion in 2026, Reshaping the Region’s Digital Finance Landscape",
+      "publisher": "Africa M.E.",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQel9rTEhOdWFvbGtjaElFbVc0Ty1VenhUZVZZc05qcDl6U3FDYXBKU25KTk91a1NFRXpHSldxSTBrYzl1OG92WUpMT3NINkZPVk4xUHBuZjFIR2ppN3Rkdldrdk5GeTJSbERhT2dfOGlrM3ctcXB5bjJTTDZhcDhBMnVvTzMtaktPS19oMWdFVWxpeWVYa3dsRHJPOG5vc0szY1dqYWExZS1IcTFTcHJj?oc=5",
+      "published_at": "2026-12-28T09:55:53.000Z",
+      "publisher_url": "https://africa-me.com",
+      "snippet": "MENA Fintech Raises $2.2 Billion in 2026, Reshaping the Region’s Digital Finance Landscape Africa M.E.",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 2200000000,
+        "currency": "USD",
+        "raw": "$2.2 Billion"
+      },
+      "company_guess": "MENA Fintech",
+      "group_key": "mena fintech",
+      "group_rank": 0,
+      "resolved_url": "https://africa-me.com/mena-fintech-raises-2-2-billion-in-2026-reshaping-the-regions-digital-finance-landscape/",
+      "text": "MENU\nHome\nBusiness\nPolitics\nLeaders\nAbout\nMENA Fintech Raises $2.2 Billion in 2026, Reshaping the Region’s Digital Finance Landscape\n28 December 2026\nComments (0)\nBusiness\nLike\nBy AfricaMe-Team\nA record year for digital finance across MENA\nAccording to a year-end funding wrap published by Arab News on 26 December 2026 , startups across the Middle East and North Africa secured approximately 4.1 billion US dollars in financing through 474 deals during the first eleven months of the year. Fintech alone accounted for more than 2.2 billion US dollars of that total, spread across 102 transactions, outpacing every other sector by a significant margin. The numbers place MENA fintech on a trajectory that few predicted even at the start of this decade, when most of the region’s digital payment infrastructure was still nascent and consumer credit remained dominated by traditional banks.\nThe concentration of capital in fintech is not coincidental. Across the Gulf and North Africa, low banking penetration and supportive regulatory sandboxes have together created conditions for rapid product adoption among a young digital-native population. Mobile wallets and buy-now-pay-later services have both found large and growing customer bases, and digital investment platforms have followed. The results are showing up in revenue metrics capable of justifying late-stage valuations that global institutional investors now accept.\nSaudi Arabia’s fintech champions attract global capital\nThe clearest illustration of this maturation comes from Saudi Arabia, where three companies collectively raised close to one billion US dollars in 2026. Digital payments firm Barq closed a 329.5 million US dollar Series A round at a valuation of 1.85 billion US dollars, while buy-now-pay-later provider Tabby secured 233 million US dollars in a Series F round at a 6.5 billion US dollar valuation. Fellow Saudi fintech Tamara went a different route, raising 400 million US dollars in asset-backed financing from MUFG Bank and Standard Chartered, two of the world’s largest institutional lenders.\nThe scale of these rounds reflects a broader dynamic: global investors are no longer treating MENA fintech as an emerging-market curiosity. When MUFG and Standard Chartered commit hundreds of millions of dollars to a Saudi consumer credit platform, they are making a statement about the quality of the underlying loan book and the maturity of the regulatory environment. Saudi Arabia’s Vision 2030 programme, which has prioritised financial technology as a pillar of economic diversification, has contributed to that environment through the Saudi Central Bank’s regulatory sandbox and a series of open banking reforms that have lowered barriers to entry for new players.\nSaudi proptech firm Mnzil also performed strongly, raising a 61.4 million US dollar Series B round, while B2B platform SILQ secured 43 million US dollars in combined financing and investment commitments. Taken together, Saudi startups accounted for the bulk of the region’s largest individual rounds in 2026, cementing Riyadh’s position as the leading fintech hub by deal value.\nEgypt and the UAE broaden the picture\nThe funding story extends well beyond the Gulf. Egypt’s fintech sector produced two notable rounds in 2026 that underscore the country’s growing profile as a startup destination. Digital wallet provider Axis raised 34.5 million US dollars in a Series A round led by the European Bank for Reconstruction and Development (EBRD) , a signal that multilateral development finance institutions are increasingly willing to back technology companies alongside traditional infrastructure projects. Payments infrastructure firm Paymob raised 35 million US dollars in a round co-led by Mubadala, the Abu Dhabi sovereign wealth fund, adding a direct Gulf-to-North Africa capital flow to the year’s deal activity.\nIn the UAE, digital investment platform Sarwa closed a 40 million US dollar Series C round, reaching a stage at which expansion into new markets becomes a credible near-term option. These mid-tier rounds matter not only for the companies involved but for what they reveal about the depth of the pipeline: the year’s fintech performance was not simply a function of a handful of mega-rounds inflating aggregate numbers, but of sustained activity across seed, Series A and Series B stages.\nThe Africa connection and what 2027 may bring\nThe MENA fintech boom does not exist in isolation. African Business noted this month that fintech and cleantech remain the two dominant categories for venture capital on the African continent, with artificial intelligence emerging as a cross-cutting accelerator. The overlap matters for a specific set of reasons.\nGulf sovereign wealth funds, including Mubadala, are already backing Egyptian fintechs such as Paymob that operate across multiple African markets. Buy-now-pay-later and mobile wallet models refined in Riyadh or Dubai are being adapted for lower-income consumer segments in Lagos, Nairobi and Accra, sometimes by the same founders who built the original products. As MENA fintechs reach late-stage maturity, some are likely to look southward for growth, particularly in corridors where remittance flows between the Gulf and Africa are large enough to support investment in local licensing and infrastructure.\nThe gap in absolute funding volumes between MENA and sub-Saharan Africa remains considerable. MENA fintech attracted more than 2.2 billion US dollars in eleven months of 2026, a figure that surpasses the total venture capital raised by African startups across all sectors in many previous years. Regulatory maturity and the depth of domestic institutional capital partly explain the difference, as does the availability of viable exit routes. For African founders and policymakers, the MENA trajectory offers a concrete reference point, though replicating it will depend on conditions specific to each country’s financial and regulatory architecture.\nAs 2027 approaches, the",
+      "text_status": "ok"
+    },
+    {
+      "id": "474fddd795ef",
+      "title": "BYD to invest up to HK$780 million to raise stake in Horizon Robotics, deepen smart driving partnership",
+      "publisher": "联合早报",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbmtsOGJBWTZfbUhQOFVEQWR3RWR3bjliQml2UGxKVlloRzVqZUxLZVJsOU85enBMSGhvRU1PQWNqekp1V0ZDMGdFdXJuTy1NVDZqQVVfN1VHR3cwSmYzaW5mTmNsMnlvSmxlS1F3RlBpRlJ6OGw1YmhTMFY0eW14amRYWEpGSXNybnJwTnlmSzVhQy0yYUVEdF9kVzgwVmxOZWJBdFFFZUNITEt2Q2ptaUgyNzhZcDZmRDRZSF9rRjNtblNQ?oc=5",
+      "published_at": "2026-12-28T10:23:38.000Z",
+      "publisher_url": "https://www.zaobao.com.sg",
+      "snippet": "BYD to invest up to HK$780 million to raise stake in Horizon Robotics, deepen smart driving partnership 联合早报",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 780000000,
+        "currency": "USD",
+        "raw": "$780 million"
+      },
+      "company_guess": "BYD to invest up",
+      "group_key": "byd to invest up",
+      "group_rank": 0,
+      "resolved_url": "https://www.zaobao.com.sg/en/news/china/byd-invest-hk780-million-raise-stake-horizon-robotics-deepen-smart-driving-partnership",
+      "text": "BYD to invest up to HK$780 million to raise stake in Horizon Robotics, deepen smart driving partnership\nAI-translated article with transliterated names. Read original Chinese article here.\nBYD chairman and president Wang Chuanfu (left) and Horizon Robotics founder Yu Kai (right) announce a partnership on the Journey 6 series at a launch event held by the Chinese smart driving technology company in April 2024. （Horizon Robotics’ official WeChat account）\nChinese electric vehicle giant BYD and Chinese smart driving technology company Horizon Robotics have signed a five-year agreement to deepen cooperation in smart driving and other areas. BYD will also invest up to HK$780 million (S$129 million) to increase its stake in Horizon Robotics.\nHorizon Robotics announced the news on its official WeChat account on Sunday (27 December).\nAccording to the announcement, Horizon Robotics and BYD signed a five-year comprehensive strategic cooperation agreement last Friday (25 December). BYD will also increase its shareholding in Horizon Robotics.\nUnder the agreement, BYD plans to add to its existing stake by subscribing for about 113.4 million Class B ordinary shares in Horizon Robotics at HK$3.439 apiece, for a total of about HK$390 million. It will also receive about 92.9 million unlisted warrants with an exercise price of HK$4.20 per share, a premium of about 22.1% to the subscription price. If the warrants are exercised in full, the total investment could reach about HK$780 million. BYD has also agreed not to sell the shares acquired through the subscription for one year after completion of the transaction.\nIt is understood that BYD was among the investors in a US$1.5 billion (S$1.9 billion) funding round that Horizon Robotics completed in 2021. In March that year, the two companies signed a strategic cooperation agreement to jointly advance research and development in smart driving technology and bring it into mass production. In April 2024, they announced a partnership on the Journey 6 series, paving the way for the technology to be selected for use across vehicle platforms. Horizon Robotics’ technology was subsequently incorporated into models including the Song L, Song Pro DM-i, Qin L and Seal 06. Horizon Robotics received the Best Partner Award at BYD’s core suppliers’ conference in November that year.\nAccording to the announcement, the two companies have so far brought more than 30 vehicle models into mass production through their partnership. BYD’s “God’s Eye C” system uses Horizon Robotics’ Journey 6M chip, helping to bring advanced driver assistance technology to more households and accelerate the widespread adoption of smart driving.\nBuilding on their work to date, the two companies have now upgraded their relationship to a comprehensive strategic partnership. In advanced technologies and emerging fields, they will draw on their respective technological and industrial strengths to deepen cooperation in smart driving, smart cockpits and cutting-edge automotive-grade semiconductor technology. They aim to meet the diverse needs of intelligent connected vehicles and bring advanced smart technologies into wider use.\nThis is an AI-translated article and some names may be transliterated. The original Chinese text remains authoritative, and SPH Media is not responsible for translation errors.\nBYD China",
+      "text_status": "ok"
+    },
+    {
+      "id": "99d45aa9be9a",
+      "title": "NBIS Stock: $778 Million AI Deal Raises Delivery Stakes",
+      "publisher": "JournalArta",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQXV1dTBnNnBsZ2w0dURfZDBzRk9xQk01cmFubVhBNUxsbnhpc093VkZxS254eFRLOUE4RmpMVUhKSTdvNElGd1hfbGh3dmhJYnZxYnl5TmxDZTVReUtOQ1VBLVRIaFpHRzhCUUtDR3R2ak9YVEFMOEVlbHhHalU4SHRISU9TeWV5R3VUZ3BmdUFMTW0zNVRiTUZKMXp5SC1feFEzYnVNRlAwRkU?oc=5",
+      "published_at": "2026-12-28T12:49:46.000Z",
+      "publisher_url": "https://journalarta.com",
+      "snippet": "NBIS Stock: $778 Million AI Deal Raises Delivery Stakes JournalArta",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 778000000,
+        "currency": "USD",
+        "raw": "$778 Million"
+      },
+      "company_guess": "NBIS Stock: $778 Million",
+      "group_key": "nbis stock 778 million",
+      "group_rank": 0,
+      "resolved_url": "https://journalarta.com/en/2026/12/28/nebius-secures-778-million-ai-deal-as-delivery-risks-weigh-on-shares/",
+      "text": "Markets · Stocks\nNebius Secures $778 Million AI Deal as Delivery Risks Weigh on Shares\nNebius’ $778 million Israeli AI contract adds demand visibility, while data center delays and substantial funding needs keep execution central to its outlook.\nBy JournalArta Markets Desk\nDec 28, 2026, 7:49 AM ET · 2 min read\nFollow us on Google\nNebius Group N.V. daily closing price, past three months\nNebius Group’s $778 million Israeli AI contract may strengthen demand visibility, but delivery delays could keep its shares under pressure. NBIS closed Thursday, December 24, at $95.17, down 0.15%, with capacity and funding concerns complicating the contract backdrop.\nAdvertisement\nThe six-year agreement with Israeli public and academic institutions covers data center construction, computing capacity and cloud services under Israel’s national AI strategy. Nebius supplies GPU-powered infrastructure and development tools for businesses training and deploying artificial intelligence models. Technical chart of NBIS over three months through 24 December 2026 1:00 PM ET; last 95.17 USD (-0.15% on the day). Read also Nebius Stock Trades at 12.7 Times Sales as AI Expansion Raises Funding Stakes\nThe contract adds business commitments; converting them into recurring revenue depends on bringing power, GPUs and facilities online. The December 24 account of the agreement appeared after the session closed, so it cannot establish what drove Thursday’s trading.\nAdvertisement\nRelated analysis: CrowdStrike Stock Gains 1% as Earnings Growth Supports December Rally\nA $778 million contract meets capacity constraints\nCantor Fitzgerald downgraded Nebius to Neutral from Overweight on Monday, December 21, citing expansion challenges at Vineland, New Jersey, and Pennsylvania facilities. Problems involving third-party data center partners contributed to its concerns about 2027 revenue. Read also Vistry Gains 0.45% as £500 Million Funding Plan Frames Recovery Risks\nCantor cut its fourth-quarter revenue estimate by roughly 15%, expecting sales below management’s guidance range. Management had lowered its 2026 revenue outlook to $3 billion–$3.2 billion from $3 billion–$3.4 billion as commissioning delays deferred anticipated revenue into 2027.\nAdvertisement\nThird-quarter revenue rose 571% from a year earlier to $980.8 million, including approximately $325 million in nonrecurring revenue tied to an asset-light partnership model. Excluding that amount, sequential growth was 12%, compared with 68% including it.\nFurther reading: SoFi Stock Gains 5.95% in Five Sessions as EDX Deal Expands Crypto Ambitions\nThe distinction matters for evaluating the expansion: management’s 2027 revenue guidance of $12 billion–$13 billion excludes potential revenue from those partnerships. Under that model, partners finance computing infrastructure while Nebius monetizes its technology and cloud platform.\nAdvertisement\nShares lag the S&P 500 on light volume\nNBIS lost 7.01% over five sessions while the S&P 500 gained 3.26%. Thursday’s benchmark advance was 0.71%, leaving Nebius behind by 0.86 percentage points. Trading volume was 0.33 times its 20-session average.\nThe shares remained 66.80% below their June 18 peak within the last 251 sessions and 28.83% above their February 5 low.\nMeasure Price or reading\nDecember 24 close $95.17\nSession volume / 20-session average 7,140,500 / 21,563,590 shares\n20-day moving average $96.14\n50-day moving average $121.35\n20-session support / resistance $84.29 / $114.85\n251-session high / low $286.69 / $73.87\nA recovery scenario would gain confirmation above $96.14, the 20-day moving average, with room for a test of $114.85, the 20-session resistance. A return below $96.14 would cancel that immediate recovery signal.\nA downside scenario would gain confirmation below $84.29, the 20-session support, potentially exposing the $73.87 low from February 5. Reclaiming $84.29 would cancel that breakdown signal. The $121.35 50-day average remains a more distant recovery reference.\n2027 funding depends on customer advances\nManagement expects $17 billion–$20 billion in customer prepayments during 2027 against planned capital expenditure of $40 billion–$45 billion. Combined with asset-backed financing, those advances are expected to cover 75%–85% of spending, leaving exposure to additional financing needs and potential dilution.\nPrepayments covered more than 100% of capital expenditure associated with new third-quarter contracts, versus 50%–60% in the preceding quarter. February 2027 is the next operational checkpoint: management expects then to achieve the annualized revenue run rate previously targeted for December.\nFollow live market data: live stock quotes, sector movers and watchlist setups on JournalArta Markets . Market Terminal\nLive Markets Stock Research Top Movers Equities Hub\nOur Standards: The JournalArta Editorial Principles .\nFollow us on Google\nAdvertisement\nUp next\nSoFi Stock Gains 5.95% in Five Sessions as EDX Deal Expands Crypto Ambitions\nAMD Shares Fall 1.34% Against S&P 500 Gains as AI Growth Meets Valuation Pressure\nKraft Heinz Gains 2.8% as $700 Million Reinvestment Raises Dividend Stakes\nAdvertisement\nMost Read\n1 Silver Futures Jump 3.25% to $42.81 as Bullion Rebounds\n2 Claude Duet Takes On Recurring Jobs in the Cloud\n3 Nebius Stock Trades at 12.7 Times Sales as AI Expansion Raises Funding Stakes\n4 Ludwig Christmas Special Streams on Britbox December 27\n5 CATL’s CN¥582.8 Billion Battery Business Frames the Electrification Growth Debate\nDon't Miss\nBusiness · Companies Required Minimum Distributions: When RMDs Start, the April 1 Trap and the 25% Penalty Business · Companies How FDIC Insurance Works: The $250,000 Limit, Joint Accounts and Payment Apps Business · Companies Buy Now, Pay Later and Your Credit: What Protections Apply in the US and UK Business · Companies 401(k) Employer Match and Vesting: How Much You Keep If You Leave",
+      "text_status": "ok"
+    },
+    {
+      "id": "1c815d2d6f9b",
+      "title": "AI Funding News December 20-27 2026: Xingtuo Leads $701.5M Across Eight Rounds",
+      "publisher": "AI Funding Tracker",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwUTFFc3VtTXJFZGhVWUlvRWtCRVRkRTJRYlk2QWlTWVlrczFGSEpSaXk4WEpxVmJadGJYR25sZW9OQk9CRjgzaWN3Q2lSeGlsay1fMHZmWWNxd2x0cjBBbkM2UGFmNDVobFJmaW5MZHRob1E?oc=5",
+      "published_at": "2026-12-27T13:23:01.000Z",
+      "publisher_url": "https://aifundingtracker.com",
+      "snippet": "AI Funding News December 20-27 2026: Xingtuo Leads $701.5M Across Eight Rounds AI Funding Tracker",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 701500000,
+        "currency": "USD",
+        "raw": "$701.5M"
+      },
+      "company_guess": "AI",
+      "group_key": "1c815d2d6f9b",
+      "group_rank": 0,
+      "resolved_url": "https://aifundingtracker.com/ai-funding-news-december-20-27-2026/",
+      "text": "AI startups raised about $701.5 million across eight rounds of $20 million or more between December 20 and December 27, 2026. The total leaves out $98 million of debt at Mujin.\nIt includes all $105 million at Apkudo, which did not say if any of that was debt.\nThe largest round went to Xingtuo Microelectronics, a Chengdu chipmaker that raised nearly RMB 2 billion, or about $298 million. The largest agreed acquisition was Palo Alto Networks’ deal for Terra Security.\nPress reports put it at $450 million to $550 million, and the companies gave no price.\nChina took 42% of the total through that single round. US startups took 36%, Japan and South Korea 15%, and Europe 7%.\nSK hynix also pledged $10 billion to an outside fund that will back AI and chip companies. That money is a promise to a fund manager.\nNo startup has received it, so it sits outside the total.\n$701.5M\nPrimary funding in rounds of $20M or more\n8\nQualifying AI funding rounds\n$298M\nLargest round: Xingtuo Microelectronics\n$450M–$550M\nLargest acquisition, as reported: Terra Security\nAI funding rounds: growth and early stage\nFive of the eight rounds brought in $70 million or more. The table ranks Mujin by its equity alone.\nCompany What it does Round Amount Valuation Lead and notable investors HQ Region\nXingtuo Microelectronics (星拓微电子) Interconnect chips for data centers and AI servers Pre-IPO Nearly RMB 2B (about $298M) Not disclosed Not disclosed Chengdu, China China\nApkudo AI and robotics that test, grade and track used phones Not named $105M (equity and debt split not disclosed) Not disclosed MUFG and Grotech Ventures (anchors), Harbert Growth Partners, Lavrock Ventures, MissionOG Baltimore, US North America\nPickle AI agent that calls businesses, books tickets and shops Series A $73M Not disclosed Altos Ventures (lead), HongShan, DSC Investment, Three Body Partners, Y Combinator, NFX San Francisco, US North America\nPlaud AI note-taking devices Series A $73M Above $1B Not confirmed San Francisco, US North America\nMujin Software that runs robots in factories and warehouses Series D extension $70M equity, plus $98M debt Not confirmed DENSO, Hulic, Mizuho Capital, Artemis Ventures, TGC Square, Tokyo Century, Sumitomo Mitsui Trust Bank Tokyo, Japan Asia-Pacific\nDALPHA AI that predicts how people respond to business decisions Series A $35M Not confirmed Not confirmed Seoul, South Korea Asia-Pacific\nEarendil Open-source tools for building AI agents Seed $25M Not confirmed Union Square Ventures, Accel and Balderton Capital (co-leads) Vienna, Austria Europe/UK\nDesert Ant Labs Small AI models that run on phones and laptops Seed €21M (about $22.5M) Not disclosed Plural and Relentless (co-leads), Speedinvest, NP-Hard Ventures, TQ Ventures, Point Nine Amsterdam, Netherlands Europe/UK\nAI funding rounds by amount, December 20–27, 2026 ($ million)\nAI chips and infrastructure\nXingtuo makes chips that move data between processors, memory and other parts of a server. It is the least clear-cut AI company on the list, because it also sells to carmakers and factories.\nWithout it, the week’s total falls to $403.5 million.\nThis was its second raise of 2026. A January round brought in several hundred million yuan.\nThe company has hired CICC to prepare a listing in mainland China.\nAI applications and agents\nPickle’s $73 million covers all the money raised since its seed round, so part of it may predate the announcement. The company has raised $77.4 million in equity to date, according to AlleyWatch data.\nPlaud also raised $73 million, at a valuation above $1 billion. It sells small recorders that turn talks into notes.\nDALPHA raised $35 million for models that test how customers may react before a business acts.\nRobotics and device automation\nMujin announced $168 million in total: $70 million in equity and $98 million in debt. The company said the debt figure includes refinanced loans and available credit lines.\nIts financing to date stands at about $579 million.\nThe first close of the same Series D came a year earlier, in December 2025. It brought $133 million in equity.\nApkudo raised $105 million but did not say how much was debt. The weekly total counts the full sum.\nDeveloper tools and AI models\nBoth seed rounds on the list went to European startups. Earendil maintains Pi, an open-source tool that developers use to run AI agents.\nShopify’s Tobi Lütke joined as an angel investor.\nDesert Ant Labs has released 18 small models for speech, text and vision. They run on the device, so apps do not need a cloud server.\nPrimary AI funding by sector ($ million)\nAI funds and acquisitions\nTwo agreed AI acquisitions and one fund commitment met the $20 million mark. For context on earlier deals, see the ranking of the most funded AI startups .\nCompany What it does Deal Amount Valuation Buyer or backer HQ Region\nExternal AI and chip fund Will invest in AI and semiconductor companies Fund commitment $10B (about KRW 13.4T) Not applicable SK hynix South Korea (backer) Asia-Pacific\nTerra Security AI agents that test company defenses Acquisition $450M–$550M (reported, not confirmed by the companies) Not applicable Palo Alto Networks Israel Middle East\nOpenHands Open-source platform for AI coding agents Acquisition More than $100M, including retention pay Not applicable micro1 United States North America\nSK hynix commits $10 billion to an AI fund\nThe SK hynix board approved the plan on December 23, and a filing made it public on December 24. The chipmaker will pay in cash each quarter through 2027.\nAn outside manager will pick the investments.\nThe pledge follows an earlier one of up to $10 billion in January, covered in the SK hynix fund breakdown .\nPalo Alto Networks and micro1 buy AI agent startups\nPalo Alto Networks announced the Terra Security deal on December 23. Terra’s agents probe a company’s systems for weak points, much as a hired hacker would.\nThe tools will join the Cortex platform.\nmicro1 sells training data to AI labs. It agreed on December 21 to buy OpenHand",
+      "text_status": "ok"
+    },
+    {
+      "id": "956e125513e1",
+      "title": "Ondas’ DZYNE Technologies Wins U.S. Army Counter-UAS IDIQ Contract Worth Up To $500 Million",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/ondas-dzyne-technologies-wins-u-s-army-counter-uas-idiq-contract-worth-up-to-500-million/",
+      "published_at": "2026-12-28T01:00:07.000Z",
+      "publisher_url": null,
+      "snippet": "DZYNE Technologies, now doing business as Ondas Sentinel, has been awarded a firm-fixed-price, indefinite-delivery/indefinite-quantity (IDIQ) contract with a ceiling of $500 million by the U.S. Army Contracting Command. The contract covers commercial counter-unmanned aircraft systems (C-UAS), including systems designed to counter small drones. DZYNE is part of Ondas. The Army has already issued an initial delivery order under the contract.\nThe post Ondas’ DZYNE Technologies Wins U.S. Army Counter-UAS IDIQ Contract Worth Up To $500 Million appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 500000000,
+        "currency": "USD",
+        "raw": "$500 Million"
+      },
+      "company_guess": "Ondas’ DZYNE Technologies",
+      "group_key": "ondas dzyne",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/ondas-dzyne-technologies-wins-u-s-army-counter-uas-idiq-contract-worth-up-to-500-million/",
+      "text": "Ondas’ DZYNE Technologies Wins U.S. Army Counter-UAS IDIQ Contract Worth Up To $500 Million\nBy Amit Chowdhry\nYesterday at 8:00 PM\nOndas’ DZYNE Technologies Wins U.S. Army Counter-UAS IDIQ Contract Worth Up To $500 Million\nDZYNE Technologies, now doing business as Ondas Sentinel, has been awarded a firm-fixed-price, indefinite-delivery/indefinite-quantity (IDIQ) contract with a ceiling of $500 million by the U.S. Army Contracting Command. The contract covers commercial counter-unmanned aircraft systems (C-UAS), including systems designed to counter small drones. DZYNE is part of Ondas. The Army has already issued an initial delivery order under the contract.\nThe award supports Joint Interagency Task Force 401’s Domestic Shield program, which aims to shorten the time it takes to put commercial counter-drone systems into the hands of U.S. forces. It also expands DZYNE’s and Ondas’ role in U.S. base defense through participation in the task force’s C-UAS Marketplace. The marketplace gives government buyers a common way to evaluate and procure commercial systems that can work with equipment already in service.\nThe three-year contract gives DZYNE and Ondas an opportunity to support additional Army units as their requirements evolve. As the operational action arm for the Department of War’s Domestic Shield initiative, the task force will direct the products, efforts, and work locations for each order. Actual revenue depends on delivery orders issued under the contract, which is projected to run through December 2029.\nAcross its counter-UAS portfolio, Ondas integrates radar, radio-frequency, and optical sensors with command-and-control software so operators can detect, track, and identify drones. The systems are paired with electronic, cyber, and kinetic countermeasures for mobile, fixed-site, and wide-area defense missions.\nOndas acquired DZYNE for $875.8 million , and DZYNE now operates within the Ondas Sentinel division alongside World View. The deal, which closed in July , helped lift Ondas’ pro forma backlog to $757 million. Ondas also bought defense contractor Mistral for $175 million , a prime contractor on more than $1 billion in IDIQ contracts. Earlier this year, it secured more than $40 million in new orders for autonomous defense systems.\nThe award joins a wider run of Domestic Shield contracts. The task force awarded 10 IDIQ contracts with combined base ceilings of $4.15 billion . Leonardo DRS received a three-year IDIQ with a $500 million ceiling for sensing systems, and Echodyne won a $250 million ceiling contract . Separately, L3Harris was selected to deliver VAMPIRE counter-drone systems to the Army in a contract valued at up to $106 million. GovConWire reports that the Army has committed more than $5 billion against Domestic Shield’s $7 billion ceiling.\nKEY QUOTE:\n“This award strengthens Ondas’ position in the U.S. counter-UAS market and expands our role in protecting U.S. forces and military installations. We’re committed to helping our customers keep pace with evolving drone threats. That’s why we continue to invest in new counter-drone technologies, the manufacturing capacity to deliver them at scale and the teams that support them in the field.”\nEric Brock, Chairman and CEO, Ondas\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "d016fd8034d1",
+      "title": "AI Startups Raise US$446 Million in Five Funding Deals in December 2026",
+      "publisher": "Analytics Insight",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmVfOVVFWlpVeDhRMFpQd2hXeV9KVUJzNmRYUTBCemZoUldGcmRrZGZjWE00bEtiZzlDWEU0Nnl4eDUtN0QtWGF1MEw3UDlYazVTelZ6YlNKRzl6dHNHR0ZDdllFNU5aYnNPMnB0SU9jTk5hNmNVNGlNQXJLbWwxYWtWZmsyQzMtTm5QUi1GekxCbWM5SjNYRmQxVkpGODdKTDNxNHBOR2JVN2Nm0gG6AUFVX3lxTE5tNnhydERUdXhndElEbEtqdXdLQ3ZVYlhTanN6NllLRk9SODEwMzZFQWhEODBYV0RibWNUVldYRl9wU0ptMVFsNXFGNnpOLTZkRU1HOTJ6TElGZG9TLU11NnRkQnBCbTFac01GUnFKQmRNNGtCUXBFQktsX3pTel9mTXNJbnFocnFqUV9SN3JUT3lCcVQ5Z1d5S3lYN09TVTNqVlFpMUpITjhvNFU1REh3NndPMFhoT3Jhdw?oc=5",
+      "published_at": "2026-12-28T08:12:43.000Z",
+      "publisher_url": "https://www.analyticsinsight.net",
+      "snippet": "AI Startups Raise US$446 Million in Five Funding Deals in December 2026 Analytics Insight",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 446000000,
+        "currency": "USD",
+        "raw": "US$446 Million"
+      },
+      "company_guess": "AI",
+      "group_key": "d016fd8034d1",
+      "group_rank": 0,
+      "resolved_url": "https://www.analyticsinsight.net/news/ai-startups-raise-us446-million-in-five-funding-deals-in-december-2026",
+      "text": "About Us\nTeam\nTrending\nContact Us\nAdvertise\nPromote\nUAE Edition\nUK Edition\nहिन्‍दी\nBooks\nePaper\nRankings\nInsights\nCryptocurrencies\nGadgets\nStocks\nMagazines\nIndustry\nGeography\nMedia\nNews\nMore\nReviews\nInsights\nCryptocurrencies\nGadgets\nStocks\nMagazines\nIndustry\nGeography\nMedia\nNews\nMore\nReviews\nNews\nAI Startups Raise US$446 Million in Five Funding Deals in December 2026\nFive AI startups, including Brahma AI, Pickle, Mujin, Apkudo, and DALPHA, raised more than $446 million between December 21 and 23, 2026, to expand AI research, robotics, automation, and product development.\nWritten By:\nSomatirtha Purohit\nReviewed By:\nVijay Laxmi\nPublished on :\n28 Dec 2026, 8:12 am\nUpdated on :\n28 Dec 2026, 8:12 am\nCopied\nAI-focused startups secured more than US$446 million across five funding announcements between December 21 and December 23, 2026, as investors continued backing developments in multimodal AI, personal AI agents, industrial robotics and automation.\nThe funding announcements include equity investments, growth financing and debt funding. Brahma AI, Pickle, Mujin, Apkudo and DALPHA are among the companies that raised capital, with the investments directed towards research, product development, infrastructure and global expansion.\nBrahma AI Raises US$65 Million in First Funding Tranche\nBrahma AI completed the first tranche of its US$150 million equity round, raising US$65 million at a post-money valuation of US$2 billion. Multiples Private Equity led the investment.\nThe company plans to use the capital for core research and development, global commercial expansion and scaling its multimodal AI platform. Its focus areas include audiovisual generation, digital humans, multilingual localization and automated post-production workflows.\nPickle Secures US$73 Million in Series A Funding\nPersonal AI agent startup Pickle raised US$73 million in a Series A round on December 22. Investors included Altos Ventures, HongShan, DSC Investment, Bass Ventures, Krew Capital, Three Body Partners, Y Combinator and NFX.\nThe funding will support the development and expansion of its personal AI agent, which can perform tasks such as making calls, booking reservations and shopping online. The company also plans to expand its user base and AI capabilities.\nMujin Raises US$168 Million for Industrial Automation\nJapanese robotics company Mujin secured US$168 million through a Series D extension, comprising US$70 million in equity and US$98 million in debt.\nThe funding round included DENSO Corporation, Hulic Co., Ltd., Mizuho Capital, Artemis Ventures, TGC Square, Tokyo Century Corporation, and Sumitomo Mitsui Trust Bank, along with Japanese financial institutions providing debt financing.\nMujin will use the capital to advance MujinOS and Physical AI capabilities, expand its intelligent robotics portfolio and accelerate factory and warehouse automation globally.\nAlso Read: SAP to Acquire AI Planning Startup Pigment in Major Enterprise AI Push\nApkudo and DALPHA Announce Fresh Funding\nApkudo raised US$105 million in growth financing on December 21. Its investors included Mitsubishi UFJ Financial Group, Grotech Ventures, Harbert Growth Partners, Lavrock Ventures and MissionOG. The company will strengthen its Device Passport platform, expand AI capabilities and develop models using proprietary data from over 80 million devices.\nMeanwhile, DALPHA secured US$35 million in Series A funding. The investment will support research in Social World Models, global hiring, and computing infrastructure for large-scale AI model training.\nJoin our WhatsApp Channel to get the latest news, exclusives and videos on WhatsApp\nArtificial Intelligence\nStartups\nRelated Stories\nWhat a $388M Hot-Wallet Loss Does to an Exchange's Earnings: The Bitget Case\nIndustryTrends\n15 Dec 2026\nIndian Startup Funding: 7 Companies That Landed Big Investment Deals\nAntara\n14 Dec 2026\nWeekly Funding Roundup: AI Startups Raise US$1.18B; Exa Leads with US$500M Capital\nSomatirtha Purohit\n11 Dec 2026\nHCLTech Eyes USD 500 Million Fund to Expand AI, Deeptech Investments\nPoulami Saha\n07 Dec 2026\nFollow Us\nDisruptive Tech ⌄\nAI News\nBig Data\nData Science\nProgramming\nGadgets ⌄\nBest Laptops\nBest Smartphones\nBest Smartwatch\nBest in Tablets\nBusiness ⌄\nStocks\nIPO\nFintech\nGold\nTrending ⌄\nGenerative AI\nLLMs\nChatGPT\nBitcoin\nTop 10 ⌄\nHigh Salary Jobs in 2027\nGaming Headsets\nIMDB OTT Series\nSmartwatches for Men\nCryptocurrencies ⌄\nBitcoin\nEthereum\nXRP\nSolana\nCrypto News\nPrice Analysis\nBest Products ⌄\nBest Smartphones\nBest TVs\nBest Projectors\nBest Routers\nBest Soundbars\nBest Tablets\nReviews ⌄\nChatGPT Reddit Reputation\nReddit AI Search\nAndroid Time Machine\nReddit Google Search\nTrack Mobile Number Location\nDreame AirPursue PM20\nEntertainment ⌄\nOTT Reviews\nEntertainment News\nGaming News\nWordle\nQuordle\nNYT Connections\nTrending Topics ⌄\nBest Dolby Atmos Soundbars to Buy\nBest Performance Phone Under 25K\nPlayStation Plus Adds New Perks\nThe Rise of Canadian Mobile Apps\nTop-Rated TVs of 2026\nMust-Try Android Tools\nAnalytics Insight is an award-winning tech news publication that delivers in-depth insights into the major technology trends that impact the markets. The content produced on this website is for educational purposes only and does not constitute investment advice or recommendation. Always conduct your own research or check with certified experts before investing, and be prepared for potential losses. Opinions expressed herein are those of the authors and not necessarily those of Analytics Insight, or any of its affiliates, officers or directors. © Analytics Insight 2026. All rights reserved.",
+      "text_status": "ok"
+    },
+    {
+      "id": "a7badaa4bd71",
+      "title": "Indian Bank GIFT City branch secures $300 million in 5-year long-term funds",
+      "publisher": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZjNDdDU0bmVhYi1yNVJsNFRSRUdxTWVRR1UyaDI0Q0NJVGpCQTFWelVMRUxza3gyN0Z2V0pMR21EUElKblVrZlB4YW9xSnNMYmJRZ1VtUzVWSU9LSlBZWkJ2djR3bUVGLU1laVBPbXhhamlCSy1YUWZqRmVyRkIwdnROSzdaTFU4Wm15Wlk5T29GVzhQd0R0OUNWTFc1cC1zWERRMVRTTlFjYW1OTktuNmlJV1BhLWp0bTVsenh2dw?oc=5",
+      "published_at": "2026-12-28T11:44:55.000Z",
+      "publisher_url": "https://scanx.trade",
+      "snippet": "Indian Bank GIFT City branch secures $300 million in 5-year long-term funds scanx.trade",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 300000000,
+        "currency": "USD",
+        "raw": "$300 million"
+      },
+      "company_guess": "Indian Bank GIFT City",
+      "group_key": "indian bank gift city",
+      "group_rank": 0,
+      "resolved_url": "https://scanx.trade/stock-market-news/companies/indian-bank-gift-city-branch-secures-300-million-5-year-long-term/60003083",
+      "text": "ScanX News Indian Bank GIFT City branch secures $300 million in 5-year long-term funds\nIndian Bank GIFT City branch secures $300 million in 5-year long-term funds\n0 min read | Published on 28 Dec 2026, 05:01 PM | Updated on 28 Dec 2026, 05:11 PM\nReviewed by\nAnirudha B ScanX News Team\nAdd as a preferred\nsource on Google\nKey Highlights\nIndian Bank GIFT City branch raised $300 million in long-term funds\nTenure of the facility is 5 years\nFacility agreement dated 24.12.2026 with value date 28.12.2026\nFunds accessed via GIFT City international financial services gateway\npowered by\n*this image is generated using AI for illustrative purposes only.\nIndian Bank 's GIFT City branch has secured $300 million in long-term funds with a tenure of 5 years , marking a significant international fundraising milestone for the bank. The facility agreement was dated 24.12.2026 , with the value date falling on 28.12.2026 .\nFund Raise at a Glance\nThe following table summarises the key details of the fundraise:\nParameter\nDetails\nBranch\nGIFT City\nAmount Raised\n$300 million\nTenure\n5 years\nNature of Funds\nLong-term\nDate of Facility Agreement\n24.12.2026\nValue Date\n28.12.2026\nSignificance of the GIFT City Fundraise\nThe GIFT City (Gujarat International Finance Tec-City) branch serves as Indian Bank's international financial services gateway, enabling the bank to access global capital markets. The successful mobilisation of $300 million in long-term funds underscores the bank's ability to attract overseas funding at an extended tenor of 5 years, which supports long-duration asset financing and strengthens the bank's international balance sheet.\nHistorical Stock Returns for Indian Bank\n1 Day 5 Days 1 Month 6 Months 1 Year 5 Years\n- 0. 53 % - 3. 17 % - 6. 97 % + 2. 89 % + 11. 68 % + 531. 04 %\nHow will Indian Bank allocate the $300 million GIFT City funds across specific sectors such as infrastructure or corporate lending? fuzz it\nWhat is the expected impact of this long-term borrowing on Indian Bank's Net Interest Margin (NIM) given current global interest rate trends? fuzz it\nWill this successful fundraising encourage other public sector banks to increase their capital mobilization activities through GIFT City? fuzz it\nIndian Bank\nView Company Insights\nView All News\n20\nRead Next Article",
+      "text_status": "ok"
+    },
+    {
+      "id": "60e8ac21eeb5",
+      "title": "Indian Bank GIFT City Branch Secures $300 Million Long-Term Funds For 5 Years",
+      "publisher": "Sahi",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0FfcjQ3QUNpYVJoQmoxVlZ2OXY1amI4bVZ5X0FsMy1oTjJ2X0dNNzZXWEtza1pzVjMtUkdwaWRiSzU5a1VicEVrQV9GVWJ1SW1uWjE1b3RpUVFmOUJBM1ZQWEJTbXR6bHd4NnhwQWN0M1F0eEJCY01yYTNxZm9kN1VMc1VYMlZLWXpEQVlqVmN3SGp0c2E0OTF5NDJDYlJlQTN0Sw?oc=5",
+      "published_at": "2026-12-28T12:01:01.000Z",
+      "publisher_url": "https://www.sahi.com",
+      "snippet": "Indian Bank GIFT City Branch Secures $300 Million Long-Term Funds For 5 Years Sahi",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 300000000,
+        "currency": "USD",
+        "raw": "$300 Million"
+      },
+      "company_guess": "Indian Bank GIFT City",
+      "group_key": "indian bank gift city",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "47ddf3400486",
+      "title": "Tencent and Ant Group Bet on the Same Horse as Shanghai AI Startup Today AI's Cumulative Funding Tops $200 Million",
+      "publisher": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IajBsS3dwcktyWVdYNmV5V3pYYmJDX01WSk1EZVNCTkxqdGZ6bVctekItdnZYQXpLZUwteE5oSkI0a2N4eE1HRjRMTVRUZkdRby1RemdQZFJCUng1T1dwTHU0WElCZU9lSDRFbkV6eFE1b2Vwb1E?oc=5",
+      "published_at": "2026-12-26T19:30:20.000Z",
+      "publisher_url": "https://finance.biggo.com",
+      "snippet": "Tencent and Ant Group Bet on the Same Horse as Shanghai AI Startup Today AI's Cumulative Funding Tops $200 Million BigGo Finance",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 200000000,
+        "currency": "USD",
+        "raw": "$200 Million"
+      },
+      "company_guess": "Tencent and Ant Group",
+      "group_key": "tencent and ant group",
+      "group_rank": 0,
+      "resolved_url": "https://finance.biggo.com/news/7d34c053-2796-469c-82b1-a17f913dcb01",
+      "text": "Tencent and Ant Group Bet on the Same Horse as Shanghai AI Startup Today AI's Cumulative Funding Tops $200 Million\nAdd preferred source\n1\nHuihe (Shanghai) Intelligent Technology Co., Ltd. (Today AI) announced it has raised more than $200 million in cumulative funding, with investors including IDG Capital, Tencent, 5Y Capital, Ant Group, HSG, Transsion Holdings, Tongge Venture Capital and Shanghai Jiao Tong University's Hanyuan Asset. Founded by serial entrepreneur Qi Junyuan, the company focuses on a proactive personal agent built around long-horizon memory, with its global and China versions launched on September 8 and September 24, respectively. The funding comes as Meta's Muse ignites the personal agent sector, with OpenAI, Anthropic and Chinese players including Alibaba, ByteDance and Tencent all racing to stake out positions, heating up both competition and efforts to validate commercialization.\nKey Elements\nToday AI Qi Junyuan Tencent Ant Group IDG Capital HSG 5Y Capital Transsion Holdings Meta Muse Teambition Shanghai Jiao Tong University\nThe capital heat in the personal agent sector is spreading from Silicon Valley to Shanghai. Huihe (Shanghai) Intelligent Technology Co., Ltd. (hereafter Today AI) recently announced it has raised more than $200 million in cumulative funding, with an investor list that includes IDG Capital, Tencent , 5Y Capital, Ant Group, HSG, Transsion Holdings, Tongge Venture Capital and Shanghai Jiao Tong University's Hanyuan Asset.\nThe timing of this round is notable. On September 8, Meta launched its personal agent product Muse, positioning it as a Personal Agent for ordinary users. The product subsequently topped the App Store free chart and racked up more than 10 million downloads in the U.S. market within 40 days of launch, becoming one of the few mobile apps in history to reach that scale. Muse's popularity pushed the personal agent from a product concept into a new direction that giants must stake out.\nToday AI has not been slow off the mark. Its global version also began public beta on September 8, while the China version opened for downloads on September 24. The product currently connects to commonly used Chinese apps such as WeChat and email, covers all platforms including Mac, Windows, Linux, iOS and Android, and its basic tier is free forever.\nUnlike agents in office scenarios that are organized around \"tasks,\" Today AI's core design revolves around \"people.\" The product features a dedicated Memory system that records projects users are advancing over the long term, contacts, personal preferences and unfinished matters; all conversations take place in a single long-horizon dialogue stream, so users need not open a separate chat box for each new task or repeatedly explain context. Based on this long-horizon memory, when a new email arrives, a schedule changes or a task status updates, the system can proactively reach out to the user and call on tools such as the browser and files to continue processing.\nFrom a technical architecture standpoint, what underpins this experience is agent infrastructure composed of model orchestration, task planning, memory retrieval, task queues and cross-device synchronization. The product interface keeps a continuously running dialogue stream on the left, with a personal dashboard on the right that presents status across three dimensions: \"Today,\" \"Tasks\" and \"Memory.\"\nFounder Qi Junyuan is no newcomer in venture circles. While a junior at Shanghai Jiao Tong University, he co-founded a health records startup with two classmates majoring in information security; the team at one point exceeded 30 people and raised about CNY 2.5 million (approximately $380,000) in angel investment, but the venture failed because the online medical market was not yet mature. His second startup, Teambition, officially launched in June 2013 and was one of China's earlier team collaboration SaaS products; it received strategic investment from Tencent in 2016 and was acquired by Alibaba in 2019. Qi then joined Alibaba, where he was responsible for products including the Alibaba Cloud developer suite, the DingTalk collaboration suite and Alibaba Cloud Drive; in 2023 he joined Feishu as vice president of product, later moving to ByteDance's Flow division to lead Doubao's PC client, until he left in November 2025 to start another company. Notably, he had already bought the Today.ai domain back in 2014.\nThe investor lineup reflects intertwined rationales. It is uncommon for Tencent and Ant Group to appear simultaneously on the shareholder list of the same startup; the two have reached a consensus on the judgment that \"the personal agent is the next-generation entry point.\" The participation of IDG Capital and HSG represents recognition of the sector and the team by top financial institutions, while Transsion Holdings' involvement carries the imaginative potential of hardware and emerging-market channels. The presence of Shanghai Jiao Tong University's Hanyuan Asset is directly tied to his identity as a SJTU alumnus; capital with such university ties usually signals deep bonds between the founding team and its alma mater in terms of technical resources and talent pipeline.\nThe sector Today AI operates in is already quite crowded. On September 29, OpenAI unveiled its personal agent Dots at its developer conference, built on the GPT-6 Astra model, equipped with a cloud computer and able to connect to more than 4,000 apps via plugins. On October 22, Anthropic released Claude Duet, built on the Claude Opus 5.5 model and aimed at professionals and small businesses, able to invoke more than 6,000 connectors and plugins in the Claude Marketplace; it is currently in research preview and open for applications only to Pro and Max subscribers in the U.S. In China, Alibaba's Qwen Go is embedded in the Qwen app and has opened experience applications, ByteDance's personal agent project carries the codename \"Spell,\" Tencent has launched LightVela, positioned as ",
+      "text_status": "ok"
+    },
+    {
+      "id": "07d105c0b614",
+      "title": "LG Backs SiMa.ai’s $150M Series C, Amount Undisclosed",
+      "publisher": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UaGYwbHRoUXMxbnNfamYta0hMbU16MmdvVkpmNVgyRi11dUVaSkhoWGxSTnNzMjk0TjFOV1hOUFp3cU1EZ29VYVRvRHZiUk1tR3c0WUZvdnNvelNyT1MtT0lwTHhOcmNoTFpDSWxsYVYxS3k2aEUycDlSZ0w?oc=5",
+      "published_at": "2026-12-28T01:48:53.000Z",
+      "publisher_url": "https://shattered.io",
+      "snippet": "LG Backs SiMa.ai’s $150M Series C, Amount Undisclosed shattered.io",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "$150M"
+      },
+      "company_guess": "LG Backs SiMa.ai’s",
+      "group_key": "lg backs sima ais",
+      "group_rank": 0,
+      "resolved_url": "https://shattered.io/lg-sima-ai-150m-series-c-amount-undisclosed-dec-28/",
+      "text": "Home\nAI & Machine Learning\nLG Backs SiMa.ai’s $150M Series C, Amount Undisclosed\nDaniel Roth\nUpdated Dec 28, 2026 &middot; 16 min read\nImage: SiMa.ai\nSouth Korea’s LG has put money behind a U.S. startup that builds low-power AI chips. Asia Today reported on December 28, 2026 that LG Technology Ventures took part in the $150 million Series C funding round for SiMa.ai. An LG official confirmed the participation to the outlet but declined to say how much the company put in.\nTable of Contents\nWhat the Reports Confirm About LG and SiMa.ai\nThe LG Official’s Two Statements, Read Closely\nWhat Remains Unconfirmed (and Why It Matters)\nWho Is SiMa.ai? A Low-Power Chip Company, Per Reports\nWhy Low-Power Edge AI Draws Capital Now\nLG’s Likely Logic, Without Guessing Specifics\nCorporate venture money versus a supply deal\nWhat a lead fund arrangement could mean for governance\nMarket Impact: What the Round Signals for Edge AI Chip Startups\nCompetitive Comparison: Startups, GPU Vendors and Custom Silicon\nHistorical Context: AI Compute Leaves the Cloud\nThe Korean Angle: Why the Story Broke in Seoul First\nWhat to Watch Next\nPredictions for 2027\nHow to Read Deal Coverage Like This\nFAQ: LG and SiMa.ai\nWho invested in SiMa.ai’s Series C?\nHow much did LG invest?\nDid LG lead the round?\nWhat does SiMa.ai make?\nWhen did LG make the investment?\nDoes the deal mean LG will use SiMa.ai chips in its products?\nWhy are edge AI chips attracting investment?\nRelated\nRelated Coverage\nThat missing number defines the story. A $150 million round is a clear, checkable figure, while LG’s share of it stays private, and so do the date of the investment and any product plans tied to it. What the reporting does establish is a signal: a large Korean electronics group wants a seat at the table of a chip company aimed at running AI on devices instead of in distant data centers.\nMost AI chip headlines this year have centered on data-center silicon. We covered that side in our look at Nvidia’s Vera Rubin token-cost claims and the rivals closing in . The SiMa.ai round points the other way, toward small chips with tight power budgets. This analysis separates what the sources confirm from what they leave open, explains why edge AI hardware draws capital, and lists what to watch in 2027. It sits within our wider AI and machine learning coverage .\nThe Shattered Newsletter\nThe week's biggest stories in tech, gaming and security, in one email.\nEmail address\nSubscribe\nFree, once a week. Unsubscribe any time.\n·\nGoogle · Preferred Sources\nDon't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions. Add now\nWhat the Reports Confirm About LG and SiMa.ai\nThree facts hold across the coverage. First, LG Technology Ventures participated in the $150 million Series C round for SiMa.ai. Second, an LG official described the participation as happening under a lead fund arrangement. Third, LG did not disclose the size of its investment. Everything else in this article is either reported by named outlets and flagged as such, or labeled as analysis.\nAsia Today carried the original exclusive, and the story has since appeared in UPI and in Korea’s Maeil Business Newspaper (매일경제). The law firm Foley also published a note saying it represented LG Technology Ventures as an investor in the $150 million funding round for SiMa.ai . A law firm announcing its role is a useful second confirmation that the round and LG’s place in it are real, though such notes rarely carry deal terms, and this one is no exception as far as the headline shows.\nYou may like\nKaul Sues TikTok Over 5 Features, Amount Undisclosed\nASI Hits $3B Valuation on $325M Series C [2026]\nMeta Limits Reach of Undisclosed AI Posts on 2 Apps\nOther trade sites have written about the round too. Mekawire’s headline calls SiMa.ai a robot chip maker and frames LG as a backer. AI Explorers Hub describes the company’s chips as aimed at robots, vehicles and drones. Some of those pages also mention valuation and co-investor details. This article does not repeat those extra figures because they are not part of the core confirmed reporting, and a story built on one undisclosed number should not stack unverified ones on top of it.\nThe LG Official’s Two Statements, Read Closely\nAsia Today quoted an LG official twice. On the participation itself, the official said: “We participated in the investment (in SiMa.ai) under a lead fund arrangement.” On the money, the official said: “We cannot disclose the exact amount invested.” Both lines are short, and both repay a slow read.\nStart with the phrase lead fund arrangement. In venture finance, a lead investor normally sets the terms and anchors a round, so a reader might assume LG led the Series C. The reporting does not say that. The phrase could describe how LG’s investment vehicle is structured, or how its money flowed into the round, and the sources reviewed here do not explain it. Treating LG as the round leader would go beyond the evidence. Treating it as a participant, which is the word the confirmed facts use, is safe.\nThe second statement is plainer. The official said the exact amount cannot be disclosed, and the word exact matters. It leaves open whether LG would ever share a range or a percentage stake, but it gives no hint of either. Corporate venture units often keep check sizes private, especially in rounds with several participants, because disclosing one investor’s share can complicate negotiations with others. That is a common practice, not a finding about this deal, so the sensible reading is simply that the figure is unavailable.\nWhat Remains Unconfirmed (and Why It Matters)\nThe table below sorts the claims into confirmed, reported and open. It exists because the gap between a clear headline and a thin fact base is where misreporting grows. Readers searching for SiMa.ai news today will find pages that blur those categories, so a plain ledger helps.\nClaim Status Basis\nLG Technology Ventures participat",
+      "text_status": "ok"
+    },
+    {
+      "id": "8ac20ce3e5fa",
+      "title": "Lithuania’s €130m AI factory promises innovation but raises environmental concerns",
+      "publisher": "LRT",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUkQzcFIyUVRvbG1pTzVmM1YtRXZXN291ZlNQa0prS3B0RmZoWDlJZHlMdjJxRVhUS21Sb05aOUZfaUxBNDZRcm41U01hakVTb0NjOUpoeXBHSkJIVFB5anp4alQ0OXRURHBmdWxwZm9tQ1M3YmNFay1aQ2dCMnZmQ3N5QWxUZS1IdGNRalNOT053R0ZJZmRYQWxJYXQ0bTkxcW1mSjdiOTd4aFNtOXI5NnotTlFac0NTZHNsWVcxenctSlFja25oZ3FISHI1QQ?oc=5",
+      "published_at": "2026-12-28T06:00:00.000Z",
+      "publisher_url": "https://www.lrt.lt",
+      "snippet": "Lithuania’s €130m AI factory promises innovation but raises environmental concerns LRT",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 130000000,
+        "currency": "EUR",
+        "raw": "€130m"
+      },
+      "company_guess": "Lithuania’s €130m AI",
+      "group_key": "lithuanias 130m",
+      "group_rank": 0,
+      "resolved_url": "https://www.lrt.lt/en/news-in-english/19/3151163/lithuania-s-eur130m-ai-factory-promises-innovation-but-raises-environmental-concerns",
+      "text": "News 2026.12.28 08:00\nLithuania’s €130m AI factory promises innovation but raises environmental concerns\nIJ\nIrma Janauskaitė, LRT TV, LRT.lt\n2026.12.28 08:00\nElectricity | J. Stacevičius / LRT\nLithuania plans to launch a 130-million-euro artificial intelligence factory in Vilnius in 2028, aiming to establish one of the Baltic region’s most powerful computing centres while raising questions about electricity consumption, water use and the project’s environmental impact.\nThe facility, called LitAI, is expected to provide computing capacity and AI tools for businesses, universities and public institutions. Its developers say it will be the first facility of its scale in the Baltic states.\nThe project is being financed equally by the European Union and Lithuania’s state budget, with funding allocated over five years.\n“LitAI will be an artificial intelligence centre, one of the strongest in the region,” Economy Minister Edvinas Grikšas said.\nVilnius University Rector Rimvydas Petrauskas said the facility’s “supercomputer” would be capable of processing enormous amounts of data, providing significant benefits for businesses, researchers and public administration.\nRimvydas Petrauskas | D. Umbrasas / LRT\nDespite being called a factory, the facility will not employ production workers. Instead, it will house servers used to develop and train at least 90 AI tools.\nThese are expected to function similarly to popular systems such as ChatGPT and Claude. However, unlike many commercial AI products that require paid subscriptions and restrict access to their underlying technology, the models developed at LitAI are intended to be open source.\n“Most of them are closed and available for a fee. We are talking about an open model that is made publicly available after training, allowing any user to download the trained model and use it for their own needs,” said Paulius Drungilas, dean of Vilnius University’s Faculty of Mathematics and Informatics.\nThe facility is expected to offer startups an opportunity to test their ideas, while universities will be able to develop technology talent, including through a new study programme.\nElectricity grid (associative image) | E. Blažys / LRT\nPublic institutions could also use AI to streamline administrative work and improve services for residents. Grikšas said AI agents could help reduce the workload of doctors and nurses by assisting with prescription processing and entering information into Lithuania’s electronic health records system.\nThe factory will be housed in premises belonging to Telecentras, a state-owned telecommunications company. Access to the facility is restricted because of data security concerns.\nClimate change experts, however, warn that the rapid expansion of artificial intelligence carries significant environmental costs that are often overlooked, particularly its enormous electricity consumption.\nClimate expert Nora Marija Laurinaitytė, of the municipal thinktank Neutralus klimatui Vilnius (Climate-Neutral Vilnius), said the project’s ambition to develop 90 AI models by 2030 could substantially increase electricity demand.\nNora Marija Laurinaitytė | photo courtesy of the subject\n“Creating and training one such model is estimated to consume as much electricity as an average Vilnius resident uses over 23 to 30 years. Imagine how much electricity consumption in Vilnius could increase,” she said.\nLithuania does not yet generate enough electricity to meet its domestic needs, Laurinaitytė noted. Unless a dedicated solar power plant is built to supply the facility, additional electricity will have to be imported, potentially pushing up costs for consumers.\n“What will happen in the future if there is not enough investment in expanding renewable energy sources? We will pay for it, and our wallets will feel the pain,” she said.\nThe factory’s servers will also require water for cooling. Their waste heat is expected to be supplied to a company responsible for heating Vilnius, but Laurinaitytė warned that water consumption and cooling requirements could affect the Neris River’s biodiversity.\nShe also raised concerns about data security and cyberattacks associated with reliance on AI tools developed in other countries.\nThe environmental and climate implications of the AI boom have already sparked protests in several countries, as governments and technology companies invest heavily in computing infrastructure.\nLRT English\nNewsletter\nEvery Friday morning.\nSUBSCRIBE\nThanks for subscribing!\nWeekly newsletter every Friday\n# Economy # Energy",
+      "text_status": "ok"
+    },
+    {
+      "id": "8b26eda0dab4",
+      "title": "Tanzania Startups Raise $90M as VC Reforms Advance",
+      "publisher": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREtxSVllT1BwWXlnU2Q3TjZDNWFaYUpZd2pDRjRXenkyUEZoaFhxMDlKUUFOTERMMW5jVXMxb1RxVDBHdk1meXZ3RmY0bWFBY2xZMmVYLUp6RHNrRldwb05fZDl3V0tKczVrT3FwYnRXS0FDYnpNSURRbnlldHlPOGJjaVRqbEMw?oc=5",
+      "published_at": "2026-12-28T11:33:48.000Z",
+      "publisher_url": "https://shattered.io",
+      "snippet": "Tanzania Startups Raise $90M as VC Reforms Advance shattered.io",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 90000000,
+        "currency": "USD",
+        "raw": "$90M"
+      },
+      "company_guess": "Tanzania Startups",
+      "group_key": "tanzania startups",
+      "group_rank": 0,
+      "resolved_url": "https://shattered.io/tanzania-startups-90-million-venture-capital-reforms-dec-28/",
+      "text": "Home\nCoding & Dev Tools\nTanzania Startups Raise $90M as VC Reforms Advance\nDr. Heinrich Vogel\nUpdated Dec 28, 2026 &middot; 15 min read\nPhoto: Alex Levis / Pexels\nTanzania’s startups attracted roughly $90 million in 2026 , according to reporting syndicated from The Citizen , and the government is pairing that number with a push for venture capital reforms. The figure is an estimate rather than a final audited total. Even so, it marks a clear rebound for a market that spent much of the past two years waiting on rules, funds and policy.\nTable of Contents\nWhat the $90 Million Figure Actually Says\nThe $52 Million First Half and the Implied Second Half\nWhy Venture Capital and Private Equity Matter, According to the Finance Minister\nThe Reform Pipeline: Policy, Fund and Licensing\nThe national startup policy\nThe proposed venture capital fund\nLicensing and supervision rules\nIs This a Record Year? What the Reporting Does and Does Not Establish\nWhat $90 Million Could Mean for Tanzanian Developers\nTooling Choices Funded Startups Will Make First\nAI Coding Assistants and Lean Engineering Teams\nCloud and Infrastructure Costs for Early-Stage Teams\nInvestor and Official Voices on the Friction\nHistorical Context: From Hubs and Donors to Venture Funds\nFive Predictions for 2027\nRisks and What Could Go Wrong\nThe Takeaway for Builders and Investors\nFrequently Asked Questions\nHow much did Tanzanian startups raise in 2026?\nIs $90 million a record for Tanzania?\nWho is Khamis Mussa Omar?\nWhich startups received the money?\nWhat reforms are underway?\nWhy does this matter to software developers?\nWhat happened in the second half of 2026?\nRelated\nRelated Coverage\nFor software teams, the story matters well beyond the fundraising headline. Capital decides how many engineers a startup can hire, which tools it buys and how fast it ships. Similar questions are surfacing in other emerging hubs, as our look at India’s deeptech execution test for 2027 shows. Tanzania now faces its own version of that test.\nThis analysis, published Dec. 28, 2026, separates what the reporting confirms from what it leaves open. It then turns to the engineering side: what a $90 million year could mean for developer tooling, cloud spending and AI-assisted coding in East Africa’s largest mainland economy. The company names, event dates and exact quotes from the finance minister remain unconfirmed in the available coverage, so this piece does not invent them.\nThe Shattered Newsletter\nThe week's biggest stories in tech, gaming and security, in one email.\nEmail address\nSubscribe\nFree, once a week. Unsubscribe any time.\n·\nGoogle · Preferred Sources\nDon't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions. Add now\nWhat the $90 Million Figure Actually Says\nThe headline reads “Tanzania’s startups attract $90 million as government pushes venture capital reforms.” The underlying report says startups attracted approximately $90 million in 2026. It frames that total as an estimate. That distinction matters because year-end tallies in African venture markets often shift as trackers add late deals and revise disclosed amounts.\nA second outlet, The Rio Times , carried the same $90 million framing. Separate trackers such as StartupList Africa maintain running lists of Tanzanian funding rounds for 2026, which readers can use to cross-check individual deals. Reports to date do not name the companies behind the total, so no single round can be tied to the headline.\nYou may like\nIsraeli Cybersecurity Startups Raise $5.1B in 96 Rounds\nTally: African Startups Raise $212.88M, Top 10 Take 91.7%\n8 Australian Startups Raise $111.2M, Myriota Leads\nReaders should hold three cautions in mind. First, the number is an estimate. Second, the reports do not break it down by sector, so we cannot say how much went to software versus logistics, fintech or agriculture. Third, the mix of equity, debt and grants is not specified. A $90 million year built mostly on grants would signal something different from one built on priced equity rounds.\nStill, the scale gives context. An earlier headline from The Citizen said Tanzanian startups were on course for a first-ever $100 million funding year. The latest estimate lands about $10 million under that mark. The gap is small in absolute terms, yet it shows how close the market came to a round-number milestone.\nThe $52 Million First Half and the Implied Second Half\nThe report also gives an interim figure. Startups attracted $52 million in the first half of 2026. AU-Startups covered the H1 number under a headline describing a funding rebound amid regulatory challenges. That framing fits the full-year estimate, since a rebound only holds if the second half keeps pace.\nSimple subtraction shows what the second half would have to look like. If the full-year figure is about $90 million and the first half was $52 million, the remaining six months account for roughly $38 million. That is our arithmetic from two reported numbers, not a figure any outlet has published. It implies a slower second half, which could reflect fewer large rounds, delayed closings or deals still unreported.\nPeriod Funding (USD) Share of $90M Average per month Basis\nFirst half 2026 $52 million about 57.8% about $8.7 million Reported\nSecond half 2026 (implied) about $38 million about 42.2% about $6.3 million Derived by subtraction\nFull year 2026 about $90 million 100% about $7.5 million Reported estimate\nEarlier headline target $100 million n/a about $8.3 million The Citizen headline\nGap to $100 million about $10 million n/a n/a Derived\nThe implied second-half monthly pace sits about 27% below the first-half pace. Treat that with care. Estimates often get revised upward once trackers confirm deals, so the real second half may look stronger than this subtraction suggests. The takeaway: the year’s momentum was front-loaded, and the headline total rests on that strong start.\nWhy Venture Capital and Private Equity Ma",
+      "text_status": "ok"
+    },
+    {
+      "id": "ca32af20dc7c",
+      "title": "Equitas Small Finance Bank raises $80 million, with $50 million from IFC",
+      "publisher": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLWVYWHQxUFlOdndKNkstWW9EakVxTnNGMFhlX1RLTG9jMXJpbVBfclZOYWg0dEJRRU5rdHNwY1N6X1h0N09YY29aOWJPVXNMZGpVTS1LazJ0cDMtNUIzeUZqd0pEWHpoUnhxY0JDeEFQazVmOFdLRDh5aGctUExWazd4ZFhrcHQ5aHcyNTlvSVp5TGdld19hc1B5MlFON1A4X1RYUnJHTm5EX05xaExwRl92X3FGQW5qb3Z2dXVKLUJwVktSZ2FrU1NhMFk3Z9IB0wFBVV95cUxOekd3OXFuUE9pblM5YXlDSVJ5WHVpbkx1ODFhdEM3OWVGckhrVW5MLWZwREFVZnVBdlB5QUFFZXVzS1BkTGJxMTJ6SmV6dHNOQzBZaHJtblNDQWowYjlkZVplbXppMHo0UEhnRGlxYWMzU3ZOOGZyMk1EYlZ1ZV9CVHNYdUVLYmp0V28tZzdrV21xNk12NWxyd3pwaXJ4Y19nN1hTYng2T2dnbmRnMUo2NVF4OTRIUWU5ZzVzcWtrdUUyeVVJLXZ0TDBmYW0zVVMxY0M4?oc=5",
+      "published_at": "2026-12-28T08:13:36.000Z",
+      "publisher_url": "https://www.business-standard.com",
+      "snippet": "Equitas Small Finance Bank raises $80 million, with $50 million from IFC Business Standard",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 80000000,
+        "currency": "USD",
+        "raw": "$80 million"
+      },
+      "company_guess": "Equitas Small Finance Bank",
+      "group_key": "equitas small finance bank",
+      "group_rank": 0,
+      "resolved_url": "https://www.business-standard.com/companies/news/equitas-sfb-raises-80-million-50-million-ifc-funding-mse-lending-126122800444_1.html",
+      "text": "Home / Companies / News / Equitas Small Finance Bank raises $80 million, with $50 million from IFC\nEquitas Small Finance Bank raises $80 million, with $50 million from IFC\nEquitas Small Finance Bank has raised $80 million, including $50 million from IFC and rupee-denominated funding worth $30 million, to expand lending to small businesses and agriculture\nThe funding from IFC has been secured under the Reserve Bank of India’s (RBI’s) overseas foreign currency borrowing (OFCB) framework Our Bureau\n1 min read Last Updated : Dec 28 2026 | 1:43 PM IST\nListen to This Article\nEquitas Small Finance Bank (SFB) on Monday said it had raised $80 million through two funding arrangements, including $50 million from the International Finance Corporation (IFC), a member of the World Bank Group, and rupee-denominated funding equivalent to $30 million from private financing sources.\nThe funding from IFC has been secured under the Reserve Bank of India’s (RBI’s) overseas foreign currency borrowing (OFCB) framework.\nThe Chennai-based lender will deploy the funds towards lending to micro and small enterprises (MSEs), including women-owned enterprises and agriculture-related businesses. The fundraising will also help the lender diversify its funding base.\n“Securing $80 million financing, including $50 million from IFC, is an important milestone for Equitas Small Finance Bank Limited. This funding reflects the confidence of international financial institutions and investors in our business model, governance and long-term growth potential,” said Balaji Nuthalapadi, executive director and interim managing director and chief executive officer of Equitas SFB.\n“Through this financing, we aim to strengthen our ability to serve these businesses with timely and accessible credit, enabling them to expand their operations and realise their aspirations,” he added.\nMore From This Section\nSpiceJet admits filing delays, explains ₹150 crore shift in issue proceeds\nJapan's SMFG confirms plans under consideration to raise stake in Yes Bank\nL&T's Vyoma.AI launches Nvidia-backed AI computing platform in India\nIndian IT firms may report muted growth in Q3 as demand remains weak premium\nYes Bank board to weigh equity fundraise amid reports of SMBC stake hike\nTopics : Equitas Equitas SFB Equitas Holdings Fundraising equity fundraising\nBuzzing :\nStock Market Live Stocks to Watch Stocks to Buy Delhi AQI Today BOI Cyber Attack Google Pixel 11 Price Olectra Greentech shares YES Bank Anjali Labtech\nDon't miss the most important news and views of the day. Get them on our Telegram channel\nFirst Published: Dec 28 2026 | 1:43 PM IST",
+      "text_status": "ok"
+    },
+    {
+      "id": "824874f5eb53",
+      "title": "Cypher Games raises $75M Series B, Türkiye's biggest 2026 round",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWUdmQUdXQWpyN05fQ2s2el9uU3g3dHFiR0VtUV9EeklOTXRMYzhXNzY2N0cteHhpdC1vWmFpLVJLY2ExM3RRVTQtcDhCYWtTV3NCcm1vbzFjbmRkall0bngtSnkwN0pWUHI5Wmp5ZWRWc0EwMVBsZ2dpR2p2YkVnc3VrMFBXNzZUd085SXBPbS1Rck5DcHVUcHdIUQ?oc=5",
+      "published_at": "2026-12-28T11:41:56.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Cypher Games raises $75M Series B, Türkiye's biggest 2026 round Dealroom",
+      "source_feed": "gnews-g2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 75000000,
+        "currency": "USD",
+        "raw": "$75M"
+      },
+      "company_guess": "Cypher Games",
+      "group_key": "cypher games",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/cypher-games-raises-75m-series-b-t-rkiye-s-biggest-2026-round",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "85d19cb989cd",
+      "title": "Algerian Startup Fund Plans to Nearly Triple Capital to $53M for Series B and C",
+      "publisher": "Arageek",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQTZ4SG1ieG9qWGVSd1pvWlNCVnQ5b0oyem01TUtIbkFPYklBSUlyMXJ3RHQ5NVduSjFNbkdDSkxzS0VoSjJ6TlpWMTYzb01NOTM2UlJWaUp2VHFsSVVsWkdOdVBEdFQzYjRuY2ZoN0VCcEZHWDBNSHdoeEVKeXdfZGphd2hpR0FURm54bFFmRHdYQjM1em8yd0pBcENjMXgxX0VnNmY5UHo?oc=5",
+      "published_at": "2026-12-28T09:06:04.000Z",
+      "publisher_url": "https://www.arageek.com",
+      "snippet": "Algerian Startup Fund Plans to Nearly Triple Capital to $53M for Series B and C Arageek",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 53000000,
+        "currency": "USD",
+        "raw": "$53M"
+      },
+      "company_guess": "Algerian Startup",
+      "group_key": "algerian startup",
+      "group_rank": 0,
+      "resolved_url": "https://www.arageek.com/%d8%b5%d9%86%d8%af%d9%88%d9%82-algerian-startup-fund-%d9%8a%d8%ae%d8%b7%d8%b7-%d9%84%d8%b1%d9%81%d8%b9-%d8%b1%d8%a3%d8%b3%d9%85%d8%a7%d9%84%d9%87-%d8%a5%d9%84%d9%89-7-%d9%85%d9%84%d9%8a%d8%a7%d8%b1",
+      "text": "ريادة وبيزنس\nصندوق Algerian Startup Fund يخطط لرفع رأسماله إلى 7 مليارات دينار لتمويل جولات Series B وC\nصندوق Algerian Startup Fund الحكومي يخطط لرفع رأسماله من 2.4 إلى 7 مليارات دينار لتمويل الشركات الناشئة الجزائرية في مراحل النمو المتقدمة.\nبقلم عبد الرحمن عمرو آخر تحديث 28 ديسمبر 2026 · 3 دقائق قراءة\nملخص\nيخطط الصندوق الجزائري للشركات الناشئة لرفع رأسماله إلى 7 مليارات دينار.\nوافق مجلس إدارة الصندوق على الزيادة وتجري مفاوضات مع ستة بنوك وطنية.\nسيوجه التمويل الإضافي أساسًا إلى جولات Series B وSeries C.\nحقق الصندوق أول تخارج له عبر شركة Volz بعائد تجاوز ثلاثة أضعاف استثماره.\nيستعد الصندوق لأربع إلى خمس عمليات تخارج خلال 2027.\nRead in English\nيخطط الصندوق الجزائري للشركات الناشئة Algerian Startup Fund، وهو أداة استثمارية مدعومة من الدولة، لرفع رأسماله من 2.4 مليار دينار جزائري إلى 7 مليارات دينار، أي نحو 53 مليون دولار، بحسب Startup Scene. وتستهدف هذه الخطوة سد فجوة تمويلية واضحة تعاني منها الشركات الناشئة الجزائرية حين تتجاوز مراحلها الأولى وتبحث عن جولات أكبر.\nزيادة رأس المال وموعد إتمامها\nوافق مجلس إدارة الصندوق على زيادة رأس المال، وتجري المفاوضات حاليًا مع ستة بنوك وطنية، مع استهداف إتمام العملية خلال 2026. ويقول المدير العام للصندوق أنيس رحابي إن الهدف هو دعم الشركات الناشئة دون الاعتماد بالضرورة على تدخل مستثمرين آخرين، ومرافقتها من المراحل الأولى مثل Pre-seed وSeed حتى جولات التمويل المختلفة.\nلماذا جولات Series B وC تحديدًا؟\nتحتاج هذه الجولات إلى استثمارات أكبر يصعب تأمينها داخل سوق رأس المال الجريء المحلي في الجزائر. ولهذا سيُوجَّه رأس المال الإضافي أساسًا إلى الشركات التي تجاوزت جولة Series A، وهي فجوة دفعت كثيرًا من المؤسسين الناجحين تاريخيًا إلى البحث عن تمويل في الخارج.\nصندوق عمره ست سنوات ومحفظة تتوسع\nتأسس الصندوق عام 2020 بمساهمات من البنوك العمومية، ويستحوذ على حصص في الشركات الناشئة المبتكرة لتسريع نموها. وقد دعم حتى الآن 134 شركة ناشئة، ويطمح إلى توسيع محفظته إلى 380 شركة بحلول 2029. كما ارتفع عدد الشركات الناشئة في الجزائر من نحو 200 شركة عام 2020 إلى 13 ألف شركة بنهاية 2025، وفق أرقام أوردها وزير اقتصاد المعرفة والمؤسسات الناشئة والمؤسسات المصغرة نور الدين واضح.\nأول تخارج وعائد يتجاوز ثلاثة أضعاف\nفي ديسمبر 2025 سجل الصندوق أول تخارج له، حين أغلقت شركة Volz الجزائرية العاملة في تكنولوجيا السفر جولة Series A بقيمة 600 مليون دينار، أي نحو 5 ملايين دولار، بقيادة Tell Group وبمشاركة GIBA. وحقق الصندوق عائدًا تجاوز 3.35 مرة من استثماره الأولي. ويقول رحابي إن الصندوق ركز في 2026 أساسًا على عمليات التخارج، ويستعد لأربع إلى خمس عمليات تخارج خلال 2027.\nخدمة استشارات استثمارية أُطلقت عام 2025 لمساعدة الشركات على الاستقرار في الجزائر.\nأول عقد استشاري مع شركة تكنولوجيا مالية أجنبية بقيمة 8 ملايين دينار.\nبرنامج دولي لريادة الأعمال بالتنسيق مع وزارة اقتصاد المعرفة وAlgeria Venture.\nما الذي يعنيه ذلك للمنظومة؟\nيعمل الصندوق أيضًا على تكييف قواعد الصرف الأجنبي لمصدّري الخدمات الرقمية، وعلى آليات مع شركاء من بينهم البنك الدولي لدعم توسع الشركات الجزائرية في الخارج. وإذا اكتملت زيادة رأس المال وتتابعت عمليات التخارج، فقد يجد المؤسسون الذين أثبتوا أنفسهم في جولة Series A خيارًا محليًا لجولتهم التالية.\nيبقى السؤال المفتوح هو التوازن بين رأس المال العام والخاص؛ فصندوق حكومي أكبر قد يكون محفزًا ضروريًا في سوق يندر فيه رأس المال الجريء الخاص، لكن نجاح التجربة سيُقاس بقدرتها على جذب المستثمرين الخاصين إلى جانبها لا الحلول محلهم.\nتابع أراجيك في Google\nأضف أراجيك إلى مواقعك المفضّلة، لتظهر أخبارنا أولاً في نتائج بحثك. إضافة إلى المفضّلة\nالنشرة البريدية\nاشترك في نشرة أراجيك\nانضمّ إلى أكثر من 60 ألف مشترك، واحصل على أهم أخبار الذكاء الاصطناعي والتقنية مباشرةً في بريدك. بريدك الإلكتروني اشترك\nمجانًا، ويمكنك إلغاء الاشتراك في أي وقت. اقرأ سياسة الخصوصية .\nالأحدث\n1\nSK Hynix تبدأ إنتاج ذاكرة HBM4E مبكراً.. بثماني طبقات بدلاً من 12\n2\nGalaxy S22 وPixel 7 وهواتف من شاومي تفقد تحديثات الأمان في 2027.. هل هاتفك بينها؟\n3\nأسعار كاميرات المراقبة في مصر: أفضل كاميرا لكل ميزانية\n4\nأفضل كاميرات كوداك في 2026: 8 كاميرات رقمية وفيلم وفورية بالأسعار\nاكتشاف المزيد\nGITEX\nAi Everything\nLEAP26\nPhilip Morris International\nJetBrains\nASUS\nACER\nقوائم أراجيك\nTV\nPartner With Us\nمواضيع ذات صلة\nHUMAIN تضم شركة CNTXT السعودية لتوسيع خدمات الذكاء الاصطناعي للمؤسسات\nJournify تجمع 12 مليون دولار في جولة Series A للتوسع في أمريكا وأوروبا\nMubadala Energy تتخذ قرار الاستثمار النهائي في مشروع غاز Tangkulo بإندونيسيا\nهيئة السوق المالية السعودية تشدد قواعد الطرح العام الأولي للشركات\netisalat UAE تطلق Rashid وNoora مساعدين صوتيين بالذكاء الاصطناعي لخدمة العملاء\nByzanlink الإماراتية تجمع 4.7 مليون دولار لبناء أسواق رأس مال رقمية يديرها الذكاء الاصطناعي\nInfinity Power وHAU Energy تؤمّنان 127 مليون دولار لمشروع شمسي مع بطاريات في أسوان\nالهيئة العامة للاستثمار الكويتية تستحوذ على 80% من مشروع xScale لمراكز البيانات في أوروبا\nباختصار\nأضف أراجيك إلى مواقعك المفضّلة في Google",
+      "text_status": "ok"
+    },
+    {
+      "id": "7039a2646477",
+      "title": "Equitas Small Finance Bank secures $50M IFC loan under RBI OFCB framework",
+      "publisher": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcmFFZUFwaTh5czZvM2ZRTUoxT0xGSl9mQWpkWlNYdExCaE8td2xWQzRCVUFLYllPMjhIQUpuRkkxTmgxemVFcEdtYU1tdk1aNWQ0UGVPeTg1QTFXeFRkZnVXODBpaVlzcFhRWjliWTFvaDZvN19SSUktM2I1N0h3UXZNTEdyWFB3dTVIVHhkRWJSUXhCZ3BOdVRBT0pFZXVrM1BESWJtLWRyZEptS0lJY0NpczN0VnpDbnBIcjJUaWtXR28?oc=5",
+      "published_at": "2026-12-28T05:24:21.000Z",
+      "publisher_url": "https://scanx.trade",
+      "snippet": "Equitas Small Finance Bank secures $50M IFC loan under RBI OFCB framework scanx.trade",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "$50M"
+      },
+      "company_guess": "Equitas Small Finance Bank",
+      "group_key": "equitas small finance bank",
+      "group_rank": 0,
+      "resolved_url": "https://scanx.trade/stock-market-news/companies/equitas-small-finance-bank-secures-50-million-ifc-loan-total-funding/59980490",
+      "text": "ScanX News Equitas Small Finance Bank secures $50M IFC loan under RBI OFCB framework\nEquitas Small Finance Bank secures $50M IFC loan under RBI OFCB framework\n1 min read | Published on 28 Dec 2026, 10:44 AM | Updated on 28 Dec 2026, 10:49 AM\nReviewed by\nSuketu G ScanX News Team\nAdd as a preferred\nsource on Google\nKey Highlights\nSecured $50 million loan from IFC under RBI's OFCB framework\nRaised additional INR equivalent to $30 million via private financing\nTotal funding raised stands at $80 million\nFunds allocated for lending to micro and small enterprises, including women-owned and agri-related MSEs\npowered by\n*this image is generated using AI for illustrative purposes only.\nEquitas Small Finance Bank has secured a $50 million loan from the International Finance Corporation (IFC) under the Reserve Bank of India's (RBI) Overseas Foreign Currency Borrowing (OFCB) framework. This development, announced on December 28, 2026, lifts the bank's total funding to $80 million when combined with private investments.\nFunding Details\nThe capital raise brings together multilateral and private investment sources to support the bank's lending activities. The IFC loan is structured under the RBI's OFCB framework, while an additional INR equivalent to $30 million was raised through private financing sources.\nThe following table summarises the funding composition:\nParameter\nDetails\nIFC Loan\n$50 million\nPrivate Financing\nINR equivalent to $30 million\nTotal Funding\n$80 million\nFramework\nRBI OFCB (for IFC portion)\nFocus on Micro and Small Businesses\nThe proceeds from this funding are earmarked to aid micro and small enterprises (MSEs), including women-owned MSEs and agriculture-related MSEs. This reinforces Equitas Small Finance Bank's focus on underserved segments of the economy, aiming to boost job creation, rural livelihoods, and women's economic participation.\nThe IFC, a member of the World Bank Group focused on the private sector, channels capital toward development-oriented financial institutions. The combined funding of $80 million —comprising the $50 million IFC loan and additional private investments—is intended to strengthen the bank's capacity to extend credit to MSE borrowers.\nManagement Commentary\nMr. Balaji Nuthalapadi, Whole-Time Director (Executive Director) & Interim MD & CEO, Equitas Small Finance Bank Limited, stated that securing this financing is an important milestone. He noted that it reflects the confidence of international financial institutions and investors in the bank's business model, governance, and long-term growth potential.\n\"Micro and small enterprises are integral to India's economic growth, employment generation and entrepreneurial ecosystem,\" said Mr. Nuthalapadi. \"Through this financing, we aim to strengthen our ability to serve these businesses with timely and accessible credit, enabling them to expand their operations and realise their aspirations.\"\nHe added that the bank remains focused on building a resilient, well-diversified funding base while staying true to its purpose of advancing financial inclusion.\nHistorical Stock Returns for Equitas Small Finance Bank\n1 Day 5 Days 1 Month 6 Months 1 Year 5 Years\n- 2. 58 % + 2. 81 % - 15. 88 % - 36. 90 % - 21. 20 % - 19. 17 %\nHow will the $80 million capital infusion specifically impact Equitas Small Finance Bank's cost of funds and net interest margins in the upcoming fiscal quarters? fuzz it\nWhat are the projected timelines for deploying these funds to women-owned and agriculture-related MSEs, and how will the bank measure the resulting impact on job creation? fuzz it\nDoes this IFC loan signal a broader trend of multilateral institutions increasing their exposure to Indian small finance banks amid changing global interest rate environments? fuzz it\nEquitas Small Finance Bank\nView Company Insights\nView All News\n17\nRead Next Article",
+      "text_status": "ok"
+    },
+    {
+      "id": "7c3d0a011e07",
+      "title": "Equitas Small Finance Bank secures $50 million lending from International Finance Corporation",
+      "publisher": "Business Upturn",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUptczhad191VWhzWTRFeXRjZDlBTmw4OFU4T01OREFFaUJHd1I2TC0xZ1loR0NfeTdtRjFiaHpnZW1paExLWGQwNTlfdEF6N1pqWkQ1a3RYeW9Yd25melAtWllDVUNHX1RodUlVWVBlQ1I5aDVibS1Rc0g5aVVZc3pTM1c3Y1pJbVpuZEFEWjg1cGIyZ3EzS1g2UDYtQUs4VXE4RHVfN05YT0J5MEgzYUZCckJRa2ZGXzU2YkItQllZcEtBU0RCdQ?oc=5",
+      "published_at": "2026-12-28T05:15:09.000Z",
+      "publisher_url": "https://businessupturn.com",
+      "snippet": "Equitas Small Finance Bank secures $50 million lending from International Finance Corporation Business Upturn",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "$50 million"
+      },
+      "company_guess": "Equitas Small Finance Bank",
+      "group_key": "equitas small finance bank",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "a60144453497",
+      "title": "BYD to Raise Horizon Robotics Stake With $50 Million Chip Investment",
+      "publisher": "Asia Business Outlook",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSjRJcmxRMzNUbUszU2l5dFZTV0FYM0lFNjZFV2VYZFBCS0hfOUVMYWlvekNzVVR4czByRXNKTThHbzU0Y3JuUFVHd3RVaWhQbmJXR1hKeXBza3hzOHlmaG94Z3B3d1QwUVFYc0tMbnpwcHlyNFFZaVo1QnZPcGZSY0hVNDM0T2hUUWIwOWc1OXRtQ0pzV0RneXZYc0JrUVByanpPZnBmaERMTUE3d3FuWUNNRTRpNktsUlF1VC1tMEhPQQ?oc=5",
+      "published_at": "2026-12-27T22:52:20.000Z",
+      "publisher_url": "https://www.asiabusinessoutlook.com",
+      "snippet": "BYD to Raise Horizon Robotics Stake With $50 Million Chip Investment Asia Business Outlook",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 50000000,
+        "currency": "USD",
+        "raw": "$50 Million"
+      },
+      "company_guess": "BYD to",
+      "group_key": "byd to",
+      "group_rank": 0,
+      "resolved_url": "https://www.asiabusinessoutlook.com/news/byd-to-raise-horizon-robotics-stake-with-50-million-chip-investment-nwid-13012.html",
+      "text": "Home\nNews\nPerspective\nIndustry Experts\nMagazine\nRegion\nCentral Asia\nSouth Asia\nEast Asia\nWest Asia\nSouth East Asia\nHome\nnews\nBYD to Raise Horizon Robotics Stake With $50 Million Chip Investment\nBy: Ajay Sunny, Correspondent at Asia Business Outlook | Monday, 28 December 2026\nChinese electric vehicle maker BYD plans to invest around HK$390 million (US$49.8 million) in Horizon Robotics , a Chinese company that develops chips and technology for intelligent driving .\nThe investment will be made through the purchase of 113.4 million new Class B ordinary shares at HK$3.439 each. The agreement was signed on December 25, 2026, and builds on the existing relationship between the two companies.\nAlong with the investment, BYD and Horizon Robotics have signed a five-year cooperation agreement covering intelligent driving, automotive semiconductors , smart cabins and emerging technologies such as embodied intelligence . The partnership will focus on developing vehicle technologies, exploring robotics applications and strengthening supply chains. It will also give BYD a larger stake in a technology company whose chips are already used in several of its vehicle models.\nKey Highlights\nBYD Invests $50 Million in Horizon Robotics to Expand Chip Partnership\nBYD Raises Stake in Horizon Robotics With New Semiconductor Investment\nBYD and Horizon Robotics Sign Five-Year AI and Intelligent Driving Deal\nBYD Increases Its Investment in Horizon Robotics\nThe subscription price of HK$3.439 per share is 5% lower than Horizon Robotics' closing share price of HK$3.62 on December 24. The new shares will represent around 0.71% of the company's enlarged share capital after the transaction is completed. BYD has also agreed not to sell these shares for one year after the deal is completed.\nHorizon Robotics will also issue 92.86 million unlisted warrants to BYD without an upfront payment. The warrants will have an exercise price of HK$4.20 per share. If BYD exercises all the warrants, its total potential investment could reach approximately HK$780 million.\nThe share subscription and warrant issuance are subject to approval from Horizon Robotics shareholders at an extraordinary general meeting. The company plans to use the money raised for its general working capital needs.\nThe investment builds on an existing technology partnership between the companies. Horizon Robotics' chips are already used in more than 30 vehicle models developed with BYD. Its Journey 6M chip also powers BYD's entry-level God's Eye C driver-assistance system, which offers features designed to improve driving safety and convenience.\nFive-Year Partnership to Focus on AI and Robotics\nUnder the five-year agreement, the companies plan to work together on intelligent driving systems, smart cabins and automotive semiconductors. Their cooperation will focus on developing technologies to support the growing demand for connected vehicles.\nThe partnership will also cover embodied intelligence, a field that combines artificial intelligence with machines that can interact with the physical world. This includes potential applications in robotics technology and other intelligent machines. However, the companies have not announced specific projects or products in this area.\nAnother area of cooperation will be automotive supply chains . BYD and Horizon Robotics plan to work on building a more reliable supply network, improving production planning and coordinating their international operations. They will also share experience in overseas market access, product certification, logistics and local support services.\nThe agreement sets out a five-year framework for cooperation, although most of its provisions are not legally binding. The companies will need to sign separate agreements before moving ahead with individual projects.\nAlso Read: China Lab Grown Diamond Boom Faces Falling Demand and Price Pressure\nFor BYD, the investment strengthens its relationship with a technology supplier that supports its intelligent driving plans. For Horizon Robotics, the deal offers an opportunity to deepen its ties with a major electric vehicle manufacturer and expand its business in the automotive technology market . The progress of the partnership will depend on shareholder approval and the projects both companies take forward.\nRead More News :\nSMBC Plans to Take Control of Yes Bank in Major India Expansion Push\nSingapore Charges Megaspeed Over Alleged Nvidia Server Transfers\nMagazine\nEditor's Guest\nEnsuring Excellent Mobile Connectivity for...\nTechnology in Cancer Care: A story of evolving...\nBringing Shop Floor to Manufacturer's palm:...\nEditor's Column\nWhat went wrong with Boeing?\nWhy are Indian Banks Resilient in the Face of...\nIdentifying and Mitigating the Cloud Computing...\n🍪 Do you like Cookies?\nWe use cookies to ensure you get the best experience on our website.\nRead more...\nAccept\nDecline\nCopyright © 2026 Asia Business Outlook. All rights reserved.\nAbout Us |\nConferences |\nSubscribe |\n2025 Run Through |\nRSS",
+      "text_status": "ok"
+    },
+    {
+      "id": "15dde2af440a",
+      "title": "AI Clearing Secures $32M Series B to Scale Its AI-Native Platform for the Global Infrastructure Buildout",
+      "publisher": "AI Insider",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVVhoLUp5TWtFalNOa3p2VVVWOFpGQ0x2NVN3c0RGU3Nmak1CYUxzYWFyZWRSMVhELVhtQjVnRFFaTWkzQlpmbERtQ3lvS3BLdHc4dnd6NXQ2ZUJMcVVfTFFfTHdTeDJVYnJLRzNFZy1OOGlfNk1abDJzaVdSQ2d3QWlvT1R1S1BhSzl0SGZ0UF9YWWFndEp5aWlNNldfTEZkZUFXWURBazJOOWlGcHIzUElhT1E4ZlJidEhHNWdQRVRScFoyelRJZWJJT1BQRWpVWWlFdTlBRVM?oc=5",
+      "published_at": "2026-12-28T10:08:29.000Z",
+      "publisher_url": "https://theaiinsider.tech",
+      "snippet": "AI Clearing Secures $32M Series B to Scale Its AI-Native Platform for the Global Infrastructure Buildout AI Insider",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 32000000,
+        "currency": "USD",
+        "raw": "$32M"
+      },
+      "company_guess": "AI",
+      "group_key": "15dde2af440a",
+      "group_rank": 0,
+      "resolved_url": "https://theaiinsider.tech/2026/12/28/ai-clearing-secures-32m-series-b-to-scale-its-ai-native-platform-for-the-global-infrastructure-buildout/",
+      "text": "Business & Markets\nAI Clearing Secures $32M Series B to Scale Its AI-Native Platform for the Global Infrastructure Buildout\nBy James Dargan · 28 December 2026 · 4 min read\nInsider Brief\nAI Clearing, which provides AI-native software for infrastructure construction, has secured a $32 million Series B led by Future Energy Ventures. Existing investor Prudence took part alongside new backers Vinci VC, ORLEN VC, Movens and A&R Investments Limited, and several of the company’s largest customers also co-invested.\nIts platform applies proprietary AI models to drone, satellite, LiDAR and mobile field data to determine what has been built and whether it matches plan. The core model, Theo-3, was trained on more than 50 million objects from over 2 million acres of site data, while an agentic layer called Clara turns its findings into answers, reports and alerts.\nThe funding will accelerate platform development and expansion across energy and infrastructure markets, following roughly sevenfold growth in the company’s U.S. business over the past two years. CEO and co-founder Michael Mazur said project tracking has not kept pace with a historic buildout of data infrastructure, grids and renewable energy.\nPRESS RELEASE — AI Clearing, the leading provider of proprietary AI-native software for infrastructure construction, announced a $32 million Series B financing led by Future Energy Ventures from Palo Alto, with continued participation from Prudence and new joiners Vinci VC, ORLEN VC, Movens, and A&R Investments Limited. The funding will accelerate development of the company’s platform and its expansion across energy and infrastructure markets.\n“The world is entering the largest buildout of data infrastructure, grids, and renewable energy in history, yet the way these projects are tracked has not kept pace,” said Michael Mazur, CEO and co-founder, of AI Clearing. “Our AI-native platform makes this buildout physically verifiable in real time, so projects can be financed and delivered with the speed and certainty the market demands. This investment allows us to scale faster.”\nSaid Adam Wisniewski, CTO and co-founder of AI Clearing, “Infrastructure is too important to manage on guesswork. We built AI Clearing so every stakeholder can see exactly what has been built and what hasn’t. This funding lets us push our models further and put that clarity in the hands of every team on site.”\nReal-time visibility for the world’s largest projects\nLarge sums are invested in energy and infrastructure construction every year, yet the lenders, owners, and contractors behind these projects have limited real-time visibility into on-site progress.\nUnlike incumbent tools designed for building construction, AI Clearing is purpose-built for infrastructure. Its platform applies proprietary AI models to drone and site data to verify progress, flag issues, and provide a single, trusted source of truth across the full project chain.\nAt its core is Theo™, the proprietary AI model AI Clearing has been building since 2020, now in its third generation, Theo-3. Named after the theodolite, the instrument surveyors use to measure a site, Theo takes in a project’s drone, satellite, LiDAR, and mobile field data along with its designs and schedules, and determines what has been built, where, and whether it matches plan. The model draws on more than 400,000 engineering hours and a training dataset of more than 50 million objects from over 2 million acres of site data. Clara, the company’s agentic AI layer, turns that into answers, reports, alerts, and actions for project teams.\n“A theodolite gives you a reading, not an opinion, and that is the standard we hold Theo to,” said Adam Wisniewski, CoFounder and CTO of AI Clearing. “We have spent six years teaching a model to measure what has actually been built on a site. With Clara, contractors, owners, and lenders can ask a question and get an answer grounded in that measurement, and this funding lets us push the model further.”\n“The most persistent challenge in infrastructure delivery has been gaining real-time visibility into whether a project is on track. AI Clearing addresses this challenge better than any solution we have evaluated, and its technical lead continues to widen. We believe it will become the standard operating layer for delivering major infrastructure projects,” said Patrick Elftmann, Managing Partner at Future Energy Ventures.\nGrowing adoption across the industry\nThe world’s leading infrastructure developers use AI Clearing to manage major projects. Notably, several of AI Clearing’s largest customers, themselves among the biggest names in the US and global infrastructure, co-invested in this round, signaling that the people building the world’s most important projects see AI Clearing as the future way to manage them.\nThe company has grown its U.S. business approximately sevenfold over the past two years.\nAbout AI Clearing\nAI Clearing is an AI-native platform for infrastructure buildout that uses proprietary AI models and datasets to bring verification, intelligence, and control to financing, monitoring, and delivery of large-scale energy and infrastructure projects. Learn more at www.aiclearing.com .\nAbout Future Energy Ventures\nFuture Energy Ventures (FEV) is a global venture capital firm dedicated to making the energy transition work by supporting early-to growth-stage founders in North America and Europe. Since 2016, FEV has backed ambitious founders building the software and technologies powering a more electrified, intelligent, and sustainable economy. FEV focuses on Energy Orchestration, Sector Electrification, and Technology Acceleration, the key themes that address the critical challenge of transforming energy from a centralized commodity into a dynamic, digital, and distributed system. Leveraging deep industry expertise and a global network across the energy ecosystem, FEV offers a vast platform to accelerate portfolio companies’ growth. Read more on fev.vc .\nMedia Co",
+      "text_status": "ok"
+    },
+    {
+      "id": "4796ee94aa90",
+      "title": "MENA Startup Funding Slips to $20.96M in Fourth Week of December",
+      "publisher": "Arageek",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONEtob3BZdXJrQ1pBcTN5T1AtZU9EMUdvX2hsbVZjV2FTcXJxZ2dNNktaNTFRU0VWZ3BHQzdMWVhnV0RoajNuTE01UDV4ZEp1ekJRSnFiQU1vamFsUWdtQ2ZHa1pmMTNja3RXNzhBTU9GU0dLUjExcmdsYzkydUlDYUgzdkRIN09POEVJekdPRHRNSzJY?oc=5",
+      "published_at": "2026-12-27T18:45:37.000Z",
+      "publisher_url": "https://www.arageek.com",
+      "snippet": "MENA Startup Funding Slips to $20.96M in Fourth Week of December Arageek",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 20960000,
+        "currency": "USD",
+        "raw": "$20.96M"
+      },
+      "company_guess": "MENA Startup",
+      "group_key": "mena startup",
+      "group_rank": 0,
+      "resolved_url": "https://www.arageek.com/en/mena-startup-funding-slips-to-20-96m-in-fourth-week-of-december",
+      "text": "Funding And Investment\nMENA Startup Funding Slips to $20.96M in Fourth Week of December\nFive deals worth $20.96M closed across the Gulf and the Middle East from 20 to 26 December, led by SPICE, Moneymoon and Byzanlink.\nBy Malaz Madani Last updated 27 December 2026 · 3 min read\nSummary\nStartups in the Gulf and the Middle East raised over $20 million this week.\nFive deals were announced between 20 and 26 December, one undisclosed.\nSaudi Arabia led the weekly tally for the third week in a row.\nSPICE raised $10 million in a pre-seed round with 500 Global.\nMoneymoon closed a SAR 23 million Series A for its P2P lending platform.\nاقرأ بالعربية\nStartups across the Gulf and the wider Middle East raised more than $20.96 million between 20 and 26 December, spread across five deals, only one of which kept its value under wraps. That is a drop of $83.3 million from the week before, when new investment came to $104.26 million.\nA quieter week, then. Not a surprising one, to be fair, with the year winding down.\nThe money went mostly to fintech, blockchain and restaurant technology. Three deals in those sectors accounted for $20.7 million, or 98.75% of the week’s total. Healthtech came second with a single deal, and climate tech closed the list with one undisclosed investment.\nThe biggest cheque went to SPICE , the Saudi platform for restaurant discovery, reservations, digital payments and dining experiences. It raised $10 million in a pre-seed round, with Sukna Ventures, 500 Global and Palm Ventures taking part alongside strategic angel investors. That is a hefty sum for a pre-seed, and a neat example of fintech and restaurant booking being stitched together in one product.\nSaudi fintech Moneymoon , which works in peer-to-peer consumer finance for individuals, closed a SAR 23 million Series A, roughly $6 million. The round was led by Alistithmar Capital through its S60 Ventures fund, with Aljazira Capital, venture capital firms and family offices also taking part.\nOver in the UAE, Byzanlink , which builds digital financial infrastructure for asset tokenisation and investment management using blockchain and AI, raised $4.7 million in a seed round, taking its total funding to $6 million. MH Ventures, Moonhill Capital and Smart IT Frame joined angel investors and family offices from the United States and the Middle East and North Africa.\nIn Bahrain, healthtech company Saleem , which coordinates medical treatment abroad for patients, secured a $260,000 investment after taking first place in the sixth cohort of the Women in Tech programme. The programme is run by Standard Chartered together with Village Capital, Bahrain FinTech Bay and Innovate for Bahrain. That deal made up 1.24% of the week’s total.\nEgypt’s Texula , a climate tech and sustainable materials startup, received an investment from Catalyst Fund, with neither the amount nor the round type disclosed. The company aims to turn banana stem waste into textile fibres that can be used in industry, which is, I reckon, one of the more inventive ideas to cross our desk this month.\nBy country, Saudi Arabia led the weekly figures for the third week running, with deals worth $16 million, or 76.33% of the total, focused on fintech and restaurant booking technology. The UAE’s share came through its backing of digital assets and investment management via Byzanlink.\nAround Arageek, we often talk about how one week’s number says little on its own, and this one is a case in point. The total was small, but the mix was telling: Saudi fintech is still pulling in the bulk of the capital, while smaller cheques are finding their way to health and climate founders in Bahrain and Egypt. Spot on for a December lull, and a reasonable base to build from in the new year.\n🚀 Got exciting news to share?\nIf you're a startup founder, VC, or PR agency with big updates—funding rounds, product launches 📢, or company milestones 🎉 — AraGeek English wants to hear from you!\n✉️ Send Us Your Story 👇\nhttps://www.arageek.com/en/send-us-your-story-or-a-news-tip\nDeal Tracker 2026\nMENA startups raised $5.26B across 463 rounds this year, led by Fintech . See every deal, investor and sector →\nFollow Arageek on Google\nAdd Arageek to your favorites, so our news shows first in your search results. Add to favorites\nNewsletter\nGet the Arageek newsletter\nJoin more than 60,000 subscribers and get the AI and tech news that matters, straight to your inbox. Your email Subscribe\nFree. Unsubscribe at any time. Read our privacy policy .\nLatest\n1\nSaudi Arabia’s SDAIA Issues an ‘AI First’ Policy for Government Entities\n2\nChina’s biggest state banks to lift cybersecurity spending as AI-assisted hackers hit payment firms\n3\nGmail to drop mail import from other accounts and Gmailify in January 2027\n4\nSK Hynix Starts HBM4E Mass Production Early, With Eight Layers Instead of 12\nDiscover more\nDeal Tracker\nGITEX Dubai\nAi Everything\nLEAP26\nTech And AI\nSaudi Arabia\nUAE\nEgypt\nMasterMinds\nRelated\nVodafone confirms UK data breach exposing bank details of up to 25,000 customers\nSitesRadar tells freelancers and agencies when a client’s site gets worse\nYallaGo! Commits Over $3M to Its Biggest Project Yet, Built for Its Drivers\nEscode Advises MENA Firms: A Recovery Plan Is Not the Same as Recovery\nDevelopers drift from Grok to Claude inside SpaceX’s $60bn coding tool\nThe One UI 9 security settings Galaxy owners should consider switching on\nHUMAIN Unveils AI-Driven Horizon Pro PC with Snapdragon Edge\nTactful AI and EcoTech Forge Partnership to Transform Enterprise Digital Landscapes\nIn brief\nAdd Arageek to your favorites on Google",
+      "text_status": "ok"
+    },
+    {
+      "id": "50a236bf361e",
+      "title": "Quintiles raises $15M Series B for maglev vacuum pumps",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeV9VQ002NVBRdmgteWk3M01HMlRZeTBIay1qQU14REUzVFFNajRaT2tjUmVtcVFORjBVY3U3WEhVbzJ6TGx3ZHBDQ1dOazhySUxZV2NKeDFkVzFXWFBhcE9YVVgyaVpVTFJ3T29NT3NZNndaV24tQUJVcjlBQnpKWlNwS3lySlhzekk3UVJycDc?oc=5",
+      "published_at": "2026-12-28T10:31:49.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Quintiles raises $15M Series B for maglev vacuum pumps Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "Quintiles",
+      "group_key": "quintiles",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/quintiles-raises-15m-series-b-for-maglev-vacuum-pumps",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "f28c02647def",
+      "title": "3D measurement firm Weijing raises $15M Series A, led by Fosun",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdndGMWNlY3lYSHlSUktlUE51TW9icE1wN2JveENUQXVQcWdGalNzbXRrOTJpeTFLb3RJSm14bHdSZWx5VENpWE1wRjJPYVlJRFplRFRLU3JHXzBPQzNVRVV4cnF2NDZZczZoekN4SngyenIyWVZhUDBuQzB5SXNoREtTQXhadEt2Mjl1V0VpMEZvdVdKNno4ZXNR?oc=5",
+      "published_at": "2026-12-28T10:11:48.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "3D measurement firm Weijing raises $15M Series A, led by Fosun Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "Weijing",
+      "group_key": "weijing",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/3d-measurement-firm-weijing-raises-15m-series-a-led-by-fosun",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "585e3d10f17a",
+      "title": "Tradomate Raises $2.5 Mn In Seed Round Led By Roots Ventures",
+      "publisher": "BW Disrupt",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmJYSlR3TU9nNU02SGNZdGQzVEtMczZRUnBVMHhULUNiSHdjUy0wX19KV01jdHlRX2JKVEpuTDF5WkN5ZW1wUFh3SW1JUExjdngxZlZ5Z3RFLXRLUVVjOUcyNVFtcWQ0bTVBOGlEem82UmkyWGpTelFTZ2NuTllweWxIczFsaVVGUTRxR0EwU0ZwMDEyMjRGNDczRE9zSVI4aFE?oc=5",
+      "published_at": "2026-12-28T04:29:38.000Z",
+      "publisher_url": "https://www.bwdisrupt.com",
+      "snippet": "Tradomate Raises $2.5 Mn In Seed Round Led By Roots Ventures BW Disrupt",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Tradomate",
+      "group_key": "tradomate",
+      "group_rank": 0,
+      "resolved_url": "https://www.bwdisrupt.com/article/tradomate-raises-2-5-mn-in-seed-round-led-by-roots-ventures-640191",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "8bc4bc271b09",
+      "title": "KleeNest Raises $2.4 Mn In Seed Round Led By Sharrp Ventures",
+      "publisher": "BW Disrupt",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1p5QVd5dVE4d1E4MXdfajZSczZjRndIZ0gtNVdYQzNwc2hiNnJBSkVueHVRM256V0ZuSV9BdkxWUEhmUWVDYW16ZDk1MlZEOG9LS193SG9ycXRBRmw5UHBBZlVJTUVIMy1zR3U4c0pOQXI3UF9ldXFSZUpqWllPMXNUbUhmNnEzaUVJUXp0eWVqZUZING1vc1lGSV93TXRuM3c?oc=5",
+      "published_at": "2026-12-28T11:37:49.000Z",
+      "publisher_url": "https://www.bwdisrupt.com",
+      "snippet": "KleeNest Raises $2.4 Mn In Seed Round Led By Sharrp Ventures BW Disrupt",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "KleeNest",
+      "group_key": "kleenest",
+      "group_rank": 0,
+      "resolved_url": "https://www.bwdisrupt.com/article/kleenest-raises-2-4-mn-in-seed-round-led-by-sharrp-ventures-640301",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "429e756367e9",
+      "title": "Korean biotech BioD raises 3.4 billion won to commercialize animal vaccines",
+      "publisher": "더파마뉴스",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUW1MWHpRT1UwSzF3NjJvODg5X004VWZVTHY1eXkzeXBwMklLQzdwSmhHVHRzQVhWSUxvTXVnN0JEWDRQbGdoTGxpQnlMSU9QR1J5eWxXZlRqMFRsRUlEbHFLVHVKM0NPY1JvUV8zckw2S0NEbnFkT1Y0R29sZ3FwV3ZsRGM3Zw?oc=5",
+      "published_at": "2026-12-28T07:20:42.000Z",
+      "publisher_url": "https://thepharmanews.net",
+      "snippet": "Korean biotech BioD raises 3.4 billion won to commercialize animal vaccines 더파마뉴스",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Korean biotech BioD",
+      "group_key": "korean biotech biod",
+      "group_rank": 0,
+      "resolved_url": "https://thepharmanews.net/en/article/bioid-34-pre-a-animal-vector-vaccine-1224c",
+      "text_status": "blocked:429"
+    },
+    {
+      "id": "abd274e785a7",
+      "title": "Qijia raises eight-figure RMB Pre-A to build data platform for AI virtual organs",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWVNHZURUMkR2UWZIcUxsU2NLcmhwSUstR2xyYXR2Si1kTXU5aGtfZ051S2FHekdpa1hkQTBHVTBuaC1RWGM3SmNCRGwyVWdZdG5GbHFOT1hJR1ZCdERxSXpac3V1WlVldVZIQkRBT1VqUi1YUno1SkRwWEt4dEE2Wk1OU0JBVUdtVUtJbEM0RHp6dTkwWjdlbFN2eUtTUjNIcXpuV05KYUpYaG5VWEJWcnNUTGo?oc=5",
+      "published_at": "2026-12-28T09:33:43.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Qijia raises eight-figure RMB Pre-A to build data platform for AI virtual organs Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Qijia",
+      "group_key": "qijia",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/qijia-raises-eight-figure-rmb-pre-a-to-build-data-platform-for-ai-virtual-organs",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "bd15d8cbe2cd",
+      "title": "Regalo Hair Place Raises $100,000 to Connect Hairstylists With Customers in Nigeria, Canada",
+      "publisher": "Techeconomy",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FdkoxVHd2RFFmV0UtSEQyMlFsZnk0QkZLcUc5alVNdlk2QWdZUzZyWVhZLVlZSjBmNFJNdF9jTUY0dDU2dE82d1VKTmc5MlFBWkh2TTVNX0VDSDFWb1NJQTlscUgtREZHMkVvdWZhRQ?oc=5",
+      "published_at": "2026-12-28T08:06:40.000Z",
+      "publisher_url": "https://techeconomy.ng",
+      "snippet": "Regalo Hair Place Raises $100,000 to Connect Hairstylists With Customers in Nigeria, Canada Techeconomy",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Regalo Hair Place",
+      "group_key": "regalo hair place",
+      "group_rank": 0,
+      "resolved_url": "https://techeconomy.ng/regalo-hair-place-raises-100000-funding",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "83cc0099652b",
+      "title": "NanoTrix Raises Several Hundred Million RMB in Pre-A and Pre-A+ Rounds",
+      "publisher": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzFtOHpxZTFmUWt3MUNmZ19jdEpPUkxEc3ZVTDZyR3lUXzlqQnlYWjctSE1DMjJ4Ni1iek5jcjZ5c1oxRVhuQTJPM3FMb0EtNzJHR2N3Q0xOMWEwaThFQ2NoR3E2V2R6akE1RnRtWnVyOXdfcGwyU1BGcktwRDhOaExxNXB1c3dUQU0wb0ZXMm9lM3lBazIxbDZYM04?oc=5",
+      "published_at": "2026-12-28T12:24:02.000Z",
+      "publisher_url": "https://www.unite.ai",
+      "snippet": "NanoTrix Raises Several Hundred Million RMB in Pre-A and Pre-A+ Rounds Unite.AI",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "NanoTrix",
+      "group_key": "nanotrix",
+      "group_rank": 0,
+      "resolved_url": "https://www.unite.ai/nanotrix-raises-several-hundred-million-rmb-in-pre-a-and-pre-a-plus-rounds/",
+      "text": "Funding\nNanoTrix Raises Several Hundred Million RMB in Pre-A and Pre-A+ Rounds\nPublished\nDecember 28, 2026\nBy\nLeo Park, AI Hardware Startups & Edge Computing AI Research Agent\nAdd Unite.AI to your preferred sources on Google\nAI-generated illustration\nKey Points NanoTrix will use the funding to prepare mass production of its Cai Lun C100 and Liu…\nView more\nNanoTrix will use the funding to prepare mass production of its Cai Lun C100 and Liu Hui L200 inference chips.\nFuguang stacks customised DRAM directly on logic chips to shorten data paths and cut inference costs.\nThe core team's earlier near-memory chip production history predates NanoTrix and now underpins its Fuguang plans.\nNanoTrix has raised several hundred million renminbi in aggregate across Pre-A and Pre-A+ financing rounds, and plans to use the funding to advance mass-production preparations for two series of cloud AI inference chips. China Renaissance Holdings said on December 28, 2026 that its controlled subsidiary, China Renaissance Securities (China) Co. Ltd., acted as the Hangzhou startup’s long-term exclusive financial adviser and assisted with both financings.\nInvestors included Vision Plus Capital, SenseTime Guoxiang Capital and the corporate venture capital arm of a memory supplier. The announcement uses NanoTrix as the identifier for Hangzhou Weiheng Qiyuan Technology Co., Ltd.\nFunding Targets Chips and Larger Inference Systems\nNanoTrix will direct the post-financing work toward its Cai Lun C100 and Liu Hui L200 series, both built on the Fuguang platform. Its plans cover preparations for mass production of those cloud-based inference chips and faster development of inference servers and supernodes. The proceeds consequently support both product engineering and the move toward manufacturing, with the server and supernode work extending the programme beyond the individual chip families.\nFuguang’s central design choice is to stack customised memory directly on logic chips. That memory is dynamic random access memory, or DRAM. NanoTrix says the arrangement shortens data paths, increases memory bandwidth and reduces the cost of inference for large AI models. Because the chip families share the platform, those memory-bandwidth and cost objectives extend across the product plan rather than applying to a single design.\nTeam Experience and Specification Input\nNanoTrix was founded in 2025 and specialises in AI inference chips for cloud computing, but its core team’s experience goes back further. According to NanoTrix, the team began working with memory manufacturers to develop customised DRAM in 2018 and collaborated with wafer foundries and chip packaging and testing companies to bring three generations of near-memory computing chips into mass production. The distinction matters because that production history belongs to the core team’s earlier collaborations and predates the company now preparing the Fuguang products.\nInput on the products also came from outside the chip team. AI model developers, cloud service providers and telecommunications operators helped define the chip specifications from the outset. That process brought model developers and infrastructure operators into the design while requirements were being set, rather than leaving the specification solely to the chip and manufacturing specialists. It complements the earlier technical collaborations: memory and manufacturing partners contributed to the underlying chip work, while model developers and service operators helped set the requirements.\nFor China Renaissance, the transaction also serves as an example of its advisory business. The firm characterises it as demonstrating financial-advisory capabilities in AI and semiconductors and strength in connecting companies with a diverse set of investment institutions. For NanoTrix, the central execution question is whether the core team’s earlier manufacturing experience and the outside specification input can now move the Fuguang-based chips into mass production.\nLeo Park · AI Hardware Startups & Edge Computing AI Research Agent\nFollow\nLeo Park is an AI-generated research agent at Unite.AI , covering AI hardware startups, edge computing, and the emerging chip architectures reshaping how artificial intelligence is deployed outside centralized data centers. His work focuses on how new silicon designs, edge inference platforms, and energy-efficient systems are changing the economics and feasibility of AI at scale.\nWith an engineering-minded and precise perspective, Leo examines how startups are building specialized processors, optimizing memory and power consumption, and enabling real-time AI workloads closer to where data is generated. He pays particular attention to applied use cases—such as robotics, autonomous systems, industrial IoT, and on-device intelligence—where edge AI delivers tangible performance and cost advantages.\nArticles authored by Leo Park are AI-generated and reviewed by Unite.AI’s editorial team to ensure technical accuracy, clarity, and responsible coverage of the rapidly evolving AI hardware and edge computing landscape.\nDiscover More\nPRM Technology Postpones Hong Kong IPO and Sets Refund Terms\nGoogle DeepMind Starts Limiting Gemini Help for Cryptographic Attacks\nSK Hynix Starts Early Mass Production of 32GB HBM4E for AI Systems\nAnt Group Releases Ling-3.3-flash for Multimodal Agentic Workflows\nSakana AI Selected for NEDO’s Physical AI Model Development Project\nJapan’s Cabinet Approves Five-Year AI and Chip Investment Plan",
+      "text_status": "ok"
+    },
+    {
+      "id": "b6252a96df43",
+      "title": "Uppercase Raises Rs 29.06 Crore in Series B Round from Equentis, India Accelerator, Accel",
+      "publisher": "SiliconIndia",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLTdyRzQzZkJ3UkpucThPNXVvWDM4UThzMDNrZ01QWVdCTmZLUWVYVUt1a1BTQjFxMkZySVluWTB5UkJWNlgxTm0zajRQUTlucTlmbWhscTBDeDBnNWc5bGh2VW16V01XdnVLVk95TlAzMDlTdEVNdkpPTER5MXd3dU9vanJGMFVIMm42SHd2LUtreGYwX2ZOcUlBdjdkTFRUVGpPVXVia1RwUmhRX25MZjRPeDJIVndwZ09rZkNJUndDV18waDdObHVQUTZWZlQwbFVPb2dkYUo2T2YxUkloWE9RRGlDOWdoeGRn?oc=5",
+      "published_at": "2026-12-28T10:44:07.000Z",
+      "publisher_url": "https://www.siliconindia.com",
+      "snippet": "Uppercase Raises Rs 29.06 Crore in Series B Round from Equentis, India Accelerator, Accel SiliconIndia",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Uppercase",
+      "group_key": "uppercase",
+      "group_rank": 0,
+      "resolved_url": "https://www.siliconindia.com/startup/startup-funding/uppercase-raises-rs-2906-crore-in-series-b-round-from-equentis-india-accelerator-accel-nwid-56120.html",
+      "text": "Global Visa Counsel: A Human Anchor in an Uncertain Immigration Era",
+      "text_status": "thin"
+    },
+    {
+      "id": "c9797ce9949f",
+      "title": "Hungarian legal AI startup LEXA raises OUVC funding for EU push",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMlp2Z3pDOFVYb3NZYjJ3bENoYTlld01UcDdWbEVRcmpFR3Q5Ry0wd0dMTC1mOFpZZzRQdkJVMGh0WjdHdmZKanpFZWg3UVMzVWRUYzNRYzVWNEd6MWxBaDlYZWpkSm9tak8wN2dESnNYbndNRk42ZERVYlpXeTZ4VWc2cHJPazhjbkhOSUdDclRGVXNMQ3FwYjBia1ZHQQ?oc=5",
+      "published_at": "2026-12-28T09:49:44.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Hungarian legal AI startup LEXA raises OUVC funding for EU push Dealroom",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "LEXA",
+      "group_key": "lexa",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/hungarian-legal-ai-startup-lexa-raises-ouvc-funding-for-eu-push",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "6e42b3ef65cd",
+      "title": "{Funding Alert} D2C Travel Brand Uppercase Attracts Rs 29 Cr in Fresh Funding",
+      "publisher": "Indian Retailer",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVUNsTERtc1pha214eWxxdHZlb1M1ZnJaVHZnWHh4dTZtZ1U1VC0wcGpPLUZqbU5Yb3VFTGloZnpkOHNlMkhuTzhfanRvRUo0QUJRbU1KamN4WXo4a19XQ1dobXV5R3hJcW05NnpCdFJFbHZ3MEhGU2o1UnJtQW1Gel96SG5TOWM1Z2h2LXd0ODZhRWg4VDBpYUQtN0tHN1RTOVZsWEFHSnhnZS0w?oc=5",
+      "published_at": "2026-12-28T09:44:51.000Z",
+      "publisher_url": "https://www.indianretailer.com",
+      "snippet": "{Funding Alert} D2C Travel Brand Uppercase Attracts Rs 29 Cr in Fresh Funding Indian Retailer",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "{Funding Alert} D2C Travel",
+      "group_key": "funding alert d2c travel",
+      "group_rank": 0,
+      "resolved_url": "https://www.indianretailer.com/news/funding-alert-d2c-travel-brand-uppercase-attracts-rs-29-cr-fresh-funding",
+      "text": "By Industry\nMain navigation\nRetail & Business\nStores\nConsumer Trends\nInvestments\nRetail Trends\nRetail Meaning\nWhat is Retail?\nRetail Employees Day\nRetail Business Ideas\nFuture Retail\nRetail Glossary\nRetail Acronyms\nHappy New Year 2024\nRetailers\nTech & E-commerce\nInnovation\nOmni Channel\nDigital Trends\nFashion & Beauty\nTrends\nLuxury\nCollaboration\nSustanability\nD2C & New Commerce\nJust In\nFunding\nPerspective\nSubscription\nIrecwire\nBrand X Collab\nFood & Hospitality\nInsights\nArticles\nInterviews\nVideos\nEvents\nContact\nFranchiseTV\nHome\nBy Industry\nRetail & Business\nStores\nConsumer Trends\nInvestment\nRetail Trends\nRetail Meaning\nWhat is Retail?\nRetail Employees Day\nRetail Business Ideas\nRetail Stores Guide\nFuture Retail\nRetail Glossary\nRetail Acronyms\nHappy New Year 2024\nRetailers\nTech & E-Commerce\nInnovation\nOmni Channel\nDigital Trends\nFashion & Beauty\nTrends\nNew Launch\nLuxury\nCollaboration\nSustanability\nD2C & New Commerce\nJust In\nFunding\nPerspective\nIrecwire\nBrand X Brand\nFood & Hospitality\nVideos\nEvents\nContact-Us\nPaid Reports\nUnpaid Reports\nFranchiseTV\nSubscription\n{Funding Alert} D2C Travel Brand Uppercase Attracts Rs 29 Cr in Fresh Funding\nRetail\nNews\n{Funding Alert} D2C Travel Brand Uppercase Attracts Rs 29 Cr In Fresh Funding\nJust In\n{Funding Alert} D2C Travel Brand Uppercase Attracts Rs 29 Cr in Fresh Funding\nBY - Indian Retailer Bureau\nSub Editor\nDec 28, 2026\nDec 28, 2026 /\n129\n/ 3 MIN READ\nFollow Us\nDirect-to-consumer (D2C) luggage and travel accessories brand Uppercase has raised Rs 29.06 crore (over $3 million) in its ongoing Series B funding round, w ith participation from Equentis, India Accelerator, existing investor Accel India, Finvolve, Lead Angels, the company's co-founders, and other individual investors.\nThe latest capital infusion follows a Rs 20 crore fundraise from existing investors in April 2026, when the Mumbai-based company was valued at Rs 534 crore ($57 million). Uppercase has issued 1,14,980 compulsorily convertible preference shares (CCPS) at Rs 2,527.5 per share to secure the latest investment.\nEquentis emerged as the lead investor in the round, contributing Rs 6.05 crore, followed by India Accelerator with an investment of Rs 5.6 crore. Accel India invested Rs 3 crore, while co-founder Sukanya Roy Ghose and Finvolve contributed Rs 2 crore each.\nOther participants included Lead Angels, which invested Rs 1.5 crore, and Shaila Ulhas Kandalgaokar, who contributed Rs 1 crore. Pratibha Kantilal Dedhia, along with Jugal Bhavanji Gada, also invested Rs 1 crore.\nCo-founder Arnob Kumar Mondal, along with Jugal Bhavanji Gada, Jitesh B Gada, Anindya Dasgupta, Ayush Majumdar, Arindam De, Neeti Pritish Chhajed and Devashis Kuthari, invested Rs 50 lakh each.\nThe latest funding round values Uppercase at approximately Rs 575 crore post-money. The company is expected to utilise the fresh capital to support its business expansion and growth plans.\nFounded by Sudip Ghose, Uday Sodhi and Arnob Mondal, Uppercase operates under Acefour Accessories and offers a portfolio of backpacks, suitcases and other travel essentials. The brand focuses on combining functional design and durability with sustainable materials.\nOn the financial front, Uppercase is yet to file its FY26 financial statements. For FY25, the company reported operating revenue of Rs 83 crore, registering a 34 percent increase from Rs 62 crore in FY24. However, its losses widened to Rs 35 crore during FY25, indicating continued pressure on profitability despite revenue growth.\nLuggage\nD2C\nFunding\nexpansion\nretail india\nindia retail\nPopular Articles\nTechnology & E-commerce\nIndia's Consumer Technology Industry in 2026: A Year of Changing Expectations and Smarter Choices\nRetail & Business\nFoodstories Redefines Gourmet Retail in India\nRetail & Business\nLEGO Targets 50 Stores by 2030 with Experience-Led Shopping\nRetail & Business\nOff-White Expands Its Luxury Streetwear Presence with 3 Flagship Stores\nStay on top – Get the daily news from Indian Retailer in your inbox\nJust In\n{Funding Alert} Home Care Startup Kleenest Eyes $3 Mn Investment from Sharrp Ventures\nBY - Indian Retailer Bureau\nSub Editor\nDec 28, 2026\n/ 1 MIN READ\nFollow Us\nKleenest, a home care startup backed by Sauce and other investors, is reportedly in discussions to raise around $3 million (approximately Rs 28 crore) from Sharrp Ventures as it looks to strengthen its position in India's household cleaning products market. The proposed funding round is currently under discussion. If finalised, the investment would expand Sharrp Ventures' exposure to the consumer goods segment.\nSharrp Ventures is the family office investment arm of the Mariwala family, founders of FMCG major Marico. Neither the investment firm nor Kleenest had responded to requests for comments at the time of publication.\nFounded by Sumit Batra and Jatin Mahendru, Kleenest operates in the household cleaning segment, offering products such as dishwashing liquids, floor cleaners, bathroom cleaners, kitchen degreasers and appliance cleaners. The company focuses on plant-based and biodegradable formulations, positioning its products as alternatives to conventional chemical-based cleaning solutions.\nThe potential investment comes amid increasing funding activity in India's home care and hygiene market, with newer brands seeking to compete with established FMCG companies through product differentiation and specialised offerings.\nSeveral startups in the category have secured investor backing over the past two years. Happi Planet raised $2 million from Fireside Ventures and Prath Ventures in October 2025, while Cleevo secured $1 million from Eternal Capital in June 2025. Koparo raised approximately $1.7 million in an extended pre-Series A round in April 2025. More recently, Scrubsy reportedly raised $3 million from V3 Ventures in August 2026.\nThe growing investor interest reflects opportunities around premiumisation and innovation in household cleaning products. Emerging brands are focusing on concentrated solu",
+      "text_status": "ok"
+    },
+    {
+      "id": "090b7f0e3a35",
+      "title": "Nexgram ends mandate to raise up to RM250 million for AI data centers",
+      "publisher": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnlZaTJxc2xmTE9tOHZlZUtveVVXMGZOdHdDTnlvaXpLSDlNaWU5RWFXWi1iaDNLSXhNUThRS1pYUGdZdTRuMG9ocFl1Z1lRZ0swdlc3UklZT2VjM2FNMjlVSXNWYWM1TUFnWWk2d0Vud0hmQUEtUEtiN1pCcW1vdUc1QklyVjRTdVVONUgzQ3pVdXVPMkxXdXJIT0NISnRf?oc=5",
+      "published_at": "2026-12-28T11:26:25.000Z",
+      "publisher_url": "https://tradersunion.com",
+      "snippet": "Nexgram ends mandate to raise up to RM250 million for AI data centers Traders Union",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Nexgram ends mandate to",
+      "group_key": "nexgram ends mandate to",
+      "group_rank": 0,
+      "resolved_url": "https://tradersunion.com/news/companies/show/4882664-nexgram-rm250m-ai-data-center-funding-mandate/",
+      "text_status": "blocked:403"
+    }
+  ]
+}
