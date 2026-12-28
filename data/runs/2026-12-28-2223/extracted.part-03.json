@@ -1,0 +1,265 @@
+{
+ "run_date": "2026-12-28-2223",
+ "extractor": "claude-code routine",
+ "notes": "Part 3: 1 web lookup (Aniai HQ; sources conflict NYC vs Seoul, treated as dual-HQ US). Beinsure/Uppercase/SomebodyMakeIt are below $15M.",
+ "rows": [
+  {
+   "group_key": "power construction",
+   "candidate_ids": [
+    "3969d58737c7"
+   ],
+   "company": "Power Construction",
+   "website": null,
+   "amount_usd": 20000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-28",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Chicago",
+   "hq_state": "IL",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "No AI/ML claim in the source.",
+   "description": "Family-owned Chicago construction firm investing in its own expansion.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "$20 million in an expansion",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.chicagoconstructionnews.com/power-construction-announces-20-million-expansion-in-chicago-adding-50-jobs/"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-28-2223"
+  },
+  {
+   "group_key": "california medtech",
+   "candidate_ids": [
+    "a4079a9619e6"
+   ],
+   "company": "Archimedes",
+   "website": null,
+   "amount_usd": 16000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-28",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": "CA",
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Medical device; no AI claim.",
+   "description": "California medtech developing the Barostent.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "Archimedes raised $16 million",
+    "round": "$16 million Series B for Barostent",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://shattered.io/california-medtech-two-fda-clearances-16m-series-b-capstan-galleri-dec-28/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-28-2223"
+  },
+  {
+   "group_key": "robot grill maker",
+   "candidate_ids": [
+    "11799f189d89"
+   ],
+   "company": "Aniai",
+   "website": null,
+   "amount_usd": 15000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series A",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-28",
+   "lead_investors": [],
+   "investors": [
+    "DI Dongil"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Robotic AI cooking grill; tagged Artificial Intelligence.",
+   "description": "Robotic grill for restaurants; Series A with DI Dongil and a DI Robotics joint venture for mass production.",
+   "confidence": 0.65,
+   "evidence": {
+    "amount": "$15 million Series A round",
+    "round": "Series A round",
+    "lead": null,
+    "investors": "DI Dongil invested in the round"
+   },
+   "source_urls": [
+    "https://www.fastcasual.com/news/robot-grill-maker-aniai-fires-up-mass-production-with-15m-raise/",
+    "https://dealroom.co/news/183559-aniai-raises-15m-series-a-to-mass-produce-cooking-robots-with-di-dong-il/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-28-2223"
+  },
+  {
+   "group_key": "beinsure",
+   "candidate_ids": [
+    "c4066def9421"
+   ],
+   "company": "Beinsure",
+   "website": null,
+   "amount_usd": 1000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-28",
+   "lead_investors": [],
+   "investors": [
+    "Finance Media",
+    "Oleg Parashchak"
+   ],
+   "hq_city": "New York",
+   "hq_state": "NY",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Builds an AI-powered insurance intelligence platform.",
+   "description": "B2B insurance media moving to an AI-powered intelligence platform.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "$1 mn in Pre-Seed and Seed funding",
+    "round": "Pre-Seed and Seed funding",
+    "lead": null,
+    "investors": "Finance Media , a strategic investor in Beinsure, and angel investor Oleg Parashchak"
+   },
+   "source_urls": [
+    "https://www.freep.com/press-release/story/286283/beinsure-raises-1-mn-to-build-ai-powered-insurance-and-investment-intelligence-platform/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-28-2223"
+  },
+  {
+   "group_key": "somebodymakeit",
+   "candidate_ids": [
+    "5cc9fa43e76b"
+   ],
+   "company": "SomebodyMakeIt",
+   "website": null,
+   "amount_usd": 668000,
+   "amount_disclosed": true,
+   "currency_note": "EUR 570K converted at ~1.17",
+   "round_type": "Seed",
+   "stage_bucket": "Seed",
+   "announced_date": "2026-12-28",
+   "lead_investors": [],
+   "investors": [
+    "Innovation Norway",
+    "Peter Vesterbacka",
+    "Random Ventures",
+    "Kustaa Valtonen",
+    "Parepak Finland Oy",
+    "Jacob Dalborg"
+   ],
+   "hq_city": "Oslo",
+   "hq_state": null,
+   "hq_country": "NO",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Uses AI to match IP owners with manufacturers.",
+   "description": "Oslo licensing and distributed manufacturing platform.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "570,000 euros",
+    "round": "seed capital",
+    "lead": null,
+    "investors": "Innovation Norway alongside seasoned angel syndicates across Finland, Sweden, and Norway. Key investors include Angry Birds co-founder Peter Vesterbacka , Random Ventures , Kustaa Valtonen , Parepak Finland Oy , and Jacob Dalborg"
+   },
+   "source_urls": [
+    "https://n24.com.tr/en/technology/somebodymakeit-raises-570k-to-scale-ai-licensing-platform-924"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-28-2223"
+  },
+  {
+   "group_key": "uppercase",
+   "candidate_ids": [
+    "e1a3e03147b9",
+    "4bdcac7cbbbc"
+   ],
+   "company": "Uppercase",
+   "website": null,
+   "amount_usd": 3500000,
+   "amount_disclosed": true,
+   "currency_note": "Rs 29.06 crore, article says a little over $3 million",
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-28",
+   "lead_investors": [
+    "Equentis"
+   ],
+   "investors": [
+    "Equentis",
+    "India Accelerator",
+    "Accel"
+   ],
+   "hq_city": "Mumbai",
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "No AI/ML claim in the source.",
+   "description": "Premium Indian luggage and travel accessories brand.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Rs 29.06 crore, a little over $3 million",
+    "round": "Series B",
+    "lead": "led by Equentis",
+    "investors": "Equentis wrote the largest cheque at Rs 6.05 crore and India Accelerator put in Rs 5.6 crore. Existing backer Accel"
+   },
+   "source_urls": [
+    "https://bharatfast.com/english/start-up/funding/uppercase-raises-29-crore-series-b/39344/"
+   ],
+   "exclude_reason": null,
+   "run_date": "2026-12-28-2223"
+  },
+  {
+   "group_key": "as",
+   "candidate_ids": [
+    "968bd3969bda"
+   ],
+   "company": "As AI raises cyber risks",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-28",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "No AI/ML claim in the source.",
+   "description": "Explainer article on AI cyber risk, not funding.",
+   "confidence": 0.95,
+   "evidence": {
+    "amount": "As AI raises cyber risks for financial firms",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://m.economictimes.com/tech/artificial-intelligence/as-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-consumers/articleshow/137112889.cms"
+   ],
+   "exclude_reason": "not-funding",
+   "run_date": "2026-12-28-2223"
+  }
+ ]
+}
