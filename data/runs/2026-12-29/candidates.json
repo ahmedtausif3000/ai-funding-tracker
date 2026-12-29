@@ -1,0 +1,1292 @@
+{
+  "run_date": "2026-12-29",
+  "generated_at": "2026-12-29T12:33:24.322Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 45
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 64
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 61
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 41
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 3
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 27
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 9
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 11
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 26
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 51
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 35
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 40
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 724,
+    "prefiltered": 98,
+    "dropped": {
+      "not_funding": 216,
+      "no_ai_hint": 108,
+      "below_min": 105,
+      "fund_close": 2,
+      "seen": 71,
+      "duplicate_link": 115,
+      "known_round": 50,
+      "noise": 9
+    },
+    "groups": 54,
+    "selected_groups": 22,
+    "candidates": 48,
+    "articles_fetched": 13,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "robbyant",
+      "company_guess": "Robbyant",
+      "amount_hint_usd": 840000000,
+      "candidate_ids": [
+        "91a7534f0bc8",
+        "5806e25d52b5",
+        "bf5699d105b3",
+        "5baa1b165998",
+        "406b55dd82d2",
+        "d108b2d6786a",
+        "8b401a11d826",
+        "c43e590d586a",
+        "1a5ff00aea5a",
+        "ffb751ee4c6f",
+        "4bd8ebc20caa",
+        "6b920994c491",
+        "6e3af9b80acb",
+        "31d7eed78f11",
+        "72ecb54beb11",
+        "2c2c8128d1b1",
+        "652acc3ac68f",
+        "766b029a0850",
+        "4da8b1d48cd5",
+        "31095f0de79f",
+        "88f8b19274a0",
+        "63a077539f7f",
+        "2a28cc12274a",
+        "c8553e06cef4",
+        "46156fabc4e5",
+        "ddc504ebd2aa",
+        "50b4c010db6e"
+      ]
+    },
+    {
+      "key": "ant group founded",
+      "company_guess": "Ant Group-Founded AI",
+      "amount_hint_usd": 840000000,
+      "candidate_ids": [
+        "270e3137dac8"
+      ]
+    },
+    {
+      "key": "alpha trains",
+      "company_guess": "Alpha Trains",
+      "amount_hint_usd": 760000000,
+      "candidate_ids": [
+        "589160e44494"
+      ]
+    },
+    {
+      "key": "french battery developer",
+      "company_guess": "French battery developer",
+      "amount_hint_usd": 225000000,
+      "candidate_ids": [
+        "c9829eabf389"
+      ]
+    },
+    {
+      "key": "kaigenes 55m series b",
+      "company_guess": "Kaigene’s $55M Series B",
+      "amount_hint_usd": 55000000,
+      "candidate_ids": [
+        "d09d58949e44"
+      ]
+    },
+    {
+      "key": "algorhythm",
+      "company_guess": "Algorhythm",
+      "amount_hint_usd": 48000000,
+      "candidate_ids": [
+        "c49fe7852f86"
+      ]
+    },
+    {
+      "key": "sailu medical",
+      "company_guess": "Sailu Medical",
+      "amount_hint_usd": 44900000,
+      "candidate_ids": [
+        "7840d83dbdaf"
+      ]
+    },
+    {
+      "key": "maimai",
+      "company_guess": "Maimai",
+      "amount_hint_usd": 35900000,
+      "candidate_ids": [
+        "c076eea29a2d"
+      ]
+    },
+    {
+      "key": "chiles kauel",
+      "company_guess": "Chile's Kauel",
+      "amount_hint_usd": 28000000,
+      "candidate_ids": [
+        "5ef5eb67f4b0"
+      ]
+    },
+    {
+      "key": "h2corporation",
+      "company_guess": "H2Corporation",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "ac542781c97b"
+      ]
+    },
+    {
+      "key": "ant group robotics",
+      "company_guess": "Ant Group robotics",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "81182d66fb68"
+      ]
+    },
+    {
+      "key": "startview",
+      "company_guess": "Startview",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "43b769ca78b3"
+      ]
+    },
+    {
+      "key": "ant lingbo",
+      "company_guess": "Ant Lingbo",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "585e0a7f1977"
+      ]
+    },
+    {
+      "key": "seoul national university spinout",
+      "company_guess": "Seoul National University Spinout",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "19028303f8aa"
+      ]
+    },
+    {
+      "key": "amd partner mangoboost",
+      "company_guess": "AMD partner MangoBoost",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "2dd40f8a3410"
+      ]
+    },
+    {
+      "key": "parabellum",
+      "company_guess": "Parabellum",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "401b9fc1d859"
+      ]
+    },
+    {
+      "key": "nexgram subsidiary issues 30 day",
+      "company_guess": "Nexgram Subsidiary Issues 30-Day",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "7aa7fef31901"
+      ]
+    },
+    {
+      "key": "karky issues memo",
+      "company_guess": "Karky Issues Memo",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "cd3d40e833f6"
+      ]
+    },
+    {
+      "key": "agmo",
+      "company_guess": "AGMO",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "15a19ad1dad5"
+      ]
+    },
+    {
+      "key": "chinas humanoid race heats",
+      "company_guess": "China's Humanoid Race Heats",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "cf96501071bb"
+      ]
+    },
+    {
+      "key": "kleenest",
+      "company_guess": "KleeNest",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "9c5e04b37d06"
+      ]
+    },
+    {
+      "key": "evraid",
+      "company_guess": "EVRaid",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "e3dc718c9560"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "91a7534f0bc8",
+      "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+      "publisher": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5",
+      "published_at": "2026-12-29T07:26:36.000Z",
+      "publisher_url": "https://www.reuters.com",
+      "snippet": "Ant Group-founded AI firm Robbyant raises $840 million in funding round Reuters",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840 million"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 0,
+      "resolved_url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
+      "text_status": "blocked:401"
+    },
+    {
+      "id": "5806e25d52b5",
+      "title": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion",
+      "publisher": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUtTbTVXSHBRZHlrRmFJalFYRGFST2VzWGJpSzRVb1JxR0xMV3NxRXdQZUxybUxNRlVSNU9TVXpINVN6SFM4UTdPOVdhOU54Mk45RVcwcmlSTVNDRXJlM2p2QUFTQzhKOW8yaVBEQUloXzZpWVN4cEpEdkR0VExGQTVYVFQ3ZFBraXlaM3Y2RWlza1JhNUZweVpfSTRuX3A5ZjNocXk3bWZZUHJjUFVJ?oc=5",
+      "published_at": "2026-12-29T07:17:00.000Z",
+      "publisher_url": "https://www.bloomberg.com",
+      "snippet": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion Bloomberg",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 898000000,
+        "currency": "USD",
+        "raw": "$898 Million"
+      },
+      "company_guess": "Ant Unit Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "bf5699d105b3",
+      "title": "Robbyant Raises RMB 6B Series A to Advance Embodied AI Models",
+      "publisher": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2I2MFZfcDZKaHJ0OHdnTk15VFAtVWhmdDR2aDk0UUZZV0t5YjdZVU1qMy1GSHRaX0E3eFFqSWZMOE9CanE3Mm5wUHl5OGRWNklaUnlBaktzdUhuOHZJLUdTaHpFZnZjR0hHbzZXbTZ0R3I2ZUdUOWlTMnEtMzdFWXpTQkZfc09NVnJB?oc=5",
+      "published_at": "2026-12-29T02:28:07.000Z",
+      "publisher_url": "https://www.unite.ai",
+      "snippet": "Robbyant Raises RMB 6B Series A to Advance Embodied AI Models Unite.AI",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "5baa1b165998",
+      "title": "Chinese robot AI startup Robbyant raises $840m series A",
+      "publisher": "Tech in Asia",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2lQa3UwT1BKOFcwNEJSSEFwSTF4azlSdFk1dlpYclpwQi1mYUtPbFdWZzd3bnNJbUEyTUlPNjVPX2kwNEVMV3pWMjJKQjN6TGt2UURWQXJrSnphUGs3QVR5elVncGwtR3lIX0s1a3RvY3poS083eUNRaTdkZHdpdEE0dE9sMHAyS3Q2Rg?oc=5",
+      "published_at": "2026-12-29T02:50:00.000Z",
+      "publisher_url": "https://www.techinasia.com",
+      "snippet": "Chinese robot AI startup Robbyant raises $840m series A Tech in Asia",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840m"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "406b55dd82d2",
+      "title": "Robbyant Raises $898 Million Series A To Advance Robotics With Robot AI Models",
+      "publisher": "Ventureburn",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JQW93NmFTcXFUVjZ6ZHU2b0d2Z1BDZlJvMXdycjNxWjZsWjQ2dUMxTkJjSE42bHJXbUxmckJqMkJ5ZTROVGQ3bV9vYmRPMEZZNF9FMTdfYWgxSHNpOUNLU0s1UkF3UjNLcE1aYkZWLW5qZllXbWRRSERR0gF6QVVfeXFMT0lBb3c2YVNxcVRWNnpkdTZvR3ZnUENmUm8xd3JyM3FaNmxaNDZ1QzFOQmNITjZscldtTGZyQmoyQnllNE5UZDdtX29iZE8wRlk0X0UxN19haDFIc2k5Q0tTSzVSQXdSM0twTVpiRlYtbmpmWVdtZFFIRFE?oc=5",
+      "published_at": "2026-12-29T10:36:32.000Z",
+      "publisher_url": "https://ventureburn.com",
+      "snippet": "Robbyant Raises $898 Million Series A To Advance Robotics With Robot AI Models Ventureburn",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 898000000,
+        "currency": "USD",
+        "raw": "$898 Million"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 4,
+      "text_status": "skipped"
+    },
+    {
+      "id": "d108b2d6786a",
+      "title": "Ant Group’s Robbyant Raises $840M Series A to Build Brains for Robots",
+      "publisher": "Arageek",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaW1wSkJoNFJVN1JsMm9xendMWWtxaXBId3BJRW5pMUR6dDlRMU10S3AyNzVOdHEwYVY2X3k0d1JLZElRcWFKaG0ybnExQzQ0SjJCUHl0Y0dxUG1FaU11VUxDTnJiTjRMTlE3Rkdia1gzTHRRT29GN1dMNkt0MjZ0RWVmN0NCUlBRTG1zWFVOX0xKdjdiR3hGeUd2djVsT3RDb3lsR1pqWQ?oc=5",
+      "published_at": "2026-12-29T09:46:25.000Z",
+      "publisher_url": "https://www.arageek.com",
+      "snippet": "Ant Group’s Robbyant Raises $840M Series A to Build Brains for Robots Arageek",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840M"
+      },
+      "company_guess": "Ant Group’s Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 5,
+      "text_status": "skipped"
+    },
+    {
+      "id": "8b401a11d826",
+      "title": "Ant Group-backed Robbyant raises $840 mn series A funding",
+      "publisher": "ET Entrepreneur",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeThfamlCR0ZLN3VYVF9ScVM0czc2c0RnaTFuMmQ1Qlp5LVhBWEQ0UFpnbVBNdjQ1V0RGc0lYQ2FEalJxakFKZE5zbENjWXM5OW1uN19tamlKZWFYUzNyaXlHT0t4c0c2b3hxX1lkZWt0VDRBRFBkTGZCWml6RTIxa1E2RHBNcGZINTktQ1B0RzFtN09MY0FEcThSc3EySjY0QkdIMUl5QkJUcXROLUFQRDRVVXZLby1ZSzBxT19tZTBqWUU2WU5GcNIBzgFBVV95cUxQOGNLZTQxWlJwbDZQQkRRQmYyQ3pWcnd4enRjY2tCYnZIaTJJUUQtRkU1anBtM0UyeWZnSUVBbnBrZXA5djhUWXNEdTJjMlhoN3dwdjlKbFJjdUd3R3oxRnlEQS1Rd1BwblhIY2dsXzV1QkUxVG93ZXlNNkk2blhGeWlxSURXcXVrdjRhTVpzWGNnMzBxVlZYUHVxX0p0Q19VdkZRQlAzMDBHRi16NmFPTzdwZHBrT0dlN3JxYmZaVVBkVGVNeDhrZW9HdlFEZw?oc=5",
+      "published_at": "2026-12-29T07:05:25.000Z",
+      "publisher_url": "https://entrepreneur.economictimes.indiatimes.com",
+      "snippet": "Ant Group-backed Robbyant raises $840 mn series A funding ET Entrepreneur",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Ant Group-backed Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 6,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c43e590d586a",
+      "title": "Ant Group’s robotics startup Robbyant raises nearly $900 million in Series A funding",
+      "publisher": "TechNode",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSElVTGJsOHI2M3hveXk1SmIyaGRzemhxb3VPc2lFa1ByX29CV3ZwMHZ6d1dEYnZDZzMwbmtvT1pRSTQwSnB3WUhGVVlhM1cwNXQwYkZWdVZMM2l4OU5VQjFjUFVSdEREQ1ZVUVJVTEU1TzEybC04NGtEQjZKNk5kQ3RjakZIR0w1RC1MSzgzaWZPWFktUXlFMmc1WFg3ajFKbE05WDVPdEg2M2Y3M2lzUjVPbTEtZw?oc=5",
+      "published_at": "2026-12-29T06:20:47.000Z",
+      "publisher_url": "https://technode.com",
+      "snippet": "Ant Group’s robotics startup Robbyant raises nearly $900 million in Series A funding TechNode",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 900000000,
+        "currency": "USD",
+        "raw": "$900 million"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 7,
+      "text_status": "skipped"
+    },
+    {
+      "id": "1a5ff00aea5a",
+      "title": "Ant Group-founded robotics firm RobbyAnt raises $840M Series A",
+      "publisher": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQczlaU0pBUXNFY3pVTGcyNUx6VHJNaW9lWEM1QWxaOHBRMlZXdVBzRGlCSWNTS3RjX2NUSGtFalBaa2VWTl84QXNHcjNKeVc3aGJrVmtySHg1X1h3d2xUekFrRlE4eXhmOGNmNUlZclZSeWxvdFpDWTB4Z0lyTnhwMm9qajNKZHB4dmtvQUs5eUo1RUpkdlRMZW5tRVdpREFxUGVOMWU1djZQQQ?oc=5",
+      "published_at": "2026-12-29T05:05:46.000Z",
+      "publisher_url": "https://mlq.ai",
+      "snippet": "Ant Group-founded robotics firm RobbyAnt raises $840M Series A MLQ.ai",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840M"
+      },
+      "company_guess": "RobbyAnt",
+      "group_key": "robbyant",
+      "group_rank": 8,
+      "text_status": "skipped"
+    },
+    {
+      "id": "ffb751ee4c6f",
+      "title": "China's Robbyant Raises $840 Million in Series A to Develop Robot AI",
+      "publisher": "Asia Business Outlook",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcEJONGdhel9SUzYxdU5EMURHcXB4OE8wdG9uSmhmem5hbUdCTkw4cWJZdk1WM0lOd1JjYnUyenEtZjJ4NzZNNmZwTXpNR1djalhvWWU1aFZoUjhnMUhDeEFndjkwTm5UVTZTcnJOMmZITDZMWnVkSFZCNklqWnNuMnowOHdyRWk1WHowdUVwSWhZMXAyYTNrQzE5Vjc1dm5BXzRiZTcxN3BwQmVIRnlmcjlwSUc1aWU3ZjZjb1gwY1Y?oc=5",
+      "published_at": "2026-12-28T23:22:00.000Z",
+      "publisher_url": "https://www.asiabusinessoutlook.com",
+      "snippet": "China's Robbyant Raises $840 Million in Series A to Develop Robot AI Asia Business Outlook",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840 Million"
+      },
+      "company_guess": "China's Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 9,
+      "text_status": "skipped"
+    },
+    {
+      "id": "4bd8ebc20caa",
+      "title": "Chinese AI company RobbyAnt raises $840 million in Series A round — Channel NewsAsia",
+      "publisher": "UA.NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmNabE50UW8ySm1Oek16YVc1ZHZkc25peGJ1VGJPVVJGdVJpUGE3MVI3c2dCNjJGYnNLSTA5WXFhaDQ1S19pcVRFQmVudWIxLWNiTjA1REI0UHFDQVpmVHFMc0tieXNKNmRTQU15T1lpcFNkVGVzWUFya3JJOG4xMXlidGQwZGE2RWl4b1RHSS1DZnRQdUNfZTJoVFhOaFVrQjc3OW9YbEZMMU9yZVBYbXZ1bThNa2R1czYyX2tLc2VHa0U?oc=5",
+      "published_at": "2026-12-29T02:21:29.000Z",
+      "publisher_url": "https://ua.news",
+      "snippet": "Chinese AI company RobbyAnt raises $840 million in Series A round — Channel NewsAsia UA.NEWS",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840 million"
+      },
+      "company_guess": "RobbyAnt",
+      "group_key": "robbyant",
+      "group_rank": 10,
+      "text_status": "skipped"
+    },
+    {
+      "id": "6b920994c491",
+      "title": "Robbyant raises nearly $895M in Series A funding to advance robotics",
+      "publisher": "Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeEluTVRPdzI4YzdCaGoyVm1mckY1dHljWjFKaVZIaTEtckRhZlp1VE84NkkyeTVMUkhEem53RFFtblI1MEJhVkd1MmtJTmZQOHRIb090dVpLbTYySDdvRWxhQk9EY01aTFBZWHVDQ2FaSE9xN1doZE9hLThwVlhrckI2RHByeV8yYjU4QjNmTzNFblYzOGFCYmFkNWFzOFZlUUpDd0xZaW9fMkxF?oc=5",
+      "published_at": "2026-12-29T06:50:02.000Z",
+      "publisher_url": "https://www.aa.com.tr",
+      "snippet": "Robbyant raises nearly $895M in Series A funding to advance robotics Anadolu Ajansı",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 895000000,
+        "currency": "USD",
+        "raw": "$895M"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 11,
+      "text_status": "skipped"
+    },
+    {
+      "id": "6e3af9b80acb",
+      "title": "Robbyant Series A: $840M, 6B Yuan, 20+ Investors",
+      "publisher": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdWlUcWxxN2tUZG0tbS1XUU1KNGFsM0NRNTF0Sm13TlNKV29OVnQzQlk5RmswMVFWUEV0S0xmVk42eFNJUVJ6M01Kd1lUX05sc2JmV2R1aldfZ1lMZ3JYY1k2cU9lYTJZUzJLR2dWcGVfdW5nY1lZMEh5VGVpTFhTaVVnTFJGVmN5M3I4VUFrQnZJWnBoRHVONTJXUQ?oc=5",
+      "published_at": "2026-12-29T08:04:13.000Z",
+      "publisher_url": "https://shattered.io",
+      "snippet": "Robbyant Series A: $840M, 6B Yuan, 20+ Investors shattered.io",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840M"
+      },
+      "company_guess": "Robbyant Series A",
+      "group_key": "robbyant",
+      "group_rank": 12,
+      "text_status": "skipped"
+    },
+    {
+      "id": "31d7eed78f11",
+      "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+      "publisher": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcWNCMWNqRDVpb2gta3lXNTdDekxSQ0pCaHhaWGV0U2tXbC1ELUxBdnJNVk51a280aGJDZ09LVUI2cm1KVk9ZU1B4RVhsSThHZGYxb21FVXY1UVo0ck9VTExva1E3d1NHT1Z5eWpub2Y1eUdsdXlPX3ByQ3BkZkI4WmNQNlJJdW4tcmQ5dUItU095ZW1QbkxvNjFRUXhmMDRmMnprcGFqRnRWaEVBNkFyOHNWaEdDT2o3S2pUbEJ3emFaYVpkVmJ6clN1b2p1eEdaWUHSAdgBQVVfeXFMT0tSdnFTLUdRQjVuY1VSN3JSSTlwOG9POU5xM1p5eGZnQmVqUno4enBUNnVQVU1RMTI1TnZYQjhzWkpHZFk4YW5ja3lMUWw2OUFzWEVoUWg1RmZYZHBKaXRVcVVpR1lKUDY2V3hlaHZMSG5xX1ZpRjBPTnc1SGRHb2RNX2hjMVl1d2FqSUJFUERaLUVfQmEwdGZ6RUlVR2UzTkxiMEtSU0VwMF9FR0N4WWlPZGpncFdWdEJPemhJaEZycXdjWWo1QU9RbDZwZHJZVUVwSnlrLVBY?oc=5",
+      "published_at": "2026-12-29T07:35:41.000Z",
+      "publisher_url": "https://www.thehindubusinessline.com",
+      "snippet": "Ant Group-founded AI firm Robbyant raises $840 million in funding round BusinessLine",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840 million"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 13,
+      "text_status": "skipped"
+    },
+    {
+      "id": "72ecb54beb11",
+      "title": "Ant’s Embodied AI Startup Robbyant Raises USD899 Million for Native Foundation Models",
+      "publisher": "Yicai Global",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNWR3ektCMFljaGhQMC1NZXZkSU11OWNsU0dGdDRRT0t0ZHZMSEFRRTFZMFdPb2RPdzFPaURZSXBray1QVFJtNzhtSDBIWmxmaGJwVjUzV19MQkFXV1BqUy1keU5LZ19jMW54cTY0TzkwUE9sbDN0d0xjVmVRaVJ0WEUwSS14dDZiOENEcmZ1cFVmUVhyNVo5cA?oc=5",
+      "published_at": "2026-12-29T06:28:37.000Z",
+      "publisher_url": "https://www.yicaiglobal.com",
+      "snippet": "Ant’s Embodied AI Startup Robbyant Raises USD899 Million for Native Foundation Models Yicai Global",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 899000000,
+        "currency": "USD",
+        "raw": "USD899 Million"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 14,
+      "text_status": "skipped"
+    },
+    {
+      "id": "2c2c8128d1b1",
+      "title": "Robbyant says it raised 6 billion yuan to develop robot AI and accelerate deployment",
+      "publisher": "Superpower Daily",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTQ5R0RUUzV4a2JPS2dEZEw3OW40Ykp4eHBDUmkwRVRnS1hmRFVHQ2d3UDQxUE55R3RMQ3ZhUHNlQWtWVzdISEZuSlA5bVBWeGQ0ejBFWlRtd2hnR3dZSUFvQ3FZRkNRc0RseWhRVjRWZFpvcGlqa1BrR3dxMzhxY2tpOTAzcHN0MXdpUlhSZFFtX3pNTEI0ZkFUZXNKV05Nc0pBbjljcF9pYVZhY2FTQ3BxdllIZnNZVkE?oc=5",
+      "published_at": "2026-12-29T04:18:00.000Z",
+      "publisher_url": "https://superpowerdaily.com",
+      "snippet": "Robbyant says it raised 6 billion yuan to develop robot AI and accelerate deployment Superpower Daily",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Robbyant says it",
+      "group_key": "robbyant",
+      "group_rank": 15,
+      "text_status": "skipped"
+    },
+    {
+      "id": "652acc3ac68f",
+      "title": "Ant-Founded Robbyant Raises $840 Million For Robotics AI",
+      "publisher": "Finimize",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmtpb19jVXJFaWVIMnBtN3VrUEE3UDN4UnBpcW9NTDJldjFsVzhDTE84Y1h1WFA2ZmpOalU1UldRajlSR3hiMDR0MEd1b25BNE9DcHNxcEJUMlU2cEhXOWN0aC1hMVQ4eTM3Z2FIMVgzcTRrQnp4U2hQOHhqb19ITk9kOGlERkIwNG5mNQ?oc=5",
+      "published_at": "2026-12-29T07:17:39.000Z",
+      "publisher_url": "https://finimize.com",
+      "snippet": "Ant-Founded Robbyant Raises $840 Million For Robotics AI Finimize",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840 Million"
+      },
+      "company_guess": "Ant-Founded Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 16,
+      "text_status": "skipped"
+    },
+    {
+      "id": "766b029a0850",
+      "title": "RobbyAnt says it raised 6 billion yuan for robot brains",
+      "publisher": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5VdUZWNENrT1ZTZmhTbHIzTEJrdjFiLXdjSkpfOFU5UTByMWtIWjBxc3JCa3lRRHJSSm15dzNQaUpZMlZz?oc=5",
+      "published_at": "2026-12-29T06:30:55.000Z",
+      "publisher_url": "https://digg.com",
+      "snippet": "RobbyAnt says it raised 6 billion yuan for robot brains Digg",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "RobbyAnt says it",
+      "group_key": "robbyant",
+      "group_rank": 17,
+      "text_status": "skipped"
+    },
+    {
+      "id": "4da8b1d48cd5",
+      "title": "Ant-backed embodied AI firm Robbyant raises US$896m in first funding round",
+      "publisher": "South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR2toVkU4TnRCejJJVXZRZEdvTmw5cTdKcFFaRGFiWWwzdUplaVBDNkQ4VzQ4WXltanVBeVN4WXJyUHhhcl9YdVlhaEVjWS1DOE1meV9WaVpoLXRUTm1BOUFkRXNWc0RnV3dtR2ExY005azBPeXFSMkMwQ0wwUFM3LUdTRFhnZ3YzZmJSTnFTeFNBZ1RsNDNWa2NFMktuYnUxeXRXVGdIalZaalA3aDktUUlFcWdJeEI0ZEQ3eVlNV2RCbmZaMmRPNVhoUE5NUdIBzgFBVV95cUxNbDNlS1BvZVRXQk1YeUY2aU8teFM5WlRCa2RqQkdxSVZNN3RtZ2Z4ajBmMHlueHVtRFZQRDc1RWRhM3ZxWF9SUTV6ajdFblZOTmROQTF2MmFDekZWc2FZWXhyR1JPS2FJS3p0cUI2NW1oWWZHQWdkRHdzX0k2ZkNCRk5EOFcxRU5MUmhRV1R4dkEzMGtSem96NDNWdGN1UXV2VFRsUkNXaTEwOUk3bXMzdWlUck9oYThiR2ZXLVkzZURfZnJ6SnMwY3RYaThfQQ?oc=5",
+      "published_at": "2026-12-29T05:01:11.000Z",
+      "publisher_url": "https://www.scmp.com",
+      "snippet": "Ant-backed embodied AI firm Robbyant raises US$896m in first funding round South China Morning Post",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 896000000,
+        "currency": "USD",
+        "raw": "US$896m"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 18,
+      "text_status": "skipped"
+    },
+    {
+      "id": "31095f0de79f",
+      "title": "China's Ant-founded Robbyant raises $840M for robot AI models",
+      "publisher": "TNGlobal",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdUI2NC1jLUpDZTRsbERLbmJJcnJsSklmcTJOZTRuaFZKMEQ4T2Zfbm5sdVRUbkZycy1WcGFIQkFCRllOVjFxb0Q0cmRxZ3RVNm5YZ1hzZF9vU1BRVkRqTXktZ3NzSk93V3M3NEVHejl1RmlmRXZZUy0xLVZjZmpfN3lLZ1NrNUFFZEhrWEdTcTlzZ3VSRnJrdm1Udw?oc=5",
+      "published_at": "2026-12-29T05:08:43.000Z",
+      "publisher_url": "https://technode.global",
+      "snippet": "China's Ant-founded Robbyant raises $840M for robot AI models TNGlobal",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840M"
+      },
+      "company_guess": "China's Ant-founded Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 19,
+      "text_status": "skipped"
+    },
+    {
+      "id": "88f8b19274a0",
+      "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+      "publisher": "Investify",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDlFMWI0bGFGMXNJUmpxS1ZnOC1uWXR2T1FfTjZmbkJTanNtU1J3UndnUENxZnJBb2kwR2ttbUZRc182WlUySGxZUFpTZ1pDLWlVdzAxN3czYlpBWUpUaDNmUnZ2NG9QSWRVdzZod09vandObGpwMkNNUzNBUm02U2E2UkdJd2tOdUE2aEN0YlVKelNtREVPUGhiY0wtQ2QzX3dGSlNDdENKQ3plZWQ2OUswYw?oc=5",
+      "published_at": "2026-12-29T04:50:10.000Z",
+      "publisher_url": "https://www.investify.pk",
+      "snippet": "Ant Group-founded AI firm Robbyant raises $840 million in funding round Investify",
+      "source_feed": "gnews-5",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840 million"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 20,
+      "text_status": "skipped"
+    },
+    {
+      "id": "63a077539f7f",
+      "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+      "publisher": "SRN News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1BURTRHc0E4YnU2NWVDeEFjRFBvRlNKUDl6Uk1yc1lnTURnamQ1Q2VkeU9IelljNTdrbWYzcFdfdGctdS10T2xUSk9rVmM4a0NlbVhBVmdhLUxsUk9Id3hwdW9tdVVKTU5aSFJZMUN3MXVLRW9iRUdhQ2Vid29DNFZkTkFRcjJhTWxBU2huajhXaXZJaHc?oc=5",
+      "published_at": "2026-12-29T03:02:16.000Z",
+      "publisher_url": "https://srnnews.com",
+      "snippet": "Ant Group-founded AI firm Robbyant raises $840 million in funding round SRN News",
+      "source_feed": "gnews-5",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840 million"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 21,
+      "text_status": "skipped"
+    },
+    {
+      "id": "2a28cc12274a",
+      "title": "Ant Group’s Robbyant says it raised about 6 billion yuan for its robot to-do list",
+      "publisher": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zVG9iN1B3d19SaEZTYkZqa041ZGkwUDBMaEVyTVU5VXdFNTI1XzR1anBGLXdoX0Vyc19ZYUpIZ1Job0V1UndIU0RURWdhYVJMd0E?oc=5",
+      "published_at": "2026-12-29T08:29:07.000Z",
+      "publisher_url": "https://digg.com",
+      "snippet": "Ant Group’s Robbyant says it raised about 6 billion yuan for its robot to-do list Digg",
+      "source_feed": "gnews-5",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Ant Group’s Robbyant says",
+      "group_key": "robbyant",
+      "group_rank": 22,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c8553e06cef4",
+      "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+      "publisher": "Business Recorder",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UZFZJMHZyY2lzVU95S2hneTJXSkt2VG5mckZ6R1J5cGF6SWlkLTJGbTcyckc2UENqS0Q3N2NXRU1YS1A2bVk2SEFhWDRfdGZzbDhtaXd30gFWQVVfeXFMTVRkVkkwdnJjaXNVT3lLaGd5MldKS3ZUbmZyRnpHUnlwYXpJaWQtMkZtNzJyRzZQQ2pLRDc3Y1dFTVhLUDZtWTZIQWFYNF90ZnNsOG1pd3c?oc=5",
+      "published_at": "2026-12-29T04:50:10.000Z",
+      "publisher_url": "https://www.brecorder.com",
+      "snippet": "Ant Group-founded AI firm Robbyant raises $840 million in funding round Business Recorder",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840 million"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 23,
+      "text_status": "skipped"
+    },
+    {
+      "id": "46156fabc4e5",
+      "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+      "publisher": "WTVB",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc3I4OFJLWmF0Q21nM2tpZ1FhTUxsbVF6QzRXdEExbDFuX2F5VWFidUtvRlNUQ09TdzUyZXJPSHZ6ZXdNQ21KN3NNWDg2Z0IxNEJQWThNeW1UekhNMzNCQVA3c0N4RERQWnctRmlSVld0ZU9sSHJ1X1ZXdWVVdm9Kb3Y0U3Nsd2Y3WHAweDFUcTYzSE1OQ2E3cy1fVEZxTUw3TlNR?oc=5",
+      "published_at": "2026-12-29T06:29:04.000Z",
+      "publisher_url": "https://wtvbam.com",
+      "snippet": "Ant Group-founded AI firm Robbyant raises $840 million in funding round WTVB",
+      "source_feed": "gnews-g7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840 million"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 24,
+      "text_status": "skipped"
+    },
+    {
+      "id": "ddc504ebd2aa",
+      "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+      "publisher": "WHTC",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWhTN3J2aWpROGEzbWdNWUV0ek50NzY0UTZFbkEzc243U3c0V2ZTWG5md0Ruby1Bdm5UcGNNalhlX01mdHNsV0I2b2dORGFOYmxYY2owSnFIcVU1dWtEUldhNjQ5RFItNGM5TWJTMTVnR085TWYtRmR6Sl82ZDNzaXRTb0VQaEd3UnluOUpaejBHdnlEbmctMFJSYXBQQ0hu?oc=5",
+      "published_at": "2026-12-29T06:24:00.000Z",
+      "publisher_url": "https://whtc.com",
+      "snippet": "Ant Group-founded AI firm Robbyant raises $840 million in funding round WHTC",
+      "source_feed": "gnews-g9",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840 million"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 25,
+      "text_status": "skipped"
+    },
+    {
+      "id": "50b4c010db6e",
+      "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+      "publisher": "Business Recorder",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxYndzTHppMU5UTkRTVkExb3Y4V2dGbVdsVDJFY3VTYkZzN09XV3hfTTJFNFlSU0Y4V1A5cUY5NFo0Wl9vV2NLZjdEZUNCa0Zy0gFWQVVfeXFMTVRkVkkwdnJjaXNVT3lLaGd5MldKS3ZUbmZyRnpHUnlwYXpJaWQtMkZtNzJyRzZQQ2pLRDc3Y1dFTVhLUDZtWTZIQWFYNF90ZnNsOG1pd3c?oc=5",
+      "published_at": "2026-12-29T04:50:10.000Z",
+      "publisher_url": "https://www.brecorder.com",
+      "snippet": "Ant Group-founded AI firm Robbyant raises $840 million in funding round Business Recorder",
+      "source_feed": "gnews-g9",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840 million"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 26,
+      "text_status": "skipped"
+    },
+    {
+      "id": "270e3137dac8",
+      "title": "Ant Group-Founded AI Startup Raises $840M for Robot Model Development",
+      "publisher": "ForkLog",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS1NXMjAtVlpCc213cF9zWGhOdzdwVkNvUk45RGRHZkdLWHNrVGU3NXV2cllOSG1oNWR2SnBuYnZlT3djQjgzR3psMjV6bGtXWnROOGR1Q1VqS1h1REJlQTZNRll5akxSUkV1NnRia0ctbDR0dHdfakx5LXhHZEZReUh5VllSSmY1d2J4Z3I5SmZ0bi13RDdV?oc=5",
+      "published_at": "2026-12-29T09:00:00.000Z",
+      "publisher_url": "https://forklog.com",
+      "snippet": "Ant Group-Founded AI Startup Raises $840M for Robot Model Development ForkLog",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 840000000,
+        "currency": "USD",
+        "raw": "$840M"
+      },
+      "company_guess": "Ant Group-Founded AI",
+      "group_key": "ant group founded",
+      "group_rank": 0,
+      "resolved_url": "https://forklog.com/en/ant-group-founded-ai-startup-raises-840m-for-robot-model-development/",
+      "text": "Ant Group-Founded AI Startup Raises $840M for Robot Model Development\nRobbyant raises $840M, valued at $2.8B.\n29.12.2026\nForkLog\nChinese AI startup Robbyant has raised $840 million in a Series A funding round, bringing its valuation to over $2.8 billion, according to Reuters sources.\nThe funds will primarily be used to enhance foundational AI models and their commercial applications. The company has already developed the LingBot series for spatial perception, physical world modeling, navigation, and robot control.\nFrom the r3al1ty special project &ldquo;New World Consensus&rdquo;: Should the right to stop, abstain, and refuse harmful action be recognized as a foundational principle governing the relationship between human beings and autonomous systems?\nTHE RIGHT TO STOP &mdash; read the declaration and respond &rarr;\nFollow ForkLog on social media\nTelegram (main channel)\nFacebook\nX\nFound a mistake in the text? Select it and press CTRL+ENTER",
+      "text_status": "ok"
+    },
+    {
+      "id": "589160e44494",
+      "title": "Alpha Trains raises EUR 760 million in financing for fleet expansion",
+      "publisher": "RAILMARKET.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWG1HazJoTnZWV05kOVNXTm80NHhnTDkyUFdyNHpGdGRBb1ZhS0sySnNLN05aLWJvblJRNlMzU0pMRmNXODU5d2gtTjBHSDYyX2M3LUpDRkM2SEtYcXJjTGdyTndoc2J0MUx6Sk4tZERTQVp4RXhzRXdYOXZ3dHZmNU1MVlBzWVZnM2hnSFlLVFZRUjNEU0lOLS1CQXZEenFtSEdTX0tmZGlHLWQtQTJiRA?oc=5",
+      "published_at": "2026-12-29T01:00:00.000Z",
+      "publisher_url": "https://railmarket.com",
+      "snippet": "Alpha Trains raises EUR 760 million in financing for fleet expansion RAILMARKET.com",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 760000000,
+        "currency": "EUR",
+        "raw": "EUR 760 million"
+      },
+      "company_guess": "Alpha Trains",
+      "group_key": "alpha trains",
+      "group_rank": 0,
+      "resolved_url": "https://railmarket.com/news/business/68438-alpha-trains-raises-eur-760-million-in-financing-for-fleet-expansion",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "c9829eabf389",
+      "title": "French battery developer secures €225 million for 460 MW rollout",
+      "publisher": "ESS News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY29RQmFEZjBITXF2cDhJTVdzLVpLN3VPQk9Nb0QwSEVUSGxQZU43eFNsUHRQbUZwMGNQZE9kbGNlT2tRaXJCcmxpdFRoV29XS3h6X2F5YXFjSzJoejNvZExYWndHekxnOWd6U2tjT3Q5aWt2X2FyOFBxSXpMX1R3elBtWEQ2MjRMXzA4OFo0NDkta2Mya1ZZeDNKb2taeUtFM2ow?oc=5",
+      "published_at": "2026-12-29T10:21:44.000Z",
+      "publisher_url": "https://www.ess-news.com",
+      "snippet": "French battery developer secures €225 million for 460 MW rollout ESS News",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 225000000,
+        "currency": "EUR",
+        "raw": "€225 million"
+      },
+      "company_guess": "French battery developer",
+      "group_key": "french battery developer",
+      "group_rank": 0,
+      "resolved_url": "https://www.ess-news.com/2026/12/29/french-battery-developer-secures-e225-million-for-460-mw-rollout/",
+      "text": "French battery storage specialist NW has signed a project financing agreement worth more than €225 million with Crédit Agricole and BPCE Group. The funding will support the deployment of 400 battery energy storage units, known as JBox, split equally between France and Finland.\nJBox units are decentralized storage systems connected to electricity grids. They store available electricity for delivery when demand increases or generation declines. These installations help balance the grid and manage fluctuations between electricity production and consumption.\nThe installations will have a combined power capacity of approximately 460 MW and storage capacity of 1.1 GWh. Commissioning is scheduled by the end of June 2027. By that time, NW expects to have 1.7 GW of installed power capacity and more than 3 GWh of operational storage capacity.\nThe financing consists of term loans classified as “green loans,” in accordance with the Green Loan Principles established by the Loan Market Association. Crédit Agricole CIB is acting as structuring bank, facility agent and coordinator of the criteria relating to the green loans. Crédit Agricole CIB, Crédit Agricole Transitions & Énergies and BPCE Group also participated in the transaction as mandated lead arrangers.\nThe financing forms part of NW’s expansion of its electricity storage activities. At the Choose France 2026 summit, the group announced plans to invest €1.2 billion in energy storage and electric vehicle charging stations by 2030, in the context of the French government’s electrification plan.",
+      "text_status": "ok"
+    },
+    {
+      "id": "d09d58949e44",
+      "title": "Kaigene’s $55M Series B anchors eight-company funding surge in Montgomery County, Maryland",
+      "publisher": "Technical.ly",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWjZkZ0lIYy1jTll5TTNhSmF4a0MxSm5xNWhZV2VleGFuSDhrSXlNOUVKQVc2c09fMmtqR3IxY3ZnX1JBS1NuQWRGV1ZYUUYyZE5iN2l5Z1J0YVRNc1dsOGo0V0F5RkVwWlRxbDhiTzI1ajJzdVBmTHBOWGs3VHRya0YzNHpaUkFTSW51bXNNYmE4cTRVYkxR?oc=5",
+      "published_at": "2026-12-29T11:19:29.000Z",
+      "publisher_url": "https://technical.ly",
+      "snippet": "Kaigene’s $55M Series B anchors eight-company funding surge in Montgomery County, Maryland Technical.ly",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 55000000,
+        "currency": "USD",
+        "raw": "$55M"
+      },
+      "company_guess": "Kaigene’s $55M Series B",
+      "group_key": "kaigenes 55m series b",
+      "group_rank": 0,
+      "resolved_url": "https://technical.ly/sponsored-articles/kaigene-series-b-leads-montgomery-county-md-funding/",
+      "text": "Eight companies in Montgomery County, Maryland, raised a combined $70.5 million in venture capital, seed funding and other investments in a single month last fall.\nBiotechnology and healthcare ventures captured the majority of the capital in October 2026, according to data compiled by the Montgomery County Economic Development Corporation (MCEDC). Companies in the R&D space brought in more than $58 million, underscoring the county’s concentration of life sciences and medical startups.\nRockville-based biotechnology company Kaigene received the largest investment of the group, securing $54.96 million in Series B venture funding from Loftyrock Investment and other backers.\n“Montgomery County is the third-largest biopharma hub in the country and a known life sciences cluster.” Jared Smith, Montgomery County Economic Development Corporation\nThe round brings the firm’s reported pre-money valuation to roughly $252.5 million, per the report. Kaigene develops therapeutic antibodies targeting rare autoimmune diseases, including multiple sclerosis and lupus, aiming to address the underlying mechanisms driving those conditions.\nTwo other life sciences and medical companies also closed early-stage rounds during the month:\nAccufy Diagnostics , a Rockville-based liquid biopsy startup, raised $2 million in seed funding to advance its next-generation sequencing technologies for early cancer detection. The company uses circulating tumor DNA (ctDNA) detection and multiomic target enrichment to help clinicians spot minimal residual disease and monitor cancer recurrence.\nColoWatch , based in Gaithersburg, pulled in $1.325 million in venture funding to expand access to colorectal cancer screening. The company offers virtual colonoscopy screening services that pair high-resolution 3D imaging with radiologist-reviewed reports as a less invasive alternative to traditional procedures.\n“Montgomery County is the third-largest biopharma hub in the country and a known life sciences cluster,” said MCEDC President and CEO Jared Smith. “Proximity to the 18 federal agency headquarters and 36 federal labs — including the NIH, NCI, FDA, and many others — make this a uniquely strategic location for life sciences companies of all sizes.”\nSoftware and AI startups draw early-stage checks\nWhile biotech dominated the dollar totals, local software and AI companies also attracted seed and crowdfunding investments in October.\nBethesda-based cannabis market intelligence platform Emerald Intel raised $3.3 million in seed funding. Built for B2B teams selling into regulated US and Canadian markets, the platform aggregates verified company profiles, license statuses, decision-maker contacts and regulatory data across the cannabis and hemp sectors.\nIn Rockville, personal brand platform UgenticAI secured roughly $349,000 through equity crowdfunding. Founded by Anik Singal, the company builds AI-powered “clones” — spanning text, image, voice and video — alongside operational and go-to-market tools to help entrepreneurs scale their content and marketing.\n“Economic diversity is important, and given the county’s rich history of being a breeding ground for discoveries and innovation, there is no doubt that high-growth industry sectors will continue to be a good fit for our local economy and communities,” said Smith, the economic development CEO. “The access to talent that companies can find here is truly a key differentiator for their businesses, growth, and success.”\nA version of this story was previously published on the website of our partner Montgomery County Economic Development Corporation , the official economic development entity for Montgomery County, Maryland.\nBefore you go...\nSubscribe to Technical.ly's newsletters to stay connected with your community. Each week, we share the latest in tech news, startup trends, career success stories, key resources and job opportunities, all delivered straight to your inbox.\nTags: Biotechnology , Funding , Partnered Content , Startups Companies: Montgomery County Economic Development Corporation",
+      "text_status": "ok"
+    },
+    {
+      "id": "c49fe7852f86",
+      "title": "Algorhythm Wins $48 Million Engineering Contract For $50 Billion Western U.S. Chip Fab",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/algorhythm-wins-48-million-engineering-contract-for-50-billion-western-u-s-chip-fab/",
+      "published_at": "2026-12-29T03:44:15.000Z",
+      "publisher_url": null,
+      "snippet": "Algorhythm Holdings has been awarded a multi-year engineering and consulting services contract through its joint venture. The client is one of the largest industrial fabrication and engineering firms in the U.S. The work supports a $50 billion semiconductor chip fabrication facility project in the western U.S. Algorhythm owns Algo Energy Holdings, a strategic advisor to renewable power plant developers.\nThe post Algorhythm Wins $48 Million Engineering Contract For $50 Billion Western U.S. Chip Fab appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 48000000,
+        "currency": "USD",
+        "raw": "$48 Million"
+      },
+      "company_guess": "Algorhythm",
+      "group_key": "algorhythm",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/algorhythm-wins-48-million-engineering-contract-for-50-billion-western-u-s-chip-fab/",
+      "text": "Algorhythm Wins $48 Million Engineering Contract For $50 Billion Western U.S. Chip Fab\nBy Amit Chowdhry\nYesterday at 10:44 PM\nAlgorhythm Wins $48 Million Engineering Contract For $50 Billion Western U.S. Chip Fab\nAlgorhythm Holdings has been awarded a multi-year engineering and consulting services contract through its joint venture. The client is one of the largest industrial fabrication and engineering firms in the U.S. The work supports a $50 billion semiconductor chip fabrication facility project in the western U.S. Algorhythm owns Algo Energy Holdings, a strategic advisor to renewable power plant developers.\nThe contract covers engineering, quality control, and other technical consulting services across multiple professional service skills. The project runs 48 months in total, split into two 24-month phases. The facility is being built for a global AI chip manufacturer that the release describes as a $100+ billion company.\nThe client forecasts Phase 1 revenue that, even at the low end of its range, is estimated to exceed $1 million per month. Phase 2 is an extension at the same prices, bringing the contract to a total of $48 million. The full forecast range of services runs up to $1.5 million per month. If the client fully uses the services as forecasted, total contract value may exceed $60 million over the next four years.\nAlgorhythm has been building out its energy and engineering business alongside its logistics technology operations. It previously bought SemiCab India to expand its AI transportation footprint. Its energy arm also includes Azure Energy, a renewable biomass power developer that Algorhythm acquired in a deal valued at about $23 million.\nThe award comes amid a wave of semiconductor manufacturing investment in the U.S. TSMC committed an additional $100 billion , bringing its total planned U.S. investment to $265 billion. It has since broken ground on its fifth Arizona fab . Micron raised its planned U.S. investment to more than $250 billion through 2035 and selected Bechtel for engineering, procurement, and construction on its first New York fab.\nOther large fab programs are also moving ahead. GlobalFoundries will operate two New York fabs under a U.S.-Japan initiative providing up to $21 billion in funding. Texas Instruments plans to invest over $60 billion across seven U.S. semiconductor fabs.\nPower supply is a growing constraint on this buildout. The Department of Energy expects U.S. data centers to consume between 6.7% and 12% of the nation’s electricity by 2028, according to a Pulse 2.0 report on Neuralwatt .\nKEY QUOTES:\n“I want to congratulate our entire technical and business development team on securing this tremendous win. This opportunity has been in the works for several months and required a great deal of effort by the most senior members of our joint venture to make it possible.”\n“This is a significant validation of our technical capabilities and the caliber of our team. We are now part of one of the largest single semiconductor projects in the US today. The trust and confidence instilled in our team to secure this mandate speaks volumes for our reputation and capabilities. We are eager to execute, deliver, and leverage this first concrete win to secure many more opportunities to create shareholder value in 2027 and beyond.”\nGreg Smith, CEO, Algorhythm Holdings\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "7840d83dbdaf",
+      "title": "Sailu Medical raises $44.9M Series B for sequencing push",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNblJIZV8za01JZGlERV85MkJjQ003d2dkV1hPM1VsNG9oZmxlYlE1SlVGdUs1V09SXzZFbzdjbE8yZzBSQWdQdDF6RFdFQ0E2cndBZ25tRk1VVXFWc0pUNndmN18zQTVEVmNlZkpwVEQ2ZkJvVFRrWThHTk1yaHNBZ0xUa0VEVnNhY2N6dWp4U29zVVE?oc=5",
+      "published_at": "2026-12-29T11:27:26.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Sailu Medical raises $44.9M Series B for sequencing push Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 44900000,
+        "currency": "USD",
+        "raw": "$44.9M"
+      },
+      "company_guess": "Sailu Medical",
+      "group_key": "sailu medical",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/sailu-medical-raises-44-9m-series-b-for-sequencing-push",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "c076eea29a2d",
+      "title": "Maimai raises $35.9M Series A at $570M valuation for AI farming",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN2t0RFNDOHRrQ1UxY2dvNHBBbVJJQ3habUM0NmFwZEE5VXRlT3NMbG1pVUlhYVltRkZjS000TGdiZDJiNmE2cHpVZnhWZFZaZmRrZ1I0dVVTM2lVUjdkT0E3eXFyMzN5TV93bzAxRmN5NGs3b1oycmpTdDVNdHpLWUxoVndfbDNCZEdjbGtTWmNEX1JrVHVsV1J2RQ?oc=5",
+      "published_at": "2026-12-29T02:28:39.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Maimai raises $35.9M Series A at $570M valuation for AI farming Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 35900000,
+        "currency": "USD",
+        "raw": "$35.9M"
+      },
+      "company_guess": "Maimai",
+      "group_key": "maimai",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/maimai-raises-35-9m-series-a-at-570m-valuation-for-ai-farming",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "5ef5eb67f4b0",
+      "title": "Chile's Kauel raises $28M Series B to chase Texas pipeline contracts",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnBfbnJ1dXNjSzg0N1pSSEkyd3FqNGhDMnoyZnlDRFNuTFRzeHZ6SUZ0al9fSVhKZzNMN3A5RW1HZnJxNzZUX0k2STVnQWt6UHhUVTNhbUZTNllEd3RVek1wMVBJTWd4NzJkTWh1MDZMM0NrLTF5VDJkYkhiQ09laUpBdGNrNFp6aWRmdk5uajdQMXJ4Z3RiQ1NoeTJFZmVJYVZZ?oc=5",
+      "published_at": "2026-12-29T07:20:31.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Chile's Kauel raises $28M Series B to chase Texas pipeline contracts Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 28000000,
+        "currency": "USD",
+        "raw": "$28M"
+      },
+      "company_guess": "Chile's Kauel",
+      "group_key": "chiles kauel",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/chile-s-kauel-raises-28m-series-b-to-chase-texas-pipeline-contracts",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "ac542781c97b",
+      "title": "H2Corporation Raises ¥2.3B Series A for Construction AI",
+      "publisher": "SaasRise",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qSExnWVVEZFNENzBHb2gyalduaGFXS042Ny1CQ01BVnF6ckFYZWtSS2J5bWJoX2VOcVpsYmJMbFlmX3lmdTM2aTNpcGJqVWNEcHRZRldQLXRBN2RkSFVobVNvLWk0bnRLRXhRYkR4ZXB3bW00Z2lhM3RhTQ?oc=5",
+      "published_at": "2026-12-29T00:54:58.000Z",
+      "publisher_url": "https://www.saasrise.com",
+      "snippet": "H2Corporation Raises ¥2.3B Series A for Construction AI SaasRise",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "H2Corporation",
+      "group_key": "h2corporation",
+      "group_rank": 0,
+      "resolved_url": "https://www.saasrise.com/news/h2corporation-raises-2-3b-series-a-v8evfa",
+      "text_status": "blocked:429"
+    },
+    {
+      "id": "81182d66fb68",
+      "title": "Ant Group robotics unit raises CNY6 billion in Series A financing",
+      "publisher": "digitimes",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSF9FWmNfUmpfV2JWa2V3V24tbHc0YklwRlNkZTNTZ0lScjB6Y3kyejlyYXdZSmZMN0NKQjk0amdYYmtRWTcwUGxTR2pMcDFmai1GTlJnOFNLVnBLX0ROc01kNG5VUWFFdW5VeEVwNVdzYmxyaS1wTlV0QXVYYmZ3Z1NzS2lVQmxPQjJvVmQzeXk4RVJJNkt3bGVROWJSLXc?oc=5",
+      "published_at": "2026-12-29T06:55:00.000Z",
+      "publisher_url": "https://www.digitimes.com",
+      "snippet": "Ant Group robotics unit raises CNY6 billion in Series A financing digitimes",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Ant Group robotics",
+      "group_key": "ant group robotics",
+      "group_rank": 0,
+      "resolved_url": "https://www.digitimes.com/news/a20261229PD226/financing-ant-group-technology-development-data.html",
+      "text": "中文網\n繁體\n简体\nSUBSCRIBE\nTECH\nTech Home\nSemiconductors\nAI Infra\nAutomotive\nDevices\nNetworking\nPhysical AI\nAerospace\nREGIONS\nAsia Home\nEast Asia\nSoutheast Asia\nSouth Asia\nMiddle East\nRESEARCH\nOPINIONS\nOpinions Home\nInterviews\nCommentary\nResearch Insights\nColumn\nFINANCE\nBIZ FOCUS\nBiz Focus Home\nTrending Issues\nCOMPUTEX\nSEMICON\nCES\nElectronica\nEVENT+\nEvent+ home\nFeatured Events\nMULTIMEDIA\nSUBSCRIBE\nTrending 2027 Tech Outlook\nTSMC\n4Q26 Server Forecast\nAI Fabric\nNAND Market Forecast\nPC Forecast\nTrending\nSUBSCRIBE\nCONNECT WITH US\nREALTIME NEWS\nSouth Korea targets 10 key technologies, including panel-level packaging and CPO\nTomorrow's Headlines\n2h 3min ago\nSouth Korea’s glass substrate ecosystem gains momentum as LPKF and Merck expand\nTomorrow's Headlines\n2h 3min ago\nMemory prices may reverse in 2027, but consumer benefits likely delayed until 2028\nTomorrow's Headlines\n2h 3min ago\nIDMs target silicon photonics as InP shortages persist\nTomorrow's Headlines\n2h 3min ago\nMoore Threads unveils next-generation GPUs and Lushan domestic supply-chain initiative\nTomorrow's Headlines\n2h 3min ago\nHome\nTech\nAI Infra\nAnt Group robotics unit raises CNY6 billion in Series A financing\nJoanna Gao , Taipei\nDec 29, 2026, 14:55\n0\nCredit: Robybyant\nRobbyant's Series A financing highlights China's growing investment in robotics and embodied artificial intelligence (AI), with implications for manufacturers, logistics operators, and service providers worldwide...\nThe article requires paid subscription.\nSubscribe Now\nLOGIN\nEmail address\nPassword\nKeep me signed in\nKeep me signed in\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the 'Keep me signed in' box in the log-in section. This will save the password on the computer you're using to access the site.\nNote:\nIf you choose to use the log-out feature, you will lose your saved information. This means you will be required to log-in the next time you visit our site.\nSIGN IN\nOR\nEnterprise first-time login?\nForgot your password?\nCreate your free account\nSelect premium stories & daily editor picks.\nLeverage AI summaries for instant insights.\nReceive tech briefings & newsletters.\nTrack financials & stock data of Taiwan tech.\nRegister for FREE\nNo credit card required\nShare this article\nBIZ FOCUS\nDec 22, 08:00\nCYP Unveils 8x9 Seamless Matrix Switcher\nThursday 17 December 2026\nITC Final Ruling Reinforces Corning's Display Glass IP Protection\nThursday 17 December 2026\nNVIDIA and Chip Leaders Advance AI-Defined Semiconductor Manufacturing\nWednesday 16 December 2026\nT-Global Group Advances Integrated Thermal Management to Strengthen Global Competitiveness\nMOST-READ\n7 DAYS NEWS\nNissan to invest US$1.4 billion in US plants for hybrids, SUVs and pickups\nCustom HBM base dies &mdash; MediaTek, Marvell, and Broadcom's push to take memory design from Samsung, SK Hynix\nGPU demand surges across Asia-Pacific as Taiwan's AI supply chain faces mounting compliance risks\nTerafab's growing pains open a new competitive front for Intel against TSMC\nJapan's Hokkaido spaceport finds a new frontier in Asia's commercial space race\nAnalysis: China needs its own ASML, but US chip curbs won't wait\nNvidia's share of HBM demand set to fall below 50% in 2027\nTencent seeks AI chip deal with Enflame through 2028\nCXMT wins a Pentagon reprieve, but US chip tool curbs threaten its DRAM expansion\nSK Hynix eyes 2027 prototype for DRAM stacked on AI chips\nFull list\nJoin our mailing list\nDIGITIMES\nAbout\nAdvertising\nMembership\nTerms & conditions\nPrivacy policy\nCopyright policy\nContact us\nNotes & corrections\nSite map\n中文網繁體\n中文网简体\nTOOLS & SERVICES\nTomorrow's Headlines\n7 days news\nTopics\nNews Feed API\nRSS\n&copy; 2026 DIGITIMES Inc. All rights reserved.\nPlease do not republish, publicly broadcast or publicly transmit content from this website without written permission from DIGITIMES Inc. Please contact us if you have any questions.\nMembers only\n&times;\nSorry, the page you are trying to open is available only for our paid subscribers.\nPlease login to read more\nNew users, please register first\nNotification\n&times;",
+      "text_status": "ok"
+    },
+    {
+      "id": "43b769ca78b3",
+      "title": "AI Short-Form Creator Marketing Platform Startview Raises Pre-SeriesA Funding From New Paradigm Investment",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xQ0xXX0wxemdqbk1McEtIYWt3Ui1ZazZXeDhOdVJ2ajVGeHF6b1pGdFhaUXRQVy1lU1hueTFPV0VzS0s3SU0yeVBMSVdzUEZsaEln?oc=5",
+      "published_at": "2026-12-29T09:04:09.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "AI Short-Form Creator Marketing Platform Startview Raises Pre-SeriesA Funding From New Paradigm Investment Wowtale",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Startview",
+      "group_key": "startview",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2026/12/29/236736/?utm_source=rss&utm_medium=rss&utm_campaign=ai-short-form-creator-marketing-platform-startview-raises-pre-seriesa-funding-from-new-paradigm-investment",
+      "text": "New Paradigm Investment made a pre-SeriesA investment in Startview , which runs an AI-based marketing platform for short-form creators. The investment was announced on the 29th.\nStartview, founded in June 2024, operates a subscription-based SaaS platform. Once an advertiser registers a product, the platform handles short-form campaign planning, creator recruitment and matching, content production guidelines and performance analysis in one place. The company has also expanded into integrated marketing agency services, affiliate sales and private-brand (PB) commerce developed with creators. Startview says this links short-form marketing and commerce into a single value chain.\nStartview’s core strengths are AI-driven work automation and a data-based structure for attributing performance. Its in-house AI campaign analysis and generation technology automatically produces campaign requirements, tailored filming guides and draft hashtags from just a product link. The platform also tracks click and order data for each creator to measure actual purchase conversion.\nBased on this technology, Startview has registered two patents: an “AI influencer content production guide” and “influencer matching for purchase conversion and slow-moving inventory management.” It has also filed an additional patent application for “AI marketing performance tracking and campaign recommendation.”\nCustomer numbers and revenue are growing quickly. Since the official SaaS launch, Startview has signed 45 client companies and worked with more than 5,000 creators cumulatively. Its 2025 revenue, in the year after its founding, rose more than 12-fold from the previous year.\nThe company is also refining its revenue model around commerce, co-planning and selling private-brand products with creators whose purchase conversion has been proven through affiliate sales. Its recently launched women’s fashion PB, “Luzly,” has secured listings on nine major domestic distribution channels, including Coupang, Zigzag and Ably. Startview sees this as a sign that the brand can settle quickly in the early market.\nJehyun Park, co-CEO of New Paradigm Investment, said, “As short-form content consumption merges with online commerce, platforms that connect brands and creators efficiently and generate real purchase conversion are becoming more important.” He added, “Startview is a team that combines AI-based SaaS technology with commerce execution capability. We will support it closely, including links to government support programs, customized AX upgrades and follow-on fundraising, to help it scale up quickly.”\nKihoon Lee, CEO of Startview, said the company plans to use the investment to accelerate upgrades to its AI-based short-form marketing platform and to grow its base of paying clients. It also plans to widen the categories and distribution channels of its creator-collaboration PB model. “Based on data and AI technology, we will become a leading short-form marketing and commerce company where brands and creators grow together,” he said.",
+      "text_status": "ok"
+    },
+    {
+      "id": "585e0a7f1977",
+      "title": "Ant Lingbo raises 6 billion RMB to accelerate commercialisation of embodied AI",
+      "publisher": "联合早报",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUtyTUF3VG05X3Z0THBvUmVfTHBoeS1pby1OLV9JS09mU3Yza1lQZ2FHZklFemdzVjM4N1ZBdGp0RXk1SU1NNktoeWNESU5lSXdvMDBhRVNHU1ZXdDVQVlA5OWJhbEEzdVVIdWxLelB6UnVpUmllQVN2c2QwamJTQlhVbWUwWlBqV0RjSXRKX2JwWUphQlJKQUItZURaLThSSkQySHVFNU5QNnh4amFOZHF3?oc=5",
+      "published_at": "2026-12-29T05:51:56.000Z",
+      "publisher_url": "https://www.zaobao.com.sg",
+      "snippet": "Ant Lingbo raises 6 billion RMB to accelerate commercialisation of embodied AI 联合早报",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Ant Lingbo",
+      "group_key": "ant lingbo",
+      "group_rank": 0,
+      "resolved_url": "https://www.zaobao.com.sg/en/news/china/ant-lingbo-raises-6-billion-rmb-accelerate-commercialisation-embodied-ai",
+      "text": "Ant Lingbo raises 6 billion RMB to accelerate commercialisation of embodied AI\nAI-translated article with transliterated names. Read original Chinese article here.\nAnt Group’s embodied AI company Ant Lingbo has raised 6 billion RMB in a Series A funding round. Visitors walk past the Ant Group logo at the World Artificial Intelligence Conference in Shanghai on 8 July 2021. （Bloomberg file picture）\nAnt Lingbo, the embodied artificial intelligence (AI) company under Chinese fintech giant Ant Group, has raised 6 billion rmb (S$1.156 billion) in a Series A funding round. The funds will go mainly towards developing foundation models designed specifically for embodied AI and accelerating commercialisation.\nAnt Lingbo announced the completion of the funding round on Tuesday (29 December), according to Bloomberg and The Paper. More than 20 strategic and financial investors took part, with Ant Group also investing again.\nStrategic investors in the round included China Telecom’s AI fund, Inovance’s investment arm, Lens Technology and Hangzhou Data Group. Financial investors included Shenzhen Capital Group, Legend Capital, the Beijing Robotics Fund, Primavera Capital and CITIC Securities Investment.\nBloomberg noted that Ant Group is one of many Chinese companies venturing into humanoid robotics. US electric vehicle giant Tesla and Hangzhou-based Chinese robotics company Unitree Robotics are also vying for a share of this emerging market.\nUnlike other companies that focus on hardware development, Ant Group is concentrating on developing the “brains” of robots. It sees humanoid robots as a key way to bring AI chatbots and assistants into widespread use, betting that large AI models will reshape how people interact with machines.\nSince its founding in December 2024, Ant Lingbo has released several foundation models designed specifically for embodied AI that enable robots to perceive their surroundings, anticipate changes and perform actions.\nAnt Lingbo CEO Zhu Xing said in a letter to all employees: “Embodied AI is moving from proof of concept to deployment in real-world settings. No single technical approach has yet emerged for developing foundation models and scaling up data, and industrial applications are still at an early stage.”\nZhu stressed that Ant Lingbo would not let the pursuit of short-term commercial targets divert it from its research and development priorities. But it must also put in place a sound commercialisation framework to test technological advances in practice and enable the sustainable deployment of cutting-edge technologies at scale over the long term.\nOn the commercial front, Ant Lingbo has partnered with robot manufacturers including Ti5 Robot and Leju Robotics, as well as companies such as De’er Xiangwang, Damon Technology and Shuzhi Qihang, to apply embodied AI to tasks such as loading and unloading materials in factories, organising wiring harnesses and sorting parcels in logistics operations, as well as to everyday services.\nAnt Lingbo said its next step would be to work with partners to build a system for large-scale integration and deployment centred on its foundation models for embodied AI. The aim is to take the technology from isolated use cases to widespread commercial use.\nAnt Lingbo is the second Ant Group company to complete a funding round this month, The Paper reported. On 1 December, the group’s database company OceanBase raised more than 4 billion yuan in its first funding round, setting a record for a single round in China’s database industry.\nThis is an AI-translated article and some names may be transliterated. The original Chinese text remains authoritative, and SPH Media is not responsible for translation errors.\nAnt Group Financing AI Robot",
+      "text_status": "ok"
+    },
+    {
+      "id": "19028303f8aa",
+      "title": "Seoul National University Spinout EZC Therapeutics Raises Bridge Round and Wins MFDS Clinical Trial Approval for OssDentix Dental Bone Graft",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NYVczc1E4MTdIUFkwaU1jLTVMUFA3Vk12MVpELWoxSTkxdGlNX3NaQW5MVk8zOHpLX2FlNlljXzR5UV9XZmRFVV9XeElUNDZMYTNR?oc=5",
+      "published_at": "2026-12-29T09:10:40.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "Seoul National University Spinout EZC Therapeutics Raises Bridge Round and Wins MFDS Clinical Trial Approval for OssDentix Dental Bone Graft Wowtale",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Seoul National University Spinout",
+      "group_key": "seoul national university spinout",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2026/12/29/236746/?utm_source=rss&utm_medium=rss&utm_campaign=seoul-national-university-spinout-ezc-therapeutics-raises-bridge-round-and-wins-mfds-clinical-trial-approval-for-ossdentix-dental-bone-graft",
+      "text": "EZC Therapeutics , a Seoul National University faculty startup, raised a bridge round of about 200 million won from SNU Tech Holdings . The company also received clinical trial plan (IDE) approval from the Ministry of Food and Drug Safety (MFDS) for OssDentix®, its in-house synthetic dental bone graft.\nSNU Tech Holdings based its investment on EZC Therapeutics’ proprietary core technology, its potential for commercialization and its growth potential in global markets. The company’s two differentiated pipelines, a type 1 diabetes cell therapy and a next-generation synthetic bone graft, were a key factor in the review.\nCompany background\nFounded on July 21, 2021, EZC Therapeutics develops cell therapies for type 1 diabetes and medical devices for tissue regeneration. It was established on research from the faculty of Seoul National University’s School of Chemical and Biological Engineering. Its core technologies are nano cell encapsulation and whitlockite-based bone regeneration materials.\nThe company was co-founded by Byungki Kim, an honorary professor at Seoul National University who specializes in enzyme engineering, and Seokyeon Hwang, a Seoul National University professor of biomimetic materials and tissue engineering. Kim, now the board chair, was previously a professor in the university’s School of Chemical and Biological Engineering and head of the Institute for Biotechnology Joint Research.\nCEO Hwang remains a professor in the same school. He earned a doctorate in engineering from Johns Hopkins University and was a postdoctoral researcher at MIT. CEO Sanghyuk Seo earned bachelor’s and master’s degrees in chemical and biological engineering and an MBA from Seoul National University. He worked at LG Chem, Samsung Fine Chemicals and SK Innovation, and served as CTO of the medical device company Ibex Medical Systems.\nThe company is pursuing commercialization of nano cell encapsulation and bone regeneration materials by combining this academic research with industry experience. It holds its own patents on the core technologies, along with licenses from Seoul National University and overseas research institutions.\nOssDentix: whitlockite-based dental bone graft\nOssDentix is a dental synthetic bone graft built on whitlockite, a next-generation bioceramic material. Existing dental synthetic bone grafts mainly use calcium phosphate materials such as hydroxyapatite (HA) and beta-TCP. These act as scaffolds that give bone room to grow into a defect, but there is room for improvement in their own bone regeneration activity and in control of their resorption rate in the body. Combining them with the bone-regeneration protein BMP-2 is also being studied, though high doses raise concerns about side effects.\nUnlike conventional calcium phosphate materials, OssDentix uses whitlockite, which contains magnesium ions in its molecular structure. The company focused on the possibility that magnesium ions released from the material after implantation regulate osteoblast and osteoclast activity, promoting bone regeneration and easing the early inflammatory response. In a preclinical study using a beagle alveolar bone defect model, OssDentix showed statistically significant differences in new bone formation and bone density at 12 weeks compared with a synthetic bone graft already on the market.\nThe company said the approval is significant because OssDentix is the first whitlockite-based synthetic bone graft in the world to enter the clinical stage for human use. It plans to run exploratory and confirmatory clinical trials in stages to verify safety and efficacy, then pursue product approval and commercialization.\nEZC Therapeutics intends to develop OssDentix into the core commercial pipeline that drives future revenue. It has built its own production facility and obtained GMP compliance certification, establishing a base for production and quality control. After clinical trials and the approval process, it plans to expand overseas through ODM supply to global partners and use of local distribution networks.\nThe company is also pursuing a combination product that pairs OssDentix with AB204, a new bone regeneration protein. The company said AB204 is an alternative that could overcome the problems of high-dose BMP-2, and that preclinical studies showed superior bone regeneration at one-tenth the BMP-2 dose.\nNano cell encapsulation for type 1 diabetes\nThe company’s nano cell encapsulation technology aims to develop a next-generation cell therapy for type 1 diabetes patients. In type 1 diabetes, the insulin-secreting cells of the pancreas die, so the body cannot produce insulin itself. Patients currently need continuous blood glucose management through insulin injections or an artificial pancreas. Islet cell transplantation is being studied as an alternative, but a shortage of donors and the need for lifelong immunosuppressants after transplantation are cited as limitations.\nExisting cell encapsulation approaches protect transplanted cells from immune responses by forming macro- or micro-scale capsules. Fibrosis around the capsule and limited transfer of substances such as oxygen and nutrients have been obstacles to commercialization.\nEZC Therapeutics aims to address these limits by forming a thin nano-scale membrane on the cell surface with its proprietary enzymatic cross-linking technology. The design blocks access by immune substances while still allowing the exchange of insulin, oxygen and other substances cells need to survive and function. According to the company, a proof-of-concept (PoC) study in beagles showed normal blood glucose maintained for more than 11 months without immunosuppressants or insulin injections. It plans to verify the technology’s reproducibility and efficacy through additional preclinical studies and to explore technology transfer and co-development with global pharmaceutical companies.\nDeveloping both the type 1 diabetes cell therapy and the whitlockite-based synthetic bone graft, ",
+      "text_status": "ok"
+    },
+    {
+      "id": "2dd40f8a3410",
+      "title": "AMD partner MangoBoost wins $15 mn backing from Korea’s growth fund",
+      "publisher": "KED Global",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aeXVUaENzRGVSTWl4NFptVExVb0FBaUlZTUc2OTVtakhlUTZrRzJfNjZCUFM4NllHOGVnMGVoZnV0T2NycVYzQmVkRktmUWlCZlFvU19pcHpuRWxPVm9QSjVPTkRteW5nRVBmRUM5YzN0ZE14?oc=5",
+      "published_at": "2026-12-29T09:35:00.000Z",
+      "publisher_url": "https://www.kedglobal.com",
+      "snippet": "AMD partner MangoBoost wins $15 mn backing from Korea’s growth fund KED Global",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "AMD partner MangoBoost",
+      "group_key": "amd partner mangoboost",
+      "group_rank": 0,
+      "resolved_url": "https://www.kedglobal.com/venture-capital/newsView/ked202612290018",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "401b9fc1d859",
+      "title": "Parabellum Secures Funding For Senegal Uranium Deal",
+      "publisher": "Finimize",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXlndng0Z0cyV1B1bTFmZEVBc2diaXFIdkFFZi1DRWhiZXVRSjQ1SzJWRktvckdHRVVHUFZtbzVrNG1TYmJNTjJPRlpseTFzeEpsY1lQN0hwN0NTSjd5ak1KQzM2MHV3U3ZJQUZXSkpJV1Jmc18xelM1N0FDbGxiN3AtNkJaNVE?oc=5",
+      "published_at": "2026-12-29T01:32:15.000Z",
+      "publisher_url": "https://finimize.com",
+      "snippet": "Parabellum Secures Funding For Senegal Uranium Deal Finimize",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Parabellum",
+      "group_key": "parabellum",
+      "group_rank": 0,
+      "resolved_url": "https://finimize.com/content/parabellum-secures-funding-for-senegal-uranium-deal",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "7aa7fef31901",
+      "title": "Nexgram Subsidiary Issues 30-Day Notice to Terminate Up-to-RM250 Million Fund-Raising Mandate",
+      "publisher": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYTdrbWc2NWZhNTBtSVRCeVY1WW1Ub0NvY1R3OER1MzE2eVFWeHcyNjdkNEJtcHpFa2lyRWQxM0pkUGFzZjM0RGxuZlI1dEpucThKTEktOEFhUTNFS3h4NklUcVRrQUphNEJDRGVvcmh5dThyejVVeXhTcmFzaUdVZWVDQnI4MzZYM2RiSFR1d3ZnaW1lOVRpWW0xTTVoT0tZOXdlRTZldEpaRmdFN295TGFFekg3UU9Jb2pzMGN2elNmQ1E2UC1XaWxVQ2I2a24xOXRWcVFrbjROUDg4OGc?oc=5",
+      "published_at": "2026-12-28T13:41:43.000Z",
+      "publisher_url": "https://www.tipranks.com",
+      "snippet": "Nexgram Subsidiary Issues 30-Day Notice to Terminate Up-to-RM250 Million Fund-Raising Mandate TipRanks",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Nexgram Subsidiary Issues 30-Day",
+      "group_key": "nexgram subsidiary issues 30 day",
+      "group_rank": 0,
+      "resolved_url": "https://www.tipranks.com/news/company-announcements/nexgram-subsidiary-issues-30-day-notice-to-terminate-up-to-rm250-million-fund-raising-mandate",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "cd3d40e833f6",
+      "title": "Karky Issues Memo Raising Family Allowances to 11 Million Lira Starting January 2027",
+      "publisher": "Daily Beirut",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeFptd2p2VXVvam8xQ0F5WDUxMjBQSlAzVXhfWE5sNzZkMERUUHNwQnphVEhmNnppY3JwVlkybkFZX0l0NDRPVWtjRFh4Vm1zMnFJdDRCTTl1ZHhqNkFxZlh0RTZoak9NWF91TGw1MUs1czlGeHhtRnFLRlZwRUVOTkdhS2hONHhVWURTLWlFM2tRZVhtcGp6cnNvRHdRQU43VFJJV1JfSWZmdFU3M3F5VERmRkR3S0d3UzJJUDZR?oc=5",
+      "published_at": "2026-12-29T10:04:44.000Z",
+      "publisher_url": "https://dailybeirut.com",
+      "snippet": "Karky Issues Memo Raising Family Allowances to 11 Million Lira Starting January 2027 Daily Beirut",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Karky Issues Memo",
+      "group_key": "karky issues memo",
+      "group_rank": 0,
+      "resolved_url": "https://dailybeirut.com/%d9%84%d8%a8%d9%86%d8%a7%d9%86/%d9%83%d8%b1%d9%83%d9%8a-%d9%8a%d8%b5%d8%af%d8%b1-%d9%85%d8%b0%d9%83%d8%b1%d8%a9-%d8%aa%d8%b1%d9%81%d8%b9-%d8%b3%d9%82%d9%81-%d8%a7%d9%84%d8%aa%d9%82%d8%af%d9%8a%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d8%a7%d8%a6%d9%84%d9%8a%d8%a9-%d8%a5%d9%84%d9%89-11-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d9%84%d9%8a%d8%b1%d8%a9-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%d8%a7%d9%8b-%d9%85%d9%86-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/",
+      "text": "·\n·\n·",
+      "text_status": "thin"
+    },
+    {
+      "id": "15a19ad1dad5",
+      "title": "AGMO Raises 4 Billion Won in Series A, Sets Sights on Overseas Expansion",
+      "publisher": "코리아스타트업포스트",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YQUZiY0wwNUNmeTVxblhNVk5oQmI5bXliaGxuU3o5eGNiNHdKSzZ1Tnd5RUJMWEQ4aElxZVgtMzRpemFNaU9LX0hXRDJoci1id0pySQ?oc=5",
+      "published_at": "2026-12-29T02:31:00.000Z",
+      "publisher_url": "https://www.kspost.biz",
+      "snippet": "AGMO Raises 4 Billion Won in Series A, Sets Sights on Overseas Expansion 코리아스타트업포스트",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "AGMO",
+      "group_key": "agmo",
+      "group_rank": 0,
+      "resolved_url": "https://www.kspost.biz/en-us/articles/3518",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "cf96501071bb",
+      "title": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn",
+      "publisher": "Analytics India Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQW1ObTg2Vk1YT1RwSGFDbDBaVjE1dnJQX1hhekZOQTljUHp1LUNkNjB2YnlDUzVIY3QwQ2JwdFU5ZjF3ajcyT1FfaU5nVVBEdk9oTVBsYjloTk15QjlJeGxicG9mRHdXNEFhR09VNHBZRHdPZFVyTms1WmJfUzZtb3hRYzBkcU9aWGhOdHh2WFBjUzM0bUR1S05JUllKbzk2MG9HaTlVQVlIbXNBR2F4MFExcUtsSEh6Z3c?oc=5",
+      "published_at": "2026-12-29T05:58:02.000Z",
+      "publisher_url": "https://analyticsindiamag.com",
+      "snippet": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn Analytics India Magazine",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "China's Humanoid Race Heats",
+      "group_key": "chinas humanoid race heats",
+      "group_rank": 0,
+      "resolved_url": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "9c5e04b37d06",
+      "title": "KleeNest Raises $2.4 Mn to Accelerate Homecare Business Growth",
+      "publisher": "Entrepreneur India",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVW9FeUgzT1lrUGdka19QM3VlSm5iV0FFMHZjSUpjeGdqR3RpYksyTU5zVUF5bTB3X0JWTFR1cENBZERqRm1sSUJsNmxMMzF0VXl1cW1CTmhVOUIyVzBVQjR1eUV0eHJ4T2hZTXktUU51RXF4WmJOb3BEckxFdzc3RldoMXlQeFFmS2VyLTF0VFVIaU1naThvNVJyZ0M4R0pPZkdiTEZkeE5idWJZSGx3Y3FLaw?oc=5",
+      "published_at": "2026-12-29T08:08:28.000Z",
+      "publisher_url": "https://www.entrepreneurindia.com",
+      "snippet": "KleeNest Raises $2.4 Mn to Accelerate Homecare Business Growth Entrepreneur India",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "KleeNest",
+      "group_key": "kleenest",
+      "group_rank": 0,
+      "resolved_url": "https://www.entrepreneurindia.com/blog/en/news/kleenest-raises-24-mn-to-accelerate-homecare-business-growth.61690",
+      "text": "EXPAND YOUR BUSINESS\n|\nGET FRANCHISE |\nGET DISTRIBUTORSHIP\nEnglish\nHindi\nEducation\nSME\nElectric Vehicles\nTop Stories\nInsights\nArticles\nInterviews\nEvents & Reports\nSearch\nKleeNest Raises $2.4 Mn to Accelerate Homecare Business Growth\nHome\nNews\nInvestment & Funding\nKleeNest Raises $2.4 Mn to Accelerate Homecare Business ...\nKleeNest Raises $2.4 Mn to Accelerate Homecare Business Growth\nBY -\nPallavi Majha\nChief Sub Editor\nDec 29, 2026\n383\n/\n2\nMin Read\nThe company plans to utilise the fresh capital for brand building, research and development (R&D) and product innovation as it targets fourfold growth over the next year.\nGurugram-based homecare brand KleeNest has raised $2.4 million in a seed funding round led by Sharrp Ventures, the investment office of the Harsh Mariwala family, as shared in media reports. Existing investor Sauce, a consumer-focused venture capital firm, also participated in the round.\nThe company plans to utilise the fresh capital for brand building, research and development (R&D) and product innovation as it targets fourfold growth over the next year. Founded in 2022 by Sumit Batra and Jatin Mahendru, KleeNest offers home and fabric care products formulated with plant-based ingredients.\nIts product portfolio includes everyday cleaning essentials such as dishwashing liquid, toilet cleaner and floor cleaner, along with specialised products such as washing machine cleaners, limescale removers and undergarment care detergent. The brand also offers Adeha, a range of air fresheners.\nKleeNest said its products are currently used by more than 10 lakh families, and the company aims to expand its reach to over 2 crore households. The brand has established its presence across e-commerce and quick commerce platforms, including Amazon, Flipkart, Meesho, Blinkit, Zepto, Swiggy Instamart, First Club and BigBasket, alongside its direct-to-consumer website.\nCommenting on the investment, Divya Gupta, Principal at Sharrp Ventures, said the investment reflects the firm's confidence in the opportunity for homecare products that combine cleaning efficacy with safety.\nYash Dholakia, Partner at Sauce, said KleeNest had developed a focused product portfolio addressing under-served needs in the homecare category.\nCo-founder Sumit Batra said the funding would help the company accelerate research and development, strengthen its product portfolio and cater to growing consumer demand.\nWith the latest funding, KleeNest aims to strengthen its brand presence, expand distribution and tap into the growing demand for specialised home and fabric care solutions in India.\nSource &ndash; ET Retail\nSubscribe Newsletter\nSubmit your email address to receive the latest updates on news & host of opportunities\n&times;\nSubscription Successful!\nThank you for subscribing. Stay tuned for updates.\nRelated Content\nInvestment & Funding\nDefenceTech Startup UNMANND Raises USD 5 Mn\nInvestment & Funding\nQuest Global Files DRHP for INR 10,766 Crore IPO\nInvestment & Funding\nEQT-Backed Straive Files DRHP for INR 3,000 Cr IPO\nInvestment & Funding\nKKR-Backed Vertis InvIT Files Draft Papers for Up to INR 3,000 Cr IPO\nInvestment & Funding\nFive Lasercut Raises INR 20 Cr Led by Negen Undiscovered Value Fund\nPopular Articles\nEducation\nThe AI Readiness Gap: Are Indian Graduates Equipped for the Future of Work?\nEducation\nFrom STEM Education to Industry Readiness: Bridging the Gap Between Learning and Application",
+      "text_status": "ok"
+    },
+    {
+      "id": "e3dc718c9560",
+      "title": "EVRaid Secures Keheilan Investment to Build Electric Vehicle Batteries in Egypt",
+      "publisher": "Tech In Africa",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVU5nVVl2bng4YmJpaE5tV016WG1vd3p3NjRxMXZtZlJJT0lISU45QWZObkJXY2lkWmp6LVN4d0dNbkNfUWVhc0FCME52VHpxM1AyU1pnbzdKTUM3TUxiQlo0TUJwVTIxS1BqUExKZWZzc1BFb0VyMmlaaHVUZHFNdUYxOVplTkJ5cUlkYmRaQV9NV1QzVUZxZ1diM1pYUGZJMFFTbFZkN1pyRjlyR2c?oc=5",
+      "published_at": "2026-12-28T21:08:21.000Z",
+      "publisher_url": "https://www.techinafrica.com",
+      "snippet": "EVRaid Secures Keheilan Investment to Build Electric Vehicle Batteries in Egypt Tech In Africa",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "EVRaid",
+      "group_key": "evraid",
+      "group_rank": 0,
+      "resolved_url": "https://www.techinafrica.com/evraid-secures-keheilan-investment-to-build-electric-vehicle-batteries-in-egypt/",
+      "text": "Banque Misr Gets $500 Million AFC Loan to Support Egyptian Businesses and Trade",
+      "text_status": "thin"
+    }
+  ]
+}
