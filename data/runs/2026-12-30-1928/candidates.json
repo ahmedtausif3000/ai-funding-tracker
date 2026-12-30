@@ -1,0 +1,854 @@
+{
+  "run_date": "2026-12-30-1928",
+  "generated_at": "2026-12-30T19:29:09.864Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 58
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 53
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 68
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 44
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 65
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 58
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 7
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 36
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 12
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 15
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 28
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 57
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 63
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 38
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 19
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 58
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 80
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 853,
+    "prefiltered": 90,
+    "dropped": {
+      "not_funding": 303,
+      "no_ai_hint": 118,
+      "below_min": 91,
+      "fund_close": 5,
+      "seen": 141,
+      "duplicate_link": 94,
+      "known_round": 64,
+      "noise": 11
+    },
+    "groups": 62,
+    "selected_groups": 18,
+    "candidates": 26,
+    "articles_fetched": 13,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "4 key",
+      "company_guess": "4 Key",
+      "amount_hint_usd": 7000000000,
+      "candidate_ids": [
+        "dd4596f0d2cb"
+      ]
+    },
+    {
+      "key": "govt",
+      "company_guess": "Govt",
+      "amount_hint_usd": 1000000000,
+      "candidate_ids": [
+        "d8c42fd6ed0a"
+      ]
+    },
+    {
+      "key": "sharon",
+      "company_guess": "Sharon AI",
+      "amount_hint_usd": 920000000,
+      "candidate_ids": [
+        "f4326d4dd1a3",
+        "dfe400dd204d",
+        "eae1a94c5c14"
+      ]
+    },
+    {
+      "key": "riot platforms extends us 573",
+      "company_guess": "Riot Platforms extends US$573",
+      "amount_hint_usd": 573000000,
+      "candidate_ids": [
+        "1a56281dcaab"
+      ]
+    },
+    {
+      "key": "sharon",
+      "company_guess": "Sharon AI",
+      "amount_hint_usd": 330000000,
+      "candidate_ids": [
+        "ebf39d7e328a",
+        "c8146f6a8e96",
+        "6b1aa105429e",
+        "43f7aca85147"
+      ]
+    },
+    {
+      "key": "sharonai",
+      "company_guess": "SharonAI Holdings",
+      "amount_hint_usd": 330000000,
+      "candidate_ids": [
+        "7787117b841d"
+      ]
+    },
+    {
+      "key": "albury park stark",
+      "company_guess": "Albury Technology Park: Stark",
+      "amount_hint_usd": 280000000,
+      "candidate_ids": [
+        "5bb105598fe1"
+      ]
+    },
+    {
+      "key": "stark focus group",
+      "company_guess": "Stark Focus Group",
+      "amount_hint_usd": 280000000,
+      "candidate_ids": [
+        "2e61030e4125",
+        "da7e0eda86f1"
+      ]
+    },
+    {
+      "key": "american ocean minerals",
+      "company_guess": "American Ocean Minerals",
+      "amount_hint_usd": 220000000,
+      "candidate_ids": [
+        "b91cd0b2eaf0"
+      ]
+    },
+    {
+      "key": "pudu robotics",
+      "company_guess": "Pudu Robotics",
+      "amount_hint_usd": 150000000,
+      "candidate_ids": [
+        "fc14063805da",
+        "f3c9811ad460",
+        "6635348d11e4"
+      ]
+    },
+    {
+      "key": "tanzanias 2026 tech breakthroughs",
+      "company_guess": "Tanzania’s 2026 tech breakthroughs",
+      "amount_hint_usd": 90000000,
+      "candidate_ids": [
+        "c60fc2cc4ecd"
+      ]
+    },
+    {
+      "key": "funding and m&a roundup",
+      "company_guess": "Funding and M&A Roundup:",
+      "amount_hint_usd": 85000000,
+      "candidate_ids": [
+        "ee82a64e0770"
+      ]
+    },
+    {
+      "key": "bamboocloud",
+      "company_guess": "BambooCloud",
+      "amount_hint_usd": 45000000,
+      "candidate_ids": [
+        "16320bbfbcb6"
+      ]
+    },
+    {
+      "key": "simbe robotics",
+      "company_guess": "Simbe Robotics",
+      "amount_hint_usd": 26000000,
+      "candidate_ids": [
+        "2b0a2bc2a5bd"
+      ]
+    },
+    {
+      "key": "some of the biggest",
+      "company_guess": "Some of the biggest",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "8dd9155e9798"
+      ]
+    },
+    {
+      "key": "nigerian students",
+      "company_guess": "Nigerian Students",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "3d3d25751ed1"
+      ]
+    },
+    {
+      "key": "leion hey2",
+      "company_guess": "LEION Hey2",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "ecc8a7455f74"
+      ]
+    },
+    {
+      "key": "qianjue",
+      "company_guess": "Qianjue",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "e3f767abc49d"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "dd4596f0d2cb",
+      "title": "4 Key Bets Creator Economy Investors Piled $7 Billion Into",
+      "publisher": "Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaHh0Z2ZWaGZ2UHJ0eU93UlZpN3hweW9CUnRCMVJBc20yaG9WaWV5dTBFRVVZbmVBQ043YWt0Q01meHRPV3E1SXAwNjlKY0ZoVHByNHhKSFNLTmxWcHo5TTBjZFAtd3pJakRMR29DVU9udExQc3VqM3FOTWo4WWI4UUlFRG8xUHNmMm5mS3BLNkZiQ3M1anVnLVlLbmZfdw?oc=5",
+      "published_at": "2026-12-30T13:00:00.000Z",
+      "publisher_url": "https://www.businessinsider.com",
+      "snippet": "4 Key Bets Creator Economy Investors Piled $7 Billion Into Business Insider",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 7000000000,
+        "currency": "USD",
+        "raw": "$7 Billion"
+      },
+      "company_guess": "4 Key",
+      "group_key": "4 key",
+      "group_rank": 0,
+      "resolved_url": "https://www.businessinsider.com/4-key-bets-creator-economy-investors-piled-7-billion-into-2026-12",
+      "text": "Business Insider tells the innovative stories you want to know",
+      "text_status": "thin"
+    },
+    {
+      "id": "d8c42fd6ed0a",
+      "title": "Govt Secures $1bn Initial Investment for Ajaokuta Steel Plant Revival, Targets Production in Four Months",
+      "publisher": "MSME Africa",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZlpqcFB2Xzc4RV9nd3gwbGdOZlNVMTJ2NWVtOUxLOUxBVXBWZ0xreHY1Q1FvTzNUYUY5ZFhIa0tqQ3AtNHFYNFJURk02bG4ycnFuTmlNaUFLWUNDYUVZNVlMRm5kcU4xMlp0YTRSQlZpYUJYR2p3d05jYzZjSjhpbzFGUXI4VW5zei1MckhJMGZDcEtnTE9lNmZveERPc1hoU21uX2ppd1h3WGxvYVB3Q3M3RnA1VW1naWw0UmRqVFNaUXJaV2UxOEloUlM?oc=5",
+      "published_at": "2026-12-30T10:32:14.000Z",
+      "publisher_url": "https://msmeafricaonline.com",
+      "snippet": "Govt Secures $1bn Initial Investment for Ajaokuta Steel Plant Revival, Targets Production in Four Months MSME Africa",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1000000000,
+        "currency": "USD",
+        "raw": "$1bn"
+      },
+      "company_guess": "Govt",
+      "group_key": "govt",
+      "group_rank": 0,
+      "resolved_url": "https://msmeafricaonline.com/govt-secures-1bn-initial-investment-for-ajaokuta-steel-plant-revival-targets-production-in-four-months/?utm_source=rss&utm_medium=rss&utm_campaign=govt-secures-1bn-initial-investment-for-ajaokuta-steel-plant-revival-targets-production-in-four-months",
+      "text": "Economy\nGovt Secures $1bn Initial Investment for Ajaokuta Steel Plant Revival, Targets Production in Four Months\nPublished 9 hours ago\non December 30, 2026\nBy MSME Editor Blessing\nShare\nThe Federal Government has secured an initial investment of about $1 billion from Ukrainian partners towards reviving the Ajaokuta Integrated Steel Plant in Kogi State, as Nigeria moves to restore operations at the long-abandoned industrial facility.\nThe investment follows more than 18 months of negotiations and technical consultations involving Nigeria, Ukraine and China, according to the Minister of Power, Joseph Tegbe.\nTegbe disclosed this during the project commencement meeting of the Presidential Committee on the Resuscitation of the Ajaokuta Integrated Steel Plant, where he said the government had moved beyond negotiations to the implementation stage.\nThe proposed investment is part of a broader industrial revival plan involving Ukrainian and Chinese partners, with the aim of restoring steel production, improving transportation infrastructure and developing Ajaokuta into an industrial hub.\nHow the $1 Billion Investment Will Support Ajaokuta’s Revival\nThe Ukrainian investment will support the rehabilitation of critical facilities within the steel complex, particularly the Light Section Mill and the thermal power plant.\nAdvertisement\nAccording to the Managing Director of Ajaokuta Steel Company, Professor Nasir Abdulsalam, the Ukrainian partners have secured an initial $1 billion in financing, with discussions indicating the possibility of increasing the investment to $5 billion.\nThe first phase will focus on restoring facilities required to restart production, including the power plant, which supplies electricity for the steel production process.\nThe Light Section Mill, which has an annual production capacity of 400,000 metric tonnes, is expected to resume operations within four months.\nThe facility produces iron rods and other steel products used in construction and manufacturing.\nAbdulsalam said the plant could resume operations at between 35 and 40 per cent of its capacity within the four-month period.\nAdvertisement\nChina to Rehabilitate Itakpe-Ajaokuta Railway\nBeyond the Ukrainian investment, Chinese infrastructure company China Harbour Engineering Company (CHEC) will handle the rehabilitation of the Itakpe-Ajaokuta railway and other transportation infrastructure.\nThe railway project is expected to take one year to complete.\nThe Chinese company is also expected to improve transportation links, including rail and water routes, to support the movement of raw materials into the steel complex and finished products to markets.\nThe proposed infrastructure improvements are expected to reduce logistics costs and strengthen the supply chain required for steel production.\nChinese partners are also considering establishing an additional steel plant in Ajaokuta as part of plans to develop the area into a larger industrial hub.\nAdvertisement\nKogi Government Commits ₦5 Billion to Ajaokuta Project\nThe Kogi State Government has committed more than ₦5 billion towards clearing, drainage works and restoring critical infrastructure within the Ajaokuta complex.\nMinister of Steel Development, Shuaibu Audu, said President Bola Tinubu had approved the revitalisation plan, allowing the government to move from discussions to implementation.\nThe Ukrainian Ambassador to Nigeria, Ivan Kholostenko, also reaffirmed his country’s support for the project.\nMeanwhile, CHEC Managing Director, Wang Wenfei Jason, outlined plans to improve rail and water transportation connections to the facility.\nWhat Ajaokuta Steel Plant Revival Means for Nigerian Businesses\nThe proposed revival could have significant implications for Nigeria’s manufacturing, construction and industrial sectors.\nAdvertisement\nA functioning steel plant could increase local availability of steel products, reduce dependence on imported materials and provide a more reliable supply of inputs for manufacturers and construction companies.\nSmall and medium-sized businesses involved in metal fabrication, welding, construction materials, engineering and industrial services could also benefit from increased local steel production.\nThe project is also expected to create employment opportunities and stimulate economic activities across the steel production and transportation value chains.\nHowever, the four-month production target relates to the initial resumption of selected facilities, not the full restoration of the entire Ajaokuta Steel Complex.\nThe government has yet to announce a timeline for the plant to reach full production capacity.\nAdvertisement\nShare\nRelated Topics: $1 Billion Investment Ajaokuta Steel Plant China Harbour Engineering Federal Government Industrial Development Kogi State Nigeria manufacturing Steel Industry Ukrainian Investors\nUp Next\nNigeria’s Rice Consumption Hits 8.6 Million Tonnes, Production Stands at 3.3 Million Tonnes – Report\nDon't Miss\nJAMB 16-Year Admission Age Policy: Court Rulings and What Parents and 2027 UTME Candidates Should Know\nAdvertisement\nYou may like\nITF Offers Nigerian Artisans ₦5m Business Support, Including ₦2.5m Grants and Interest-Free Loans\nNo NIN, No Boarding: FG Introduces New Checks for Domestic Flights – How to Register for FAAN’s vPASS Before January 1, 2027\nNigerian Students Secure ₦650m FG Funding to Build 13 Artificial Intelligence Startups\nN-Power ₦30,000 Stipends: FG Website Lists Two Phone Numbers for Beneficiaries With Outstanding Payment Complaints\nFG Offers ₦5 Million Business Support to 600 Nigerian Tailors – How the ITF Programme Works\nFG, World Bank Release ₦1.068 Billion for 1,371 Women’s Groups – Eligibility and How to Participate\nClick to comment\nLeave a Reply Cancel reply\nYour email address will not be published. Required fields are marked *\nComment *\nName *\nEmail *\nWebsite\nSave my name, email, and website in this browser for the next time I comment.\nΔ\nTrending\nJobs & Internships 10 hours ago\nNestlé Intern",
+      "text_status": "ok"
+    },
+    {
+      "id": "f4326d4dd1a3",
+      "title": "Sharon AI announces $920 million GPU compute deal and $330 million Oaktree-backed financing to accelerate expansion",
+      "publisher": "Business Upturn",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNWVGNEEtRUZRVFExMERYT2RvTFVuU0llZWowb2Y0b1NPY1hrem9YbTZnSGZMQUdHeTgzOUROYld2cDl5dGsxR3RTVXVnN3ppSXlrSEtlMGUwRmNqN0dJQU9TZUU3djczSExKOTE5bEhGa1IzWHNNdGZLNWNUZlhfNUhRV3d4RFdLZHJ6dEdJLU9mYmR2Y0R5ZFlRT0pVa2dUUkdpcUhfRkt4aUVHTl9ENW8yNUdKSVpKVkN1cG05RnJrYUVudXpzRXZITFRCemJ6MVdtMTJaVXhrcUhHZFhyV0dvY01zTmdDczJ2c3FnRnBCQTlY?oc=5",
+      "published_at": "2026-12-30T12:15:00.000Z",
+      "publisher_url": "https://businessupturn.com",
+      "snippet": "Sharon AI announces $920 million GPU compute deal and $330 million Oaktree-backed financing to accelerate expansion Business Upturn",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 920000000,
+        "currency": "USD",
+        "raw": "$920 million"
+      },
+      "company_guess": "Sharon AI",
+      "group_key": "sharon",
+      "group_rank": 0,
+      "resolved_url": "https://businessupturn.com/usa/money/us-markets/sharon-ai-announces-920-million-gpu-compute-deal-and-330-million-oaktree-backed-financing-to-accelerate-expansion/",
+      "text": "US Markets\nSharon AI announces $920 million GPU compute deal and $330 million Oaktree-backed financing to accelerate expansion\nBy Bhavya Rai\n4 min read · Published on Dec 30, 2026 · 7:15 AM ET\n-Advertisement-\nSharon AI is advancing its artificial intelligence infrastructure expansion through two major financial announcements involving a $920 million GPU compute agreement and a separate $330 million strategic financing arrangement anchored by Oaktree. The Nasdaq-listed company also plans to invest $100 million in an Albury data centre developer, adding another layer to its efforts to expand computing capacity in Australia .\nThe announcements highlight Sharon AI's strategy of combining long-term customer contracts, institutional financing and infrastructure investment to scale its AI computing business. The company operates in the growing neocloud market, providing access to graphics processing units (GPUs) and computing infrastructure used to train and run artificial intelligence models.\nThe reported $920 million agreement covers 10.6 megawatts of GPU computing capacity. Sharon AI has also secured a $230 million prepayment connected to the arrangement, which it plans to use to reduce senior debt. This upfront payment could provide additional financial flexibility while supporting the company's broader infrastructure commitments.\n$920 million GPU agreement brings upfront payment and debt reduction\nThe $920 million GPU compute deal is a significant commercial development for Sharon AI because it connects its infrastructure expansion with a large customer commitment. GPU computing capacity is increasingly valuable as businesses invest in artificial intelligence applications, including model training, inference and enterprise automation.\nThe agreement covers 10.6 MW of capacity, indicating the scale of computing infrastructure involved. Rather than relying entirely on future customer payments, the company has secured a $230 million prepayment. The proceeds are intended to pay down senior debt, potentially reducing existing financial obligations and improving its balance sheet flexibility.\nFor AI infrastructure providers, securing customer commitments and upfront payments can help address one of the industry's biggest challenges: the substantial capital required to acquire GPUs, establish data centre capacity and bring computing systems into service. Long-term agreements can also offer greater visibility into future revenue, although actual financial performance depends on deployment schedules, utilisation, operating costs and the terms of the contracts.\nThe debt repayment component is particularly important. Building large-scale AI infrastructure requires significant investment, and companies must balance expansion with financing costs. Using part of a customer prepayment to reduce senior debt could help Sharon AI manage that balance while continuing to pursue new capacity.\nOaktree-backed financing supports the Albury data centre strategy\nAlongside the compute agreement, Sharon AI announced $330 million in strategic financing anchored by Oaktree. The company also plans to invest $100 million in an Albury data centre developer, linking its financing strategy with the development of additional physical infrastructure.\nThe Albury project is connected to Barry AI, a separate infrastructure business established by Sharon AI to acquire, develop and operate data centre sites. The proposed Albury Technology Park is planned for a former industrial site in Ettamogah, near Albury in New South Wales , Australia.\nEarlier project details outlined an initial 80 MW data centre development, with the first stage targeted to enter service in the second half of 2027. The plan involves reusing existing industrial buildings for modular data halls rather than constructing an entirely new facility from the ground up. However, the project still faces development and approval requirements, making its proposed timeline subject to change.\nThe additional investment could strengthen Sharon AI's position in Australia's expanding AI infrastructure market. Data centres require more than computing hardware. They also depend on reliable electricity, cooling systems, network connections and suitable locations. Securing development capacity is therefore an important part of building a competitive AI computing business.\nTogether, the two announcements point to an expansion strategy built around both demand and infrastructure. The $920 million agreement provides a major commercial commitment, while the Oaktree-anchored financing and planned Albury investment support the capital and physical assets needed to grow.\nInvestors will now be watching how quickly Sharon AI converts these commitments into operational capacity and revenue. The scale of the announced deals is substantial, but execution will determine their long-term value. Deployment progress, debt levels, customer payments and the Albury project's approval process are likely to remain important factors in assessing the company's next phase of growth.\nTags: AI infrastructure Artificial Intelligence artificial intelligence infrastructure Australia new south Wales Sharon AI\n-Advertisement-",
+      "text_status": "ok"
+    },
+    {
+      "id": "dfe400dd204d",
+      "title": "Sharon AI Signs $920M GPU Contract, Announces $330M Strategic Financing",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcl80ZmZRS25ieVROSWowSnkyNUZyT1dYeFRhT3JBcEZaZEJRRXFxekhxVjhkV21wTnZMNWw4ck0wLVVQQ3kzc0NORTdnWEZEbU1MQ18wa0JYc0pQN0lyQm5ud2VsdXozMWJWRHZQREdScHduUlkxbkVXcE5peVdQWm5PczZ5NjJNUDZULUc3RHhQcHdaNTRVbFV5QkIwR3JGLWhIX19lY0NpX2hBZUlaMjFnaHBieXFqM3FhX1lFeXVGdHdCdWt0UQ?oc=5",
+      "published_at": "2026-12-30T14:49:52.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Sharon AI Signs $920M GPU Contract, Announces $330M Strategic Financing TradingView",
+      "source_feed": "gnews-g7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 920000000,
+        "currency": "USD",
+        "raw": "$920M"
+      },
+      "company_guess": "Sharon AI",
+      "group_key": "sharon",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "eae1a94c5c14",
+      "title": "Sharon AI Signs $920M GPU Contract, Announces $330M Strategic Financing",
+      "publisher": "Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTmExVGVMd0FWVkhSMjNnbUczTTB1OGxyd1AtSlY3aVY2d0hSdF9yVEk0T0g1WTRXb3g0b3NKZmk1VXgxXzZyU3dEa00zNWtnckY3NDROZk5MbFNCSlJ6LWtJZm9zSkMxX0RDbVl4NDVHaGd2V0lzQVM1cHZYRnlWcEQtS3JTUzQxLVFnSl8wVDVuOHlWQTgteUh1WFIxXzlyUjFlVmU3NEZ4bFhvNG80al9PYXJCWlA4QXhERC14WVBUSFlVNnRsVERjNG04QzQ?oc=5",
+      "published_at": "2026-12-30T14:53:39.000Z",
+      "publisher_url": "https://stocktwits.com",
+      "snippet": "Sharon AI Signs $920M GPU Contract, Announces $330M Strategic Financing Stocktwits",
+      "source_feed": "gnews-g7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 920000000,
+        "currency": "USD",
+        "raw": "$920M"
+      },
+      "company_guess": "Sharon AI",
+      "group_key": "sharon",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "1a56281dcaab",
+      "title": "Riot Platforms extends US$573 million Rockdale financing",
+      "publisher": "grafa.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNWZoX0c3cHlLUUpIak5odW1YNVJBSllvNkZBbURaRld2T05NTnA0NWRxcTVVQUFOd05iZEd1UXZTOUxHaUNnTWlsZE9PNXotS0tBVk5FUVRKck9hSGJkbnEyNS00U01LSlRwa3FjZWhTdTdZaklyaktHdE9pQlY2bUVmU0lzYnIyS3pVSE14UXNPVTREOXNhZDhsLXRkal9aTUtyVw?oc=5",
+      "published_at": "2026-12-30T14:47:12.000Z",
+      "publisher_url": "https://grafa.com",
+      "snippet": "Riot Platforms extends US$573 million Rockdale financing grafa.com",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 573000000,
+        "currency": "USD",
+        "raw": "US$573 million"
+      },
+      "company_guess": "Riot Platforms extends US$573",
+      "group_key": "riot platforms extends us 573",
+      "group_rank": 0,
+      "resolved_url": "https://grafa.com/en/news/united-states/riot-platforms-extends-573-million-rockdale-financing-facility",
+      "text": "Technology\nImage for illustrative purposes only. Not a real photo.\nRiot Platforms extends $573 million financing facility\nBy Isaac Francis Dec 30, 2026, 1:20 PM\nAssets related to this article\nDiscover more\nUnited States News\nUnited States Signals\nUnited States Market\nGrafa Channel\nKey points\nRiot Platforms extended its US$573 million interim financing facility with Morgan Stanley to February 28, 2027.\nThe company maintains its estimated Rockdale data center capital expenditure of US$2.1–2.3 billion.\nRiot plans to pursue project financing in the first quarter of 2027, subject to market conditions.\nRiot Platforms RIOT:NASDAQ extended the maturity of its US$573 million interim financing facility with Morgan Stanley to February 28, 2027.\nThe financing facility previously matured on December 31, 2026, and funds initial development costs at Riot's Rockdale data center.\nRiot plans to pursue project financing during the first quarter of 2027, subject to market conditions.\nThe company expects to use the proceeds from project financing to repay the interim facility.\nRiot maintains its estimated Rockdale development capital expenditure of US$2.1–2.3 billion.\nThe company expects to deliver an initial 96 MW of IT capacity in December 2027 and the full 191 MW by June 2028.\nRiot announced a 20-year lease agreement with an artificial intelligence laboratory for the Rockdale data center on August 10, 2026.\nFrequently asked questions\nWhy did Riot Platforms (NASDAQ:RIOT) extend its financing facility?\nWhat are Riot Platforms (NASDAQ:RIOT)'s estimated Rockdale development costs?\nHow is Riot Platforms (NASDAQ:RIOT) planning to repay its interim financing facility?\nWhen does Riot Platforms (NASDAQ:RIOT) expect to deliver Rockdale's computing capacity?\nWhat is the duration of Riot Platforms (NASDAQ:RIOT)'s Rockdale data center lease?\nDoes your company have news to share? Contact our Editorial desk at our editorial contact page .\nSee more Grafa stories in your Google results. Add to favorites\nCompanies in this story\nRiot Blockchain ( RIOT )\nMore from United States\nEHang secures first overseas eVTOL operating certificate 4 hours ago\nClearOne extends Cortigent merger deadline by 30 days 5 hours ago\nDataMEDS AI signs $4.3 million asset acquisition agreement 5 hours ago\nInteractive Strength completes $6.4 million STEPR acquisition 6 hours ago\n20/20 Biolabs reports over $1 million quarterly orders 6 hours ago\nCycurion secures $7.8 million Medicaid technology subcontract 6 hours ago\nView more\nMore ways to discover\nBrowse United States news Discover NYSE signals Browse all NYSE stocks Browse all NYSE ETFs Explore United States companies Find the right NYSE index Manage your alerts",
+      "text_status": "ok"
+    },
+    {
+      "id": "ebf39d7e328a",
+      "title": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park",
+      "publisher": "PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdUQ4ZDIwbERYSlN6b2ZOU2hSQzljRjhmRE03cGU0R1o1cEpFSkV2WHQ1YVNycHQwbV9MX0ZTeHNQYVhRb01PbDdETUdLT3FMUFZYUWxzMnVjX0RfZXVhT1hsWUVvWmt4eGFyV1AzMlhaSl9zT05lWld0V2laYjBuYUVQMEJjTU5fa1NSdDR1dUo2VHBwcEw0MVVIck9GSTBQal9ESkp6cDBSbkpVRGp6eThiUEhlRTlDYTVwUDRBNEtaTlNxTFVhcFhMR0Q2d0stT3hvWTFYSTE5UVg2TEo5RlYybk5yNS1CQ0p6Wmt6b2R6aXZCdkthZlQtV1BVQV96QmEtSA?oc=5",
+      "published_at": "2026-12-30T12:00:00.000Z",
+      "publisher_url": "https://www.prnewswire.com",
+      "snippet": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park PR Newswire",
+      "source_feed": "gnews-g7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 330000000,
+        "currency": "USD",
+        "raw": "US$330 Million"
+      },
+      "company_guess": "Sharon AI",
+      "group_key": "sharon",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+      "text": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park\nNews provided by\nSharonAI Holdings Inc.\nDec 30, 2026, 07:00 ET\nShare this article\nShare this article\nFunds and accounts managed by Oaktree Capital Management, L.P. (\"Oaktree\"), including funds and accounts within Oaktree's Value Opportunities investment strategy, anchor the financing alongside other existing institutional investors\nAUSTIN, Texas , Dec. 30, 2026 /PRNewswire/ -- Sharon AI Holdings Inc. (NASDAQ: SHAZ ) (\"Sharon AI\" or the \"Company\"), a global Neocloud with Australian and New Zealand operations delivering trusted AI infrastructure, today announced that it has entered into a securities purchase agreement for a US$330 million strategic financing.\nKey highlights\nLong-lead equipment. Sharon AI plans to order networking equipment and other long-lead compute infrastructure for the first 80 MW post-closing of the financing.\nUS$100 million investment in the land, power and shell developer. Sharon AI has agreed to purchase US$100 million of convertible senior notes from Stark Focus Group, Inc., which plans to change its name to Barry AI Holdings Inc. (\"Barry AI\"). This amount is included in Barry AI's US$180 million initial financing announced today.\nAlbury delivery schedule. Barry AI expects the first 80 MW of data center capacity at the Albury Technology Park (\"Albury\") to be ready for service in the second half of 2027.\nSite ownership and operations. Barry AI has agreed to acquire the Albury property from a Sharon AI subsidiary in exchange for a US$40 million senior secured convertible note. Conversion is subject to an initial 49.99% beneficial ownership limit. Barry AI will develop the site and supply power and data center infrastructure. Sharon AI expects to operate the compute equipment under a long-term service agreement with Barry AI.\nCapital for expansion. Barry AI has secured a separate US$100 million conditional commitment tied to investment-grade credit support for the first 80 MW and a final investment decision on power and zoning for the next 80 MW. Other closing conditions apply.\nASX Listing Update. Sharon AI intends to pursue an ASX Foreign Exempt Listing, without additional capital raised at the time of listing.\nSharon AI plans to use the balance of the net proceeds for working capital and other general corporate purposes.\n\"We are grateful to our investors for their continued support. With this financing, we look forward to accelerating the equipment orders and deployment for the first 80 MW at Albury,\" said James Manning, Co-Founder and Chief Executive Officer of Sharon AI. \"We expect to order long-lead equipment post-closing of the financing, while Barry AI raises its own capital to build the facility. Our US$100 million investment gives us a stake in Barry AI's future growth. Demand for GPU compute continues to outpace supply, and we are accelerating deployments across Australia and New Zealand. We expect to have approximately 184 MW of GPU capacity available to sell in 2027. We look forward to reporting new customer agreements and delivery milestones.\"\nFinancing terms\nThe financing consists of 8,652,334 units at a purchase price of US$38.14 per unit, approximately 25% above Sharon AI's closing stock price on December 29, 2026. Each unit consists of (A) one share of Sharon AI's Class A Ordinary Common Stock, par value $0.0001 per share (the \"Common Stock\") or one pre-funded warrant to purchase one share of Common Stock, at a nominal exercise price of $0.0001 per share, and (B) one detachable five-year warrant to purchase one share of Common Stock, at an exercise price of US$61.02 per share, representing a premium of 100% to Sharon AI's closing stock price on December 29, 2026.\nThe Sharon AI financing is expected to close in early January 2027, subject to the satisfaction of customary closing conditions. Additional details regarding the transaction will be disclosed in a Form 8-K to be filed by Sharon AI with the Securities and Exchange Commission (the \"SEC\").\nThe securities described above were offered and sold in a private placement in reliance on the exemption from registration provided by Section 4(a)(2) of the Securities Act of 1933, as amended (the \"Securities Act\"), have not been registered under the Securities Act or applicable state securities laws and may not be offered or sold in the United States absent registration or an applicable exemption from registration requirements. The Company has agreed to file one or more registration statements with the SEC to register (i) the resale of the shares of Common Stock, detachable warrants, pre-funded warrants and the shares of Common Stock underlying the pre-funded warrants and the detachable warrants and (ii) the issuance by Sharon AI of the shares of Common Stock issuable upon exercise of the pre-funded warrants and the detachable warrants.\nThis press release shall not constitute an offer to sell or the solicitation of an offer to buy, nor may there be any sale of any securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.\nIntended Australian Securities Exchange (ASX) Listing\nSharon AI intends to pursue a dual listing on the Australian Securities Exchange to make it easier for Australian investors to have an equity interest in the company. The proposed listing remains subject to ASX approval of admission into the official list and market conditions and is intended to be a listing as an ASX Foreign Exempt Listing.\nConference Call and Webcast Details\nSharon AI plans to hold an investor call after the U.S. market close on Tuesday, January 5, 2027, to discuss the Albury financing, customer contracts and 2027 deployment plans.\nDate and time: Tuesday, January 5, 2027 at 4:00pm ET\nWebcast: https://www.webcaster5.com/Webcast/Page/3164/54980\nU.S. Dial-in: 888-5",
+      "text_status": "ok"
+    },
+    {
+      "id": "c8146f6a8e96",
+      "title": "Sharon AI Plans Post-Close Albury Orders With Roughly $330M Placement",
+      "publisher": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUZjZ0NZdk1qQ2tJYkxLd2xKY0k0UmlYNVUzZExaT3BkeGdpcV9fWnlPWGJSOFZNdzEya3ZXWHN6cWM5MVVJbXFqRThLUG5ROWIxOXViOC1GVVh3M1pnY0lIRUdDMk9ZMTJzS3JtVWZJZE53WWVyLXc1Z09YYThxT2pDYWV3WEd1UldMb2ZhbXNoUVp2?oc=5",
+      "published_at": "2026-12-30T13:29:01.000Z",
+      "publisher_url": "https://www.unite.ai",
+      "snippet": "Sharon AI Plans Post-Close Albury Orders With Roughly $330M Placement Unite.AI",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 330000000,
+        "currency": "USD",
+        "raw": "$330M"
+      },
+      "company_guess": "Sharon AI",
+      "group_key": "sharon",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "6b1aa105429e",
+      "title": "Sharon AI Rises 3.3% on $330 Million Oaktree-Led Financing and $920 Million Compute Deal",
+      "publisher": "재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FUzdEMFpaWlJNa1NvSmgzTHpHV3NNM1VnUU1FNkE1ZUdQQjF2dEpXUGVUY3B4cUlBSzhla3hMSnJybmppRUtxSDVNWl9TSUJoVU00Y3Q2azhVR3lXbnhPNDR3?oc=5",
+      "published_at": "2026-12-30T15:11:00.000Z",
+      "publisher_url": "https://news.jkn.co.kr",
+      "snippet": "Sharon AI Rises 3.3% on $330 Million Oaktree-Led Financing and $920 Million Compute Deal 재경일보",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 330000000,
+        "currency": "USD",
+        "raw": "$330 Million"
+      },
+      "company_guess": "Sharon AI",
+      "group_key": "sharon",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "43f7aca85147",
+      "title": "Sharon AI Closes $330M Financing for Albury Data Center",
+      "publisher": "kalkine.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGcyeXlTT3d4M3FsWkVFUncyc2tlTTl1VDBnRlBLRUp6Z3VRaXU1SE5Zb3ZJT0hYNjJWMnd3TExrU3FsTFo0ZkItRzM1RTc5VV9TMm05SlJhaTY4Q0dPTENjVVVNbXIwVzVKQUxZdlpaN0xhb01MOGZqeTRFMEZLZndxNmVNSkFJaXVLeU1Zb1BTMlBnc3ZZLQ?oc=5",
+      "published_at": "2026-12-30T12:04:18.000Z",
+      "publisher_url": "https://kalkine.com",
+      "snippet": "Sharon AI Closes $330M Financing for Albury Data Center kalkine.com",
+      "source_feed": "gnews-g7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 330000000,
+        "currency": "USD",
+        "raw": "$330M"
+      },
+      "company_guess": "Sharon AI",
+      "group_key": "sharon",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "7787117b841d",
+      "title": "SharonAI Holdings Announces US$330 Million Strategic Financing",
+      "publisher": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMllPcXk1cVZ0TlJZREpSOUlxRWFNS0ZXazQ1ZndONEVqSFV0dHRZNXo1c09TZ0hmTmZvc01WSWpBQ3Z1cnNyY0xtUDgwRVdxVmpuSVZmdXc2NGoxOUh4b2NtM05ROVY4YUV5ZFJwYnE0QVVBLU1KSmpTX2NOWlVXRnN4d2JDcUE0b1JqUl9maG1uNl95MEpwSEZtM2xsNk9DYzBZUEh1WGpjNGJ2ZjdLOEpLMA?oc=5",
+      "published_at": "2026-12-30T13:21:14.000Z",
+      "publisher_url": "https://www.tipranks.com",
+      "snippet": "SharonAI Holdings Announces US$330 Million Strategic Financing TipRanks",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 330000000,
+        "currency": "USD",
+        "raw": "US$330 Million"
+      },
+      "company_guess": "SharonAI Holdings",
+      "group_key": "sharonai",
+      "group_rank": 0,
+      "resolved_url": "https://www.tipranks.com/news/company-announcements/sharonai-holdings-announces-us330-million-strategic-financing",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "5bb105598fe1",
+      "title": "Albury Technology Park: Stark Focus Group Raises $280M",
+      "publisher": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNEwwTTdkTUxodXh1aXctb2RJckY3R0UydDQ5MzFCNVFlSndqeE9CVU8zT0ZfZWkyMlF1dzU5ZmJ2QWs4Vnlpb0JNc1R4bU51YkdhT1FFdFJ3TGI4d1hXMnkxRlltYldiUGprcmlRSUw1QmRZOW51b2hLTmJLTi1teUM2c2hQWXZCUmtBSUVHRW9QMlVjcHdVUmQ4Yk1sajdibkE?oc=5",
+      "published_at": "2026-12-30T13:50:42.000Z",
+      "publisher_url": "https://shattered.io",
+      "snippet": "Albury Technology Park: Stark Focus Group Raises $280M shattered.io",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 280000000,
+        "currency": "USD",
+        "raw": "$280M"
+      },
+      "company_guess": "Albury Technology Park: Stark",
+      "group_key": "albury park stark",
+      "group_rank": 0,
+      "resolved_url": "https://shattered.io/stark-focus-group-albury-technology-park-280-million-private-placements-dec-30/",
+      "text": "Home\nAI & Machine Learning\nStark Focus Group: Up to $280M for Albury Tech Park\nDr. Elena Marchetti\nUpdated Dec 30, 2026 &middot; 15 min read\nPhoto: Wongm, CC BY-SA 3.0, via Wikimedia Commons\nStark Focus Group, Inc. (OTC Markets: SKFG) said on Dec. 30, 2026 that it signed agreements for up to US$280 million in private placements to develop the Albury Technology Park in New South Wales, Australia. The package splits into US$180 million of initial financing and a separate US$100 million commitment that stays conditional.\nTable of Contents\nWhat Stark Focus Group announced on December 30\nAlbury Technology Park: the site and what it is for\nThe $280 million structure: $180 million firm, $100 million conditional\nWhere the proceeds go\nSharon AI plays three roles in one deal\nThe $610 million tally needs a caveat\nOaktree’s US$100 million and its two milestones\nConvertible notes: interest steps and dilution math\nTimeline: closings in January 2027\nThe advisers and insiders behind the raise\nHow Albury compares with other AI infrastructure deals\nMarket impact: what we can and cannot say\nHistorical context: from paper mill to compute campus\nRisks and open questions\nCommunity and grid pressure\nWhat the release leaves out\nFive predictions for Stark and Albury\nFrequently asked questions\nThe raise arrives at the tail end of a year defined by AI capital spending. Oracle plans to borrow up to $16 billion for OpenAI chips , which makes this deal about 57 times smaller. Albury still matters because it shows how a small, thinly traded company can line up institutional money for the land, power and shell that AI compute needs. This analysis walks through the numbers, the structure, the counterparties and the risks.\nOne housekeeping note before the detail. Some aggregator headlines call the project an AI Technology Park. The company announcement uses the plain name Albury Technology Park, so that is the name this article uses. The AI angle is real, since the company describes itself as an infrastructure builder for AI compute, but the label in some headlines is not the project title. Our coverage of AI infrastructure sits in the AI and machine learning section , where this story is filed.\nThe Shattered Newsletter\nThe week's biggest stories in tech, gaming and security, in one email.\nEmail address\nSubscribe\nFree, once a week. Unsubscribe any time.\n·\nGoogle · Preferred Sources\nDon't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions. Add now\nWhat Stark Focus Group announced on December 30\nThe announcement runs on three headline facts. Stark entered agreements for up to US$280 million in private placements. The money targets the Albury Technology Park. The two pieces, US$180 million and US$100 million, close separately and on different conditions.\nThe company also said it plans to change its name to Barry AI Holdings Inc. and its ticker to BAZZ once the initial financing is done. StreetInsider ran the story under a headline saying Stark secures up to $280M to develop an Australia data park . That framing is fair for the up-to figure, though the firm money is the smaller US$180 million tranche.\nYou may like\nMuskingum Tech Park Open House: 15,000 Jobs, 98 Acres\nTesla Albury Supercharger Adds 16 Bays, 4 MWh Battery\nAnthropic’s 7 Founders Each Sell About $280M [2026]\nThe announcement text includes no on-record quote from a named executive discussing strategy. That limits what we can say about management intent. We stick to the terms the company published and to reporting from named outlets, and we flag every point where the release stays silent.\nAlbury Technology Park: the site and what it is for\nThe park sits on a 302-hectare (746-acre) freehold former paper mill near Albury, in New South Wales. Stark agreed to buy the site from a subsidiary of Sharon AI Holdings Inc. The company calls this its first project and describes itself as a builder, owner and operator of the land, power and shell infrastructure that AI compute depends on.\nThe strategy, as stated, favors brownfield sites first, meaning land that already has industrial use, power and connectivity. A paper mill fits that profile because mills draw heavy electrical loads and sit near grid infrastructure. The company says it wants to invest in renewable energy and local community benefit alongside each project and to work with specialist development and operating partners.\nStark plans modular data center facilities. Modular builds let a developer add capacity in blocks, which suits a project funded in tranches. The first block targets 80 MW of IT capacity, and the financing documents already reference a possible next 80 MW at the same site.\nThe $280 million structure: $180 million firm, $100 million conditional\nHeadlines say up to $280 million, but the split matters. The initial US$180 million is the money with defined closings. The extra US$100 million depends on milestones, so it is a commitment rather than cash in hand. By our arithmetic, the firm tranche equals about 64% of the headline figure and the conditional tranche about 36%.\nAccording to Securities.io , the initial financing includes US$177.5 million of convertible senior notes, with common shares and pre-funded warrants forming the small equity piece. The table below lays out each component as the announcement describes it. The dollar values in the equity rows are our own multiplication of share counts and prices.\nComponent Amount Key terms Expected closing\nInitial notes, U.S. investors US$119 million 6.00% convertible senior notes due 2030, includes US$100 million from Sharon AI On or about Jan. 6, 2027\nInitial notes, Australian investors US$58.5 million Same note terms as above On or about Jan. 14, 2027\nCommon stock 1,595,506 shares at US$0.44 (about US$0.70 million) Includes contingent adjustment rights Same closings as initial notes\nPre-funded warrants 4,086,312 warrants at US$0.4399 (about US$1.80 million) US$0.0001 exercise price, ",
+      "text_status": "ok"
+    },
+    {
+      "id": "2e61030e4125",
+      "title": "Stark Focus Group, Inc. Announces Execution of Definitive Agreements for up to US$280 Million in Financing to Accelerate Development of the Albury Technology Park",
+      "publisher": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQLU5vQzhqQzVkSTkzQ1BiRzhBNl9YWm1uNjZsb21CQmNxazlQcnVlTXEwZERoT0stcnF3ZE01YnFhakRMaE0zTFQtYTVyNFBCZnNSeGctZXhITktPV0FCeFZQSnNwWGxNalFrVTRlbGh4RWRiR3EzcHRNb3hxSHBEZGQ2UWFscHJjczlSVUMyb3NGaHZVdngxOWJSZU1feEE4UHpyY09Pb29jY2VGM0JGcjhpSVB4ZG0xS0Vwc2JwaEpLc3NuUUwtWjhyeXJnSU5VbGFpc0lhS2k0V1RLYVhVNGtOMHBSRE5fMElvX012dElKMEJtMnZUcVRCQi1yaGxkLW9nMHhkTFQ4a2Qxd3FZYW1JOXo2cldRRXM1UVgtRFBKOWVBYkN2UWh4VnVPNW5CYnVBb2FmVWhiNTE5b0h0VU9DY2o4LU96Tnl6eDd1VWnSAdYCQVVfeXFMT200NWhtSEJmNmZXMWVPVFY2S2UwLThkMnhTVzYwZUpOQ3VYZVQ5OFhXWjMxU1A5bXc0OWQ5aUhWcElmQ21oMjFVY280NTlpZnAyZWNYR1BMMk5zNHdOemZ6ZjM4YW5FMEZxdDhCaEw0RXZXZDZROHk0OGt3UGJZRVVSOGlVQUh6TnZDMTRBS25TR0ZkbDVEWjM4LW9ReWs2U09fVl9xaGlDblBOWXNhVERodER4MWJtSzJQaUtpWnd0M3hPNkNZZ2d4dXlzcmJCNFBWRWp3OGtyY3pIM3lTTS1oM2ExX3JhZE03QlJuQ3JqWG9Dd2QzRFktZXJJTHBONWVuMzdNR092Y1B6blpQTVl4TjVxWnQ2MWRCSDRBYjhnc0VkTTRKVG9CaHZMLUQwbjVSdzJJR1hhUDN4ZUZPbjFRUTNWcUxCNnRuZUxnbTN0ZjFob2ln?oc=5",
+      "published_at": "2026-12-30T12:33:56.000Z",
+      "publisher_url": "https://www.manilatimes.net",
+      "snippet": "Stark Focus Group, Inc. Announces Execution of Definitive Agreements for up to US$280 Million in Financing to Accelerate Development of the Albury Technology Park The Manila Times",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 280000000,
+        "currency": "USD",
+        "raw": "US$280 Million"
+      },
+      "company_guess": "Stark Focus Group",
+      "group_key": "stark focus group",
+      "group_rank": 0,
+      "resolved_url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/pr-newswire/stark-focus-group-inc-announces-execution-of-definitive-agreements-for-up-to-us280-million-in-financing-to-accelerate-development-of-the-albury-technology-park/2499116",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "da7e0eda86f1",
+      "title": "Stark Focus Group Announces Up to $280 Million for Albury AI Technology Park",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNWNHakw2U1VPNHNNSmM1dTA1TlhSb1ZWVkxubVNERUpIVTg5am9lQ0M5b3ZpejR0bmt2dTVqSWo2QzYxM2N5RnFySU9zWmVRWDBMTkgtLXhEVXNWOUpMckM3RDZ5LVJKOTJCQlZJQUtvQmE2VEJqWGRjVjMxdm1seHRxbHl6MTZKb3M1Rk8wekgwNUVTMzlYaTBjNENNYUVTRU1fWjdaekRZcWFKZE1DeFVtZ1F2RHAwVTdwY2Fidk10WWNmREw3Y1hhdm9HN3dPcG9z?oc=5",
+      "published_at": "2026-12-30T12:50:45.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Stark Focus Group Announces Up to $280 Million for Albury AI Technology Park TradingView",
+      "source_feed": "gnews-g7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 280000000,
+        "currency": "USD",
+        "raw": "$280 Million"
+      },
+      "company_guess": "Stark Focus Group",
+      "group_key": "stark focus group",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "b91cd0b2eaf0",
+      "title": "American Ocean Minerals raises $220 million through merger and secures full ownership of Moana Minerals",
+      "publisher": "Business Upturn",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPakxKUGRXUkM5RE9UdnFiRHJFMm0tbXVFa2o0OXFqMmJjNkZ4MFZqaG11VDllTGNfU05GSlZsNXVoQ1pTZnpBU0I5dHUwRlljcmNqTzhuR1FZRnJhNTV0SWZBelVreXhxVGJjd25ERXRqN3ZuQmRlQVNoOEx4cjRVaEdqQzlZUnBJMWtZNGQ2NGExTGk0am5YVDNBZWpHTF9pZHNKTWZYbDFibl9BakFNWkUzZjJKUW1zaUF5RC1JbHQ3R1JBd05aZnFNODhIaXBUSUU5YXA5U2hhZEdkSk9zRURtVHNOZw?oc=5",
+      "published_at": "2026-12-30T13:26:00.000Z",
+      "publisher_url": "https://businessupturn.com",
+      "snippet": "American Ocean Minerals raises $220 million through merger and secures full ownership of Moana Minerals Business Upturn",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 220000000,
+        "currency": "USD",
+        "raw": "$220 million"
+      },
+      "company_guess": "American Ocean Minerals",
+      "group_key": "american ocean minerals",
+      "group_rank": 0,
+      "resolved_url": "https://businessupturn.com/usa/money/us-markets/american-ocean-minerals-raises-220-million-through-merger-and-secures-full-ownership-of-moana-minerals/",
+      "text": "US Markets\nAmerican Ocean Minerals raises $220 million through merger and secures full ownership of Moana Minerals\nBy Bhavya Rai\n4 min read · Published on Dec 30, 2026 · 8:26 AM ET\n-Advertisement-\nAmerican Ocean Minerals Corporation has closed 2026 with a major expansion of its deep-sea critical minerals business, reporting $220 million in capital raised through its merger, full ownership of Moana Minerals and progress on two regulatory applications before the National Oceanic and Atmospheric Administration (NOAA).\nThe developments strengthen the company's position in the emerging deep-sea minerals industry, where polymetallic nodules are attracting attention for their potential supplies of metals used in batteries, energy infrastructure , advanced technology and industrial manufacturing.\nThe $220 million in capital was raised in connection with the formation of American Ocean Minerals and its merger with Odyssey Marine Exploration. The transaction closed on December 9, creating a combined public company focused on exploring and developing seabed mineral resources. The company now trades on the Nasdaq Capital Market under the ticker symbol AOMC.\nAmerican Ocean Minerals also completed the consolidation of its ownership interests in Moana Minerals, giving it full control of the subsidiary that holds an exploration licence in the Cook Islands. Alongside the corporate and financial developments, the company has continued advancing its regulatory applications in international waters.\nMerger brings $220 million in capital and full ownership of Moana Minerals\nThe merger combined American Ocean Minerals' critical minerals portfolio and strategic partnerships with Odyssey Marine Exploration's more than three decades of deep-sea operational experience. The resulting company has a broader platform covering seabed mineral interests in the Cook Islands and prospective projects in international waters under the US regulatory framework.\nThe transaction was announced in April 2026 and received the required shareholder approval in December. Approximately 96% of the votes cast by Odyssey stockholders on the merger share issuance proposal were in favour.\nFollowing completion, Odyssey was renamed American Ocean Minerals Corporation, and its former OMEX ticker was replaced by AOMC. The combined company has a reported pro forma equity value of approximately $1 billion.\nThe ownership consolidation involving Moana Minerals is another important part of the transaction. Moana Minerals holds Exploration Licence 3, known as EL3, issued by the Cook Islands Seabed Minerals Authority. The licence covers an area being explored for polymetallic nodules containing commercially relevant metals.\nThe subsidiary completed six offshore research programmes during 2026, including two major expeditions in the fourth quarter. The company reported collecting more than 10,800 physical samples and acquiring over 600,000 high-resolution seafloor images throughout the year.\nThese research activities are intended to strengthen environmental assessments, improve understanding of the seabed and support future engineering and economic evaluations. The company has also reported mapping approximately 99.9% of the EL3 licence area.\nFull ownership gives American Ocean Minerals direct control over the subsidiary's exploration activities and the development of the Moana-1 project. However, exploration progress does not automatically translate into commercial production, which would require further technical, environmental and regulatory work.\nNOAA applications advance through regulatory review\nRegulatory progress is another important component of American Ocean Minerals' year-end update. The company has been pursuing applications under the Deep Seabed Hard Mineral Resources Act for exploration and potential commercial recovery activities in the Clarion-Clipperton Zone of the Pacific Ocean .\nOne major milestone came on December 11, when NOAA determined that the amended consolidated application submitted by the company's subsidiary, AOM Area-1 LLC, was in full compliance with applicable regulatory information requirements.\nThe application covers approximately 146,910 square kilometres of international seabed and seeks both an exploration licence and a commercial recovery permit for polymetallic nodules. NOAA also confirmed that the subsidiary retained its priority of right for an exploration licence within the revised application area, subject to maintaining a viable application.\nA separate Area-2 application has also been part of the company's regulatory strategy. The advancement of the two applications provides American Ocean Minerals with additional opportunities to pursue its international seabed exploration plans.\nHowever, full compliance should not be confused with final regulatory approval. NOAA's determination means the Area-1 application has satisfied the applicable information requirements and can advance through the review process. It does not mean that the company has already received an exploration licence or permission to begin commercial recovery.\nThe distinction is important for investors assessing the company's development timeline. Deep-sea mineral projects require substantial scientific research, environmental assessments, engineering work and regulatory clearances before commercial operations can begin.\nAmerican Ocean Minerals enters 2027 with a larger corporate platform, additional capital and consolidated ownership of a key Cook Islands exploration asset. Its next challenge will be converting these milestones into measurable project development progress. Investors will be watching for further NOAA decisions, updates on Moana-1 and evidence that the company's exploration portfolio can eventually support commercially viable operations.\nTags: Critical Minerals energy infrastructure National Oceanic and Atmospheric Administration Pacific Ocean technology\n-Advertisement-",
+      "text_status": "ok"
+    },
+    {
+      "id": "fc14063805da",
+      "title": "Pudu Robotics Secures Approximately US$150 Million in New Funding, Post-Money Valuation Exceeds US$2 Billion",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976377.html",
+      "published_at": "2026-12-30T14:00:00.000Z",
+      "publisher_url": null,
+      "snippet": "SHENZHEN, China, Dec. 30, 2026 /PRNewswire/ -- Pudu Robotics, a global leader in commercial robotics, today announced that it has secured approximately US$150 million in a new funding round, bringing its post-money valuation to over US$2 billion. The funding will accelerate the...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "US$150 Million"
+      },
+      "company_guess": "Pudu Robotics",
+      "group_key": "pudu robotics",
+      "group_rank": 0,
+      "resolved_url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976377.html",
+      "text": "Pudu Robotics Secures Approximately US$150 Million in New Funding, Post-Money Valuation Exceeds US$2 Billion\nUSA - English\nAPAC - English\nUSA - English\nUSA - Deutsch\nUSA - español\nNews provided by\nPudu Robotics\nDec 30, 2026, 09:00 ET\nShare this article\nShare this article\nSHENZHEN, China , Dec. 30, 2026 /PRNewswire/ -- Pudu Robotics , a global leader in commercial robotics, today announced that it has secured approximately US$150 million in a new funding round , bringing its post-money valuation to over US$2 billion .\nThe funding will accelerate the development of new robotics products, support the expansion of manufacturing capabilities, and further strengthen Pudu Robotics' R&D resources, supply chain, and global operations to support its next phase of growth .\nContinue Reading\nPudu Robotics Secures Approximately US$150 Million in New Funding\nPudu Robotics has developed six product lines spanning service delivery, commercial cleaning, industrial delivery, general embodied AI, commercial grounds care, and home lawn care. Its portfolio extends from indoor to outdoor environments and from commercial to home applications, reflecting the company's broader strategy of bringing robotics to more tasks and real-world settings.\nTo date, Pudu Robotics has shipped more than 150,000 robots, with its business spanning over 100 countries and regions worldwide. Its solutions are deployed across more than a dozen industries, including hospitality, retail, manufacturing, transportation, property management, healthcare, education, and entertainment and sports, among others.\nAccording to Frost & Sullivan's 2025 market research, Pudu Robotics ranked No. 1 globally in commercial service robotics by both revenue and shipment volume. It also ranked No. 1 globally in commercial cleaning robotics by revenue, underscoring its market position across these key segments.\nAbout Pudu Robotics\nPudu Robotics is a global commercial robotics leader dedicated to empowering easier work and better lives through AI and robotics, with a vision of building a global intelligent robotics infrastructure serving 10 billion people worldwide.\nCombining proprietary technologies in Embodied Navigation, Embodied Manipulation, and Embodied Interaction , Pudu has pioneered a \"One Brain, Multiple Embodiments\" architecture spanning specialized, semi-humanoid, and humanoid robots.\nWith over 150,000 robots shipped and a presence in more than 100 countries and regions , Pudu serves customers across diverse industries, including retail, hospitality, manufacturing, healthcare, real estate and property services, education, entertainment and sport, and public services.\n&times;\nModal title",
+      "text_status": "ok"
+    },
+    {
+      "id": "f3c9811ad460",
+      "title": "Pudu Robotics Secures Approximately US$150 Million in New Funding, Post-Money Valuation Exceeds US$2 Billion",
+      "publisher": "",
+      "link": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html",
+      "published_at": "2026-12-30T14:00:00.000Z",
+      "publisher_url": null,
+      "snippet": "SHENZHEN, China, Dec. 30, 2026 /PRNewswire/ -- Pudu Robotics, a global leader in commercial robotics, today announced that it has secured approximately US$150 million in a new funding round, bringing its post-money valuation to over US$2 billion. The funding will accelerate the...",
+      "source_feed": "prnewswire-vc",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "US$150 Million"
+      },
+      "company_guess": "Pudu Robotics",
+      "group_key": "pudu robotics",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "6635348d11e4",
+      "title": "Pudu Robotics Secures Approximately US$150 Million in New Funding, Post-Money Valuation Exceeds US$2 Billion",
+      "publisher": "TNGlobal",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbkgxdU92M0dLQVlvSXRmRFQ0ejM1MjZRR004c0pQR2NiM0hELXpmTk94d1ZZVjJIZjdFTWc3M0FuanIyOE5XYW1sWGdUX3dSM2stZjZhS2pvcFFQM2x5MTJvRVl5VGw2cW81SUpRSXRvRUxfTnhKamlfN0g1WWVTRDVIclNjZS0yNloxajQ0M3gzZWx5ZkN1ZTBrRzVESkJCbHdKZjFhSDZQcTRKZW15S1VDMmRLdEZUWlhkVm5OWDRZSmpSRHcyMjg5OWFfS2NObGZSYQ?oc=5",
+      "published_at": "2026-12-30T15:54:14.000Z",
+      "publisher_url": "https://technode.global",
+      "snippet": "Pudu Robotics Secures Approximately US$150 Million in New Funding, Post-Money Valuation Exceeds US$2 Billion TNGlobal",
+      "source_feed": "gnews-g6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "US$150 Million"
+      },
+      "company_guess": "Pudu Robotics",
+      "group_key": "pudu robotics",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c60fc2cc4ecd",
+      "title": "Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push",
+      "publisher": "The Citizen",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTThfQlFGdHk3ZzRaTTBPUVpQNVJnTTgzZ1kybFJqMVBJdHhzUXo5bE9MV2xqUG9oMnlGalhDQkdheUZSSkdsQTI5eFhsbGhwY3I0Wnl4QWhxeUxmMHEyc1NUS3Nua1dfNlBmc2xxcDZUMXFWVmJWMDNJNEpIV1pUVnV5OVJqNGJWbFpYNDZ5ZDFmaks2dUJQcnA1OGtrMDBmaDM3QmVLQTYxY1RHMmxBaGdQVHpVYlRQSS1mU1Y2NnpUZnpHSVN1OGpXREdxMkxpbTNIeEdmX1hyVjhFNTRhZ3Nfa1k?oc=5",
+      "published_at": "2026-12-30T05:00:00.000Z",
+      "publisher_url": "https://www.thecitizen.co.tz",
+      "snippet": "Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push The Citizen",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 90000000,
+        "currency": "USD",
+        "raw": "$90 million"
+      },
+      "company_guess": "Tanzania’s 2026 tech breakthroughs",
+      "group_key": "tanzanias 2026 tech breakthroughs",
+      "group_rank": 0,
+      "resolved_url": "https://www.thecitizen.co.tz/tanzania/news/national/tanzania-s-2026-tech-breakthroughs-90-million-startup-funding-first-satellite-and-ai-push-11264020",
+      "text": "National\nMbege Festival in Tanzania puts Chagga culture, tourism in spotlight\n4 hours ago - 4 min read",
+      "text_status": "thin"
+    },
+    {
+      "id": "ee82a64e0770",
+      "title": "Funding and M&A Roundup: Entech Secures $85 Million in Syndicated Financing",
+      "publisher": "Mercom Capital Group",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVV1aC1uQV9kZTFlc3VSa0Y4R2hOWElVY01fSVVRQWhZT1dNZ09HT3NQazk0Zk9PYzY1OFN1WS1DbmxxRlUwNmJxNGZZT2MtVkM1ZVl5d0FkSHE0Z2RBbm9Qc09JbVhQM0p1ejAzNkZxQ1doY2c5LXdnNTJlWWdGSW15YzZ6M0ZNbzYwLUVHRTBSZmVCQldGQVpHVQ?oc=5",
+      "published_at": "2026-12-30T10:41:17.000Z",
+      "publisher_url": "https://mercomcapital.com",
+      "snippet": "Funding and M&A Roundup: Entech Secures $85 Million in Syndicated Financing Mercom Capital Group",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 85000000,
+        "currency": "USD",
+        "raw": "$85 Million"
+      },
+      "company_guess": "Funding and M&A Roundup:",
+      "group_key": "funding and m&a roundup",
+      "group_rank": 0,
+      "resolved_url": "https://mercomcapital.com/funding-ma-roundup-entech-secures-85-million-in-syndicated-financing/",
+      "text": "December 30, 2026\nStaff\nFinance and M&A , Solar , Storage\nEntech, a France-based company that specializes in solar power generation, energy storage, and electrical conversion solutions, has secured €80 million (~$85 million) in syndicated financing from a consortium of ten banks to support the execution of customer projects and meet its working capital requirements. The new financing agreement refinances the company’s €60 million (~$64 million) credit agreement signed in December 2025.\nTokyo-based renewable energy developer Assola has raised ¥500 million (~$3.08 million) in its Series A extension funding round from Environmental Energy Investment, bringing its total funding to ¥1.2 billion (~$7.4 million ) . The company will use the proceeds to develop and commercialize solar and grid-connected battery energy storage projects, facilitate project financing, recruit personnel, and expand its organization.\nIndia-based deep tech company Kairus Energies has raised ₹24.1 million (~$258,145) from Campus Angels Network (CAN) and plans to use the fresh capital to expand its battery technology development, manufacturing, and testing capabilities. The company is developing battery systems with thermal management and fire suppression capabilities through its proprietary HITCHTECH platform.\nElectrochemical systems company Catharos has acquired long-duration energy storage company Flux XII to advance the commercial deployment of carbon capture and energy storage technologies. Catharos did not disclose the financial terms of the acquisition. The acquisition brings Flux XII’s electrochemistry platform, laboratories, engineering team, advanced materials expertise, and manufacturing capabilities into Catharos.\nMacquarie, through its Commodities and Global Markets business, has signed an agreement to acquire ElectroRoute Holdings and its subsidiaries from Mitsubishi Corporation. ElectroRoute is a renewable energy trading and services company operating predominantly in Ireland and Great Britain. The company provides physical power purchase agreements, balancing, and market access services for wind, solar, and flexible power assets.\nAutomobile manufacturer Eicher Motors will invest up to ₹430 million (~$4.63 million) to acquire up to a 4.8% equity stake in WickedRide Adventure Services (Bounce), to expand its presence in India’s electric mobility sector, particularly in the commercial electric two-wheeler rental segment.\nFor reports and trackers on funding and M&A transactions in solar, energy storage, and smart grid sectors, click here .\nRead last week’s funding roundup .\nAssola Energy Storage Entech Funding M&A Smart Grid Solar\n0\n0",
+      "text_status": "ok"
+    },
+    {
+      "id": "16320bbfbcb6",
+      "title": "BambooCloud raises $45M Series D for AI-agent identity management",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMjRkeXcyNXFmUFF5SXFnTzQ5YmpaSEtPLVBVcHBPaW1sNEM0NWNXYjIyR0tNUUVEREtOajZIT2dzM3JTRWR0c1d1ZFVKMWpqOHJFS3lpRndnMUFYNU1rR2N6dlppMjhua2tyZktHeWtzRXpkZEhkN2VNNlVPTEdwSUdyYWRVMlFrZUtfa0pkT0RrTXViZnB5aXkyencyaXM?oc=5",
+      "published_at": "2026-12-30T15:12:25.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "BambooCloud raises $45M Series D for AI-agent identity management Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 45000000,
+        "currency": "USD",
+        "raw": "$45M"
+      },
+      "company_guess": "BambooCloud",
+      "group_key": "bamboocloud",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/bamboocloud-raises-45m-series-d-for-ai-agent-identity-management",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "2b0a2bc2a5bd",
+      "title": "Simbe Robotics Raises $26M in Series A Funding",
+      "publisher": "The Robot Report",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa0wybEdEOExRMEg2Y1FnaGJ1cmlQX201bWhLLXhZUE90WmJBMVFiUVJ3U05IMUVSd3pnUFhnc1Nna243eVRZZzNnb1FkVjNNRnA4aU1CdU9idUFYZ20tdjYtV2FLRXBORFEwNGJnSjN1ODJ6c1hQcVd4U0F5LVprN1lRbw?oc=5",
+      "published_at": "2026-12-30T03:17:29.000Z",
+      "publisher_url": "https://www.therobotreport.com",
+      "snippet": "Simbe Robotics Raises $26M in Series A Funding The Robot Report",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 26000000,
+        "currency": "USD",
+        "raw": "$26M"
+      },
+      "company_guess": "Simbe Robotics",
+      "group_key": "simbe robotics",
+      "group_rank": 0,
+      "resolved_url": "https://www.therobotreport.com/simbe-robotics-raises-26m-in-series-a-funding/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "8dd9155e9798",
+      "title": "Some of the biggest bets on Indian startups in 2026 were on satellites that can detect gas leaks from space, AI models that understand Indian languages and factories that make electric scooters. In February, Blackstone and other investors agreed to invest up t",
+      "publisher": "Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEXzR0XzBYd1QxMkpaUVF4OEYyUXp4S0dMalFtY1owVDNDTlFGTXZldW0xU2RQeDRXeEFqdm1ldFIyN0hpSlpHd2kwUWZ2Wlg0ZGc?oc=5",
+      "published_at": "2026-12-30T12:18:19.000Z",
+      "publisher_url": "https://www.instagram.com",
+      "snippet": "Some of the biggest bets on Indian startups in 2026 were on satellites that can detect gas leaks from space, AI models that understand Indian languages and factories that make electric scooters. In February, Blackstone and other investors agreed to invest up t Instagram",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Some of the biggest",
+      "group_key": "some of the biggest",
+      "group_rank": 0,
+      "resolved_url": "https://www.instagram.com/p/DhkomRAm27t/",
+      "text": "",
+      "text_status": "thin"
+    },
+    {
+      "id": "3d3d25751ed1",
+      "title": "Nigerian Students Secure ₦650m FG Funding to Build 13 Artificial Intelligence Startups",
+      "publisher": "MSME Africa",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQnBqNFo0bWxzSUpQZ0VRNzdjOXJJNmtGbEVvUGp6TFVvMzVzZFMwS2tURFFkSEV1TXZHOEVQZ0stRmdfMEdmeGpyalJCbjVfT2RtU1NfaE9IdUo2MEcySENEMjFxeTEydGJNM1lDM3kyd2pacEo1UFBxYlR3WlVsZmVrdUxOZXpISjQzdnhoWng2Q0k5bVU3bnFkVUpRQnRia2tjQ003TDlQdjFrd1hMaW5DWXZMWmVHcG5vNGV4cWNZQQ?oc=5",
+      "published_at": "2026-12-30T08:02:11.000Z",
+      "publisher_url": "https://msmeafricaonline.com",
+      "snippet": "Nigerian Students Secure ₦650m FG Funding to Build 13 Artificial Intelligence Startups MSME Africa",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Nigerian Students",
+      "group_key": "nigerian students",
+      "group_rank": 0,
+      "resolved_url": "https://msmeafricaonline.com/nigerian-students-secure-%e2%82%a6650m-fg-funding-to-build-13-artificial-intelligence-startups/?utm_source=rss&utm_medium=rss&utm_campaign=nigerian-students-secure-%25e2%2582%25a6650m-fg-funding-to-build-13-artificial-intelligence-startups",
+      "text": "Business\nNigerian Students Secure ₦650m FG Funding to Build 13 Artificial Intelligence Startups\nPublished 11 hours ago\non December 30, 2026\nBy Olusola Blessing\nShare\nThe Federal Government has committed at least ₦650 million to 13 student-led artificial intelligence (AI) startups under its ₦4.75 billion Student Venture Capital Grant (S-VCG), supporting young innovators developing technology solutions across different sectors of the Nigerian economy.\nEach of the 13 startups received ₦50 million in equity-free funding to develop and expand their innovations in areas including education, healthcare, commerce, housing, software engineering and media intelligence.\nThe funding forms part of the Federal Government’s efforts to promote entrepreneurship, encourage innovation in tertiary institutions and support students in turning technology-driven ideas into viable businesses.\nAccording to information compiled by Platform Times from Federal Ministry of Education disclosures and institutional announcements, seven of the identified AI startups belong to the programme’s first cohort, while six are beneficiaries of the second cohort.\nBabcock University Students Secure ₦50 Million for AI Learning App\nOne of the latest beneficiaries is MyCampusPal, an AI-powered learning application developed by three Computer Science students of Babcock University.\nAdvertisement\nThe students, Luckyprince Izuehie, Chife Anthony and Ezekiel Chukwubueze, are in their 300 level at the institution.\nTheir application provides Nigerian students with curriculum-aligned study materials and personalised academic support.\nBefore receiving the Federal Government grant, the team emerged as first runners-up at Babcock University’s fifth Innovation Challenge, where they received a ₦750,000 seed grant.\nThey subsequently improved the application using feedback from students before securing the ₦50 million funding.\nOther AI Startups Receiving FG Funding\nThe 13 identified startups are developing solutions across several industries.\nAdvertisement\nSome of the beneficiaries and their innovations include:\nEducation\nMyCampusPal: An AI-powered learning application offering curriculum-aligned study materials and personalised academic support.\nAI Examiner: An adaptive assessment platform developed by Niger Delta University medical student Nengi Sagbe to support neurodivergent and neurotypical learners.\nNEVO: A personalised AI learning system developed by University of Lagos students Lydia Solomon, Teslim Sadiq and Olayinka Ayodele.\nLexiAssist: An AI study application developed by Veritas University student Marvellous Ikechukwu, combining text-to-speech, simplified explanations and automated quizzes to support learners with dyslexia.\nHealthcare\nParaVision: An AI diagnostic platform developed by Ahmadu Bello University students Ruqqayyah Hassan Labo, Khadija Khalid and Grace Olorunfemi. It detects malaria and intestinal parasites from microscope images and generates laboratory reports.\nNurrad: An AI-powered teleradiology system connecting hospitals and imaging centres with remote radiologists.\nSTOCMED: A platform developed by University of Lagos Pharmacy student Adaku Agwunobi to help patients locate medicines and forecast potential pharmacy stock shortages.\nCommerce, Housing and Technology\nKasi AI: An AI-powered chat-commerce platform developed by Nile University student Temidayo Aderibigbe to support vendors using WhatsApp and Instagram.\nFlashNarrative: An AI-powered public relations intelligence platform developed by Pan-Atlantic University students.\nRewear: An AI-powered fashion resale marketplace developed by University of Lagos student Ted Bankong.\nPallo: An AI software repository analyser developed by Covenant University student Marvellous Itsuokor.\nDrentals: A student housing platform founded by Lagos State University’s Taiwo Ukwedje, using AI-based profile matching to address rental fraud.\nCampusAparte: A student accommodation platform developed by Emmanuel Amoo of the Federal University of Technology, Akure, also using AI-based profile matching.\nHow the Federal Government’s Student Venture Capital Grant Works\nThe Student Venture Capital Grant is implemented under the Nigeria Education Sector Renewal Initiative in partnership with the Tertiary Education Trust Fund (TETFund), Bank of Industry (BOI), Afara Initiative and Google.\nAdvertisement\nThe programme provides equity-free seed funding of up to ₦50 million to selected student-led businesses, alongside mentorship, business development support and access to industry networks.\nUnder the first cohort, the Federal Government committed ₦2.25 billion to 45 student-led ventures selected from more than 30,000 applications across 404 tertiary institutions.\nThe first cohort comprised 107 student founders and reportedly generated 232 jobs within nine months of receiving support.\nFor the second cohort, the government committed another ₦2.5 billion to 50 startups selected from 3,389 completed applications across 297 institutions.\nThis brings the government’s total funding commitment to ₦4.75 billion across the two cohorts.\nAdvertisement\nThe grants are disbursed in tranches tied to specific business milestones rather than as a single upfront payment.\nWhat This Means for Student Entrepreneurs\nThe ₦650 million investment in the 13 identified AI startups represents an opportunity for Nigerian students to develop technology solutions with commercial potential while retaining ownership of their businesses.\nThe innovations also demonstrate how student-led businesses can address challenges in education, healthcare, accommodation, commerce and other sectors.\nThe Student Venture Capital Grant is part of the Federal Government’s broader strategy to strengthen entrepreneurship in tertiary institutions and encourage students to become business owners and job creators.\nNote: The ₦650 million represents the funding received by the 13 identified AI startups, not the entire allocation for the Student Venture Capita",
+      "text_status": "ok"
+    },
+    {
+      "id": "ecc8a7455f74",
+      "title": "LEION Hey2 Wins HHTM Wearable Award, Following Large-Scale WTTC Summit Deployment",
+      "publisher": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYWxHdm90S1FPcFdQZ1ZrWklyZEc1WUlfMUxVQnlWcllEOWF2SHAyWm1pYldVcEdWU2FTdDVtZzZOR1dURGx3LWstMzNndGdGYmV0eDVteHMzeFFBVWd0WDFjNk5fX0s1LWw3VkR5bEpkMnhZeXBENGszcE9kM2JOV05oTjRNLTU5aXZkWnM2NWg2WXNxOHBiMw?oc=5",
+      "published_at": "2026-12-29T13:47:00.000Z",
+      "publisher_url": "https://finance.yahoo.com",
+      "snippet": "LEION Hey2 Wins HHTM Wearable Award, Following Large-Scale WTTC Summit Deployment Yahoo Finance",
+      "source_feed": "gnews-8",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "LEION Hey2",
+      "group_key": "leion hey2",
+      "group_rank": 0,
+      "resolved_url": "https://finance.yahoo.com/technology/ai/articles/leion-hey2-wins-hhtm-wearable-134700530.html",
+      "text_status": "error:fetch failed"
+    },
+    {
+      "id": "e3f767abc49d",
+      "title": "Qianjue raises hundreds of millions of yuan in Series B for robot brain",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHFqUy1FcF8tT2lhc3AzWnNpZVJ2enNMMm03WEd1SEJNU0hJaThWN1hrOFAyenBHdEJrOHZfZWlrQnkyNzZ6eVFCS3ZIbDJHVU9oLWJFMEFqMFdRZTREQ01MRkZtb2RxblFPa3dQYWszM29taWpxM2ZOUUc5ZmFndjhDNEdIODZrSEVuZGVsRjdyOHlGZnpMX0N2eGF4ckRoUllZdTk3YVY?oc=5",
+      "published_at": "2026-12-30T11:13:52.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Qianjue raises hundreds of millions of yuan in Series B for robot brain Dealroom",
+      "source_feed": "gnews-g2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Qianjue",
+      "group_key": "qianjue",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/qianjue-raises-hundreds-of-millions-of-yuan-in-series-b-for-robot-brain",
+      "text_status": "blocked:403"
+    }
+  ]
+}
