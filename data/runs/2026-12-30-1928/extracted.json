@@ -1,0 +1,576 @@
+{
+ "run_date": "2026-12-30-1928",
+ "extractor": "parallel agents",
+ "notes": "[extracted.part-01.json] Sharon AI groups 'sharon' (x2) are the same event; 'stark' groups likewise. Lookups not needed for part 1.\n[extracted.part-02.json] Simbe item is a 2019 round (web lookup confirmed). BambooCloud not verifiable by search (1 lookup).",
+ "rows": [
+  {
+   "group_key": "4 key",
+   "candidate_ids": [
+    "dd4596f0d2cb"
+   ],
+   "company": "Creator economy roundup (Business Insider)",
+   "website": null,
+   "amount_usd": 7000000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Aggregate article, not a round.",
+   "description": "Article on creator economy investment totals.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "$7 Billion",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.businessinsider.com/4-key-bets-creator-economy-investors-piled-7-billion-into-2026-12"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "govt",
+   "candidate_ids": [
+    "d8c42fd6ed0a"
+   ],
+   "company": "Ajaokuta Steel Plant",
+   "website": null,
+   "amount_usd": 1000000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "NG",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Steel plant, no AI.",
+   "description": "Nigerian steel plant revival investment.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "$1bn",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://msmeafricaonline.com/govt-secures-1bn-initial-investment-for-ajaokuta-steel-plant-revival-targets-production-in-four-months/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "sharon",
+   "candidate_ids": [
+    "f4326d4dd1a3",
+    "dfe400dd204d",
+    "eae1a94c5c14"
+   ],
+   "company": "Sharon AI",
+   "website": null,
+   "amount_usd": 330000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Austin",
+   "hq_state": "TX",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI GPU neocloud, but Nasdaq-listed.",
+   "description": "Nasdaq-listed GPU neocloud; $330M strategic financing anchored by Oaktree plus $920M compute deal.",
+   "confidence": 0.85,
+   "evidence": {
+    "amount": "$330 million strategic financing",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://businessupturn.com/usa/money/us-markets/sharon-ai-announces-920-million-gpu-compute-deal-and-330-million-oaktree"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "riot platforms extends us 573",
+   "candidate_ids": [
+    "1a56281dcaab"
+   ],
+   "company": "Riot Platforms",
+   "website": null,
+   "amount_usd": 573000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Public bitcoin miner/data center company.",
+   "description": "Extension of interim financing facility with Morgan Stanley.",
+   "confidence": 0.9,
+   "evidence": {
+    "amount": "US$573 million interim financing facility",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://grafa.com/en/news/united-states/riot-platforms-extends-573-million-rockdale-financing-facility"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "sharon",
+   "candidate_ids": [
+    "ebf39d7e328a",
+    "c8146f6a8e96",
+    "6b1aa105429e",
+    "43f7aca85147"
+   ],
+   "company": "Sharon AI",
+   "website": null,
+   "amount_usd": 330000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Austin",
+   "hq_state": "TX",
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI infrastructure, but Nasdaq-listed.",
+   "description": "Nasdaq-listed neocloud; US$330M financing anchored by Oaktree. Same event as the other Sharon AI group.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "US$330 million strategic financing",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-fi"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "sharonai",
+   "candidate_ids": [
+    "7787117b841d"
+   ],
+   "company": "SharonAI Holdings",
+   "website": null,
+   "amount_usd": 330000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Same Sharon AI financing; public.",
+   "description": "Duplicate of Sharon AI $330M financing.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "US$330 Million Strategic Financing",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.tipranks.com/news/company-announcements/sharonai-holdings-announces-us330-million-strategic-financing"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "albury park stark",
+   "candidate_ids": [
+    "5bb105598fe1"
+   ],
+   "company": "Stark Focus Group",
+   "website": null,
+   "amount_usd": 280000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "AU",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI data center developer, OTC-listed.",
+   "description": "OTC-listed developer of Albury Technology Park data center campus in Australia; up to US$280M private placements.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "up to US$280 million in private placements",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://shattered.io/stark-focus-group-albury-technology-park-280-million-private-placements-dec-30/"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "stark focus group",
+   "candidate_ids": [
+    "2e61030e4125",
+    "da7e0eda86f1"
+   ],
+   "company": "Stark Focus Group",
+   "website": null,
+   "amount_usd": 280000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "AU",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Same event.",
+   "description": "Duplicate of Stark Focus Group financing.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "up to US$280 Million in Financing",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.manilatimes.net/2026/12/30/tmt-newswire/pr-newswire/stark-focus-group-inc-announces-execution-of-definitive-"
+   ],
+   "exclude_reason": "duplicate"
+  },
+  {
+   "group_key": "american ocean minerals",
+   "candidate_ids": [
+    "b91cd0b2eaf0"
+   ],
+   "company": "American Ocean Minerals",
+   "website": null,
+   "amount_usd": 220000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "US",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Deep-sea mining, no AI.",
+   "description": "Public deep-sea minerals company post-merger.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "$220 million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://businessupturn.com/usa/money/us-markets/american-ocean-minerals-raises-220-million-through-merger-and-secures-fu"
+   ],
+   "exclude_reason": "public-company"
+  },
+  {
+   "group_key": "pudu robotics",
+   "candidate_ids": [
+    "fc14063805da",
+    "f3c9811ad460",
+    "6635348d11e4"
+   ],
+   "company": "Pudu Robotics",
+   "website": null,
+   "amount_usd": 150000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Venture - Unspecified",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": "Shenzhen",
+   "hq_state": null,
+   "hq_country": "CN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Commercial robotics with embodied AI.",
+   "description": "Commercial service and cleaning robotics maker.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "approximately US$150 million in a new funding round",
+    "round": "new funding round",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-val"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "tanzanias 2026 tech breakthroughs",
+   "candidate_ids": [
+    "c60fc2cc4ecd"
+   ],
+   "company": "Tanzania startup funding roundup",
+   "website": null,
+   "amount_usd": 90000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "TZ",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Country-level tech roundup.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "$90 million startup funding",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.thecitizen.co.tz/tanzania/news/national/tanzania-s-2026-tech-breakthroughs-90-million-startup-funding-first-"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "funding and m&a roundup",
+   "candidate_ids": [
+    "ee82a64e0770"
+   ],
+   "company": "Entech",
+   "website": null,
+   "amount_usd": 85000000,
+   "amount_disclosed": true,
+   "currency_note": "EUR 80M ~ $85M per article",
+   "round_type": "Debt",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "FR",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "Solar/storage, no AI claim.",
+   "description": "French solar and storage company; syndicated bank financing.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "€80 million (~$85 million) in syndicated financing",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://mercomcapital.com/funding-ma-roundup-entech-secures-85-million-in-syndicated-financing/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "bamboocloud",
+   "candidate_ids": [
+    "16320bbfbcb6"
+   ],
+   "company": "BambooCloud",
+   "website": null,
+   "amount_usd": 45000000,
+   "amount_disclosed": true,
+   "currency_note": null,
+   "round_type": "Series D",
+   "stage_bucket": "Late Stage Venture",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "AI-agent identity management per title.",
+   "description": "Chinese identity and access management vendor; round not independently verified.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "$45M Series D",
+    "round": "Series D",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://app.dealroom.co/news/note/bamboocloud-raises-45m-series-d-for-ai-agent-identity-management"
+   ],
+   "exclude_reason": null
+  },
+  {
+   "group_key": "some of the biggest",
+   "candidate_ids": [
+    "8dd9155e9798"
+   ],
+   "company": "Indian startups roundup",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "IN",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Social post summarizing Indian startup bets.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "Blackstone",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://www.instagram.com/p/DhkomRAm27t/"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "nigerian students",
+   "candidate_ids": [
+    "3d3d25751ed1"
+   ],
+   "company": "Student Venture Capital Grant startups",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Grant",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "NG",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Nigerian government grants to student AI startups.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "₦650 million",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://msmeafricaonline.com/nigerian-students-secure-%e2%82%a6650m-fg-funding-to-build-13-artificial-intelligence-start"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "leion hey2",
+   "candidate_ids": [
+    "ecc8a7455f74"
+   ],
+   "company": "LEION Hey2",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Other",
+   "stage_bucket": "Other",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "unknown",
+   "is_ai_ml": false,
+   "ai_ml_rationale": "",
+   "description": "Wearable award news.",
+   "confidence": 0.8,
+   "evidence": {
+    "amount": "LEION Hey2 Wins HHTM Wearable Award",
+    "round": null,
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://finance.yahoo.com/technology/ai/articles/leion-hey2-wins-hhtm-wearable-134700530.html"
+   ],
+   "exclude_reason": "not-funding"
+  },
+  {
+   "group_key": "qianjue",
+   "candidate_ids": [
+    "e3f767abc49d"
+   ],
+   "company": "Qianjue",
+   "website": null,
+   "amount_usd": null,
+   "amount_disclosed": false,
+   "currency_note": null,
+   "round_type": "Series B",
+   "stage_bucket": "Early Stage Venture",
+   "announced_date": "2026-12-30",
+   "lead_investors": [],
+   "investors": [],
+   "hq_city": null,
+   "hq_state": null,
+   "hq_country": "CN",
+   "is_ai_ml": true,
+   "ai_ml_rationale": "Robot brain.",
+   "description": "Robot brain developer; Series B of hundreds of millions of yuan.",
+   "confidence": 0.5,
+   "evidence": {
+    "amount": "hundreds of millions of yuan",
+    "round": "Series B",
+    "lead": null,
+    "investors": null
+   },
+   "source_urls": [
+    "https://app.dealroom.co/news/note/qianjue-raises-hundreds-of-millions-of-yuan-in-series-b-for-robot-brain"
+   ],
+   "exclude_reason": null
+  }
+ ]
+}
