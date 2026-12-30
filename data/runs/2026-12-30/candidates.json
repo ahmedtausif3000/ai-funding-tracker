@@ -1,0 +1,776 @@
+{
+  "run_date": "2026-12-30",
+  "generated_at": "2026-12-30T11:53:57.631Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 47
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 55
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 64
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 44
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 63
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 3
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 36
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 12
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 16
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 28
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 55
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 61
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 39
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 17
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 55
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 80
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 819,
+    "prefiltered": 89,
+    "dropped": {
+      "not_funding": 271,
+      "no_ai_hint": 126,
+      "below_min": 94,
+      "fund_close": 3,
+      "seen": 138,
+      "duplicate_link": 87,
+      "known_round": 67,
+      "noise": 11
+    },
+    "groups": 63,
+    "selected_groups": 20,
+    "candidates": 22,
+    "articles_fetched": 15,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "2ab4cc811f19",
+      "company_guess": "AI",
+      "amount_hint_usd": 416000000000,
+      "candidate_ids": [
+        "2ab4cc811f19"
+      ]
+    },
+    {
+      "key": "acciona",
+      "company_guess": "ACCIONA",
+      "amount_hint_usd": 1130000000,
+      "candidate_ids": [
+        "a951870a4187"
+      ]
+    },
+    {
+      "key": "cva",
+      "company_guess": "CVA",
+      "amount_hint_usd": 973000000,
+      "candidate_ids": [
+        "cb145a278d72"
+      ]
+    },
+    {
+      "key": "extant aerospace",
+      "company_guess": "Extant Aerospace",
+      "amount_hint_usd": 240000000,
+      "candidate_ids": [
+        "816605fb7d88"
+      ]
+    },
+    {
+      "key": "tamweel for mortgage finance",
+      "company_guess": "“Tamweel for Mortgage Finance",
+      "amount_hint_usd": 150000000,
+      "candidate_ids": [
+        "44dbe5e100ae"
+      ]
+    },
+    {
+      "key": "mirros funding angel round",
+      "company_guess": "MirroS Funding: Angel+ Round",
+      "amount_hint_usd": 100000000,
+      "candidate_ids": [
+        "793fada14411"
+      ]
+    },
+    {
+      "key": "funding and m&a roundup",
+      "company_guess": "Funding and M&A Roundup:",
+      "amount_hint_usd": 85000000,
+      "candidate_ids": [
+        "8c79e9a504eb"
+      ]
+    },
+    {
+      "key": "eib provides 70 million",
+      "company_guess": "EIB Provides €70 Million",
+      "amount_hint_usd": 70000000,
+      "candidate_ids": [
+        "277a50c8841d"
+      ]
+    },
+    {
+      "key": "sikorsky aircraft",
+      "company_guess": "Sikorsky Aircraft",
+      "amount_hint_usd": 57700000,
+      "candidate_ids": [
+        "0ae84f6c2704"
+      ]
+    },
+    {
+      "key": "liangwei biotech",
+      "company_guess": "Liangwei Biotech",
+      "amount_hint_usd": 45000000,
+      "candidate_ids": [
+        "c8e913908747"
+      ]
+    },
+    {
+      "key": "rerun",
+      "company_guess": "Rerun",
+      "amount_hint_usd": 36000000,
+      "candidate_ids": [
+        "94d1d73baf50"
+      ]
+    },
+    {
+      "key": "us animal health funding rises",
+      "company_guess": "US animal-health funding rises",
+      "amount_hint_usd": 30000000,
+      "candidate_ids": [
+        "3e9ed00758d3"
+      ]
+    },
+    {
+      "key": "californias quantum leadership governor",
+      "company_guess": "CALIFORNIA’S QUANTUM LEADERSHIP: Governor",
+      "amount_hint_usd": 30000000,
+      "candidate_ids": [
+        "5d8efd461453"
+      ]
+    },
+    {
+      "key": "ascerta",
+      "company_guess": "Ascerta",
+      "amount_hint_usd": 18000000,
+      "candidate_ids": [
+        "186faa3ce299"
+      ]
+    },
+    {
+      "key": "chinas storm intelligence",
+      "company_guess": "China's Storm Intelligence",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "e365f2f72489"
+      ]
+    },
+    {
+      "key": "draftype",
+      "company_guess": "Draftype",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "8f1f2d71a6f8"
+      ]
+    },
+    {
+      "key": "update dvar",
+      "company_guess": "Update: Dvar AI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "096a4b81b075",
+        "9819e0144c8c",
+        "eb2050315117"
+      ]
+    },
+    {
+      "key": "south koreas pebbls",
+      "company_guess": "South Korea's Pebbls",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "6426b4406db4"
+      ]
+    },
+    {
+      "key": "2026 funded overseas consumer",
+      "company_guess": "2026 Funded Overseas Consumer",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "005fe8498d8f"
+      ]
+    },
+    {
+      "key": "autonomous driving tech startup",
+      "company_guess": "Autonomous driving tech startup",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "378d6f2bf9af"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "2ab4cc811f19",
+      "title": "AI Drew an Estimated $416 Billion in Global Venture Funding in 2026",
+      "publisher": "TOKENPOST",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nRjlFNlZfdHZBSmNPOHlVQUtBeDhxRm01cmxTYkxnbVpfbVJ2bzNjaWVmM2p4LV95S0Z3dk9PcjAxZV9ORV95TWZyV3FpdmkxRjdmYlE1bHI?oc=5",
+      "published_at": "2026-12-30T07:30:04.000Z",
+      "publisher_url": "https://www.tokenpost.com",
+      "snippet": "AI Drew an Estimated $416 Billion in Global Venture Funding in 2026 TOKENPOST",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 416000000000,
+        "currency": "USD",
+        "raw": "$416 Billion"
+      },
+      "company_guess": "AI",
+      "group_key": "2ab4cc811f19",
+      "group_rank": 0,
+      "resolved_url": "https://www.tokenpost.com/news/business/83952",
+      "text": "Home Business 1 min read Add as a preferred source on Google\nAI Drew an Estimated $416 Billion in Global Venture Funding in 2026\nU.S. funds larger than $500 million accounted for 78.1% of the money raised by funds in the first three quarters.\nBy John Kim\nPublished Dec 30, 2026, 2:30 AM EST\nSave Share A computer chip outweighs smaller chips on a balance scale. / TokenPost.ai\n动察 Beating released its 2026 global AI venture investment report, estimating that AI attracted $416 billion of the year's venture funding.\nThe AI estimate represented 49% of the approximately $849 billion in global venture funding estimated for 2026. The figures are estimates, not audited final-year totals.\nSeparately, funds larger than $500 million represented 6% of U.S. funds raising capital in the first three quarters but received 78.1% of the amount raised. First-time funds accounted for 4.5% of fundraising proceeds.\nThe median U.S. seed round, an early financing round for a startup, fell to $3 million in the first three quarters from $3.4 million in the same period a year earlier. In China, the median early-stage financing round was 20 million yuan in the third quarter.\nGlobal startup funding reached about $50 billion in November, an 18% increase from a year earlier.\nIn China, more than a quarter of foreign-currency investment in the first three quarters, or about 61.15 billion yuan, went to cornerstone share purchases ahead of Hong Kong listings. That amount exceeded the total raised by 31 foreign-currency funds during the same period.\nThe California Public Employees’ Retirement System tracked 28 funds across industries in the second quarter. Their combined net gains after new contributions totaled $3.093 billion, while seven funds increased distributions to their backers. Advertisement\nJohn Kim\nJohn Kim reports on the digital-asset business for TokenPost. Send corrections or tips to info@tokenpost.com. China Venture Capital Artificial Intelligence United States startup funding\nJoin the discussion Back to top",
+      "text_status": "ok"
+    },
+    {
+      "id": "a951870a4187",
+      "title": "ACCIONA Secures €1.13 Billion (About $1.21 Billion) Sustainability-Linked Loan Backed By Euler Hermes",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/acciona-secures-e1-13-billion-about-1-21-billion-sustainability-linked-loan-backed-by-euler-hermes/",
+      "published_at": "2026-12-30T11:11:04.000Z",
+      "publisher_url": null,
+      "snippet": "ACCIONA has closed a sustainability-linked financing facility of more than €1.13 billion (about $1.21 billion) backed by Euler Hermes, the export credit agency of the Federal Republic of Germany. The facility is based on purchases from German suppliers, a structure known as a shopping line.\nThe post ACCIONA Secures €1.13 Billion (About $1.21 Billion) Sustainability-Linked Loan Backed By Euler Hermes appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 1130000000,
+        "currency": "EUR",
+        "raw": "€1.13 Billion"
+      },
+      "company_guess": "ACCIONA",
+      "group_key": "acciona",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/acciona-secures-e1-13-billion-about-1-21-billion-sustainability-linked-loan-backed-by-euler-hermes/",
+      "text": "ACCIONA Secures €1.13 Billion (About $1.21 Billion) Sustainability-Linked Loan Backed By Euler Hermes\nBy Amit Chowdhry\nToday at 6:11 AM\nACCIONA Secures €1.13 Billion (About $1.21 Billion) Sustainability-Linked Loan Backed By Euler Hermes\nACCIONA has closed a sustainability-linked financing facility of more than €1.13 billion (about $1.21 billion) backed by Euler Hermes, the export credit agency of the Federal Republic of Germany. The facility is based on purchases from German suppliers, a structure known as a shopping line.\nFour financial institutions acting as mandated lead arrangers granted the syndicated loan. It is the largest shopping line ever supported by Euler Hermes.\nThe shopping line builds on ACCIONA’s collaboration with German suppliers and on the support Germany provides to its export industry, which includes both large corporations and small and midsize enterprises. The framework enables projects aimed at global challenges such as the energy transition, water scarcity, and urbanization.\nThe transaction is innovative in its scope and in the range of sectors, technologies, and project types it can finance. Financing structures are usually linked to specific projects or industries. This shopping line allows multiple contracts across a wide range of sectors to be financed under a single credit facility. These include renewable energy projects such as wind farms, photovoltaic plants, and battery energy storage systems, as well as sustainable infrastructure in the transport, healthcare, and water sectors.\nThe transaction falls within ACCIONA’s Sustainable Impact Financing Framework. In addition to a corporate-level sustainability target, it includes an impact indicator that encourages the procurement of zero-carbon and low-carbon products. The aim is to promote the creation of markets for decarbonized products and services that accelerate the global climate transition.\nThe financing further diversifies ACCIONA’s funding sources. It also shows the company’s ability to develop innovative and sustainable solutions with international financial institutions and export credit agencies.\nACCIONA has used the structure with other export credit agencies. It previously closed a shopping line covered by SINOSURE, the Chinese export credit agency, based on contracts with Chinese suppliers. Other energy companies have also turned to German-backed shopping lines this year. ENGIE signed a €1.033 billion (about $1.11 billion) facility backed by Euler Hermes in June, becoming the first energy company to use Germany’s Green Shopping Line Facility. Enel followed in July with a facility of up to €1 billion (about $1.07 billion) arranged by Citi and HSBC.\nSeveral of the lenders involved here have been active in renewable energy finance. Swift Current Energy closed a $750 million corporate credit facility with an additional $250 million accordion option, and ING Capital served as a lead arranger alongside Crédit Agricole CIB and Truist Securities. Treaty Oak Clean Energy closed a $300 million senior secured credit facility led by ING Capital, Nomura, and SMBC for its solar, wind, and battery storage pipeline. Matrix Renewables closed a €300 million (about $321 million) corporate debt financing with Santander Corporate & Investment Banking, structured as green and sustainability-linked. Primergy Solar’s $588 million project financing included Commerzbank among its coordinating lead arrangers. Everphone secured a €15 million (about $16 million) corporate loan from Commerzbank and KfW. OVS secured $330 million in sustainability-linked financing with margin adjustments tied to ESG targets.\nACCIONA also appears elsewhere in Pulse 2.0 coverage. It is a limited partner in Zacua Ventures’ $135 million Fund II , and the Acciona-Nordex Group is a customer of osapiens , which raised $100 million in a Series C round.\nSupport: Banco Santander, CaixaBank, Commerzbank, and ING acted as mandated lead arrangers. ING Germany acts as loan coordinator and ECA agent, and CaixaBank acts as ESG coordinator. Euler Hermes provides the export credit agency backing.\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "cb145a278d72",
+      "title": "CVA, XTX Chip Stocks Debut in Hong Kong: HK$973M Raised",
+      "publisher": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTGI4eC1NcGFqX0VtZlBORk1Sak8zNDM1UWZab1pQMkNza3V4V2ZqZGxJaHZsN05pekZFTEtXRXo3Z3I4MVJmZTRxUEJtNGExTGJBMUNQclhtbUV6Z0I2QVFKVnFVLVAzLTFOUjhiM2luTXdJOEl1eC1YZVBKcFYyMzhuREtVRHhLd1M2bDlVUGdVTVE?oc=5",
+      "published_at": "2026-12-30T02:45:41.000Z",
+      "publisher_url": "https://shattered.io",
+      "snippet": "CVA, XTX Chip Stocks Debut in Hong Kong: HK$973M Raised shattered.io",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 973000000,
+        "currency": "USD",
+        "raw": "$973M"
+      },
+      "company_guess": "CVA",
+      "group_key": "cva",
+      "group_rank": 0,
+      "resolved_url": "https://shattered.io/cva-innovation-xtx-technology-hong-kong-debut-hk-973-million-dec-30/",
+      "text": "Home\nHardware & Chips\nCVA, XTX Chip IPOs Raise HK$973M, Open Up 60% to 108%\nPriya Anand\nUpdated Dec 30, 2026 &middot; 16 min read\nPhoto: WiNG, CC BY-SA 3.0, via Wikimedia Commons\nTwo Chinese chip-design companies listed in Hong Kong on December 30, 2026, and both jumped on the first day of trading. CVA Innovation (stock code 6155) and XTX Technology (stock code 6678) started trading together, and the South China Morning Post reported that both mainland chip firms surged on debut as Hong Kong closed out its 2026 IPO calendar. Together the two offerings raised HK$973.1 million, which Reuters reported as about US$124 million.\nTable of Contents\nThe CVA and XTX Hong Kong Debut in Numbers\nTwo Offerings, Two Different Structures\nCVA Innovation: 20% Retail, 80% Institutional\nXTX Technology: 10% Retail, 90% Institutional\nWhat the Opening Prices Show\nWhat CVA Innovation and XTX Technology Actually Do\nWhere the IPO Money Is Going\nThe Year-End IPO Rush Behind the Debuts\nWhy Hong Kong Investors Want Chip-Design Exposure\nHow This Compares With the Big Chip Names\nPolicy and Export Controls Hang Over the Sector\nHistorical Context: What First-Day Pops Usually Mean\nWhat It Means for Hardware Buyers and the Supply Chain\nFour Predictions for CVA, XTX and the Sector\nWhat We Still Don’t Know\nThe Bottom Line\nFrequently Asked Questions\nWhen did CVA Innovation and XTX Technology start trading in Hong Kong?\nHow much did the two IPOs raise?\nWhat were the IPO prices?\nHow far did the stocks rise on debut?\nWhat do CVA and XTX make?\nHow will CVA use its IPO money?\nDoes the debut change chip or GPU prices for consumers?\nIs a big first-day jump a reason to buy?\nRelated Coverage\nThe story matters beyond one trading day. China’s push to build domestic silicon is a recurring theme in our hardware coverage, from the Moore Threads Lushan unveiling to export-control fights in Washington. A pair of chip designers pricing, listing and climbing on the same morning tells investors where Hong Kong demand sits as 2026 ends.\nThis analysis sticks to what the filings and named outlets confirm. Several details remain unknown, including closing prices, market capitalizations and product specifications. We flag each gap as we go, and we label our own reasoning as analysis rather than fact. If you follow the hardware side of the AI buildout, our hardware section carries the surrounding context.\nThe Shattered Newsletter\nThe week's biggest stories in tech, gaming and security, in one email.\nEmail address\nSubscribe\nFree, once a week. Unsubscribe any time.\n·\nGoogle · Preferred Sources\nDon't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions. Add now\nThe CVA and XTX Hong Kong Debut in Numbers\nStart with the confirmed basics. Shenzhen CVA Innovation trades under code 6155, and the exchange lists its short name as CVA INNOVATION. XTX Technology trades under code 6678 with the short name XTX. Both began trading on December 30, 2026. Both are described in coverage as Chinese semiconductor designers, which means they draw circuits and sell or license the designs rather than run their own fabrication plants.\nThe offerings were modest next to the mega-listings that dominate headlines. CVA sold 11.6 million shares at HK$38.88 each, and XTX sold 13.78 million H shares at HK$37.88 each. Those two deals add up to the HK$973.1 million combined haul. The split between the two is roughly 46% for CVA and 54% for XTX, based on the gross figures in the exchange filings.\nYou may like\nJack Ma Visits T-Head: 2018 Chip Unit Eyes HK Listing\nPRISM, Atomberg, Shiprocket: 22 IPOs Raised ₹32,860 Cr\nHong Kong Eyes 48-Hour Breach Alerts, HK$8M Fines\nItem CVA Innovation XTX Technology\nStock code 6155 6678\nDebut date Dec. 30, 2026 Dec. 30, 2026\nOffer price HK$38.88 HK$37.88\nIndicated range Not stated in our sources HK$34.40 to HK$51.40\nH shares offered 11,602,500 13,781,000\nHong Kong public tranche 2,320,500 shares 1,378,100 shares\nInternational tranche 9,282,000 shares 12,402,900 shares\nGross proceeds HK$451.1 million About HK$522.0 million\nThe gross figures check out against simple arithmetic. Multiply 11,602,500 shares by HK$38.88 and you land on HK$451.1 million. Multiply 13,781,000 shares by HK$37.88 and you reach roughly HK$522.0 million. Add them and the total matches the HK$973.1 million that outlets reported. The share counts come from the HKEX allotment announcements, and the dollar totals come from our own multiplication.\nTwo Offerings, Two Different Structures\nThe two deals look similar on the surface, yet the allocation between retail and institutional buyers differs sharply. That gap shapes who owned the shares on the first morning and how the stocks may behave in the following weeks.\nCVA Innovation: 20% Retail, 80% Institutional\nCVA placed 2,320,500 shares in the Hong Kong public offer and 9,282,000 in the international offer. That works out to exactly 20% public and 80% international. The company set its final price at HK$38.88 and booked net proceeds of HK$389.6 million after HK$61.5 million of estimated listing expenses. Those expenses eat about 13.6% of the gross raise, a hefty slice for a deal of this size.\nA 20% retail tranche is meaningful. It gives local investors a real allocation to fight over, which tends to amplify demand signals on listing day. One market report cited a public subscription of 6,378.59 times for CVA. We could not tie that figure to an exchange document, so treat it as an unverified market claim rather than a confirmed number.\nXTX Technology: 10% Retail, 90% Institutional\nXTX split its 13,781,000 shares into 1,378,100 for Hong Kong retail and 12,402,900 for international investors. That is 10% public and 90% international. The company priced at HK$37.88, which sits near the bottom of its indicated HK$34.40 to HK$51.40 range. The span of that range is HK$17.00, and the final price landed HK$3.48 above the floor, or about 20.5% of the way up.\nPricing near the bottom ",
+      "text_status": "ok"
+    },
+    {
+      "id": "816605fb7d88",
+      "title": "Extant Aerospace Closes $240 Million Purchase Of Woodward Hydraulic Actuation Lines",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/extant-aerospace-closes-240-million-purchase-of-woodward-hydraulic-actuation-lines/",
+      "published_at": "2026-12-30T10:54:48.000Z",
+      "publisher_url": null,
+      "snippet": "Extant Aerospace, a wholly owned operating unit of TransDigm Group, has completed its acquisition of certain hydraulic actuation and motion control product lines and related assets from Woodward HRT, a subsidiary of Woodward. The purchase price was approximately $240 million in cash, and TransDigm had previously announced the agreement.\nThe post Extant Aerospace Closes $240 Million Purchase Of Woodward Hydraulic Actuation Lines appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 240000000,
+        "currency": "USD",
+        "raw": "$240 Million"
+      },
+      "company_guess": "Extant Aerospace",
+      "group_key": "extant aerospace",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/extant-aerospace-closes-240-million-purchase-of-woodward-hydraulic-actuation-lines/",
+      "text": "Extant Aerospace Closes $240 Million Purchase Of Woodward Hydraulic Actuation Lines\nBy Amit Chowdhry\nToday at 5:54 AM\nExtant Aerospace Closes $240 Million Purchase Of Woodward Hydraulic Actuation Lines\nExtant Aerospace, a wholly owned operating unit of TransDigm Group, has completed its acquisition of certain hydraulic actuation and motion control product lines and related assets from Woodward HRT, a subsidiary of Woodward. The purchase price was approximately $240 million in cash, and TransDigm had previously announced the agreement .\nThe acquired product lines support original equipment manufacturer and aftermarket requirements across multiple military and commercial aircraft and defense ground vehicles. The portfolio includes main and tail rotor actuators, hydraulic power control modules, and trim and spoiler actuators.\nThe products support a range of military platforms, including the C-17 Globemaster III, Bell H-1 helicopter variants, and the M1 Abrams main battle tank. On the commercial side, they serve various Bell helicopters and Cessna and Embraer aircraft.\nExtant Aerospace will supply original equipment products for various programs and provide aftermarket spare parts and repair and overhaul services to support the installed base. TransDigm said the acquisition strengthens its commercial and defense product portfolio and expands its capabilities to support critical military platforms.\nTransDigm designs, produces, and supplies aircraft components for commercial and military aircraft. The deal is the latest in a string of aerospace acquisitions by the company. It completed its $1.066 billion acquisition of Prince & Izant , a maker of brazing alloys and specialty metal components. It also agreed to buy Stellant Systems for about $960 million and to acquire Jet Parts Engineering and Victor Sierra Aviation in a $2.2 billion transaction.\nAftermarket and defense-focused assets are drawing deal activity across the sector. GE Aerospace agreed to acquire Consolidated Precision Products for $11.75 billion , and Safran agreed to buy Triumph Geared Solutions for $570 million , a business whose revenue comes primarily from defense markets. TAT Technologies agreed to acquire TurbineAero’s auxiliary power unit maintenance business for $264 million to expand its aerospace aftermarket operations. Rocket Lab agreed to buy Motiv Space Systems , adding robotic arms and actuators.\nDemand for maintenance and repair work underpins that interest. Mordor Intelligence values the commercial aircraft maintenance, repair, and overhaul market at $100.99 billion in 2026 and projects it to reach $128.17 billion by 2031, a figure Pulse 2.0 cited when AAR completed its acquisition of 65% of MRO Holdings at a $4 billion enterprise value.\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "44dbe5e100ae",
+      "title": "“Tamweel for Mortgage Finance raises about $150 million in Egypt’s largest corporate sukuk issuance",
+      "publisher": "jawlah.co",
+      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBWckNDRU12UVl3SURHRFRSMGtkcjhsWGZxWUo4bVhScEJqdzJGTXlaOFJ6Um5TZDFqXzF3ZjdNUQ?oc=5",
+      "published_at": "2026-12-29T12:54:31.000Z",
+      "publisher_url": "https://jawlah.co",
+      "snippet": "“Tamweel for Mortgage Finance raises about $150 million in Egypt’s largest corporate sukuk issuance jawlah.co",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "$150 million"
+      },
+      "company_guess": "“Tamweel for Mortgage Finance",
+      "group_key": "tamweel for mortgage finance",
+      "group_rank": 0,
+      "resolved_url": "https://jawlah.co/en/70677",
+      "text": "29 December 2026\nTurkish Cypher Games raises $75 million in Series B funding round",
+      "text_status": "thin"
+    },
+    {
+      "id": "793fada14411",
+      "title": "MirroS Funding: Angel+ Round as Total Raised Passes $100 Million for Physical AI",
+      "publisher": "AI Funding Tracker",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRmRiSzVXb2Z1LXlNSUVsOHU3RFlQajBERXB6RWZxaFZ0MWVGYXRoWW1XdWx6dk54YWZsblB4c1BoQ0NUcXpaalc0a2tQUDhhRDQtczYxZ1RkU1IxbTh3aWN0OFIzWWV1WnJTY19xbXFzTTVHNUdxSjkySHdaV1VTS3ZBWTVmZ2ljZHNLajZkc2VnZ0tCdDZxTEtpb0M?oc=5",
+      "published_at": "2026-12-29T08:30:00.000Z",
+      "publisher_url": "https://aifundingtracker.com",
+      "snippet": "MirroS Funding: Angel+ Round as Total Raised Passes $100 Million for Physical AI AI Funding Tracker",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 100000000,
+        "currency": "USD",
+        "raw": "$100 Million"
+      },
+      "company_guess": "MirroS Funding: Angel+ Round",
+      "group_key": "mirros funding angel round",
+      "group_rank": 0,
+      "resolved_url": "https://aifundingtracker.com/mirros-raises-angel-plus-round-as-total-funding-passes-100-million/",
+      "text": "MirroS has closed an angel+ round, its third raise since it was founded in May 2026. The three rounds add up to more than $100 million.\nThe Beijing startup builds AI models for robots and other machines. It announced the deal on December 28, 2026, according to PEdaily .\nThe size of the new round alone was not disclosed.\nMirroS funding round details\nItem Detail\nCompany MirroS (Beijing Infinite Mirror Technology)\nRound Angel+\nRound size Not disclosed\nTotal raised More than $100 million over three rounds\nValuation Not disclosed\nNew investors Hesai, Fortune Capital, CDB Capital, Li Auto, Zhongguancun Science City Fund\nEarlier investors HongShan, Lanchi Ventures, Xinglian Capital, SEE Fund, Sky9 Capital\nHeadquarters Beijing, China\nSome headlines read as if MirroS raised $100 million in one round. That figure is the running total.\nNo lead investor was named for the new round.\nTwo of the new backers make hardware. Hesai sells lidar sensors, and Li Auto makes cars.\nThe full investor list also appears in Guandian .\nWhat MirroS builds for physical AI\nMirroS trains models to describe the physical world in code. Because code can run, a model can test its own guess about how an object moves.\nIt can then compare the result with what happened and fix the error.\nThe company calls this loop Physical RSI, short for recursive self-improvement. One part is an agent that acts.\nThe other is an environment that changes with feedback.\nMirroS argues that training environments are now the main limit on progress in robotics. Its plan is to turn one real robot problem into many simulated ones by changing the physics, the setting or the robot body.\nMirroS research and benchmarks\nThe company has published five research projects in about six months. HarnessEval-W tests how well AI-made worlds follow physical laws.\nEmbodiVerse covers 143 robot bodies and 1,000 physical tasks.\nA third study, S-Space, looked at spatial reasoning. One model scored 60.96% on a perspective test.\nIts score rose to 94.52% when the geometry was worked out in code.\nAccuracy on the S-Space perspective test (%)\nThese are results the company reported. They cover one model and one type of test, so they do not show how a robot performs in the field.\nMirroS team\nThe founding team studied at Tsinghua University, Peking University, the University of Pennsylvania and the University of Chicago. Core members have worked at Nvidia, Apple, ByteDance, Alibaba, Tencent and Kuaishou.\nMirroS funding and other robot model rounds\nMirroS is small next to the US leader in this field. Physical Intelligence announced a $1.5 billion round at a $20.6 billion valuation on December 16.\nA closer match is Moke Robotics, also in Beijing. CDB Capital and the Zhongguancun Science City Fund both joined its angel-plus round , reported on December 25.\nThe same two investors backed two local robot model startups within days.\nWhat MirroS has not disclosed\nMirroS gave no valuation, revenue or breakdown of the three rounds. It also gave no spending plan.\nThe company says it works with several large equipment makers but has not named them.\nFAQ\nHow much has MirroS raised?\nMirroS has raised more than $100 million across three rounds since May 2026. It did not disclose the size of the December 2026 angel+ round.\nWho invested in MirroS?\nNew investors are Hesai, Fortune Capital, CDB Capital, Li Auto and the Zhongguancun Science City Fund. Earlier backers include HongShan, Lanchi Ventures and Sky9 Capital.\nWhat does MirroS do?\nMirroS builds a general-purpose AI model for the physical world. Its models write code to simulate, test and correct their understanding of how objects and robots move.\nWhat is the MirroS valuation?\nMirroS has not disclosed a valuation.\nWhere is MirroS based?\nMirroS is based in Beijing, China. It was founded in May 2026.",
+      "text_status": "ok"
+    },
+    {
+      "id": "8c79e9a504eb",
+      "title": "Funding and M&A Roundup: Entech Secures $85 Million in Syndicated Financing",
+      "publisher": "Mercomindia.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeVp1eWtWaTJUOS05YWI1cFFmUUhsS2NKV2tHWW1YTXJNdU9rMEV0X19lWE1xQ182R09rY3NnQl9lWHdheUNRdDRuSTF5cEdvRTM2UjJIcFBjeGJkWkR0bnJSWEc4S2E1TG8zTmtCSlBjTUFWRjdwbVYycjZ0LVJqNWUzV0xRaTdwbjNWdTNjQXVlVGhpRjBfNEQyRUY?oc=5",
+      "published_at": "2026-12-30T05:45:08.000Z",
+      "publisher_url": "https://www.mercomindia.com",
+      "snippet": "Funding and M&A Roundup: Entech Secures $85 Million in Syndicated Financing Mercomindia.com",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 85000000,
+        "currency": "USD",
+        "raw": "$85 Million"
+      },
+      "company_guess": "Funding and M&A Roundup:",
+      "group_key": "funding and m&a roundup",
+      "group_rank": 0,
+      "resolved_url": "https://www.mercomindia.com/funding-ma-roundup-entech-secures-85-million-in-syndicated-financing",
+      "text": "NEWS RESEARCH MERCOM view EVENTS NEWSLETTER ABOUT CONTACT\nSOLAR\nTenders & Auctions\nMarkets & Policy\nUtility Scale\nRooftop\nFinance and M&A\nOff-grid\nTechnology\nFloating Solar\nManufacturing\nModules\nInverters & BOS\nC&I\nGRID\nElectric Vehicles\nMarkets & Policy\nUtilities\nMicrogrid\nSmart Grid\nSmart City\nT&D\nAT&C\nENERGY STORAGE\nWIND\nOTHER\nVIDEO\nEvents\nWebinars\nInterviews\nMAGAZINE News Research Event Video Magazine\nLogin\nLogin\nNews\nMERCOM view\nAbout\nSolar\nMarkets & Policy\nTenders & Auctions\nSolar Projects\nLarge-Scale Projects\nRooftop\nC&I\nManufacturing\nModules\nInverters & BOS\nTechnology\nFinance and M&A\nGrid\nMarkets & Policy\nT&D\nUtilities\nSmart Grid\nMicrogrid\nEnergy Storage\nWind\nEVs\nOther\nResearch + Reports\nEvents\nWebinars\nVideo\nEvents\nWebinars\nInterviews\nMagazine\nFunding and M&A Roundup: Entech Secures $85 Million in Syndicated Financing\nJapan-based Assola raises $3.08 million to expand solar and battery storage\nDecember 30, 2026\n/ Staff\n/ Finance and M&A , Other\nFollow Mercom on WhatsApp for exclusive updates on clean energy news and insights\nFrom: Mercom Capital Group\nEntech, a France-based company that specializes in solar power generation, energy storage, and electrical conversion solutions, has secured €80 million (~$85 million) in syndicated financing from a consortium of ten banks to support the execution of customer projects and meet its working capital requirements. The new financing agreement refinances the company’s €60 million (~$64 million) credit agreement signed in December 2025.\nTokyo-based renewable energy developer Assola has raised ¥500 million (~$3.08 million) in its Series A extension funding round from Environmental Energy Investment, bringing its total funding to ¥1.2 billion (~$7.4 million ) . The company will use the proceeds to develop and commercialize solar and grid-connected battery energy storage projects, facilitate project financing, recruit personnel, and expand its organization.\nIndia-based deep tech company Kairus Energies has raised ₹24.1 million (~$258,145) from Campus Angels Network (CAN) and plans to use the fresh capital to expand its battery technology development, manufacturing, and testing capabilities. The company is developing battery systems with thermal management and fire suppression capabilities through its proprietary HITCHTECH platform.\nElectrochemical systems company Catharos has acquired long-duration energy storage company Flux XII to advance the commercial deployment of carbon capture and energy storage technologies. Catharos did not disclose the financial terms of the acquisition. The acquisition brings Flux XII’s electrochemistry platform, laboratories, engineering team, advanced materials expertise, and manufacturing capabilities into Catharos.\nMacquarie, through its Commodities and Global Markets business, has signed an agreement to acquire ElectroRoute Holdings and its subsidiaries from Mitsubishi Corporation. ElectroRoute is a renewable energy trading and services company operating predominantly in Ireland and Great Britain. The company provides physical power purchase agreements, balancing, and market access services for wind, solar, and flexible power assets.\nAutomobile manufacturer Eicher Motors (EML) will invest up to ₹430 million (~$4.63 million) to acquire up to a 4.8% equity stake in WickedRide Adventure Services (Bounce), to expand its presence in India’s electric mobility sector, particularly in the commercial electric two-wheeler rental segment.\nFor reports and trackers on funding and M&A transactions in solar, energy storage, and smart grid sectors, click here .\nRead last week’s funding roundup .\nStaff More articles from Staff .\nAssola Energy Storage Entech Funding M&A Smart Grid Solar\nPREV ALL POSTS NEXT\nRELATED POSTS\nGet the most relevant India solar and clean energy news.\nSIGN UP\nRECENT POSTS\nAdvertising | Editorial Team | Contact | Careers | Mercom Capital Group | Privacy | Terms\n© 2026 by Mercom Capital Group, LLC. All Rights Reserved.",
+      "text_status": "ok"
+    },
+    {
+      "id": "277a50c8841d",
+      "title": "EIB Provides €70 Million (About $75 Million) To ELT Group For Advanced Defense Technologies",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/eib-provides-e70-million-about-75-million-to-elt-group-for-advanced-defense-technologies/",
+      "published_at": "2026-12-30T11:18:11.000Z",
+      "publisher_url": null,
+      "snippet": "The European Investment Bank (EIB) is providing €70 million (about $75 million) to Elettronica, known as ELT Group, an Italian company specializing in advanced defense systems. The financing will support investments in research, innovation, and digital technologies. It was announced by EIB Vice President Gelsomina Vigliotti and Elettronica CEO and COO Domitilla Benigni. It is backed by InvestEU, the European Union's investment program, for which the EIB Group is the main implementing partner.\nThe post EIB Provides €70 Million (About $75 Million) To ELT Group For Advanced Defense Technologies a",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 70000000,
+        "currency": "EUR",
+        "raw": "€70 Million"
+      },
+      "company_guess": "EIB Provides €70 Million",
+      "group_key": "eib provides 70 million",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/eib-provides-e70-million-about-75-million-to-elt-group-for-advanced-defense-technologies/",
+      "text": "EIB Provides €70 Million (About $75 Million) To ELT Group For Advanced Defense Technologies\nBy Amit Chowdhry\nToday at 6:18 AM\nEIB Provides €70 Million (About $75 Million) To ELT Group For Advanced Defense Technologies\nThe European Investment Bank (EIB) is providing €70 million (about $75 million) to Elettronica, known as ELT Group, an Italian company specializing in advanced defense systems. The financing will support investments in research, innovation, and digital technologies. It was announced by EIB Vice President Gelsomina Vigliotti and Elettronica CEO and COO Domitilla Benigni. It is backed by InvestEU, the European Union’s investment program, for which the EIB Group is the main implementing partner.\nThe loan supports an investment program of about €190 million (about $203 million), with the investments expected to be completed by 2028. They will focus on developing new defense technologies, digitalizing industrial processes, and upgrading production facilities in Italy. The project will expand ELT Group’s research and production capabilities and support a supply chain made up predominantly of European suppliers.\nThe financing is part of the EIB Group’s growing commitment to European security and defense, which is one of its eight strategic priorities. In recent years, the Group has expanded its financial instruments and eligible activities to support investment in the sector, with a particular focus on innovation and advanced technologies. The aim is to strengthen Europe’s industrial base, reduce technological dependencies, and contribute to the EU’s strategic autonomy.\nInvestEU brings together many EU financial instruments under one roof. The InvestEU Fund is deployed through implementing partners that invest using an EU budget guarantee of €29.1 billion (about $31 billion). The program expects to mobilize at least €427 billion (about $456 billion) in additional investment, and it exceeded its original €372 billion (about $397 billion) target at the beginning of 2026.\nELT Group has been active in electronic defense systems for 75 years, with a focus on managing the electromagnetic spectrum. It also works in cyber, space, and biodefense. The group has taken part in European defense programs including Eurofighter Typhoon, FREMM, and PPA, and it participates in the GCAP project for a sixth-generation avionics platform. It is active in more than 30 countries and has delivered over 4,000 systems. It is headquartered in Italy and has a presence in 15 countries, with local companies in Germany and Saudi Arabia.\nThe EIB has been lending to European defense and security technology companies. Pulse 2.0 reported that Quantum Systems secured a €150 million (about $160 million) financing package that includes a €70 million EIB loan. The EIB also signed a €25 million (about $27 million) venture debt agreement with Optics11 , backed by InvestEU, to expand fiber-optic monitoring for undersea cables and high-voltage grids.\nInvestors and strategic buyers are active in European defense technology more broadly. NUBURU completed its acquisition of a 70% stake in Italian defense manufacturer Tekne , which has electronic warfare capabilities. STARK raised €500 million (about $534 million) to build new electronic warfare capabilities and increase manufacturing capacity. BAE Systems committed €50 million (about $53 million) to venture capital funds backing European defense technology startups. Carlyle agreed to acquire Stahlkontor , a German supplier to defense and aviation manufacturers. The European Investment Fund, part of the EIB Group, joined Expeditions’ €197 million (about $210 million) Fund II as a new limited partner.\nKEY QUOTES:\n“Europe’s security increasingly depends on its ability to develop advanced technologies and turn innovation into concrete defence solutions. With this financing, we are supporting a leading Italian company in a strategic sector, helping to strengthen European competitiveness and autonomy.”\nGelsomina Vigliotti, Vice President, EIB\n“Keeping Europe protected starts with strengthening our technological and industrial base. This financing will help accelerate investment in defence technologies and innovation, while supporting European producers. It is a concrete example of how the EU supports its defence industry and reinforces the security of the EU.”\nAndrius Kubilius, Commissioner for Defense and Space\n“This financing is a testament to the trust and credibility of our company’s growth journey, which began many years ago and has also been supported by substantial investments by the company itself to push the boundaries of technology and develop sovereign defence and security technologies.”\nDomitilla Benigni, Chief Executive Officer and Chief Operating Officer, Elettronica\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "0ae84f6c2704",
+      "title": "Sikorsky Aircraft Wins $57.7 Million Navy Order For CH-53K Support Equipment",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/sikorsky-aircraft-wins-57-7-million-navy-order-for-ch-53k-support-equipment/",
+      "published_at": "2026-12-30T11:13:47.000Z",
+      "publisher_url": null,
+      "snippet": "Sikorsky Aircraft of Stratford, Connecticut, has been awarded a $57,716,264 firm-fixed-price delivery order (N6833527F1048) against a previously issued basic ordering agreement (N0001923G0002). The order provides for the procurement of CH-53K King Stallion air transport peculiar support equipment and associated technical data packages.\nThe post Sikorsky Aircraft Wins $57.7 Million Navy Order For CH-53K Support Equipment appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 57700000,
+        "currency": "USD",
+        "raw": "$57.7 Million"
+      },
+      "company_guess": "Sikorsky Aircraft",
+      "group_key": "sikorsky aircraft",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/sikorsky-aircraft-wins-57-7-million-navy-order-for-ch-53k-support-equipment/",
+      "text": "Sikorsky Aircraft Wins $57.7 Million Navy Order For CH-53K Support Equipment\nBy Amit Chowdhry\nToday at 6:13 AM\nSikorsky Aircraft Wins $57.7 Million Navy Order For CH-53K Support Equipment\nSikorsky Aircraft of Stratford, Connecticut, has been awarded a $57,716,264 firm-fixed-price delivery order (N6833527F1048) against a previously issued basic ordering agreement (N0001923G0002). The order provides for the procurement of CH-53K King Stallion air transport peculiar support equipment and associated technical data packages.\nThe equipment includes 64 each of main rotor stands, tail rotor stands, pylon struts, main landing gear kneeling actuators, engine supports, and tie-down sets, as well as 192 low-profile jack sets. It supports the safe preparation, loading, securing, and maintenance of CH-53K helicopters and associated components during air transport for the Marine Corps.\nWork will be performed in Seattle, Washington (46%); Stratford, Connecticut (20%); Glastonbury, Connecticut (17%); Shelton, Connecticut (9%); Southington, Connecticut (6%); and Monson, Massachusetts (2%). Work is expected to be completed in September 2031.\nFiscal 2025 aircraft procurement (Navy) funds of $54,313,560 and fiscal 2026 aircraft procurement (Navy) funds of $3,402,704 will be obligated at the time of award. Together, those amounts equal the full $57,716,264 value of the order, so the order is fully funded at award.\nThe order is a delivery order issued under an existing basic ordering agreement and not a stand-alone contract. A firm-fixed-price structure sets the price in advance, which places cost risk on the contractor.\nThis order was not competitively procured. Naval Air Warfare Center Aircraft Division in Lakehurst, New Jersey, is the contracting activity.\nTaken together, the stands, struts, actuators, and supports, along with the 192 jack sets and the technical data packages, make up the air transport support package to be delivered under the order.\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "c8e913908747",
+      "title": "Liangwei Biotech raises $45M to scale sulfur-compound bio-manufacturing",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXlPVVJvQlphcFVJNUJkSm9Bd3dwNHkxQUYzRmc2XzB3TVVrb0VzSVc3Zlhud2tTQjZyWmFNcVVSbnJBRkVkc3NobjZvdTdFbG5IbzhhZHFRU1o4ZGtOV2FHTmhLNUdna0N2X3Vka0pnN3pNYVIwVHI3QWl3czZ3Y1Nhdlc2cmV2N2xyUkhTLVRvMnpwZmxpdDNjdXlEUFdYaGVBUjdDdw?oc=5",
+      "published_at": "2026-12-30T11:15:49.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Liangwei Biotech raises $45M to scale sulfur-compound bio-manufacturing Dealroom",
+      "source_feed": "gnews-g3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 45000000,
+        "currency": "USD",
+        "raw": "$45M"
+      },
+      "company_guess": "Liangwei Biotech",
+      "group_key": "liangwei biotech",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/liangwei-biotech-raises-45m-to-scale-sulfur-compound-bio-manufacturing",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "94d1d73baf50",
+      "title": "Rerun raises $36M Series A for robotics data, valued at $185M",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVoxUmdKSlZIT1hqeW1xX3dtWmNrM2tfeGxkM2pEMkNsR3FpNm96S2VMMGRwVlBCV0NnQjFISy1CRkFCVU9XQThxOW5rbTFxNDM1TnNWbExTZXhUS2lQUmNja255VkRSMjZRRm1wMkVsR0pKNzJqNC1UdWxFQk8tOGpLUEhjVzM2anZoNjRhOTBDSDBtQjNJ?oc=5",
+      "published_at": "2026-12-30T09:23:30.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Rerun raises $36M Series A for robotics data, valued at $185M Dealroom",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 36000000,
+        "currency": "USD",
+        "raw": "$36M"
+      },
+      "company_guess": "Rerun",
+      "group_key": "rerun",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/rerun-raises-36m-series-a-for-robotics-data-valued-at-185m",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "3e9ed00758d3",
+      "title": "US animal-health funding rises from $30 million to $233 million annually",
+      "publisher": "Dairynews.today",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdTBFX1NTdnV1VTBUYVA5ZTdDTVpydmJlWElYS2IyRnJXdzBVVF9kSFpBSDRDMEtOUzRMRldTWkFxMWFKcE1WV0VPTDM3MldDWDJ2VUg1azhjUHFZRENfT3pYREZrZVVEN3dHVUlKN2M1YmtPQk9mbjdILVBzYU1Bd1REb3pzdWExRHpLZmxTMXEzMkNTbkFDQjFvUjctVzktN1hwNmFQM3RKTnBjTHhIZDhB?oc=5",
+      "published_at": "2026-12-29T06:43:01.000Z",
+      "publisher_url": "https://dairynews.today",
+      "snippet": "US animal-health funding rises from $30 million to $233 million annually Dairynews.today",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30 million"
+      },
+      "company_guess": "US animal-health funding rises",
+      "group_key": "us animal health funding rises",
+      "group_rank": 0,
+      "resolved_url": "https://dairynews.today/news/us_animal_health_funding_rises_from_30_million_to_233_million_annually_3255163.html",
+      "text": "US animal-health funding rises from $30 million to $233 million annually\nUnited States\n29.12.2026\nSubscribe to weekly digest\nSource: dairydimension.com\n464\nUSDA APHIS announced in November 2026 that annual funding for three federal animal-health programmes had increased from $30 million to $233 million, beginning in fiscal 2026. Other cattle-health developments entering 2027 include experimental H5N1 vaccines, additional laboratory tests and commercial systems for automated livestock monitoring.\nThe funding covers the National Animal Disease Preparedness and Response Program, National Animal Health Laboratory Network and National Animal Vaccine and Veterinary Countermeasures Bank. Allocations include $40 million for state-level preparedness projects, $40 million for industry initiatives and more than $153 million for foot-and-mouth disease (FMD) vaccine antigen concentrate, diagnostic supplies and other countermeasures. The laboratory network will receive another $10 million in fiscal 2027 for operations. The investment is intended to support surveillance, laboratory resources, producer education, emergency training and vaccine readiness. Separately, on December 23, 2026, the United States Department of Agriculture announced a planned sterile-fly dispersal facility at Arizona’s Bisbee-Douglas International Airport. Scheduled to open in spring 2027, it will initially process more than 50 million sterile flies weekly for aerial releases against New World screwworm in Arizona and the wider south-western United States. Other disease concerns identified in the article include highly pathogenic avian influenza and Theileria orientalis.\nJoin the 2nd MENA Dairy Congress on January 25–26 in Al Ain, UAE — a key meeting point for dairy industry leaders, producers, investors, experts, and technology providers from across the MENA region and beyond.\nDiscover new market opportunities, exchange expertise, build valuable business connections, and discuss the future of the dairy industry in one of the region’s most dynamic markets.\nRegister here: https://menadc.dairynews.today\nH5N1 had been detected in dairy herds across 22 US states by December 8, 2026, following the outbreak’s start in March 2024. Seven states recorded another 55 herd infections between October 15 and December 8. An experimental vaccine was assessed in eight lactating cows in research published by Nature Biotechnology in October 2026. Using messenger RNA delivered in lipid nanoparticles, it targeted the haemagglutinin protein from a circulating bovine H5N1 strain. At their peak, milk viral RNA measurements in vaccinated cows were approximately 1,000 times lower than those in unvaccinated animals. Vaccinated cows also had less mastitis and mammary fibrosis. A separate Journal of Virology study tested the same platform in 12 Holstein calves aged four months. Ten received two doses, while two served as unvaccinated controls. After experimental exposure, vaccinated calves had lower nasal viral RNA measurements and developed antibody responses and CD8 T-cell responses.\nUSDA ’s Agricultural Research Service is testing a different H5N1 vaccine candidate in lactating cows, with research scheduled to run until August 2027. The evaluation covers two contemporary isolates and will examine clinical illness, milk output and viral shedding. In November 2026, the National Association of State Departments of Agriculture and the National Assembly of State Animal Health Officials called on USDA to consider a voluntary emergency vaccination framework for dairy cattle nationwide. Their proposal would pair vaccination with subsequent surveillance, identification of animals, movement restrictions and existing farm biosecurity practices.\nLaboratories have also expanded cattle diagnostic testing. In December 2026, the California Animal Health and Food Safety Laboratory System introduced a multiplex real-time polymerase chain reaction (PCR) test for Anaplasma marginale and Theileria orientalis. Both organisms are transmitted by ticks and infect the blood; the assay screens for both in one test. Kansas State University ’s Veterinary Diagnostic Laboratory made Salmonella Dublin an optional component of its cattle respiratory panels in October 2026. This pathogen can produce respiratory illness in young calves without the diarrhoea often associated with salmonellosis. Research appearing in Applied and Environmental Microbiology in April 2026 described a real-time PCR test using two targets to improve identification and differentiation of Salmonella Dublin. The approach could help detect infected cattle, including carriers without clinical symptoms, and support surveillance within herds.\nA November 2026 National Milk Producers Federation report examined testing bulk milk for FMD using real-time reverse transcription PCR. Developed partly under a cooperative agreement with USDA APHIS, the report considered how the method could identify infected dairy herds during an outbreak, potentially before clinical signs become visible. Under the framework it described, milk has not yet been approved as a sample for official FMD testing. Wider deployment would require further work on collection methods, laboratory resources, test procedures and reporting arrangements. The report’s proposed use of bulk milk concerns herd surveillance during an outbreak.\nResearch in the October 2026 Journal of Dairy Science examined an imaging system that uses machine learning to assess cow mobility. The trial involved 419 multiparous cows at a commercial British dairy farm. Cows in the monitored group received automated assessments each week, followed by examination and treatment when scores reached specified thresholds. Severe lameness affected 2% of monitored cows and 7.9% of controls; chronic lameness affected 3.9% and 9.8%, respectively. The intervention combined automated scoring with examination and treatment. The article also describes automated monitoring applications for calves and bee",
+      "text_status": "ok"
+    },
+    {
+      "id": "5d8efd461453",
+      "title": "CALIFORNIA’S QUANTUM LEADERSHIP: Governor Newsom announces $30 million investment to catalyze the state’s quantum economy - California State Portal",
+      "publisher": "California State Portal | CA.gov",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV2NWaFZnX3RGRTlmc00wYnV6am1McklyNkcwWDBlMHpvMFJJR3hjYzNoYWVtV0xrXy1oOG9JWnZnU2hzanBONXlLQ0o1MGJVUXhYQWxNNTNyWEwxUFVZNTBwb1d4T0xFclJmSlZLTTcxMm8zSnh2YWNYWlhJcjBqRTBXUGlMTUJRT2lmUDZWVG5aZVlhalhUMWMwTXRMQ1puVGw4am9QdnB5enRCdG5lSTlwZXQ5SFMycUJsTzRFdks3MWdVUjlrVDNjQnE2cjZPVE9hcWtNUi1RbG1jeVRsVThYeUFTYUk?oc=5",
+      "published_at": "2026-12-29T23:33:05.000Z",
+      "publisher_url": "https://www.gov.ca.gov",
+      "snippet": "CALIFORNIA’S QUANTUM LEADERSHIP: Governor Newsom announces $30 million investment to catalyze the state’s quantum economy California State Portal | CA.gov",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 30000000,
+        "currency": "USD",
+        "raw": "$30 million"
+      },
+      "company_guess": "CALIFORNIA’S QUANTUM LEADERSHIP: Governor",
+      "group_key": "californias quantum leadership governor",
+      "group_rank": 0,
+      "resolved_url": "https://www.gov.ca.gov/2026/12/29/californias-quantum-leadership-governor-newsom-announces-30-million-investment-to-catalyze-the-states-quantum-economy/",
+      "text": "News\nDec 29, 2026\nCALIFORNIA’S QUANTUM LEADERSHIP: Governor Newsom announces $30 million investment to catalyze the state’s quantum economy\nWhat you need to know: California is leading in quantum, powered by unmatched world-class talent, research institutions, entrepreneurs, innovation ecosystems, and emerging supply chains. Today, Governor Newsom marked one year of his Quantum California initiative by announcing a new $30 million investment to expand quantum discoveries, infrastructure and workforce development statewide, including access to quantum computing for all 10 UC campuses.\nSACRAMENTO — Governor Gavin Newsom today celebrated more than one year of progress under his Quantum California initiative by announcing a $30 million investment to advance California’s quantum economy, including $23.5 million through the University of California to launch the Quantum California Infrastructure Network, a UC-wide network of shared quantum facilities that turn quantum discoveries into advancements in computing, sensing and networking. The remaining $6.5 million will support the Governor’s Office of Business and Economic Development (GO-Biz) ’s continued expansion of Quantum California, including nine additional Quantum FAST Challenge awards and strategic investments to strengthen California’s quantum industry. The Governor is also announcing new projects to train and prepare thousands of students for quantum careers.\nThe future happens in California first. That’s why we are investing in what’s next — creating more jobs, expanding opportunities, and building a strong economy that will benefit generations to come. As we mark the first year of Quantum California, we continue to put California at the forefront of emerging technologies, equipping our college students with the training and tools to lead the industries of tomorrow. We’re not just imagining what is possible; we are building it today.\nGovernor Gavin Newsom\nThe future of quantum in California\nQuantum computing could solve equations in mere minutes that would take existing computers thousands of years to complete — offering immense potential to enhance medication discovery, improve artificial intelligence tools, combat climate change, and model complex scenarios. Quantum sensing can revolutionize how we see the world, and quantum communications can usher in unhackable quantum networks.\nCalifornia will continue leading this critical sector. It is the only state home to both a National Science Foundation and Department of Energy quantum research center, produces the nation’s top quantum talent, headquarters the world’s leading quantum companies, and has four of the nation’s top ten quantum programs — at UC Berkeley, UCLA, Stanford and Caltech.\nLaunched by Governor Newsom in 2025 , Quantum California brings together thousands of California’s academic, research, business, and investment leaders from California’s universities, national laboratories, and companies, and investors to drive a shared strategy around quantum innovation and job creation. Under this initiative, the state is expanding training and research, providing strategic investments to advance quantum ecosystems across the state, strengthening the supply chain, and expanding California’s quantum industry worldwide, with new private and federal investments to the state’s quantum companies and research centers.\n“In one year, Quantum California has gone from a launch at UC Berkeley to a working partnership of campuses, national laboratories, companies and investors across the state,” said Dee Dee Myers, Senior Advisor to Governor Newsom and Director of the Governor’s Office of Business and Economic Development. “California has the science, the companies and the talent. These investments are aimed at what the industry needs next in every region: shared infrastructure and students and public servants who understand the technology.”\nA new, stronger quantum network\nThe new Quantum California Infrastructure Network announced by the Governor today will give University of California researchers, students, and companies shared access to the facilities that turn quantum discoveries into computing, sensing and networking products. Under Governor Newsom’s leadership, California will invest $23.5 million in three connected areas to bolster California’s Quantum dominance through a pending agreement offering:\n🧑‍💻 $9.25 million for packaging and prototyping — UC Santa Barbara will provide shared tools to develop and test quantum technologies, bridging the gap between university research and large-scale manufacturing.\n🧑‍💻 $7.5 million for quantum networking and communications — UCLA and UC Berkeley will advance quantum networking and secure communications across Northern and Southern California.\n🧑‍💻 $6 million for quantum computing and training — UC San Diego will expand access to quantum computers for UC researchers and students and provide hands-on training for students.\nThis work is additionally supported by the California Institutes for Science and Innovation , four UC research institutes that the state created in 2000 with the university and industry.\n“From drug discovery and clean energy to cybersecurity and AI, quantum computing is driving positive breakthroughs across society,” said University of California President James B. Milliken. “We are grateful for the investment Governor Newsom and the state are making in UC to support California’s quantum research and infrastructure.”\nA quantum-ready workforce\nCalifornia is also investing $5 million for 17 projects bringing together 28 public higher education institutions and 24 industry partners to advance California’s Quantum leadership through the Quantum FAST Challenge. Together, the projects are expected to reach nearly 3,900 students and more than 170 faculty and instructors starting February 2027.\nThe awards reach 10 of Governor Newsom’s 13 Jobs First economic regions , from the North State to the Southern Border, and 11 of the 17 pr",
+      "text_status": "ok"
+    },
+    {
+      "id": "186faa3ce299",
+      "title": "Ascerta Raises $18 Million to Track Enterprise AI Agent Costs and Business Outcomes",
+      "publisher": "Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb0xQbUhPSkhUZlFidWNnOFlQUmpicmt2OVEtRVVOejhNVERPVUlkQW9lSmV5WVJGM0FHWC1uVHVvd1dhWWJONDFaQjRGeDZWMk9vQVdZV3paRHVaM2RKSlF4TDN2dEhIRUNmUmZDTV9naExSVVFDRGRNa0F1b3NVaXBCWURreVBzamc3SDk5bDl5cms1TzFpZ3YxT25wMy1zaGxQQURJRnl4OGxQQjdhMm9aV0JVQ2J1b0M0Ng?oc=5",
+      "published_at": "2026-12-30T09:53:09.000Z",
+      "publisher_url": "https://windowsforum.com",
+      "snippet": "Ascerta Raises $18 Million to Track Enterprise AI Agent Costs and Business Outcomes Windows Forum",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 18000000,
+        "currency": "USD",
+        "raw": "$18 Million"
+      },
+      "company_guess": "Ascerta",
+      "group_key": "ascerta",
+      "group_rank": 0,
+      "resolved_url": "https://windowsforum.com/news/ascerta-raises-18-million-to-track-enterprise-ai-agent-costs-and-business-outcomes.459123/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "e365f2f72489",
+      "title": "China's Storm Intelligence raises $15M for AI massage robots",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM0F3bTNhb2QybkhncmdGLXBRSXVJOGVMMkRlSUNsbVdIT3pFWEtNUVFDeXZsandJblRFNVZzMjAzVW45SktOX0t5SWdVMjk3dXRhRXlZMG1KQWxTeTZmazJZWm52SFVYcG9yTnJyUC1Yc3UtOHB6bXRNNlZrUXBWTzNNYTNZTXpKNWdUR05ZcDRPdHIxMTBzZw?oc=5",
+      "published_at": "2026-12-30T03:48:24.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "China's Storm Intelligence raises $15M for AI massage robots Dealroom",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "China's Storm Intelligence",
+      "group_key": "chinas storm intelligence",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/china-s-storm-intelligence-raises-15m-for-ai-massage-robots",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "8f1f2d71a6f8",
+      "title": "AI Outdoor Ad Startup Draftype Raises 3 Billion Won in Series B",
+      "publisher": "Seoul Economic Daily",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGNHT05TNldiOTNZS1hldGIzNTBqV2xjRE1WXzZLZ2c1NGN5Y2NILUI5cGgyY1lhTEZZX1diOWZ6bmp4RHItREYwOFVBaHMyUHdUWi1haHQ5c3hsaU12Y24wa0U2YXhPbFN1STBvc3JTT1lLdjlscDdwOGxVcEJhVVZwaHBCbEQ2SURzRDdoQzRmU2YwX2Y4dFR4SjhkUQ?oc=5",
+      "published_at": "2026-12-29T20:30:15.000Z",
+      "publisher_url": "https://en.sedaily.com",
+      "snippet": "AI Outdoor Ad Startup Draftype Raises 3 Billion Won in Series B Seoul Economic Daily",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Draftype",
+      "group_key": "draftype",
+      "group_rank": 0,
+      "resolved_url": "https://en.sedaily.com/business/2026/12/30/ai-outdoor-ad-startup-draftype-raises-3-billion-won-in",
+      "text": "AI Outdoor Ad Startup Draftype Raises 3 Billion Won in Series B\nAI-Based Prediction and Analysis of Outdoor Ad Performance\nOutdoor Ad Revenue Seen Doubling From Year Earlier in 2026\nBusiness |\nPublished 2026.12.30. 05:30:15 |\nBy Jang Hyung-im jang@sedaily.com\n| Summary | Save\nA A A\nCorporate identities of Draftype and Stonebridge Ventures. Courtesy of Draftype\nDraftype, a startup that uses spatial data and artificial intelligence for outdoor advertising, has raised about 3 billion won in a Series B round from Stonebridge Ventures.\nDraftype runs Adtype, a data-driven outdoor advertising agency, and counts Olive Young, Mediheal, Shinsegae Duty Free and Spotify among its clients. The company plans to use the proceeds to expand its spatial data infrastructure and advance its technology for predicting and measuring advertising performance.\nThe company has built its own spatial database by combining about 3 billion records of daily movement in the greater Seoul area with information on about 2.13 million buildings and about 1.2 million stores in Seoul and Gyeonggi Province. The database allows comprehensive analysis of foot traffic by time of day, resident and working populations by building, and payment data by business category.\nDraftype's advertising approach based on spatial information and AI. Courtesy of Draftype\nIn October 2026, the company unveiled Admap, an AI-based outdoor advertising strategy planner. The service analyzes the main activity areas and movement patterns of target customers before a campaign runs, and calculates the expected reach and exposure frequency for each combination of advertising media to help allocate budgets efficiently. After a campaign, it measures changes in brand awareness and purchase consideration using an in-house survey panel of about 80,000 people.\nDraftype has registered 16 patents to date, including six registered this year covering areas such as calculating the effective audience for advertising and measuring the performance of offline advertising. The company expects revenue from its outdoor advertising business this year to more than double from a year earlier.\n\"The results of the advertising carried out this year should serve as the basis for setting next year's advertising budget,\" Draftype CEO Kim Dae-hee said. \"Starting with the outdoor advertising market, our goal is to grow into the Palantir of the advertising industry, transforming how companies make marketing decisions.\"\n# Draftype # StonebridgeVentures # SeriesB # OutdoorAdvertising # SpatialData # AdTech\nOriginal reporting by Jang Hyung-im for Seoul Economic Daily.\nAI-translated from Korean. Quotes from foreign sources are based on Korean-language reports and may not reflect exact original wording.\nView Korean original ↗ Translation Policy\nWatch · Seoul Economic Daily More →\n3:32 Korean Firms Say They Can Bear 2.50% Rate, But BOK Base Rate Hits 3.25% 3:32\nRelated Articles\nWhy Trump Struck Cuba, and Why It May Drag On Published 2026.12.29. 05:58:29",
+      "text_status": "ok"
+    },
+    {
+      "id": "096a4b81b075",
+      "title": "Update: Dvar AI set to raise maiden $6 Mn round co-led by General Catalyst and Picus Capital",
+      "publisher": "Entrackr",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXpOMXBzRUpsSlJENDlrOHhhQVpsQW5zVFZRRElNNGRFVGREM2ZmZ3FhMzRkVFA2OGIwMHc2QW1nYmVVRnhSTkJ6a2Z4NjVCSldNZ1B1YmpxMDl5bWVENVhzMm1SUkE3bndlMmNDSmUwSDI0b01NQktlbjg4cE4zZXhBX1JQdmFDc0Zuc1dLd3dfS0pvZ2Z2cjB4WVJBMEhxZDF5TzgzZzZoNWhIRHRGQU130gGyAUFVX3lxTE9Nek4xcHNFSmxKUkQ0OWs4eGFBWmxBbnNUVlFESU00ZEVUZEQzZmZncWEzNGRUUDY4YjAwdzZBbWdiZVVGeFJOQnprZng2NUJKV01nUHVianEwOXltZUQ1WHMybVJSQTdud2UyY0NKZTBIMjRvTU1CS2VuODhwTjNleEFfUlB2YUNzRm5zV0t3d19LSm9nZnZyMHhZUkEwSHFkMXlPODNnNmg1aEhEdEZBTXc?oc=5",
+      "published_at": "2026-12-30T04:50:19.000Z",
+      "publisher_url": "https://entrackr.com",
+      "snippet": "Update: Dvar AI set to raise maiden $6 Mn round co-led by General Catalyst and Picus Capital Entrackr",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Update: Dvar AI",
+      "group_key": "update dvar",
+      "group_rank": 0,
+      "resolved_url": "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614",
+      "text": "Exclusive\nAll Stories\nUpdate: Dvar AI set to raise maiden $6 Mn round co-led by General Catalyst and Picus Capital\nAI infrastructure startup Dvar AI is raising $6 million in its maiden pre-seed funding round, co-led by General Catalyst and Picus Capital with participation from QED Investors.\nMukul Manchanda\n30 Dec 2026\n10:20\nIST\nFollow Us\nNew Update\nAI infrastructure startup Dvar AI is raising $6 million in its maiden pre-seed funding round, co-led by General Catalyst and Picus Capital with participation from QED Investors, according to sources.\nThis will be the first institutional round for the Bengaluru-based company.\nThe board of Dvar Technologies Pvt Ltd, the parent company of Dvar AI, has approved the issuance of 20 equity shares and 5,802 pre-seed compulsorily convertible preference shares (CCPS) at an issue price of Rs 81,262.07 per share to raise Rs 47.31 crore, according to its regulatory filings with the Registrar of Companies (RoC).\nGeneral Catalyst will lead the round with Rs 29.57 crore or $3.16 million, while Picus Capital will invest Rs 17.74 crore ($1.9 million). According to its filings, the company has already received funds from General Catalyst, while the investment from Picus Capital is yet to be received.\nThe Munich-based fund will make an additional investment in the round as a co-lead. A clutch of angel investors will also participate in the ongoing round, sources said.\nThe firm will be valued at $25 million post-money, said sources.\nFollowing the allotment of this maiden funding round, General Catalyst will hold around 14.09% stake in the firm. The shareholding of other investors will become clear once the allotment process is complete.\nIn October, Moneycontrol reported that Dvar AI was in discussions with General Catalyst to raise funding.\nFounded by Aditya Bansal and Jayesh Jawandhia, Dvar AI operates a B2B AI infrastructure platform that helps enterprises evaluate, customise and deploy AI models for their specific business requirements. Its platform enables businesses to fine-tune existing models using proprietary data, access multiple AI models through a single API and manage their deployment, performance and costs. The company generates revenue through model usage, dedicated infrastructure and customized AI deployment services.\nDvar AI competes with Pipeshift and Simplismart, which offer AI infrastructure solutions for model deployment, fine-tuning and inference. Simplismart is also set to raise $43 million in a funding round led by Peak XV Partners.\n*Update at 12:55 PM, December 30: The earlier version of this story was based on details disclosed in the company's RoC filings. Following additional inputs from sources, we have updated the story to account for further investments expected as part of the funding round.\nDvar AI\nShow reader opinions\nDisclaimer:\nBareback Media has recently raised funding from a group of investors. Some of the investors may directly or indirectly be involved in a competing business or might be associated with other companies we might write about. This shall, however, not influence our reporting or coverage in any manner whatsoever. You may find a list of our investors here .\nSubscribe to our Newsletter!\nBe the first to get exclusive offers and the latest news\nSubscribe Now\nRelated Articles\nRead the Next Article",
+      "text_status": "ok"
+    },
+    {
+      "id": "9819e0144c8c",
+      "title": "Exclusive: Dvar AI set to raise maiden $5 Mn round led by General Catalyst",
+      "publisher": "Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY1NCS2VHTE81cFhGM2V5ekdDcGlSQjFtR1ZKc2prM1FCOVBkckFwZFJab3BfOVRqTTluN3ZleTRXNEJnSElhV2VaeklxT05mSlBMbGtFbHZrbnN1aTZ6ZHZuWnVIVlROeFRsdTlDUkpHVE1RcUtucmxvem10dHlvNGhtSnAwdFdzdE9XMnlCdkt3cnY2cW1aeFdhLWNnS2NXS1FKeWRJTkswSVdBdEdGTTN6M3dxVGVfcXlaXzFEaTZ6OV80RTNOZDV6SlRLVmZlTVVwejV0WXVzV3JiV0VVM0gxUEcwZ3I5eXZjOEwzYno2b3NmS094cg?oc=5",
+      "published_at": "2026-12-30T05:57:39.000Z",
+      "publisher_url": "https://m.dailyhunt.in",
+      "snippet": "Exclusive: Dvar AI set to raise maiden $5 Mn round led by General Catalyst Dailyhunt",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Dvar AI",
+      "group_key": "update dvar",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "eb2050315117",
+      "title": "Exclusive: Dvar AI set to raise maiden $5 Mn round led by General Catalyst",
+      "publisher": "Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOSGowVTVORFBYSENoMHQ2ZjlfOUZpczRJd0FoLXdEQWxqLUM3cHdvRUM4TTNTTXNjVXRma3BPTV9jTkpENXhPZDhyaV9XbG5lWS04SlNicTM1QlpIMVlmUk5tVC1JcXdKcTBOdW5ZRjU3TUpZSFRBQkExMXJOMnBJVktvdGtzU09ucHA5OUhsY0w3Yk1JZGRNRHFySWRvS3VNZEowUHpRb2h3UHh1T2VxTmJLR0I0MXJyZFJCQmRieHRNOFpyM25YaDhwbDNoMkxhQWJPb2tnTjYzME1uc0JDRjJ1dGlGVjRJcG9La08tYnhOWWxwSk1MM1VrWGZsMFY5Wm1lME5HMHFSZzBlVFN3TS0zOWYxNmc5d0ZXZFVmSW9NaGlIT3ZMb3hfVll1ME1qUTExR29CckJMN0QtUzA5Sk81RjE2RnNBTmlIYmU0MTI0bWs4S3M0akRWb1RnbEJPWXc?oc=5",
+      "published_at": "2026-12-30T04:57:35.000Z",
+      "publisher_url": "https://m.dailyhunt.in",
+      "snippet": "Exclusive: Dvar AI set to raise maiden $5 Mn round led by General Catalyst Dailyhunt",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Dvar AI",
+      "group_key": "update dvar",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "6426b4406db4",
+      "title": "South Korea's Pebbls, Which Works on Hyundai and Kia Process Optimization, Raises ₩3.2 Billion Bridge Round",
+      "publisher": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9weF84bmwzempybW5wWDdjX05Dby16Y2dsQkp4dUgydWFBY3ZGTFo0QzBOX1BTOTlidlRlMi02QUlYUHNqUmZsVlNFN0s0bm9ZVXFyNzUyT08tcmswME9iSW11dDVaTUx6bEF0eVl4NUZUZGt3eHc?oc=5",
+      "published_at": "2026-12-30T04:05:00.000Z",
+      "publisher_url": "https://finance.biggo.com",
+      "snippet": "South Korea's Pebbls, Which Works on Hyundai and Kia Process Optimization, Raises ₩3.2 Billion Bridge Round BigGo Finance",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "South Korea's Pebbls",
+      "group_key": "south koreas pebbls",
+      "group_rank": 0,
+      "resolved_url": "https://finance.biggo.com/news/135afb10-b932-4aec-80ff-3447ca2396b7",
+      "text": "South Korea's Pebbls, Which Works on Hyundai and Kia Process Optimization, Raises ₩3.2 Billion Bridge Round\nAdd preferred source\nSouth Korean physical AI data company Pebbls has raised a ₩3.2 billion (approximately $2.4 million) bridge round led by Bluepoint Partners, with participation from ZER01NE, Korea Venture Investment Corp.'s open innovation venture fund, the Korea Credit Guarantee Fund and Low Partners, bringing cumulative funding to about ₩6.3 billion (approximately $4.7 million). The company, which began with data quality diagnostics and has expanded into digital-twin-based synthetic data generation, has carried out process optimization projects at Hyundai Motor's Ulsan plant paint shop and Kia's Gwangmyeong plant assembly line. Revenue last year grew 2.2-fold from a year earlier while net loss narrowed 81%, and the company was accredited as a testing laboratory by KOLAS. The proceeds will go toward advancing synthetic data technology and overseas expansion.\nKey Elements\nPebbls Hyundai Motor Group ZER01NE Bluepoint Partners Korea Venture Investment Corp. Korea Credit Guarantee Fund Low Partners Samsung E&A LG Electronics LG Uplus Korea Electric Power Corporation Korea Laboratory Accreditation Scheme (KOLAS) Lee Joo-haeng Cha Woo-jin\nPebbls, a South Korean physical AI data company, said on the 30th that it has raised a ₩3.2 billion (approximately $2.4 million) bridge round led by Bluepoint Partners. The round drew participation from ZER01NE, Hyundai Motor Group's open innovation platform; Korea Venture Investment Corp.'s open innovation venture fund; the Korea Credit Guarantee Fund; and Low Partners. Cumulative funding now stands at about ₩6.3 billion (approximately $4.7 million).\nZER01NE invested for the second time, following its 2022 investment, while Low Partners joined for the third time after the 2021 seed round and the 2022 pre-Series A. The return of existing investors in consecutive follow-on rounds was a notable feature of the deal, suggesting that the company's business performance and its partnership with Hyundai Motor Group underpinned the investment decision.\nPebbls started out with \"Data Clinic,\" a service that diagnoses and improves the quality of AI training data. It has since expanded into \"Data Greenhouse,\" in which AI agents autonomously observe, diagnose and improve data, and into digital-twin-based synthetic data generation for industrial applications. The approach is to identify gaps in data and fill them with synthetic data.\nThe technology applies to physical AI — systems such as robots and autonomous vehicles that operate in real-world spaces. Building on a proof-of-concept project with ZER01NE in 2022, the company carried out process optimization projects at Hyundai Motor's Ulsan plant paint shop and Kia's Gwangmyeong plant assembly line. It has also secured Samsung E&A , LG Electronics , LG Uplus and Korea Electric Power Corporation as customers.\nFinancial results are also improving. Revenue last year grew 2.2-fold from a year earlier, and net loss narrowed 81%. In September, the company was accredited by the Korea Laboratory Accreditation Scheme (KOLAS) as a recognized testing laboratory in the data quality field. It was also selected to lead the Ministry of Science and ICT's \"Agentic AI Data Scientist Technology Development\" project and is conducting roughly ₩6 billion (approximately $4.5 million) in research and development over three years.\nItem Details\nInvestment size ₩3.2 billion (bridge round)\nCumulative funding About ₩6.3 billion\nLead investor Bluepoint Partners\nParticipating investors ZER01NE, Korea Venture Investment Corp. open innovation venture fund, Korea Credit Guarantee Fund, Low Partners\nZER01NE participation Second investment since 2022\nLow Partners participation Third, after 2021 seed and 2022 pre-Series A\nNote: Based on the investment details disclosed by the company.\nThe proceeds will be used to advance synthetic data generation technology for physical AI and to expand overseas. The company plans to strengthen its simulation and robotics R&D capabilities and broaden cooperation with Hyundai Motor Group in autonomous driving and smart factories.\nCha Woo-jin, a principal at Bluepoint Partners, said, \"As the physical AI market grows in earnest, the importance of high-quality data will only increase,\" adding, \"Based on Pebbls' differentiated technology and hands-on industrial experience, we expect it to grow into a leader in the global physical AI data market.\"\nLee Joo-haeng, CEO of Pebbls, said, \"As AI expands beyond the digital environment into real industry and the physical world, the importance of high-quality data is growing,\" and added, \"With this investment, we will advance our synthetic data and data quality technology for physical AI and begin full-scale entry into global markets.\"\nPhysical AI refers to AI that operates in physical environments, such as robots and autonomous vehicles, and demand is growing for synthetic data to fill in data that is difficult to collect in real factories and on real roads. South Korean industry is increasingly adopting such data quality management technology in manufacturing process optimization and robotics development, and Pebbls' latest fundraising is expected to serve as a gauge of investment sentiment in the related market.\nLike Favorite Share\nOnce added, BigGo Finance appears first in Google Search Top Stories, so you get the broadest, most up-to-the-minute, and most comprehensive global financial news first. Add preferred source\n‌\n‌\n‌\n‌\n‌\n‌\nMore Related News\nSouth Korea's LG Electronics Induction Ranges: 70% of Long-Term Users (3+ Years) Would Buy Again, a 23 Percentage-Point Gap Over Rival Brands\n10 hours ago\nSouth Korea's LS Electric to Turn Cheongju Plant Into 'Lights-Out' Factory, Deploying AI and Humanoids\n6 days ago\nEmployee Portal IDs Leaked at Four South Korean LG Affiliates, Reported to Privacy Regulator\n13 days ago\nAfter Chips, Robots: M Investment CEO Lee Ju-yeon Sees Buy Case ",
+      "text_status": "ok"
+    },
+    {
+      "id": "005fe8498d8f",
+      "title": "2026 Funded Overseas Consumer Startups: Top Raised Capital Consumer-Focused Startup Companies Worldwide",
+      "publisher": "eu.36kr.com",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IYW03aWoxM1hENjI1Rzl3Q0FLVmhWc2VzQzlidVJha1FiY0hJcUJmODFnb1Vyd2hQZ3JHQ3FBU2tOaU4xV0p0bGV4NHVUeVJ1Nkk4?oc=5",
+      "published_at": "2026-12-30T01:12:50.000Z",
+      "publisher_url": "https://eu.36kr.com",
+      "snippet": "2026 Funded Overseas Consumer Startups: Top Raised Capital Consumer-Focused Startup Companies Worldwide eu.36kr.com",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "2026 Funded Overseas Consumer",
+      "group_key": "2026 funded overseas consumer",
+      "group_rank": 0,
+      "resolved_url": "https://eu.36kr.com/en/p/4133994779485703",
+      "text": "English\n中文\nDeutsch\nHome\nArticle\nWhich overseas consumer startups have raised funding in 2026?\n青山资本 2026-12-30 08:55\nHope this list can provide you with some inspiration.\nIn 2026, capital continues to flow to consumer startups.\nWe have sorted out the consumer startups that raised financing overseas this year, spanning consumer electronics, robotics, food and beverage, healthcare and local services, with financing amounts ranging from millions of US dollars to hundreds of millions of US dollars. Almost none of them chase grand narratives. Instead, they use AI, robotics and new technologies to re-address the long-existing pain points in daily life that have never been properly solved.\nAs an investment institution that has long focused on innovation in the consumer sector, we hope this list can bring you some inspiration.\nNex (Home Entertainment Hardware)\nNex is a home entertainment hardware company founded in 2017, whose flagship product is a motion-sensing game console. Their vision is to use technology to get users moving, and turn the living room into a space where the whole family can do sports and play games together, rather than a corner where everyone stares at their own screen.\nThe core product Nex Playground realizes motion-sensing games through motion recognition technology, targeting scenarios such as parent-child entertainment, sports and fitness, and family interaction, with subscription-based game content.\nIn September 2026, Nex announced that it had secured $150 million in equity and debt financing, including the Series E round led by Bailli Gifford and BAI Capital, as well as a new credit line provided by JPMorgan Chase.\nNex's motion-sensing game console can get the whole family moving together\nGranola (AI Meeting Assistant)\nGranola is an AI meeting assistant company founded in London in 2023, serving heavy meeting users such as lawyers, investors and executives.\nDifferent from other AI meeting recording tools on the market, Granola stores recordings locally instead of in the cloud, and remains \"invisible\" during meetings; users still write notes and judge key points on their own, and the AI is only responsible for completing scattered records and organizing them into finished drafts. After its launch, the product has received a lot of praise in the VC and startup circles, and high-growth technology companies such as Mistral AI and Cursor are using it.\nIn February 2026, Granola launched the MCP server, which allows external AI tools to directly access meeting data, helping users further integrate meeting context into their own AI workflows.\nIn March 2026, Granola completed the $125 million Series C financing, with a valuation of $1.5 billion.\nGranola's AI meeting recording assistant will not join the meeting, and only transcribes in the background\nOvum (Women's AI Health Companion)\nOvum is an Australian women's health AI company founded in 2022, whose flagship product is a women-exclusive AI health companion application designed by female doctors.\nThe company says that women spend 25% more time in poor health than men in their lifetime, and women's symptoms are often ignored and underestimated by the healthcare system. To this end, Ovum integrates users' symptoms, menstrual cycles, wearable device data, test results and medical history into an evolving health profile called \"Ovum Brain\", which can also generate intelligent health summaries and consultation question lists, helping women \"speak the doctor's language\" when seeking medical treatment and accurately express their demands.\nThe platform was officially launched in August 2025, with more than 20,000 cumulative downloads, over 110,000 completed AI health interactions, and it can monitor more than 20 common women's health problems.\nIn 2026, Ovum completed a $4 million seed round financing led by Admiralty Capital Group, and the company's post-money valuation reached $18 million after this round of financing.\nOvum's women-exclusive AI health companion\nBird&Be (Fertility Nutritional Supplements)\nBird&Be is a fertility health startup founded in 2021 by Samantha Diamond and Breanna Hughes. It is committed to providing trusted resources for people preparing for pregnancy, and currently offers pre-pregnancy vitamins, at-home test kits and male fertility nutritional supplements.\nAbout one in six couples face infertility problems, and competition in the nutritional supplement market is also intensifying. Against this backdrop, Bird&Be has grown into a brand with eight-digit annual revenue in US dollars and a year-on-year growth rate of nearly 100% since its establishment.\nIn September 2026, Bird&Be announced the completion of $13 million in financing, led by BDC Thrive and BFG Partners. The funds will be used to expand the coverage of its fertility health products across channels in the United States.\nBird&Be's pre-pregnancy vitamin nutritional supplements\nUnravel Health (Women's Hormone Testing Device)\nWomen's hormone testing has long faced multiple technical difficulties: the hormone concentration in saliva is extremely low, and traditional testing relies on laboratory-grade equipment; blood testing usually can only capture the hormone level at the moment of a single sampling; although wearable devices can continuously track physiological changes, most of the results rely on estimation.\nUnravel Health is a women's health startup founded in London in 2024. Its developed Micro Lab handheld device can simultaneously detect multiple hormones in saliva samples within a few minutes, thus presenting the dynamic changes of women's hormones more completely.\nThe company hopes to provide continuous and real hormone measurement data through at-home saliva testing, so that women can complete continuous monitoring at home, covering all life stages from adolescence to perimenopause.\nIn 2026, Unravel Health secured 2.96 million euros in financing, led by Conduit EIS Impact Fund and Wrightwood.\nUnravel Health's handheld device can perform at-",
+      "text_status": "ok"
+    },
+    {
+      "id": "378d6f2bf9af",
+      "title": "Autonomous driving tech startup minus zero shuts down amid funding crunch, co-founder still bets on the new-..",
+      "publisher": "ET Auto",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQWTNxZ1UtbGpESklGRURuaXpPSUhuYWRiUnVxSVhPVUdDb3Rhb3VObTJTTUlnZVFwejJLbXlMS3JQQnFxYVhVRl8zc19CQUVHdEpUMkIwRFZuWWtKYUtBNzAtQ1N1WnpBSV8tVXBFTjlYYjllLTRZcVEwcDlmUjJEWTdwUXJMeEZSNjNJRG5BQ3lIUFh1Q0R2TERobnNSYVRtVEt1YUNzeFREd2dIeUpBQVNnLUpOTmt4WG4tNlNzOE9HTkhUekFBbDlxODNncDlqNDRsYkRVWEJqeFhvaEVXRW9sM19DYXhOdnNCT25vdlhod0RnYUJDVlBNMnpHQmxCNXVkUWdWaUh2NkdWQ3hOc0JPT05xRUnSAZwCQVVfeXFMUEhJSGFNa2MxVTRreWpaWE1JcFQtMjQ1NGk3WGg1V3FTNzJ4SEgxN2ZYSHdrUVRVeWxwd2dRdEJHdHVjVHM5NzdhNXJjbUt1RGZvOV9ydDhUaDVzUk9IWlU1YW9SZjMyMXF6dHdsUjRuVThLVUV1N0FkRFpuSTF2QndPZndFM2tkNWhmSHlWUDcyd3BHNVNpcmEyRFVDNS1mSjNMekhfcmtVc2lLLTFsSmoza2FnUFpjbzlLOWRMY2pSQmNtUGlfeG1VLTVzQ25hTFFnREhscnZpYVl1Szk5SHI5X0VqNGhYd09MXy15bHAtTjd2VjZBMURRMkNXQ1dvd2FzUWoxZnFYZWRpTDBveER5X1dQZ0pDQ0FaVjQ?oc=5",
+      "published_at": "2026-12-29T20:41:38.000Z",
+      "publisher_url": "https://auto.economictimes.indiatimes.com",
+      "snippet": "Autonomous driving tech startup minus zero shuts down amid funding crunch, co-founder still bets on the new-.. ET Auto",
+      "source_feed": "gnews-6",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Autonomous driving tech startup",
+      "group_key": "autonomous driving tech startup",
+      "group_rank": 0,
+      "resolved_url": "https://auto.economictimes.indiatimes.com/news/auto-technology/autonomous-driving-tech-startup-minus-zero-shuts-down-amid-funding-crunch-co-founder-still-bets-on-the-new-age-tech/137142703",
+      "text_status": "blocked:403"
+    }
+  ]
+}
