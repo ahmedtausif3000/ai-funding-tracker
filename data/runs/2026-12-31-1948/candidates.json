@@ -1,0 +1,647 @@
+{
+  "run_date": "2026-12-31-1948",
+  "generated_at": "2026-12-31T19:49:12.401Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 54
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 53
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 69
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 44
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 63
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 57
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 8
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 24
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 16
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 11
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 26
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 47
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 58
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 35
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 13
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 67
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 80
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 403,
+        "items": 0
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 804,
+    "prefiltered": 73,
+    "dropped": {
+      "not_funding": 322,
+      "no_ai_hint": 95,
+      "below_min": 79,
+      "fund_close": 9,
+      "seen": 96,
+      "duplicate_link": 117,
+      "known_round": 54,
+      "noise": 13
+    },
+    "groups": 51,
+    "selected_groups": 14,
+    "candidates": 19,
+    "articles_fetched": 9,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "round",
+      "company_guess": "Round",
+      "amount_hint_usd": 6500000000,
+      "candidate_ids": [
+        "0dabcc2a5022"
+      ]
+    },
+    {
+      "key": "robbyant",
+      "company_guess": "Robbyant",
+      "amount_hint_usd": 989000000,
+      "candidate_ids": [
+        "cbf7267878ee",
+        "1794a4d8403e",
+        "4950a7fa38b2",
+        "c006dcd8f966",
+        "8d4ceea72094"
+      ]
+    },
+    {
+      "key": "from cargoxs 250m to",
+      "company_guess": "From CargoX’s $250M to",
+      "amount_hint_usd": 250000000,
+      "candidate_ids": [
+        "c0157319ca3d"
+      ]
+    },
+    {
+      "key": "tiger robot",
+      "company_guess": "Tiger Robot",
+      "amount_hint_usd": 150000000,
+      "candidate_ids": [
+        "de1919d85b01"
+      ]
+    },
+    {
+      "key": "rosaiclabs",
+      "company_guess": "RosaicLabs",
+      "amount_hint_usd": 150000000,
+      "candidate_ids": [
+        "81bcfba6f47f",
+        "5ce813ddeae1"
+      ]
+    },
+    {
+      "key": "bayuegua",
+      "company_guess": "Bayuegua",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "ad677d5b31ac"
+      ]
+    },
+    {
+      "key": "shanghais xuanyi shuzhi",
+      "company_guess": "Shanghai's Xuanyi Shuzhi",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "d6016e8a5e5f"
+      ]
+    },
+    {
+      "key": "zhiyi biotech",
+      "company_guess": "Zhiyi Biotech",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "356c5d357a1e"
+      ]
+    },
+    {
+      "key": "dermare",
+      "company_guess": "Dermare",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "5ff6660d74d1"
+      ]
+    },
+    {
+      "key": "hangxing kinetic energy",
+      "company_guess": "Hangxing Kinetic Energy",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "ec87f676de02"
+      ]
+    },
+    {
+      "key": "auxoai",
+      "company_guess": "AuxoAI",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "f8ac5101a6a3"
+      ]
+    },
+    {
+      "key": "asian financial firms curb",
+      "company_guess": "Asian financial firms curb",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "19946b265acf"
+      ]
+    },
+    {
+      "key": "mscape",
+      "company_guess": "MScape",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "eb05f1da8430"
+      ]
+    },
+    {
+      "key": "bofa securities",
+      "company_guess": "BofA Securities",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "0fe2cf2ef76f"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "0dabcc2a5022",
+      "title": "From Tabby's $6.5B Valuation to barq's Unicorn Round: Saudi Arabia's Defining Deals of 2026",
+      "publisher": "Arageek",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU01ZTDgtTlRKWkxMWjhwT0RDUlNxUnI2c3NXaTBMaGFXTUpzdk9DNjhUZUVXQkYwMi0tRE5lWVA1a0NhaHN6VnhkR2txRlRweXlneTFhalNPUnpvb1lWcTQxQzFCc2F2R2ZVbDFacHBaU1IxbXNJQk1qdUlhNHBOdlVJWmFEUy1CZjBnOHZCLXNQTW82OGVNX1YyTUlCdFBXcnF3eVI4cTNrSjZnalpuNS1hWQ?oc=5",
+      "published_at": "2026-12-31T14:45:12.000Z",
+      "publisher_url": "https://www.arageek.com",
+      "snippet": "From Tabby's $6.5B Valuation to barq's Unicorn Round: Saudi Arabia's Defining Deals of 2026 Arageek",
+      "source_feed": "gnews-g5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 6500000000,
+        "currency": "USD",
+        "raw": "$6.5B"
+      },
+      "company_guess": "Round",
+      "group_key": "round",
+      "group_rank": 0,
+      "resolved_url": "https://www.arageek.com/%d9%85%d9%86-%d8%aa%d9%82%d9%8a%d9%8a%d9%85-tabby-%d8%a5%d9%84%d9%89-%d9%8a%d9%88%d9%86%d9%8a%d9%83%d9%88%d8%b1%d9%86-barq-%d8%a3%d8%a8%d8%b1%d8%b2-10-%d8%b5%d9%81%d9%82%d8%a7%d8%aa-%d8%b1%d8%b3",
+      "text": "ريادة وبيزنس\nمن تقييم Tabby إلى يونيكورن barq: أبرز 10 صفقات رسمت مشهد الشركات السعودية في 2026\nTabby وbarq وTamara وMnzil وErad في قائمة أبرز صفقات تمويل الشركات السعودية في 2026، من تقييمات بالمليارات إلى تسهيلات تمويلية ضخمة.\nبقلم عبد الرحمن عمرو آخر تحديث 31 ديسمبر 2026 · 3 دقائق قراءة\nملخص\nجمعت Tabby مبلغ 233 مليون دولار في جولة Series F بقيادة Blue Pool Capital.\nانضمت barq إلى قائمة أحدث شركات اليونيكورن في المملكة بعد جولة Series A.\nوسعت Tamara تسهيلاتها التمويلية بمقدار 400 مليون دولار مع MUFG وStandard Chartered.\nحصلت Mnzil وBRKZ وErad وFlyAkeed وEjari على تمويلات لقطاعات الاقتصاد الحقيقي.\nتصدرت التقنية المالية المشهد مع حضور قوي للإسكان والإنشاءات والسفر.\nRead in English\nأنهى قطاع الشركات الناشئة في السعودية عام 2026 بصفقات كانت تبدو بعيدة المنال قبل سنوات قليلة، فقد رفعت جولة Tabby الأخيرة تقييمها إلى 6.5 مليار دولار، وانضمت barq إلى قائمة أحدث شركات اليونيكورن في المملكة، فيما جمعت شركات في إسكان العمال والإنشاءات والسفر وتمويل المنشآت الصغيرة أموالًا كبيرة لحل مشكلات عملية في الاقتصاد. وبحسب The Startup Scene، تكشف هذه الصفقات العشر حجم الثقل المتزايد للقطاع الخاص في التحول الاقتصادي للمملكة.\nTabby وbarq في صدارة التقييمات\nقادت شركة Blue Pool Capital ومقرها هونغ كونغ جولة Series F لشركة Tabby بقيمة 233 مليون دولار، بمشاركة المستثمرين الحاليين HSG وWellington Management وArbor Ventures، ليرتفع تقييم الشركة من 4.5 مليار دولار بعد بيع أسهمها السابق في 2025. وتعالج Tabby أكثر من 18 مليار دولار من حجم المعاملات السنوي، وتخدم 25 مليون مستخدم مسجل و70 ألف شركة، منها Amazon وShein.\nأما barq، شركة المدفوعات الرقمية، فجمعت 329.5 مليون دولار في جولة Series A بتقييم بلغ 1.85 مليار دولار، بمشاركة Noon Investments وبنك صحار الدولي وM20 Fund. ومنذ إطلاقها في 2024، تجاوز عدد مستخدميها 15 مليون مستخدم، وعالجت معاملات تزيد على 440 مليار ريال.\nTamara وiMENA وSILQ: تمويل من نوع مختلف\nوسعت Tamara، التي تخدم أكثر من 26 مليون عميل و160 ألف تاجر في السعودية والخليج، تسهيلات التمويل المدعومة بالأصول بمقدار 400 مليون دولار، عبر تسهيل بقيمة 749 مليون ريال من بنك MUFG الياباني، أي نحو 200 مليون دولار، وتوسعة بقيمة 200 مليون دولار لتسهيلها بالدولار مع Standard Chartered. وكانت اتفاقية MUFG أول مرة يقدم فيها بنك دولي لشركة تقنية مالية في المنطقة تمويلًا بالريال السعودي عبر هيكل توريق.\nوأتمت مجموعة iMENA، المالكة لمنصات OpenSooq وSellAnyCar وJeeny، زيادة رأس مال بقيمة 802 مليون ريال على شريحتين بدعم من سنابل للاستثمار ومستثمرين مؤسسيين سعوديين. كما حصلت SILQ، الناتجة عن اندماج Sary السعودية وShopUp البنغلاديشية، على تسهيلات تمويلية بقيمة 100 مليون دولار من Fasanara Capital وGemcorp Capital وAmwal Capital Partners.\nرهانات على الاقتصاد الحقيقي\nجمعت Mnzil، التي أسسها ماجد البابطين، 61.4 مليون دولار في جولة Series B بقيادة BECO Capital، بمشاركة Wa'ed Ventures وGeneral Catalyst وNuwa Capital وTakamol Ventures. وارتفع عدد العمال الذين تسكنهم من نحو 6 آلاف إلى أكثر من 35 ألفًا في أكثر من 32 مدينة سعودية.\nEjari وسعت تسهيلها التمويلي مع Partners for Growth إلى 50 مليون دولار لنموذج الإيجار الآن والدفع لاحقًا.\nBRKZ، منصة مشتريات مواد البناء، حصلت على 31 مليون دولار بين جولة Series B وتمويل دين.\nFlyAkeed حصلت على 94.3 مليون ريال لتطوير خدمة دفع آجل لفواتير سفر الشركات.\nErad، التي تقدم تمويلًا متوافقًا مع الشريعة للمنشآت الصغيرة والمتوسطة، جمعت 22 مليون دولار في جولة Series A بقيادة Middle East Venture Partners.\nماذا تعني هذه الصفقات للمنظومة؟\nتكشف القائمة أن التقنية المالية ما زالت تستحوذ على أكبر الشيكات، لكن تسهيلات الدين ومنصات الإسكان والإنشاءات والسفر تشير إلى أن المستثمرين يراهنون أيضًا على البنية التحتية للاقتصاد، لا على التطبيقات الاستهلاكية وحدها.\nوإذا استمر هذا التوازن في 2027، فقد تصبح منظومة الشركات الناشئة السعودية أكثر قدرة على الصمود أمام تقلبات التمويل، وأقرب إلى خدمة احتياجات الشركات والأفراد اليومية.\nتابع أراجيك في Google\nأضف أراجيك إلى مواقعك المفضّلة، لتظهر أخبارنا أولاً في نتائج بحثك. إضافة إلى المفضّلة\nالنشرة البريدية\nاشترك في نشرة أراجيك\nانضمّ إلى أكثر من 60 ألف مشترك، واحصل على أهم أخبار الذكاء الاصطناعي والتقنية مباشرةً في بريدك. بريدك الإلكتروني اشترك\nمجانًا، ويمكنك إلغاء الاشتراك في أي وقت. اقرأ سياسة الخصوصية .\nالأحدث\n1\nتسريب جديد يضرب وكالة الوثائق الفرنسية وقرصان يعرض بيانات الملايين للبيع\n2\nخلل في Galaxy Watch يجعل قراءات تقلب نبض القلب غير دقيقة بعد One UI 9\n3\nوكيلك الذكي في حسابك البنكي: ما الذي يجب أن تعرفه قبل أن تمنحه أموالك\n4\nثغرة جديدة تهدد 350 مليون iPhone لم تُحدَّث.. والهجوم لا يحتاج إلى نقرة\nاكتشاف المزيد\nGITEX\nAi Everything\nLEAP26\nPhilip Morris International\nJetBrains\nASUS\nACER\nقوائم أراجيك\nTV\nPartner With Us\nمواضيع ذات صلة\netisalat UAE توقّع مع Qualtrics لتجربة وكلاء ذكاء اصطناعي يستجيبون لآراء العملاء فورًا\nKSH Investments وBerkeley Street Capital تستعدان لإطلاق صندوق تحوط بـ500 مليون دولار في أبوظبي\nEmaar ترفع أرباحها قبل الضريبة 18% وتعلن توزيعات خاصة بقيمة 4.4 مليار درهم\nصندوق Algerian Startup Fund يخطط لرفع رأسماله إلى 7 مليارات دينار لتمويل جولات Series B وC\nModon القابضة تحصل على تمويل مشترك بقيمة 3.7 مليار دولار هو الأكبر في تاريخها\nCOGNNA السعودية تحصل على استثمار من Wa’ed Ventures لتطوير أمن سيبراني مدعوم بالذكاء الاصطناعي\nVeolia توقع مذكرة تفاهم مع شركة حلول المياه لتطوير محطات التنقية في السعودية\nجامعة ESLSCA تستضيف النسخة الرابعة من قمة التعليم التنفيذي في القاهرة الجديدة\nباختصار\nأضف أراجيك إلى مواقعك المفضّلة في Google",
+      "text_status": "ok"
+    },
+    {
+      "id": "cbf7267878ee",
+      "title": "Robbyant Raises 6 Billion Yuan for a Shared Robot 'Brain'",
+      "publisher": "The Defiant",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZkhtbUFjaHBheEZZVTN3TndBQlpVeDNFMVZWXy0zc0wzeXFkVU0wZGNlSW1JeGo1WEhqXzl1Ukw5Wm41ckNGYi1uTGFkV2VQTXFCejVORVZhWGtOcVZGLVFTc1ZuTWd6UWZZcTlBSGVGRVJiSnNwSjVfNHFsWTJkOTB2VDNicmVXU0NCcTNjN0VNSVFUbGF5V2xCdUpkUQ?oc=5",
+      "published_at": "2026-12-29T23:13:39.000Z",
+      "publisher_url": "https://thedefiant.io",
+      "snippet": "Robbyant Raises 6 Billion Yuan for a Shared Robot 'Brain' The Defiant",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 0,
+      "resolved_url": "https://thedefiant.io/frontier/technology/robbyant-raises-6-billion-yuan-for-a-shared-robot-brain",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "1794a4d8403e",
+      "title": "Ant Group’s Robot-Brain Firm Robbyant Raises CNY 6 Billion Series A",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VNk42Vk9fc0FYMWc0OUxabTVTV3VocnpKMGVySFNNZk1nQ19pUW1tSFZxMHdTMXU2WXdUYVFqOUszMVpOTzYwcUN5ZjI2aThQQndB?oc=5",
+      "published_at": "2026-12-30T19:41:53.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "Ant Group’s Robot-Brain Firm Robbyant Raises CNY 6 Billion Series A Wowtale",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "4950a7fa38b2",
+      "title": "Ant Group’s Robbyant Raises $989 Million for Humanoid Robots",
+      "publisher": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlFtY1B0UU9IQlBDcUl0NTBFSzhiczZQRlZaVTJ6bG1RVWctbW9WUU96SEJkZHhMeC1uTkJIRGljTFBPOEhFMkpqdlFWNjc5WEdXSGQ5SjVVLTVoWTlFcjB0MXVBRDRoU2x5Yk1KM2dnbEtoRHphX1ZyTXFNN1Fzd1o3dU9XcU80TjJHdTNVNS11cEgxTFc3Ykd1ODBuc3IzWnM2UEE3VEN0Qm01MmMtUXlZaw?oc=5",
+      "published_at": "2026-12-30T09:55:20.000Z",
+      "publisher_url": "https://www.newsbreak.com",
+      "snippet": "Ant Group’s Robbyant Raises $989 Million for Humanoid Robots NewsBreak: Local News & Alerts",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 989000000,
+        "currency": "USD",
+        "raw": "$989 Million"
+      },
+      "company_guess": "Ant Group’s Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c006dcd8f966",
+      "title": "Ant Group’s Robbyant Raises $900 Million | The Wall Street Journal - newspaper",
+      "publisher": "Magzter",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcDhfRWtLb2NDclNsRHMxSHZZUW00MHNQN0RyODJ0Yko0YzlWalAtSjBhMkhRUW9uUGNFNnA5Ny1YUjczWGZ4SXExUmhnR2NaMThFVGRMZUQwTWdBRjB6WHpaS3BhQW5LOEdCSlRtUHNqU1p6WGUydUVhWW1HcGpaZGVWSXBhLVBhNnZMeUhGOGM5VTlZTEplYmVCV1lBNldTcW9IclFCNA?oc=5",
+      "published_at": "2026-12-30T09:10:20.000Z",
+      "publisher_url": "https://www.magzter.com",
+      "snippet": "Ant Group’s Robbyant Raises $900 Million | The Wall Street Journal - newspaper Magzter",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 900000000,
+        "currency": "USD",
+        "raw": "$900 Million"
+      },
+      "company_guess": "Ant Group’s Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 3,
+      "text_status": "skipped"
+    },
+    {
+      "id": "8d4ceea72094",
+      "title": "Robbyant Raises RMB 6 Billion (About $900 Million) Series A For Embodied AI Models",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/robbyant-raises-rmb-6-billion-about-900-million-series-a-for-embodied-ai-models/",
+      "published_at": "2026-12-29T13:14:41.000Z",
+      "publisher_url": null,
+      "snippet": "Robbyant has closed an RMB 6 billion (about $900 million) Series A financing round, backed by more than 20 strategic and financial investors. The proceeds will support the development of embodied-native foundation models and accelerate commercial deployment.\nThe post Robbyant Raises RMB 6 Billion (About $900 Million) Series A For Embodied AI Models appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 900000000,
+        "currency": "USD",
+        "raw": "$900 Million"
+      },
+      "company_guess": "Robbyant",
+      "group_key": "robbyant",
+      "group_rank": 4,
+      "text_status": "skipped"
+    },
+    {
+      "id": "c0157319ca3d",
+      "title": "From CargoX’s $250M to Sarwa’s Series C: The UAE’s Defining Deals of 2026",
+      "publisher": "Arageek",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY29TM0llb1lCN2ZjZVhBMVY2YV92V3J6TUJMd0RLVkhWc1FFZHItM0FBeGg3aFJlQ0d1dGhSaUg4NXFnTjVVQ1dTNkxUWEtfdnVkMG1HcEdKaVZBLU9SQjEzSzd4N2dOTzRzM2lhRFRqcGJMWE9ONVNxSGZ2MU1Cb3QydFdBdVZubkVHQnVhMUJ1UFA4djV3X2NIRQ?oc=5",
+      "published_at": "2026-12-31T16:51:55.000Z",
+      "publisher_url": "https://www.arageek.com",
+      "snippet": "From CargoX’s $250M to Sarwa’s Series C: The UAE’s Defining Deals of 2026 Arageek",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 250000000,
+        "currency": "USD",
+        "raw": "$250M"
+      },
+      "company_guess": "From CargoX’s $250M to",
+      "group_key": "from cargoxs 250m to",
+      "group_rank": 0,
+      "resolved_url": "https://www.arageek.com/%d9%85%d9%86-cargox-%d8%a5%d9%84%d9%89-sarwa-%d8%a3%d8%a8%d8%b1%d8%b2-10-%d8%ac%d9%88%d9%84%d8%a7%d8%aa-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%ad%d8%b1%d9%91%d9%83%d8%aa-%d8%b1%d9%8a%d8%a7%d8%af%d8%a9",
+      "text": "ريادة وبيزنس\nمن CargoX إلى Sarwa: أبرز 10 جولات تمويل حرّكت ريادة الأعمال الإماراتية في 2026\nCargoX تتصدر بـ250 مليون دولار وFasset تبلغ مليار دولار: تعرّف على أبرز 10 جولات تمويل لشركات إماراتية ناشئة في 2026.\nبقلم ملاذ المدني آخر تحديث 31 ديسمبر 2026 · 3 دقائق قراءة\nملخص\nجمعت CargoX مبلغ 250 مليون دولار بقيادة BlueFive Capital.\nحصلت Mal على 230 مليون دولار قبل إطلاق بنكها الرقمي الإسلامي.\nبلغ تقييم Fasset مليار دولار بعد جولة Series C بقيمة 68 مليون دولار.\nاستحوذت شركات التكنولوجيا المالية على أكثر من نصف القائمة.\nقادت BlueFive Capital أو شاركت في قيادة ثلاث من الجولات العشر.\nRead in English\nلم تكن جولات التمويل الكبرى في الإمارات خلال 2026 من نوع واحد؛ فقد توزعت بين التوصيل الذاتي والخدمات المصرفية الرقمية الإسلامية والعقارات والتكنولوجيا المالية والذكاء الاصطناعي، مع مستثمرين دعموا شركات في مراحل نمو مختلفة. وبحسب قائمة نشرها موقع Startup Scene، فإن ما يجمع هذه الشركات هو حجم ما تحاول بناءه، ووجود مستثمرين مستعدين لتمويل خططها.\nCargoX تتصدر بـ250 مليون دولار للتوصيل الذاتي\nخرجت CargoX من مرحلة العمل السري باستثمار قيمته 250 مليون دولار بقيادة BlueFive Capital ومقرها أبوظبي. تطور الشركة حلول لوجستية دون سائق للمسافات القصيرة والمتوسطة والطويلة، وأجرت تجارب على الطرق العامة في الإمارات. ويقودها الرئيس التنفيذي السابق لـTalabat توماسو رودريغيز، وتستعد لبدء عملياتها التجارية في أبوظبي ودبي قبل التوسع خارج الإمارات.\nبنك رقمي إسلامي وبوابة عقارية في المقدمة\nحصلت Mal، التي أسسها عبدالله أبو الشيخ في 2025، على 230 مليون دولار في جولة استراتيجية بقيادة BlueFive Capital قبل إطلاق منصتها المصرفية الرقمية الإسلامية القائمة على الذكاء الاصطناعي، والموجهة إلى المجتمعات الأقل حصولًا على الخدمات المالية، على أن يبدأ الإطلاق تدريجيًا من الإمارات.\nأما Property Finder فحصلت في 27 يناير على 170 مليون دولار بقيادة شركة مبادلة للاستثمار، بمشاركة صندوق ثروة سيادي إماراتي آخر وBECO Capital، بواقع 75 مليون دولار من كل مستثمر سيادي و20 مليون دولار من BECO. وأسس الشركة مايكل لحياني في 2005، وانضم إليه رينان بوردو شريكًا مؤسسًا.\nFasset تنضم إلى نادي اليونيكورن\nجمعت Fasset مبلغ 68 مليون دولار في جولة Series C بقيادة مجموعة SBI اليابانية، لتبلغ قيمتها مليار دولار. وتقول الشركة، التي أسسها محمد رافي حسين ودانيال أحمد في 2019، إنها تخدم أكثر من ثلاثة ملايين محفظة وأكثر من 1000 مؤسسة في 125 دولة.\nComfi: 65 مليون دولار في جولة Pre-Series A، منها 5 ملايين دولار أسهمًا و60 مليون دولار تمويلًا بالدين.\nCNTXT AI: 60 مليون دولار في جولة Series A بقيادة مشتركة من AI71 وBlueFive Capital.\nZiina: 52 مليون دولار في جولة Series B بقيادة مشتركة من Altos Ventures وSpice Expeditions.\nمنصات الاستثمار والدفع تكمل القائمة\nجمعت Sarwa، التي أسسها مارك شحوان وجاد صايغ ونادين مزهر في 2017، مبلغ 40 مليون دولار في جولة Series C بقيادة Portage وبانضمام Tencent وInovia Capital، وتجاوزت أصول عملائها مليار دولار في مايو 2026، وهي أول جولة Series C لشركة تكنولوجيا مالية مقرها سوق أبوظبي العالمي. كما أغلقت Stake جولة Series B بقيمة 31 مليون دولار بقيادة بنك الإمارات دبي الوطني، ليصل إجمالي تمويلها إلى 58 مليون دولار، وتخطط للتوسع في السعودية والولايات المتحدة.\nوجمعت RemotePass، التي أسسها كمال رقاد وكريم نادي في 2021، مبلغ 17.4 مليون دولار في جولة Series B بقيادة EBRD Venture Capital وبمشاركة 500 Global، لتسريع توسعها في أوروبا والولايات المتحدة بعد بلوغها الربحية مطلع 2025.\nتؤكد هذه القائمة مكانة الإمارات مركزًا للتكنولوجيا المالية في المنطقة، لكن اللافت أن أكبر جولتين ذهبتا إلى رهانات أبعد مدى، من الشاحنات الذاتية القيادة إلى بنك لم ينطلق بعد. ومع حضور الصناديق السيادية المحلية إلى جانب مستثمرين دوليين مثل SBI وTencent وPortage، يبدو أن شهية المستثمرين للرهانات الكبيرة ستمتد إلى 2027.\nتابع أراجيك في Google\nأضف أراجيك إلى مواقعك المفضّلة، لتظهر أخبارنا أولاً في نتائج بحثك. إضافة إلى المفضّلة\nالنشرة البريدية\nاشترك في نشرة أراجيك\nانضمّ إلى أكثر من 60 ألف مشترك، واحصل على أهم أخبار الذكاء الاصطناعي والتقنية مباشرةً في بريدك. بريدك الإلكتروني اشترك\nمجانًا، ويمكنك إلغاء الاشتراك في أي وقت. اقرأ سياسة الخصوصية .\nالأحدث\n1\nتسريب جديد يضرب وكالة الوثائق الفرنسية وقرصان يعرض بيانات الملايين للبيع\n2\nخلل في Galaxy Watch يجعل قراءات تقلب نبض القلب غير دقيقة بعد One UI 9\n3\nوكيلك الذكي في حسابك البنكي: ما الذي يجب أن تعرفه قبل أن تمنحه أموالك\n4\nثغرة جديدة تهدد 350 مليون iPhone لم تُحدَّث.. والهجوم لا يحتاج إلى نقرة\nاكتشاف المزيد\nGITEX\nAi Everything\nLEAP26\nPhilip Morris International\nJetBrains\nASUS\nACER\nقوائم أراجيك\nTV\nPartner With Us\nمواضيع ذات صلة\nEmaar ترفع أرباحها قبل الضريبة 18% وتعلن توزيعات خاصة بقيمة 4.4 مليار درهم\nجهاز الاستثمار العماني وCOFIDES يطلقان صندوقا مشتركا ثالثا بقيمة 204 ملايين يورو\netisalat UAE توقّع مع Qualtrics لتجربة وكلاء ذكاء اصطناعي يستجيبون لآراء العملاء فورًا\nInfinity Power وHAU Energy تؤمّنان 127 مليون دولار لمشروع شمسي مع بطاريات في أسوان\nNEO Ventures وSC Ventures وLuLu تطلق HAL سوقًا رقمية للشركات الصغيرة في الإمارات\nMoneymoon السعودية تجمع 23 مليون ريال في جولة سلسلة A لتوسيع الإقراض بين الأفراد\nTECOM Group تستثمر نحو مليار درهم لتوسيع مجمع دبي للعلوم\nFalconMind الخليجية تستثمر في Stripe وتراهن على مدفوعات الذكاء الاصطناعي\nباختصار\nأضف أراجيك إلى مواقعك المفضّلة في Google",
+      "text_status": "ok"
+    },
+    {
+      "id": "de1919d85b01",
+      "title": "Tiger Robot Raises $150 Million To Fix the Humanoid Robot Joint Bottleneck",
+      "publisher": "Ventureburn",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWGk0YUlDODh4YzIweXhPNEZQZlRSMGxtUFhQckpGVmdZcmV0MVZodHY1MFZZeWYyTzhrci1kaklBc01oX1hPbGZDMmVUeXRaMVM3MmFhbzNKYnBuSUtXbmVNZ0FKSWlQTkd1NWtBNTZFdVBJT3pHbmw4NUVMcnAyeWlYb2J5SU9xUXBSUk9MelZhc3Fy0gGUAUFVX3lxTE9YaTRhSUM4OHhjMjB5eE80RlBmVFIwbG1QWFBySkZWZ1lyZXQxVmh0djUwVll5ZjJPOGtyLWRqSUFzTWhfWE9sZkMyZVR5dFoxUzcyYWFvM0picG5JS1duZU1nQUpJaVBOR3U1a0E1NkV1UElPekdubDg1RUxycDJ5aVhvYnlJT3FRcFJST0x6VmFzcXI?oc=5",
+      "published_at": "2026-12-31T11:18:41.000Z",
+      "publisher_url": "https://ventureburn.com",
+      "snippet": "Tiger Robot Raises $150 Million To Fix the Humanoid Robot Joint Bottleneck Ventureburn",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "$150 Million"
+      },
+      "company_guess": "Tiger Robot",
+      "group_key": "tiger robot",
+      "group_rank": 0,
+      "resolved_url": "https://ventureburn.com/tiger-robot-raises-150-million-scale-humanoid-joint-module-output/",
+      "text": "Venture Capital\n10 months ago\nFrankenburg Technologies Secures €30M Series A Funding",
+      "text_status": "thin"
+    },
+    {
+      "id": "81bcfba6f47f",
+      "title": "RosaicLabs Raises $150M to Develop AI Data Centre CPUs",
+      "publisher": "Ventureburn",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XMl9hNUswOWdobkl5WVBxVGlvRUZiOWx4OVE1bzhfQlhqX0VqRjNuUE82aE5WNDNrcFNmRXoxT010dFdWemhUVG4wVTJLaTFaZHZ0LWRldDJLbm9pVmZha0cwU000TDd6aE9ual8zcVJfUGJxaXfSAXZBVV95cUxNVzJfYTVLMDlnaG5JeVlQcVRpb0VGYjlseDlRNW84X0JYal9FakYzblBPNmhOVjQza3BTZkV6MU9NdHRXVnpoVFRuMFUyS2kxWmR2dC1kZXQyS25vaVZmYWtHMFNNNEw3emhPbmpfM3FSX1BicWl3?oc=5",
+      "published_at": "2026-12-31T17:29:16.000Z",
+      "publisher_url": "https://ventureburn.com",
+      "snippet": "RosaicLabs Raises $150M to Develop AI Data Centre CPUs Ventureburn",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "$150M"
+      },
+      "company_guess": "RosaicLabs",
+      "group_key": "rosaiclabs",
+      "group_rank": 0,
+      "resolved_url": "https://ventureburn.com/rosaiclabs-raises-150m-ai-data-centre-cpus/",
+      "text": "Venture Capital\n10 months ago\nFrankenburg Technologies Secures €30M Series A Funding",
+      "text_status": "thin"
+    },
+    {
+      "id": "5ce813ddeae1",
+      "title": "RosaicLabs lands $150M SAFE as Intel weighs a buyout",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZGtPeENXZFVlZl9vVUtIbThEZzYxemNXQi1HVk95LWpkN0x2SzhBMHZwVlpXRHVnQjh6SjhhNDlXeUJ4eHNWSS0zclJVNkZ3REVUYXRuenV5c3FqemlwbzFXS2sxSG5FZkNaMEJKRVBEb1pKV2ZUT2RhTkNHNERLSnM3cEhfX2JqNDNSWnlB?oc=5",
+      "published_at": "2026-12-31T13:42:16.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "RosaicLabs lands $150M SAFE as Intel weighs a buyout Dealroom",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "$150M"
+      },
+      "company_guess": "RosaicLabs",
+      "group_key": "rosaiclabs",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "ad677d5b31ac",
+      "title": "Bayuegua raises ~$15M for its patent-data platform",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTkN4aEs4QlJGYk5DWEZ3bjEzSXo1TFlGTkYtSWJYWmtjbEk2Zkw4aTNTNDVaMktuUkRKbFpBUVVvUGxBX2Z0REpxNkFYT2lWMGlWTzFpU2dmUk5QZlJEeDlhVU9MLUJ4VlMwOEhOM3ZoeVFJcVdPelhxSnFNQVRyNi1kQzFQTUs3bEE?oc=5",
+      "published_at": "2026-12-30T11:29:31.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Bayuegua raises ~$15M for its patent-data platform Dealroom",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "Bayuegua",
+      "group_key": "bayuegua",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/bayuegua-raises-15m-for-its-patent-data-platform",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "d6016e8a5e5f",
+      "title": "Shanghai's Xuanyi Shuzhi raises Series C extension for engineering AI",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeE5fVERCeFBrYXRGSGhKQkx0cndtQlJZd3E2eE80dTVoVE1UWGxzMFdJYUxVbFNCNGNjaHdQQWlGX3k3WFZnZTFYY2M3enVpeVozdXloOEN0bEw1bmZpOTc3X1BkVzBLeXRwaUNlX2tSNzd0eHY2TlhsLTQtZ0Z4cFRDNlR0YkVLbmlDMFFmeXN6d2hrVmQxeTRPUEVNSzdzRnRxYndR?oc=5",
+      "published_at": "2026-12-31T14:34:31.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Shanghai's Xuanyi Shuzhi raises Series C extension for engineering AI Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "Shanghai's Xuanyi Shuzhi",
+      "group_key": "shanghais xuanyi shuzhi",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/shanghai-s-xuanyi-shuzhi-raises-series-c-extension-for-engineering-ai",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "356c5d357a1e",
+      "title": "Zhiyi Biotech raises tens of millions in Series C extension",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUhvZ3RXSFJIRjdBLXZlTW9lbEtCYlJuQ1pCcXY5RnQwajluV2E0cjc4RFN2OUF5S3pveGVvR3d5SUdOY1duRWdjR2FyWW9XRllELUlmMnk0VXV6SW9LVHhRV0NZbDhnUjJuTzJmNjg4M2NpVHpZMUtzUlctd2FORnRFN3hMMmZFcm0tQkZkTmJ6WUtidXVsag?oc=5",
+      "published_at": "2026-12-31T16:27:11.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Zhiyi Biotech raises tens of millions in Series C extension Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Zhiyi Biotech",
+      "group_key": "zhiyi biotech",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/zhiyi-biotech-raises-tens-of-millions-in-series-c-extension",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "5ff6660d74d1",
+      "title": "Seaweed PDRN Developer Dermare Raises Pre-Series A Funding",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aNmhVSjJXQldWbVkwOGl1Vm1nVDVja01hYXRfTEFUazhGWWIzbkVQNWNTV0pDVkw4b1ZtdVA0Y3NQN3pVdG1EUTNwRmNmOFA5ajMw?oc=5",
+      "published_at": "2026-12-31T06:53:58.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "Seaweed PDRN Developer Dermare Raises Pre-Series A Funding Wowtale",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Dermare",
+      "group_key": "dermare",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2026/12/31/236797/?utm_source=rss&utm_medium=rss&utm_campaign=seaweed-pdrn-developer-dermare-raises-pre-series-a-funding",
+      "text": "Dermare , a Korean marine biotech startup that extracts PDRN (polydeoxyribonucleotide) from seaweed, has raised pre-Series A funding from Grand Ventures , Series Ventures and Korea Technology Finance Corporation . The investment amount and valuation were not disclosed. Series Ventures’ participation was first reported on December 16.\nDermare extracts and purifies non-animal PDRN from laver and other seaweed and supplies it as a cosmetic ingredient. PDRN is a DNA-derived material used in skincare and biotechnology, and it has so far been sourced mainly from salmon and other fish. Rather than depending on fish, whose supply is affected by catch and farming conditions, Dermare turned to seaweed to secure a more sustainable and stable source.\nThe company has also developed its own purification technology, which controls the molecular weight of seaweed-derived PDRN and filters out impurities to reduce quality variation between production runs. It holds patents covering the process, composition and material. Last year, Dermare was selected for TIPS , the Korean government’s program for tech startups, in its deep tech track. In March 2025, it was also among the startups that received investment from The Invention Lab .\nBuilding on its experience supplying cosmetic ingredients, the company plans to expand into dermocosmetics and, over the medium to long term, develop biomaterials for medical use. It will use the new funding to strengthen research and development and quality control and to make ingredient production more competitive.\n“This investment is meaningful in that the distinctiveness and commercial potential of the seaweed-based, non-animal PDRN technology Dermare has been pursuing have been recognized,” said Han Ji-sung, CEO of Dermare. “We will strengthen our core technology so that we can offer a new alternative in a PDRN market centered on animal-derived ingredients and extend the use of sustainable marine biomaterials beyond beauty into the biotech and medical industries. With this funding, we aim to improve the quality of our ingredients, upgrade our production system, expand our customer base at home and abroad, accelerate product commercialization and enter global markets in earnest.”\n“In the beauty and biomaterials market, the criteria for choosing ingredients are expanding beyond efficacy to sustainability,” said Han Jung-gyu, Managing Partner at Grand Ventures. “PDRN has become a signature K-beauty ingredient, but its reliance on salmon has limited supply stability and sustainability. Dermare found a new answer in laver, which is readily available in Korea, and succeeded in developing an ingredient of consistent quality based on technology built through long research and development. Above all, we were impressed by the execution of CEO Han Ji-sung and the Dermare team, who have gone beyond R&D to deliver real business results, including ingredient supply to beauty companies, global exports and the launch of their own brand. With demand for vegan and clean beauty ingredients growing at home and abroad, we see a very high possibility that Dermare will expand step by step beyond cosmetic ingredients into medical materials.”",
+      "text_status": "ok"
+    },
+    {
+      "id": "ec87f676de02",
+      "title": "Hangxing Kinetic Energy raises Series A for eVTOL motors",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQanB1Z2ZIUjVXSzZxUW1MVDh5RWJ5OGV2LXB2SVRsS2lTT04xalZrYzBXQmNBUk1sYjBaN2JkRjlDWUlsZkVNek9xbDV4QmFlR19SOTdKelYwa0dJVXN1a0FSZlk0ZjlKNWxFQk1Sb2pvd1Z0bERuTUVuVUE1djFOZmZkczdxVXBtTnhGUXhoRGJqSkNR?oc=5",
+      "published_at": "2026-12-31T14:56:40.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Hangxing Kinetic Energy raises Series A for eVTOL motors Dealroom",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Hangxing Kinetic Energy",
+      "group_key": "hangxing kinetic energy",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/hangxing-kinetic-energy-raises-series-a-for-evtol-motors",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "f8ac5101a6a3",
+      "title": "Forward deployed AI startup AuxoAI raises $20.7 Mn in Series A round led by NTTVC",
+      "publisher": "Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMm1UV3dvX3lUMnJCQkE3TXVyY29jbXhZbzV1VUFGWFRMU2hTZ1FxQmgwQVVLenNhcVJuSHRRSW8tVlR5bHZyNTVaanZfU0p1U3VXbldyYk5WU2ZqZnVqaklxb0F5WDJ4MzRtdHpoU0J6TkpCYWN0bnhXc2Rnb2plRkt2Rlp4ZUhEaDU4SndSTTFCTFBaLTFlMWxUYTJkU1pldUFwXzVCR2lBRjBqTkNCNXBJZHdjeGNEblpha2h6dEFYNFhrSVR6ZlBMQ0ltVHU3d1ZlQ1lkRnljYlpjYzJVbElMTkFnMUc5NmI5TExCLWo4Vkx0aHhvUXAxS0JXdzJfeHc?oc=5",
+      "published_at": "2026-12-31T14:23:53.000Z",
+      "publisher_url": "https://m.dailyhunt.in",
+      "snippet": "Forward deployed AI startup AuxoAI raises $20.7 Mn in Series A round led by NTTVC Dailyhunt",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "AuxoAI",
+      "group_key": "auxoai",
+      "group_rank": 0,
+      "resolved_url": "https://m.dailyhunt.in/news/india/english/entrackr+english-epaper-entrackr/forward+deployed+ai+startup+auxoai+raises+207+mn+in+series+a+round+led+by+nttvc-newsid-n731098631",
+      "text": "F orward deployed AI company AuxoAI has raised $20.7 million in a Series A funding round led by NTTVC, a Silicon Valley based venture capital firm backed by Japanese technology conglomerate NTT. The round also saw participation from George Still Jr., Amit Zavery and Giacomo Sonnino.\nAdvertisement\nEarlier this year, AuxoAI was named one of the select AI Pureplay Partners at Google Next as part of Google's $750 million investment in enterprise AI deployment.\nThe company will use the fresh funds to expand its global forward deployed teams, invest in proprietary technology and AI native delivery capabilities, and scale its presence and strategic ecosystem, AuxoAI said in a press release.\nFounded in 2023 by Amaresh Tripathy, Arvinder Pal Singh and Kabir Singh, AuxoAI works with large global enterprises to identify AI use cases, redesign workflows and build production ready systems aimed at delivering measurable business outcomes.\nThe company deploys teams of AI strategists and engineers who work alongside clients to understand their business operations, identify opportunities for AI adoption and develop systems for use in production environments.\nAuxoAI also offers Damia, its proprietary forward deployed engineering (FDE) workbench, which it says incorporates learnings from multiple enterprise AI deployments to accelerate implementation. The company is a Google Gemini Enterprise transformation partner and an AWS Advanced Tier partner.\nAuxoAI works with enterprise customers, including UKG and Fogo de Chão.",
+      "text_status": "ok"
+    },
+    {
+      "id": "19946b265acf",
+      "title": "Asian financial firms curb digital services as cyber threats raise costs",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORk8yUVVrcVB6cVhXWlVUblpGblRvRjlsWDlwbnhua3k5WmROb2psdUNha0dvQVM1XzhaQkd3akJ5dF9wcHY4WHVjV1ZOb201clFwaXdJUlZoek5sNW5xM1ZUc1AxS2g5Q0lsNURadnBXQVpuNVNPYWh5QUVrdi1qbU5PcHNQT3hib3E2bVFrXzliNi1VNFpSdU9ON3hKZ1c2QlFlLXUyNE1WbFJzRUpYSFJMMHp5LTloWEJaXzNjckJDUFdDRWhWQ0pXWU4xMFdqUmtETFBkY3c5cTZUTjZjVWhPY25IdnEwLXhFVmZrWXlwdEpO0gH6AUFVX3lxTE1EQk9EeEh4SVFnZVB6SVJRZ2xhVjVxYlR5OTVRVE9Jb2l2bGNuVy1UV01zMEs0M1FQc1VlTzlKek5nckhhekZpcy1Ya0RyVVBfMVZYRk0zbzIxcEZuTl9rVE1YRl8tbzJGYUJSMUZWaGFHS3FhcVd0LWJja25CUXVUUGpaSXdtdGNBMlEwWDZVZGZ3VGxQTjJpOFVSRWszVXNLaEpsVUhtZWNKNUF3VWFwWFF4YnlxRmJzQXJpWHNweUFrTTlSVFBhLW10U1NVYzJiWS1zTWJXTjBJVy00cFRQdElPWVZ2cURhd2g5cDBiM09RejV4RkdHVmc?oc=5",
+      "published_at": "2026-12-31T07:42:57.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "Asian financial firms curb digital services as cyber threats raise costs The Economic Times",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Asian financial firms curb",
+      "group_key": "asian financial firms curb",
+      "group_rank": 0,
+      "resolved_url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/asian-financial-firms-curb-digital-services-as-cyber-threats-raise-costs/articleshow/137192254.cms",
+      "text": "Synopsis\nAs cyberattacks spread across Asia, financial institutions limited digital services and added manual checks. Malaysia's Berjaya Securities paused trading platforms during holidays, directing clients to telephone dealers. PayNet capped some digital transactions, while banks in China, Cambodia and Singapore tightened payment controls. Experts warned these safeguards could increase costs, delays and human error, as AI-generated voices and automated attacks undermine identity checks.\nListen to this article in summarized format Listen\nETMarkets.com Rising AI-driven cyber threats are forcing Asian financial firms to tighten digital security, raising operating costs and slowing transactions.\nAsian financial institutions are restricting digital services and reverting to manual checks and telephone-based transactions to tackle rising cybersecurity threats, a move that could increase operating costs, slow transactions and undermine customer confidence.\nThe growing sophistication of cyberattacks, fuelled by artificial intelligence, is forcing banks and financial firms to prioritise security over convenience. Some institutions have suspended online banking and trading platforms, while others have tightened verification procedures for payments.\nCheck out our 2026 year-end wraps: The big shifts, turning points and stories that shaped the year\nUS Markets (opens in a new tab) Powered By Appreciate (opens in a new tab)\nAs on 31 Dec 2026, 02:30 AM IST\nS&P 500 Top Gainers\nGen Digital (opens in a new tab) 34.86 ( 4.59% )\nAbbott Laboratories (opens in a new tab) 111.44 ( 4.17% )\nDatadog (opens in a new tab) 202.44 ( 3.79% )\nModerna (opens in a new tab) 259.88 ( 3.54% ) Gainers » (opens in a new tab)\nS&P 500 Top Losers\nCoterra Energy (opens in a new tab) 32.56 ( -8.62% )\nLennar (opens in a new tab) 60.63 ( -4.20% )\nFair Isaac (opens in a new tab) 604.73 ( -3.97% )\nFidelity National Info (opens in a new tab) 23.96 ( -3.97% ) Losers » (opens in a new tab)\nLian Jye Su, chief analyst at technology research firm Omdia, said cybersecurity teams across Asia were handling several times their usual workload as threats intensified.\nRead more: US stocks end lower as AI uncertainty weighs on sentiment\nIn Malaysia, brokerage Berjaya Securities suspended its trading platforms during the December 25-27 holiday period as a precaution after the country raised its cyber threat level. Clients were allowed to place orders through dealer representatives over the telephone. The brokerage later resumed its dealer trading system, while its web and mobile applications remained suspended.\nMalaysia's national payments network operator PayNet also introduced a temporary 10,000 ringgit ($2,406) cap on selected digital transactions to reduce exposure to unauthorised transfers.\nElsewhere in Asia, China's biggest banks resumed manual checks on corporate payments following cyber thefts, while Cambodia imposed temporary limits on interbank transfers. Maybank Singapore restricted web banking after unauthorised transfers totalling S$227,000 ($174,454), Reuters reported.\nRead more: Global Market Today: Asian stocks dip in thin trading, dollar steadies\nThe restrictions highlight the growing vulnerability of financial institutions as they become increasingly dependent on shared cloud infrastructure, payment networks and technology providers. Cybersecurity experts have warned that attacks on common service providers could disrupt multiple financial firms simultaneously.\nCybersecurity spending to increase costs The shift towards manual verification could add to banks' operating expenses by requiring more employees to process transactions, verify customers and reconcile records. It could also increase the risk of human errors and discourage customers from making payments or trading, said Fong Choong Fook, managing director of Malaysian cybersecurity firm LGMS.\nMalaysian brokerage TA Securities said in a research note that higher cybersecurity spending could add to banks' cost pressures in 2027, potentially offsetting some efficiency gains from digitalisation and AI.\nAI is also making cyberattacks more sophisticated through cloned voices, fake service notifications and automated login attempts. Nor Badrul Anuar Juma'at, a professor at Universiti Malaya, warned that voice recognition could no longer be considered reliable proof of identity because voices could be replicated using AI.\nSu said banks were likely to increase human verification and invest in AI-based threat detection and identity controls, suggesting that slower digital transactions could persist as long as cybersecurity risks remained elevated, Reuters reported.\n(Disclaimer: Recommendations, suggestions, views and opinions given by the experts are their own. These do not represent the views of The Economic Times.)\n(You can now subscribe to our Economic Times WhatsApp channel )\nAdd as a Reliable and Trusted News Source\nAdd Now!\nRead more news on\ncybersecurity threats to Asian banks Asian financial institutions restrict digital services AI-powered cyberattacks on financial services banks revert to manual payment checks cybersecurity costs for banks in Asia\n(What's moving Sensex and Nifty Track latest market news , stock tips , Budget 2025 , Share Market on Budget 2025 and expert advice , on ETMarkets . Also, ETMarkets.com is now on Telegram. For fastest news alerts on financial markets, investment strategies and stocks alerts, subscribe to our Telegram feeds .)\nSubscribe to ET Prime and read the Economic Times ePaper Online.and Sensex Today .\nTop Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price\n...more\nAdd Comment",
+      "text_status": "ok"
+    },
+    {
+      "id": "eb05f1da8430",
+      "title": "MScape Raises Hundreds of Millions of Yuan in Pre-A and Series A Funding",
+      "publisher": "Gasgoo",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRGRvRUN6ajg3bFlWSXJ2SUIzYkc3UFEyYU5VQ1FNcE44V2MtMnRZZGIxMkVNSTdBTEtuNjJJalVVMHN1MUF3TDM3WEFoLWRDV2lacGQxRmRjTGZSNUE1WDFfeE1fbll5MF9ZZ24teTlPOTcyaUhVVDR3NkVneHpDd1dhSzVaSVdGejVwMTZFUGNKYjl4VlJOYU5EcTJlYkZZb2MzN2pvcmRZcml1Y19Cenozc2ZGNERrRmM5UlhCeHN2MlpOcm1ZSzBpeXFXMkE?oc=5",
+      "published_at": "2026-12-31T14:28:59.000Z",
+      "publisher_url": "https://autonews.gasgoo.com",
+      "snippet": "MScape Raises Hundreds of Millions of Yuan in Pre-A and Series A Funding Gasgoo",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "MScape",
+      "group_key": "mscape",
+      "group_rank": 0,
+      "resolved_url": "https://autonews.gasgoo.com/articles/news/mscape-raises-hundreds-of-millions-of-yuan-in-pre-a-and-series-a-funding-2138643585209569281",
+      "text": "Home\n/ News\n/ MScape Raises Hundreds of Millions of Yuan in Pre-A and Series A Funding\nRobotics\nMScape Raises Hundreds of Millions of Yuan in Pre-A and Series A Funding\nEdited by Aya From Gasgoo | December 31 , 2026 22:28 BJT\nf SHARE TWEET in SHARE\nSHARE\nScan for mobile\nChips\nMain products Precision Castings, Component Blanks, Machined Parts\nDIVERSE\nMain products Brake systems, Steering components, Suspension components, Engine components, Transmission components, Exhaust systems, batteries\nGasgoo Munich- MScape recently closed Pre-A and Series A rounds totaling hundreds of millions of yuan.\nThe company said the fresh capital will go toward building long-term capabilities in embodied intelligence — advancing the design and verification of embodied-native chips, iterating its Dvořák super-heterogeneous computing architecture, MS-OS, and domain-specific models, and refining a customer service system spanning adaptation, delivery, and operations. Internationally, MScape plans to use Singapore as a springboard into Southeast Asia, the Middle East, Europe, Japan, and South Korea.\nImage credit: MScape\nFounded in July 2025 and incubated by the Shanghai AI Research Institute, MScape positions itself as a \"Tier 0.5\" — involved in customer product R&D and mass production while reaching upstream into chips, operating systems, and model adaptation, distilling diverse customer needs into standardized capabilities.\nThe company doesn't build robot bodies. Instead, it focuses on what it calls the \"embodied smart brain\" — converting the low-level computing capabilities that manufacturers would otherwise integrate themselves into standard products reusable across robot models.\nTo that end, MScape has developed the Dvořák super-heterogeneous computing architecture, which lets tasks running at different frequencies — perception, decision-making, motion control — be handled collaboratively by the computing units best suited to each. At the system level, the company built its own embodied operating system, MS-OS, to manage hardware adaptation and resource scheduling across chips and modules. At the model level, it is developing domain-specific models for visual perception and motion control, alongside edge-side deployment of open-source embodied models.\nMScape has rolled out two embodied smart brain product lines: the Tongjing N series and the Zhijing T series. The former is compatible with mainstream computing ecosystems, lowering the deployment barrier for customers; the latter runs on customized domestic chips for system and model adaptation, advancing application verification of a fully domestically sourced stack. Meanwhile, the company's first embodied-native chip is already in the design and verification phase.\nFor robot manufacturers, that means no more redundant investment in low-level computing — resources can be redirected toward products and use cases.\nOn the commercial front, MScape has engaged with more than 400 customers at home and abroad. Over 200 have completed volume installations or placed small-batch orders, with the largest single order exceeding 1,000 units.\nCompanies in this article Autodata Company Insights & Industry Data\nChips Supplier\nLocation: China/Taiwan/Taiwan/New Taipei City\nMain products Precision Castings, Component Blanks, Machined Parts\nDIVERSE Supplier\nLocation: USA/New York\nMain products Brake systems, Steering components, Suspension components, Engine components, Transmission components, Exhaust systems, batteries\nGasgoo not only offers timely news and profound insight about China auto industry, but also help with business connection and expansion for suppliers and purchasers via multiple channels and methods. Buyer service: buyer-support@gasgoo.com Seller Service: seller-support@gasgoo.com\nAll Rights Reserved. Do not reproduce, copy and use the editorial content without permission. Contact us: autonews@gasgoo.com\nRelated Articles\nLuxeed\nWhat Sets the New LUXEED R7 Apart? Dec. 31 , 2026\nRobotics\nCASBOT Secures Tens of Millions of Yuan in New Funding Dec. 31 , 2026\nDENZA\nAnother One Arrives, a Chinese-Built Car Priced at One Million Yuan Dec. 31 , 2026",
+      "text_status": "ok"
+    },
+    {
+      "id": "0fe2cf2ef76f",
+      "title": "BofA Securities raises Palo Alto Networks price target to $430",
+      "publisher": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWU0TURFdHFUZE02M2Z6VF9ESy13d1FYcTdWZ0ZvdmNmSERrY1lnT3ZBOVFzcGV2c2oyN3R5Ul83SlhoT0FqWEJGenNjc0tUNEpSNm1ycHRsTHdYVkZ3a0FXcnZSbGtncW9abFNqaUpUTGZyS19pMFg4RlFQZ0xLRFZvSDJ5UWJEMDk5dXpIZk9hc2hENWhsSHBtNUZfM2RZMmlsOUxmU0tQTENJTXBpbWpEUkYyZw?oc=5",
+      "published_at": "2026-12-30T17:28:13.000Z",
+      "publisher_url": "https://scanx.trade",
+      "snippet": "BofA Securities raises Palo Alto Networks price target to $430 scanx.trade",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "BofA Securities",
+      "group_key": "bofa securities",
+      "group_rank": 0,
+      "resolved_url": "https://scanx.trade/stock-market-news/companies/bofa-securities-raises-palo-alto-networks-price-target-430/56651712",
+      "text": "ScanX News BofA Securities raises Palo Alto Networks price target to $430\nBofA Securities raises Palo Alto Networks price target to $430\n0 min read | Published on 19 Nov 2026, 10:05 PM | Updated on 19 Nov 2026, 10:05 PM\nReviewed by\nRiya D ScanX News Team\nAdd as a preferred\nsource on Google\nKey Highlights\nB of A Securities maintained a Buy rating on Palo Alto Networks\nPrice target increased from $420 to $430\nAnalyst Tal Liani issued the revised rating and target\npowered by\n*this image is generated using AI for illustrative purposes only.\nPalo Alto Networks received a bullish update from B of A Securities, which maintained a Buy rating on the stock. The firm raised its price target for the cybersecurity company from $420 to $430, signaling increased confidence in the company's near-term outlook.\nThe rating action was executed by analyst Tal Liani. The revision represents a $10 increase in the target valuation, moving the upper bound of the expected share price range higher while keeping the investment recommendation unchanged.\nAnalyst Action Details\nThe following table summarizes the specific changes made by B of A Securities regarding Palo Alto Networks:\nMetric\nPrevious Value\nNew Value\nRating\nBuy\nBuy\nPrice Target\n$420\n$430\nThis adjustment reflects a modest upward revision in valuation expectations without altering the fundamental stance on the stock's investment potential.\nHistorical Stock Returns for Palo Alto Networks\n1 Day 5 Days 1 Month 6 Months 1 Year 5 Years\n- 2. 21 % + 2. 11 % + 26. 62 % + 49. 99 % + 177. 69 % + 451. 24 % Disclaimer: This article is AI-generated using data from ViewTrade. ScanX is not liable for any inaccuracies.\nHow might the raised price target influence institutional investor sentiment and trading volume for PANW in the upcoming quarter? fuzz it\nWhat specific operational metrics or earnings guidance updates are analysts expecting from Palo Alto Networks to justify the $430 valuation? fuzz it\nHow will this bullish signal impact the relative valuation gap between Palo Alto Networks and its main cybersecurity competitors like CrowdStrike or Zscaler? fuzz it\nPalo Alto Networks\nView Company Insights\nView All News\n16\nRead Next Article",
+      "text_status": "ok"
+    }
+  ]
+}
