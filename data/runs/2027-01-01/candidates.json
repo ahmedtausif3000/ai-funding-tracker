@@ -1,0 +1,736 @@
+{
+  "run_date": "2027-01-01",
+  "generated_at": "2027-01-01T12:49:58.948Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 57
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 55
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 61
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 34
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 54
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 54
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 4
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 19
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 11
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 9
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 21
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 45
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 54
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 39
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 11
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 65
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 100
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 761,
+    "prefiltered": 55,
+    "dropped": {
+      "not_funding": 328,
+      "no_ai_hint": 87,
+      "below_min": 86,
+      "fund_close": 5,
+      "seen": 95,
+      "duplicate_link": 93,
+      "known_round": 35,
+      "noise": 12
+    },
+    "groups": 44,
+    "selected_groups": 19,
+    "candidates": 20,
+    "articles_fetched": 9,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "money is chasing a",
+      "company_guess": "money is chasing a",
+      "amount_hint_usd": 728300000000,
+      "candidate_ids": [
+        "68934aa46c14"
+      ]
+    },
+    {
+      "key": "austin area startups",
+      "company_guess": "Austin-area startups",
+      "amount_hint_usd": 16000000000,
+      "candidate_ids": [
+        "ec72c2e1bf78"
+      ]
+    },
+    {
+      "key": "uks top 8 vc",
+      "company_guess": "UK’s top 8 VC",
+      "amount_hint_usd": 14800000000,
+      "candidate_ids": [
+        "e52e7ae6bc7b"
+      ]
+    },
+    {
+      "key": "10 top us funding",
+      "company_guess": "10 top US funding",
+      "amount_hint_usd": 12000000000,
+      "candidate_ids": [
+        "83d69bfd7ad7",
+        "9371072acbe0"
+      ]
+    },
+    {
+      "key": "bengaluru",
+      "company_guess": "Bengaluru",
+      "amount_hint_usd": 5200000000,
+      "candidate_ids": [
+        "ef71d45ca3a9"
+      ]
+    },
+    {
+      "key": "pittsburgh startups",
+      "company_guess": "Pittsburgh startups",
+      "amount_hint_usd": 2000000000,
+      "candidate_ids": [
+        "d9ee4e94b91e"
+      ]
+    },
+    {
+      "key": "american industrial to",
+      "company_guess": "American Industrial Technologies To",
+      "amount_hint_usd": 450000000,
+      "candidate_ids": [
+        "8ae90e96aaaa"
+      ]
+    },
+    {
+      "key": "alibaba backed nova fusion",
+      "company_guess": "Alibaba-backed Nova Fusion",
+      "amount_hint_usd": 350000000,
+      "candidate_ids": [
+        "528d247f7e1f"
+      ]
+    },
+    {
+      "key": "australian",
+      "company_guess": "Australian AI",
+      "amount_hint_usd": 330000000,
+      "candidate_ids": [
+        "70b0413a71c8"
+      ]
+    },
+    {
+      "key": "key facts aomc",
+      "company_guess": "Key facts: AOMC",
+      "amount_hint_usd": 220000000,
+      "candidate_ids": [
+        "704654330b7c"
+      ]
+    },
+    {
+      "key": "tuoxi",
+      "company_guess": "Tuoxi",
+      "amount_hint_usd": 150000000,
+      "candidate_ids": [
+        "89ddb01bbce9"
+      ]
+    },
+    {
+      "key": "liminatus pharma",
+      "company_guess": "Liminatus Pharma",
+      "amount_hint_usd": 66000000,
+      "candidate_ids": [
+        "c3fe402e7e0e"
+      ]
+    },
+    {
+      "key": "terreno realty",
+      "company_guess": "Terreno Realty",
+      "amount_hint_usd": 66000000,
+      "candidate_ids": [
+        "617912d5a735"
+      ]
+    },
+    {
+      "key": "ga gives campaign",
+      "company_guess": "GA Gives campaign",
+      "amount_hint_usd": 50900000,
+      "candidate_ids": [
+        "6e6c8a1f9ebc"
+      ]
+    },
+    {
+      "key": "tsinghua teams emotion sensing",
+      "company_guess": "Tsinghua team's emotion-sensing AI",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "a1bc24c333d4"
+      ]
+    },
+    {
+      "key": "santroll",
+      "company_guess": "Santroll",
+      "amount_hint_usd": 15000000,
+      "candidate_ids": [
+        "ca4396a2f34c"
+      ]
+    },
+    {
+      "key": "lument finance trust",
+      "company_guess": "Lument Finance Trust",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "c1288595ea65"
+      ]
+    },
+    {
+      "key": "webrain",
+      "company_guess": "WeBrain",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "abd12f7779cb"
+      ]
+    },
+    {
+      "key": "crypto startup",
+      "company_guess": "Crypto Startup",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "5fb40855829e"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "68934aa46c14",
+      "title": "The money is chasing a few AI giants. Here are five rules for everyone else raising",
+      "publisher": "Sephi Shapira",
+      "link": "https://techfundingnews.com/five-rules-early-stage-fundraising-megadeals/",
+      "published_at": "2026-12-30T07:00:00.000Z",
+      "publisher_url": null,
+      "snippet": "Startups raised $728.3 billion in the first nine months of 2026, according to KPMG. That puts 2026 on…",
+      "source_feed": "techfundingnews",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 728300000000,
+        "currency": "USD",
+        "raw": "$728.3 billion"
+      },
+      "company_guess": "money is chasing a",
+      "group_key": "money is chasing a",
+      "group_rank": 0,
+      "resolved_url": "https://techfundingnews.com/five-rules-early-stage-fundraising-megadeals/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "ec72c2e1bf78",
+      "title": "Austin-area startups raised $16 billion in 2026, more than double 2025's total",
+      "publisher": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYTJ5VWRvaWR1Z0RBVEdSQlF5Q05CR21DSjFSU1lEZzQ5Wi1iQTZMNzZxaHBXNUE2VnBKQ2s3REU2dzJha2VFenZrSTg1aEpUUFQ3bFYwMUR3bERQbm9Dc0pxVjlsa01oWXZWd2hnS2hiemJhMHVSdXZUa1RCbU1MTmJqd1FObE9MS3lqLUFyS0REdFRiOG1oUlB5TQ?oc=5",
+      "published_at": "2027-01-01T12:00:00.000Z",
+      "publisher_url": "https://finance.yahoo.com",
+      "snippet": "Austin-area startups raised $16 billion in 2026, more than double 2025's total Yahoo Finance",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 16000000000,
+        "currency": "USD",
+        "raw": "$16 billion"
+      },
+      "company_guess": "Austin-area startups",
+      "group_key": "austin area startups",
+      "group_rank": 0,
+      "resolved_url": "https://finance.yahoo.com/small-business/articles/austin-area-startups-raised-16-120000290.html",
+      "text_status": "error:fetch failed"
+    },
+    {
+      "id": "e52e7ae6bc7b",
+      "title": "UK’s top 8 VC funds of 2026 by fund size",
+      "publisher": "Sofia Chesnokova",
+      "link": "https://techfundingnews.com/uk-biggest-funds-2026/",
+      "published_at": "2026-12-30T08:00:00.000Z",
+      "publisher_url": null,
+      "snippet": "UK VC is growing rapidly. In H1 2026, UK startups raised €14.8 billion, up 102% from the previous…",
+      "source_feed": "techfundingnews",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 14800000000,
+        "currency": "EUR",
+        "raw": "€14.8 billion"
+      },
+      "company_guess": "UK’s top 8 VC",
+      "group_key": "uks top 8 vc",
+      "group_rank": 0,
+      "resolved_url": "https://techfundingnews.com/uk-biggest-funds-2026/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "83d69bfd7ad7",
+      "title": "10 top US funding rounds of 2026: from Prometheus’ $12B Series B to Apptronik’s $935M Series A",
+      "publisher": "Tech Funding News",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzlXUXZhX2tCNHNRQXNycXVYRk5SMS12ZjMtbi12UUdFTlVPcm1OZ3U5VFJqdkI2QnY2TlBES25PdmR1YU5DQ2FpV3BWNVR0TXZNT24xSTBYeHVJdkRLVlJ1U183ektENVlNMTZDRVpCRFFuQUdjZG9UT0g0akZzWWZ4UXpucHVUNnktQVhKcC1nNnpnY243MGROaVVJV1Q4Y0t0SGVMSzRuUDNpZThHVGNfbXMtUWpIM2c?oc=5",
+      "published_at": "2026-12-31T09:09:10.000Z",
+      "publisher_url": "https://techfundingnews.com",
+      "snippet": "10 top US funding rounds of 2026: from Prometheus’ $12B Series B to Apptronik’s $935M Series A Tech Funding News",
+      "source_feed": "gnews-3",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 12000000000,
+        "currency": "USD",
+        "raw": "$12B"
+      },
+      "company_guess": "10 top US funding",
+      "group_key": "10 top us funding",
+      "group_rank": 0,
+      "resolved_url": "https://techfundingnews.com/10-top-us-funding-rounds-of-2026-from-prometheus-12b-series-b-to-apptroniks-935m-series-a/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "9371072acbe0",
+      "title": "10 top US funding rounds of 2026: from Prometheus’ $12B Series B to Apptronik’s $935M Series A",
+      "publisher": "Abhinaya Prabhu",
+      "link": "https://techfundingnews.com/10-top-us-funding-rounds-of-2026-from-prometheus-12b-series-b-to-apptroniks-935m-series-a/",
+      "published_at": "2026-12-31T08:00:00.000Z",
+      "publisher_url": null,
+      "snippet": "The US remained a major destination for large-scale investment in 2026, with funding flowing into artificial intelligence, aerospace,…",
+      "source_feed": "techfundingnews",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 12000000000,
+        "currency": "USD",
+        "raw": "$12B"
+      },
+      "company_guess": "10 top US funding",
+      "group_key": "10 top us funding",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "ef71d45ca3a9",
+      "title": "Bengaluru Raises $5.2B in 349 Deals, Mumbai Leads IPOs",
+      "publisher": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWnFMMGlKblRBSkRWZW5Xa0t1MWRxRlczUkY5SlBKT3VOc0o5b1paX25OMDlSVUFPbzlacXY3dVNaRVVFbVFQaFIzZTVCTG5SUDhpVEhMTVN3dXh2dkZyQUxuQnJyV19naElRakZxcFBTbnd2TFZLVXRpUGJPeHFNN2ZHendSRTNlZFRHMnc2cUE5Rzh4Vzhr?oc=5",
+      "published_at": "2027-01-01T01:15:46.000Z",
+      "publisher_url": "https://shattered.io",
+      "snippet": "Bengaluru Raises $5.2B in 349 Deals, Mumbai Leads IPOs shattered.io",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 5200000000,
+        "currency": "USD",
+        "raw": "$5.2B"
+      },
+      "company_guess": "Bengaluru",
+      "group_key": "bengaluru",
+      "group_rank": 0,
+      "resolved_url": "https://shattered.io/bengaluru-startup-funding-5-2-billion-349-deals-mumbai-tech-ipos-jan-1/",
+      "text": "Home\nCoding & Dev Tools\nBengaluru Raises $5.2B in 349 Deals, Mumbai Leads IPOs\nLaura Bennett\nUpdated Jan 1, 2027 &middot; 14 min read\nPhoto: Umar Andrabi / Pexels\nBengaluru kept its place at the top of India’s startup funding table in 2026, while Mumbai pulled ahead on tech listings. Reports from NDTV Profit, EU-Startups, Techeconomy, MarketBeat, Gizchina.com and TechRadar put Bengaluru startup funding at $5.2 billion across 349 deals , up 31% from 2025. The same reporting counts nine new-age tech IPOs in Mumbai worth ₹11,757 crore and five in Bengaluru worth ₹10,816 crore .\nTable of Contents\nWhat the 2026 Numbers Say About Bengaluru Startup Funding\nBengaluru Startup Funding by the Math\nMumbai’s Nine Tech IPOs Outweigh Bengaluru’s Five\nWhy the Headline Needs a Caveat\nFunding and Listings Are Two Different Crowns\nHistorical Context From Our Earlier Coverage\nWhat It Means for Developer Tool Vendors\nTooling demand follows funding\nGoing public changes the engineering checklist\nBengaluru vs Mumbai: The Competitive Comparison\nMarket Impact for Investors and Founders\nWhat We Cannot Confirm\nWhat to Watch Early in 2027\nFive Predictions for 2027\nHow to Read Startup Funding Reports Like an Editor\nFrequently Asked Questions\nHow much did Bengaluru startups raise in 2026?\nWhich city had more tech IPOs in 2026, Mumbai or Bengaluru?\nDid Bengaluru or Mumbai raise more from IPOs?\nWhy do different reports give different Bengaluru funding totals?\nWhich companies raised the money or listed?\nWhat does this mean for developers and engineering teams?\nIs the 31% funding increase a national figure?\nRelated Coverage\nThat split matters to anyone who builds or sells software in India. Private money still flows to Bengaluru’s engineering-heavy companies. Public-market money, at least by this count, flowed to Mumbai. Our earlier report on India’s national startup funding used a much wider lens, so the city-level figures here should be read as one slice of a larger picture.\nOne warning before the analysis. The headline wording of a “funding crown” for Bengaluru and a tech-IPO lead for Mumbai holds up in the reports above. Other 2026 tallies disagree on the totals, and no named company or executive is quoted in the excerpts we could verify. This article therefore sticks to the confirmed figures, flags where datasets diverge, and labels every interpretation as ours.\nThe Shattered Newsletter\nThe week's biggest stories in tech, gaming and security, in one email.\nEmail address\nSubscribe\nFree, once a week. Unsubscribe any time.\n·\nGoogle · Preferred Sources\nDon't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions. Add now\nWhat the 2026 Numbers Say About Bengaluru Startup Funding\nThe core facts fit in a few lines. Bengaluru startups raised $5.2 billion across 349 deals in 2026. The funding total rose 31% year on year. Mumbai recorded nine new-age tech IPOs worth ₹11,757 crore, and Bengaluru recorded five worth ₹10,816 crore.\nThose four data points tell two stories. The first is about private capital, where Bengaluru stays the largest single destination for startup cheques in the reporting we reviewed. The second is about exits, where Mumbai edges ahead on both the number of listings and the total raised.\nYou may like\nAnthropic’s Loss Narrows to $1.3B From $5.2B [2026]\nMaple Raises $5.3M Seed for Privacy-Focused Cloud AI Agent\nLight Frame Raises $5.1M Seed for Wealth Core [2026]\nNeither story is a surprise on its face. Bengaluru has long hosted the densest cluster of software and product engineering teams in the country. Mumbai sits next to the exchanges, the banks and the merchant bankers who run listings. What makes 2026 worth a closer look is how close the IPO race was. A gap of four listings and under ₹1,000 crore is thin for a year that reshaped how founders think about going public.\nThe reports do not name the companies behind these deals, and we will not guess at them. What they do give us is a clean set of counts and rupee values, which is enough to run some arithmetic and test how the two cities compare.\nBengaluru Startup Funding by the Math\nRaw totals hide the shape of a funding year, so we ran a few simple calculations on the reported numbers. Dividing $5.2 billion by 349 deals gives an average of roughly $14.9 million per deal. Working backward from the 31% increase implies Bengaluru startups raised about $3.97 billion in 2025. Those last two figures are our own arithmetic, not numbers any outlet published.\nMetric Figure Basis\nBengaluru startup funding, 2026 $5.2 billion Reported\nNumber of deals 349 Reported\nChange from 2025 Up 31% Reported\nAverage deal size About $14.9 million Our arithmetic ($5.2B divided by 349)\nImplied 2025 funding About $3.97 billion Our arithmetic ($5.2B divided by 1.31)\nBengaluru new-age tech IPOs 5, worth ₹10,816 crore Reported\nAn average near $15 million per deal points to a market dominated by early and growth rounds, though an average can hide a handful of very large cheques and a long tail of small ones. The reports we reviewed give no breakdown by stage, so we cannot say how the 349 deals split between seed, Series A and later rounds.\nThe 31% rise still carries weight. It suggests 2026 was a recovery-style year for Bengaluru founders, with more money landing in the same set of companies and investors than a year earlier. Whether that money concentrated in a few AI-heavy names or spread across many sectors is a question the available data does not answer.\nMumbai’s Nine Tech IPOs Outweigh Bengaluru’s Five\nOn listings, Mumbai wins by count and by total value. Its nine new-age tech IPOs raised ₹11,757 crore, against five for Bengaluru at ₹10,816 crore. Together the two cities account for 14 listings worth ₹22,573 crore by our sum.\nCity New-age tech IPOs Value (₹ crore) Average per IPO (₹ crore) Share of two-city total\nMumbai 9 11,757 About 1,306 52.1%\nBengaluru 5 10,816 About 2,163 47.9%\nCombined 14 22,573 About 1,612 100%\nM",
+      "text_status": "ok"
+    },
+    {
+      "id": "d9ee4e94b91e",
+      "title": "Pittsburgh startups raised nearly $2B in 2026, but one oversized deal dominated the landscape",
+      "publisher": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXFWSVJRMEdYQTVTOUc1NFBNNl9KMl8xY0JTbVhtVEVDTjE1ZTJiUGtNTUFhMVFaV0dTZWJPS2dORkp4cXBwV2pLSGczUGhyU2JiV0pTNTFfRkl2WEhHNVR2cHAyMVRkODQtbWdHRmNfRW1YZnVmN0syYWF4M2VPVUtqM0FtRWVtZXRPT3dteUo5M3lvNEQwZ0FQcUtQRGc?oc=5",
+      "published_at": "2027-01-01T00:41:00.000Z",
+      "publisher_url": "https://www.bizjournals.com",
+      "snippet": "Pittsburgh startups raised nearly $2B in 2026, but one oversized deal dominated the landscape The Business Journals",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 2000000000,
+        "currency": "USD",
+        "raw": "$2B"
+      },
+      "company_guess": "Pittsburgh startups",
+      "group_key": "pittsburgh startups",
+      "group_rank": 0,
+      "resolved_url": "https://www.bizjournals.com/pittsburgh/news/2026/12/31/pittsburghs-biggest-tech-deals-in-2026.html",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "8ae90e96aaaa",
+      "title": "American Industrial Technologies To Go Public In $450 Million SPAC Merger With SIM Acquisition I",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/american-industrial-technologies-to-go-public-in-450-million-spac-merger-with-sim-acquisition-i/",
+      "published_at": "2027-01-01T12:16:32.000Z",
+      "publisher_url": null,
+      "snippet": "American Industrial Technologies (AIT), a company that launches, distributes and supports connected devices for Tier 1 U.S. telecom carriers, has signed a definitive merger agreement with special purpose acquisition company SIM Acquisition Corp. I. The all-stock deal values AIT's equity at $450 million. After closing, the combined company will be renamed AIT Group and is expected to list its common stock and warrants on the Nasdaq Capital Market. The companies expect the deal to close in the first quarter of 2027.\nThe post American Industrial Technologies To Go Public In $450 Million SPAC Merg",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 450000000,
+        "currency": "USD",
+        "raw": "$450 Million"
+      },
+      "company_guess": "American Industrial Technologies To",
+      "group_key": "american industrial to",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/american-industrial-technologies-to-go-public-in-450-million-spac-merger-with-sim-acquisition-i/",
+      "text": "American Industrial Technologies To Go Public In $450 Million SPAC Merger With SIM Acquisition I\nBy Amit Chowdhry\nToday at 7:16 AM\nAmerican Industrial Technologies To Go Public In $450 Million SPAC Merger With SIM Acquisition I\nAmerican Industrial Technologies (AIT), a company that launches, distributes and supports connected devices for Tier 1 U.S. telecom carriers, has signed a definitive merger agreement with special purpose acquisition company SIM Acquisition Corp. I. The all-stock deal values AIT’s equity at $450 million. After closing, the combined company will be renamed AIT Group and is expected to list its common stock and warrants on the Nasdaq Capital Market. The companies expect the deal to close in the first quarter of 2027.\nAIT holders will collectively receive 45,000,000 newly issued shares of SIM Class A common stock, valued at $10.00 per share. An entity affiliated with AIT’s Chief Executive Officer, which is also a significant stockholder, has a contingent right to up to 18,000,000 additional shares as an earnout. The earnout runs from closing through December 31, 2029 and depends on the combined company meeting financial, financing and business goals.\nBefore closing, SIM will move out of the Cayman Islands and domesticate as a Nevada corporation. A newly formed SIM subsidiary will then merge into AIT, which will survive as a wholly owned subsidiary. AIT’s Chief Executive Officer will be Chairman and Chief Executive Officer of the combined company. Its board will have seven directors, four nominated by AIT and three by SIM.\nBoth boards have approved the deal. Closing requires approval by SIM and AIT shareholders, effectiveness of a registration statement on Form S-4 to be filed with the U.S. Securities and Exchange Commission, Nasdaq listing approval and other customary conditions. The companies signed a non-binding letter of intent in April 2026 and a binding one in October 2026 before reaching the definitive agreement.\nAIT sits between device makers and the carriers that sell their products. It takes a phone, hotspot or tablet through carrier certification, launches it, warehouses it, ships it and handles returns. It operates from a 100,000-square-foot facility in Central Florida and a logistics network across the United States and Europe. It also supplies telecom carriers in Latin America through its PCD business and in Europe through its Crosscall subsidiary.\nCrosscall makes rugged devices and holds a European patent. In June 2026 its CORE-P6 launched in the United States on a dedicated public-safety network operated by a Tier 1 U.S. carrier. AIT management expects significant revenue growth in 2027 and 2028, driven by carrier agreements and that launch. The company plans to grow higher-margin services such as logistics, fulfillment and telematics subscriptions. It also intends to sell certified, secure devices to law enforcement and government agencies and to build printed-circuit-board assembly and contract-manufacturing capacity in the United States. Drone and counter-UAS capabilities are in development.\nThe SPAC route is a familiar path to public markets. Lumivance Technologies agreed to a $315 million merger with Peace Acquisition using the same $10 per share valuation. ZincFive is going public in a $752 million SPAC merger , Epicrispr Biotechnologies signed a $511 million SPAC deal with Rainier , and AMPERA plans a $900 million combination with Berto Acquisition that is also expected to complete in the first quarter of 2027.\nPublic-safety and defense technology is drawing capital and contracts. Motorola Solutions completed its $1.5 billion acquisition of counter-drone company D-Fend Solutions . Ondas’ DZYNE Technologies won a U.S. Army counter-UAS contract worth up to $500 million . Fortem Technologies raised a $50 million Series B led by Lockheed Martin , and Mara raised $7 million for a counter-drone platform. On the carrier side, AT&T committed $250 billion to expand U.S. connectivity and plans to strengthen the FirstNet public safety network.\nSupport: Ellenoff Grossman & Schole is serving as U.S. legal counsel to SIM Acquisition I. Ogier (Cayman) is serving as Cayman Islands legal counsel to SIM Acquisition I. Bellementis is serving as legal counsel to AIT.\nKEY QUOTES:\n“Hundreds of launches later, the country’s largest carriers still work with us to bring new devices to market. Now we have devices of our own. Public-safety agencies and field crews in Europe already carry Crosscall phones, and in June 2026 Crosscall launched here on a dedicated public-safety network operated by a Tier 1 U.S. telecom carrier, built for American first responders. We believe our carrier partnerships will give us greater access to enterprise customers, law enforcement agencies and government sales opportunities.”\n“Public safety and defense are next. We plan to build unmanned aircraft systems here in America. Our warehouse, logistics and carrier relationships give us a base to build on. Going public will help us go after that market.”\nCasey Ryan, President of Sales, U.S. Subsidiary, American Industrial Technologies\n“AIT has worked with the country’s largest carriers for more than a decade and has revenue and products in the market today. We believe Crosscall and the new carrier agreements give it room to grow, and we have confidence in AIT’s leadership as they take AIT public.”\nChristopher Devall, Chief Executive Officer, SIM Acquisition I\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "528d247f7e1f",
+      "title": "Alibaba-backed Nova Fusion raises $350M, makes first plasma",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2p4YUtjd19ZR2pXZkVMc0lYeXBMenRSRkxHOFViUURSc2Y4RE50S0ZvcVo3SjN4SUZBZHB0V3p5SkhIZ3luV29lNlVFcGQ2aGZucTVNT1NIMlQtMzJaMGZzR0oxWjR3emI4M1ItbVRvZEdDTUp5cFNuTUdrdENnajhZelJodXR2YmVxZ3NYU2JaZmRlaUE?oc=5",
+      "published_at": "2026-12-31T19:09:48.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Alibaba-backed Nova Fusion raises $350M, makes first plasma Dealroom",
+      "source_feed": "gnews-7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 350000000,
+        "currency": "USD",
+        "raw": "$350M"
+      },
+      "company_guess": "Alibaba-backed Nova Fusion",
+      "group_key": "alibaba backed nova fusion",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/alibaba-backed-nova-fusion-raises-350m-makes-first-plasma",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "70b0413a71c8",
+      "title": "Australian AI Cloud Sharon AI Raises $330M for Albury Data Center",
+      "publisher": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YWHF1M0Y5VHJrZk01czV3ejNzbkMxM0Q2Tk5MNjJscnIzUU5QeE9FQ2l3ZUdwQTdlRndRekZoWTVLcTdGbXhoeWpmUmpRenRwUGlF?oc=5",
+      "published_at": "2027-01-01T04:33:16.000Z",
+      "publisher_url": "https://en.wowtale.net",
+      "snippet": "Australian AI Cloud Sharon AI Raises $330M for Albury Data Center Wowtale",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 330000000,
+        "currency": "USD",
+        "raw": "$330M"
+      },
+      "company_guess": "Australian AI",
+      "group_key": "australian",
+      "group_rank": 0,
+      "resolved_url": "https://en.wowtale.net/2027/01/01/236803/?utm_source=rss&utm_medium=rss&utm_campaign=australian-ai-cloud-sharon-ai-raises-330m-for-albury-data-center",
+      "text": "Sharon AI , which operates AI infrastructure in Australia and New Zealand, said on December 30 that it signed a securities purchase agreement to raise $330 million. Funds managed by Oaktree Capital Management are anchoring the round, joined by existing institutional investors. The Nasdaq-listed company expects the transaction to close in early January 2027.\nThe company is selling 8,652,334 units at $38.14 each, about 25% above the December 29 closing price. Each unit consists of one common share (or a pre-funded warrant) and one detachable five-year warrant with an exercise price of $61.02, twice the closing price. Investors paying above market suggests they are giving weight to the prospects of the Albury project.\nAlbury: 80 MW, with development and compute split\nThe money will go first to long-lead equipment, including networking gear, for the first 80 MW at the Albury technology park in New South Wales. Of the total, $100 million will be invested in convertible notes of Stark Focus, the developer responsible for land, power and buildings (to be renamed Barri AI), with the remainder going to working capital and other uses.\nThe structure divides the roles. A Sharon AI subsidiary will transfer the Albury site to Barri AI in exchange for a $40 million senior secured convertible note, with the converted stake initially capped at 49.99%. Barri AI will develop the site and provide power and data center facilities, and Sharon AI plans to run the compute equipment inside under a long-term services agreement. The first 80 MW is targeted to be operational in the second half of 2027.\nThe design shifts construction cost onto the developer’s own fundraising so Sharon AI can concentrate capital on GPUs and customers, while the $100 million investment keeps a share of the developer’s upside.\nBarri AI separately announced financing of up to $280 million the same day: an initial $180 million, including Sharon AI’s $100 million, and a further $100 million that depends on conditions such as a lease of at least five years for the first 80 MW with an investment-grade tenant or guarantor and a final investment decision on power and permits for the next 80 MW.\nA $920 million contract replaces capacity lost to export controls\nAlso on December 30, Sharon AI announced a contract to supply about 10.6 MW of GPU compute to a U.S. AI company over 4.75 years. The total contract value is about $920 million, or roughly $193 million a year and $18.2 million per MW per year. The customer will prepay 25%, about $230 million, which Sharon AI plans to use to repay senior debt raised to build the GPU cluster.\nThere is a backstory. The company terminated all customer contracts affected by an interim final rule on advanced AI compute export controls from the U.S. Commerce Department’s Bureau of Industry and Security. The terminated capacity is less than 18% of the 212 MW due to be operating by the end of 2027. The affected customers were not named.\nTotal contract value fell from $9.6 billion on November 16 to $8.9 billion on December 30. The company says it has since signed more than $2.5 billion of new and amended contracts, including this one, and resold the same 10.6 MW at a higher price with a larger prepayment.\nRevenue is only starting\nThe gap between ambition and results is still wide. For the third quarter of 2026, Sharon AI reported revenue of $9.9 million and a net loss of $43.8 million . It expects annual recurring revenue to rise from $50 million in the third quarter to between $400 million and $450 million in January 2027. How quickly contracts turn into billing is the first thing to watch.\nThe company has raised money aggressively: about $2.6 billion in equity and debt since December 2025, plus roughly $800 million in expected customer deposits. It also has a $356 million loan backed by GPUs from lenders including Goldman Sachs. Because the GPU-backed debt grows on the strength of long-term take-or-pay contracts, customer credit and collateral values will determine how stable the business is.\nCo-founder and Chief Executive Officer James Manning said demand for GPU compute continues to outpace supply and that the company is accelerating its buildout across Australia and New Zealand. Sharon AI expects about 184 MW of GPU capacity available to sell in 2027.\nCompetitive landscape\nCapital is pouring into neoclouds, the companies that rent out GPUs. The closest comparison in Australia is Sydney-based Firmus , which raised $2 billion at a $10.5 billion valuation in August 2026 and is expanding its AI factories across Asia-Pacific.\nThe leaders in the U.S. and Europe are far larger. CoreWeave received a $2 billion investment from Nvidia with a plan to build more than 5 GW of AI factories by 2030. Nebius has secured supply agreements with Microsoft and Meta and is acquiring inference software. Crusoe raised $3.9 billion at a $30.9 billion valuation, and Nscale secured $3.36 billion.\nSmaller specialists are also drawing money: PaleBlueDot AI raised $200 million at a $3.2 billion valuation, and inference-focused General Compute raised $100 million.\nSharon AI’s distinctions are its base in Australia and New Zealand, the separation of site and power development from compute, and its compute program with Nvidia. It has far less scale than the leaders. The sector also carries its own risk: in October 2026 Gartner warned that as many as 80% of neoclouds could disappear by 2030, shaking related shares and bonds. Building with debt secured by GPUs means collateral can lose value with each new chip generation, and Sharon AI’s task is to show how much its prepayments and take-or-pay contracts offset that.",
+      "text_status": "ok"
+    },
+    {
+      "id": "704654330b7c",
+      "title": "Key facts: AOMC raises about $220 million; Ocean Minerals stake reaches 100%; subsidiaries get NOAA determinations",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMWxrQlczVWx1eUtfc3VLRFdkS29yY01mUm8xbGZsX0Z2dExtMWk5YTVYV2pjOWlZTzRZZWdvY0RpQi15RENEZmk0Z0Q4NkNNekwxckltUWZBMlU5SDdvSUpNU1Nmejc3SjRYOXZhVmRXT2xLMjJfcWxDclBJdEx3V0EyTXNQdG41MllKeWVRNUpWTUo0SFhhdDg5ck52RVRxWERCeHQxYWt5bGRzNEs4U3JzQ0xTRkt1TWE0VjUtTDFacnU0VWJDSTAyRlpleEhpa2ZQUDVfUU81V09PRnlxVE1JVjlhNUlicVppTVFDSXNlbF8yWkt5MEdUajRtX1lm?oc=5",
+      "published_at": "2026-12-31T08:00:00.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Key facts: AOMC raises about $220 million; Ocean Minerals stake reaches 100%; subsidiaries get NOAA determinations TradingView",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 220000000,
+        "currency": "USD",
+        "raw": "$220 million"
+      },
+      "company_guess": "Key facts: AOMC",
+      "group_key": "key facts aomc",
+      "group_rank": 0,
+      "resolved_url": "https://www.tradingview.com/news/tradingview:9bc6f11cd1bab:0-key-facts-aomc-raises-about-220-million-ocean-minerals-stake-reaches-100-subsidiaries-get-noaa-determinations/",
+      "text": "News\n/ TradingView\n/ Key facts: AOMC raises about $220 million; Ocean Minerals stake reaches 100%; subsidiaries get NOAA determinations\nKey facts: AOMC raises about $220 million; Ocean Minerals stake reaches 100%; subsidiaries get NOAA determinations\nLess than 1 min read\nAOMC\nCompleted its December merger, raising approximately $220 million and beginning Nasdaq trading under AOMC.\n2 sources\nRaised its stake in Ocean Minerals, parent of Moana Minerals, from about 7% in March to 100% by December and increased its CIC Limited stake to about 46%.\n2 sources\nTwo subsidiaries received NOAA full-compliance determinations for their applications.\nTradingView\nDisclaimer\nThis is an AI-generated summary and may contain inaccuracies. Please verify any important information with the original sources.\nTradingView US stocks\nAOMC chart\nAnalyze on Supercharts\nLatest news\nMore news from TradingView",
+      "text_status": "ok"
+    },
+    {
+      "id": "89ddb01bbce9",
+      "title": "Tuoxi Raises Over $150M to Expand High-End Polymer Production",
+      "publisher": "Ventureburn",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kVGtTUWFyTk1sWUI3NDktaVY5aGVHRGFLT3pJSmVZck85UlAxMlhWSW1YT3BUYzBLLUFNUjdQWW1ra1VYMjhrT2lXckcxOEVCTjZKS1o2eUlpaVVndTNLWk5JOWRqLUVuakxnVmgyOWRSZE1xQjhHNVVPa9IBe0FVX3lxTE9kVGtTUWFyTk1sWUI3NDktaVY5aGVHRGFLT3pJSmVZck85UlAxMlhWSW1YT3BUYzBLLUFNUjdQWW1ra1VYMjhrT2lXckcxOEVCTjZKS1o2eUlpaVVndTNLWk5JOWRqLUVuakxnVmgyOWRSZE1xQjhHNVVPaw?oc=5",
+      "published_at": "2026-12-31T16:22:07.000Z",
+      "publisher_url": "https://ventureburn.com",
+      "snippet": "Tuoxi Raises Over $150M to Expand High-End Polymer Production Ventureburn",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 150000000,
+        "currency": "USD",
+        "raw": "$150M"
+      },
+      "company_guess": "Tuoxi",
+      "group_key": "tuoxi",
+      "group_rank": 0,
+      "resolved_url": "https://ventureburn.com/tuoxi-raises-150m-to-expand-polymer-production/",
+      "text": "Venture Capital\n10 months ago\nFrankenburg Technologies Secures €30M Series A Funding",
+      "text_status": "thin"
+    },
+    {
+      "id": "c3fe402e7e0e",
+      "title": "Liminatus Pharma announces $220,000 warrant financing agreement for up to $66 million",
+      "publisher": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQelVkcjl5b3hacHU2ZGJ3STdoMkdKckFtdkZrcmdLdnpXQjFiMGM2RTFzMjNJX0ZpenFpSEhNSzdxMU84NzNROEU1eHhDYmVIdzlBZmoxYkh0QlpwYXFHQUduNjRFME0yN1N0blhiTks2NDJXejIyblJtUFRlMndIRzFMMFhpaEZBWTRLTS05TXdHOWhmelZoY0tldGN6WW5mZjZsYVlKSE54ZGhxLVRISlJhbU9sV2picXZzYWVhLWM3NWlwQWhNakRVdXE1QWM3V0FKNg?oc=5",
+      "published_at": "2026-12-30T23:09:11.000Z",
+      "publisher_url": "https://www.investing.com",
+      "snippet": "Liminatus Pharma announces $220,000 warrant financing agreement for up to $66 million Investing.com",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 66000000,
+        "currency": "USD",
+        "raw": "$66 million"
+      },
+      "company_guess": "Liminatus Pharma",
+      "group_key": "liminatus pharma",
+      "group_rank": 0,
+      "resolved_url": "https://www.investing.com/news/sec-filings/liminatus-pharma-announces-220000-warrant-financing-agreement-for-up-to-66-million-93CH-5108209",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "617912d5a735",
+      "title": "Terreno Realty Acquires Three-Building Alexandria Industrial Property For $66 Million",
+      "publisher": "Amit Chowdhry",
+      "link": "https://pulse2.com/terreno-realty-acquires-three-building-alexandria-industrial-property-for-66-million/",
+      "published_at": "2027-01-01T12:01:14.000Z",
+      "publisher_url": null,
+      "snippet": "Terreno Realty has acquired an industrial property in Alexandria, Virginia, for approximately $66 million. The company closed the purchase on December 29, 2026. It acquires, owns and operates industrial real estate in six major coastal U.S. markets.\nThe post Terreno Realty Acquires Three-Building Alexandria Industrial Property For $66 Million appeared first on Pulse 2.0 .",
+      "source_feed": "pulse2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 66000000,
+        "currency": "USD",
+        "raw": "$66 Million"
+      },
+      "company_guess": "Terreno Realty",
+      "group_key": "terreno realty",
+      "group_rank": 0,
+      "resolved_url": "https://pulse2.com/terreno-realty-acquires-three-building-alexandria-industrial-property-for-66-million/",
+      "text": "Terreno Realty Acquires Three-Building Alexandria Industrial Property For $66 Million\nBy Amit Chowdhry\nToday at 7:01 AM\nTerreno Realty Acquires Three-Building Alexandria Industrial Property For $66 Million\nTerreno Realty has acquired an industrial property in Alexandria, Virginia, for approximately $66 million. The company closed the purchase on December 29, 2026. It acquires, owns and operates industrial real estate in six major coastal U.S. markets.\nThe property is at 847-929 South Pickett, inside the Capital Beltway. It consists of three industrial distribution buildings with approximately 249,000 square feet on 10.8 acres. The site provides 43 dock-high and 10 grade-level loading positions and parking for 246 cars.\nThe buildings are 92% leased to 18 tenants. Terreno estimates a stabilized cap rate of 6.0%.\nTerreno calculates estimated stabilized cap rates as annualized cash basis net operating income, stabilized to market occupancy (generally 95%), divided by total acquisition cost. Total acquisition cost includes the initial purchase price, the effects of marking assumed debt to market, buyer’s due diligence and closing costs, and estimated near-term capital expenditures and leasing costs needed to reach stabilization.\nThe purchase adds to Terreno’s Washington, D.C. holdings. Its six target markets are New York City/Northern New Jersey, Los Angeles, Miami, the San Francisco Bay Area, Seattle and Washington, D.C. Earlier this year, Terreno acquired a single-building Alexandria industrial property for approximately $13 million. In other markets, it bought an industrial property in San Francisco for $25.9 million and a Hialeah Gardens property for $56.3 million . In April 2024, Terreno also paid $84.3 million for the four-building Fleet Industrial Park in Alexandria, which totals about 357,000 square feet.\nOther investors are also buying industrial space in and around the capital region. Reclamation Partners acquired a 101,587-square-foot light-industrial property in Chantilly, Virginia, in partnership with Fox Capital Partners. Link Logistics acquired a 550,992-square-foot industrial facility in the Raleigh market.\nElsewhere, Ares Real Estate Fund acquired a 325,215-square-foot logistics facility in Salt Lake City. Sagard Real Estate bought a 162,400-square-foot distribution facility in Auburn, Washington. WareSpace acquired a five-building portfolio across four U.S. markets.\nThank you for visiting Pulse 2.0. We work hard every day to bring leaders and decision makers like you the latest intelligence on business, finance, capital markets, deal flow, law, tech, and AI. Click here to subscribe to the Pulse 2.0 Newsletter.",
+      "text_status": "ok"
+    },
+    {
+      "id": "6e6c8a1f9ebc",
+      "title": "GA Gives campaign raises $50.9 million for Georgia charities - WSB-TV",
+      "publisher": "WSB-TV",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3BjZHhUVXJPSUlhVy1nMnprZTZpLTBqOHItTTh5X1JqdlVGZTEtdEx2SXZvS2lQR21QbDZqbmVGQmRzaGJQdzJSZ05qR1NEZ1licC1oc0hZcHdKNk0xYkdKQkVwUFhvdFI1cGJnd1BON04zWFpmVVpQT0pmSDRCX1RYSmVnc0tpaVhHbEV5OU1WODZlZ2Y1eWFPTi1YWjk2SkVDUEkyRXYwSy1yWks1dDR1RHdVTGFyaVNtN2hhRTPSAdQBQVVfeXFMUHM2X19ocjl6SHZkWTUwcEdqWEhMUU1HY2VvaFV4TXk2UEREaEFtMWxWZ0xOTGo2MEJvR256cV9JNFZlUnozYjV6WHhQTTQ5MlBxN0Frd3FMb19OSlJtQlFleGNZSlB3U0FHTk4wSDN1ZkJKMWxyMUVXVHRkdDZaN1JaUDdoR0lBZEpINjRXa1BCQjRQRFNRNmxPMHpBNXBsT1Y4WkNwU2JoaVdJUk1fV0xwNGdveWJTblhacHp0WW41YjQ1YWpocnZaY3NVMlpZZ2VOUEs?oc=5",
+      "published_at": "2026-12-31T11:36:23.000Z",
+      "publisher_url": "https://www.wsbtv.com",
+      "snippet": "GA Gives campaign raises $50.9 million for Georgia charities WSB-TV",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 50900000,
+        "currency": "USD",
+        "raw": "$50.9 million"
+      },
+      "company_guess": "GA Gives campaign",
+      "group_key": "ga gives campaign",
+      "group_rank": 0,
+      "resolved_url": "https://www.wsbtv.com/news/local/atlanta/ga-gives-campaign-raises-509-million-georgia-charities/267KWUJAXFGL7JJXX23O4U25OE/",
+      "text": "ATLANTA &mdash; Georgia’s annual GA Gives campaign on Giving Tuesday raised $50.9 million for local charities in 2026, marking a 24% increase over the previous year.\nThe statewide fundraising effort collected donations through participating online platforms to support organizations working in education, health care, animal welfare, environmental stewardship, arts and culture, economic mobility and human services.\nThe totals were released Dec. 23 by the Georgia Center for Nonprofits, which coordinates the annual drive.\n[DOWNLOAD: Free WSB-TV News app for alerts as news breaks ]\nThe official GAgives.org website drew contributions from more than 13,000 donors in Georgia. Supporters from 47 other states, three U.S. territories and seven other countries also contributed through the platform.\nIndividual nonprofit supporters raised more than $683,000 through peer-to-peer campaigns hosted on the site.\nParticipating organizations also earned more than $368,000 in matching funds during the event.\nTRENDING STORIES:\nJonesboro mayor arrested, released from jail after felony charges\nAll lanes blocked on Georgia interstate after semi-truck catches fire in crash\nFormer UGA QB Stetson Bennett suspended by NFL for performance-enhancing substances violation\nSeveral animal welfare groups and community support organizations finished among the top fundraisers on GAgives.org.\nAccording to GA Gives, some of the top fundraisers were:\nFurkids Animal Rescue and Shelters brought in $143,000\nLifeline Animal Project raised $107,500\nMostly Mutts Animal Rescue collected $75,000\nTommy Nobis Center raised $51,700.\nKaren Beavor serves as president and CEO of the Georgia Center for Nonprofits, the organization that leads GA Gives on Giving Tuesday each year.\nShe said the campaign provides a direct avenue for residents to back charitable groups.\n“The success of GA Gives has always been about more than dollars raised,” Beavor said. “It’s about celebrating the work nonprofits do every day and giving Georgians a simple way to support the causes they care about. We are grateful to every donor, nonprofit, sponsor, and partner who made this year’s campaign possible.”\nOrganizations across the state also used the event to launch broader fundraising efforts ahead of the new year.\nLive Arts Theatre Co-Artistic Director Becca Parker described how the theater group integrated the day into its annual campaign strategy.\n“We use GA Gives on Giving Tuesday as the launch day for our end of year campaign,” Parker said. “We spend the entire month of November running an awareness campaign called Challenge Accepted, where we promote the work we do to amplify stories and voices that are not often heard, along with the upcoming opportunity to give. Our board set a goal this year to raise $15,000 for the annual campaign.”\nParker said Live Arts was able to raise $11,991 through a combination of online donations and checks mailed in to the organization for Giving Tuesday.\nSince its founding in 2012, GA Gives on Giving Tuesday has generated more than $284 million for nonprofit groups across the state.\nCorporate prize partners also provided additional incentive money to encourage donor participation and increase visibility for participating charities.\nNon-profit leaders said the contributions arrive as many organizations face tighter operating budgets and higher demand for services.\n“At a time when many nonprofits continue to navigate uncertainty and rising community needs, Georgians once again showed that they understand the vital role nonprofits play in our communities,” Beavor said. “Every donation represents an investment in a stronger Georgia and in the organizations working every day to improve lives across our state.”\n[SIGN UP: WSB-TV Daily Headlines Newsletter ]\n©2026 Cox Media Group",
+      "text_status": "ok"
+    },
+    {
+      "id": "a1bc24c333d4",
+      "title": "Tsinghua team's emotion-sensing AI startup raises $15M led by Ant Group",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTXA0YW5oZ0p1SHJNTXUyUzVoMFpCVXhUbDVGTEtGUkJ3QU1wMk96NjQ4SmREaTRSN2Jfelg1NmNGcEhRdDRZdnVtMGRUM0lVWVZQdEw4UEg4YUJ6eWw1SmZORUg4cWc4WlJFdnl1SXd6YWVVaDA0eFBRWjBfSE1VbjkyaThZYjdwcmN3UnFHZ1lzYXpxNS14MHdMZDJKZDdSbVpRMGdXaUtnLVNKV0dOVTdrQktYOFJGaWdmQUFPZ0g4LUxHM21tOUhyWTQ?oc=5",
+      "published_at": "2026-12-31T19:58:46.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Tsinghua team's emotion-sensing AI startup raises $15M led by Ant Group Dealroom",
+      "source_feed": "gnews-2",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "Tsinghua team's emotion-sensing AI",
+      "group_key": "tsinghua teams emotion sensing",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/tsinghua-team-s-emotion-sensing-ai-startup-raises-15m-led-by-ant-group?wfoid=b7e99ed6f2.1797292800",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "ca4396a2f34c",
+      "title": "Santroll raises $15M Series A for eVTOL power systems",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1hnbkNhUjZVUnFmMU5Ya3dPdnlyS09sTWNTZGQ2MjJucU9DTTQ4WV8tRV9NT21NbE5heVBoZFFiUDZaeTdBM3dQaW1GV0ZTdW9kMWxTcGxSOWlZRnpab3pQRFljQll5QnAzRGZBc21PM2VfWVJ0UUt4eXZNejcwOHRqZ2pScjZuYnVsUUttSQ?oc=5",
+      "published_at": "2026-12-30T17:56:53.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Santroll raises $15M Series A for eVTOL power systems Dealroom",
+      "source_feed": "gnews-g1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 15000000,
+        "currency": "USD",
+        "raw": "$15M"
+      },
+      "company_guess": "Santroll",
+      "group_key": "santroll",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/santroll-raises-15m-series-a-for-evtol-power-systems",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "c1288595ea65",
+      "title": "Lument Finance Trust Raises Hunt Ownership Limit to 15%, Lowers General Limits",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLU5uSmg2NE5IaVp2bDYzV0cyVm11eGI5OXlQWFV0OUt3MDV0amRPRmxQbGVnV3R1RGpRWnlpamlTVGUwNkhMMXBBLW5INXZsNUwyQTViZFZSS01Ia05NR25UclpPN1JabzlYU25yd2tYOEt0MjBlRno2RF9HclVEbHhNQ2pINVhKQzN5aGFqWm1zZ2RlWHZLNHcyWlNHdzVSMm1zSDJ0bVpRX3pqSXlVdWpOTlZwbVBhRUZlU1loUlNJVUk3cXdKX0lTdzcxdEI3S18wRg?oc=5",
+      "published_at": "2026-12-30T21:24:11.000Z",
+      "publisher_url": "https://www.tradingview.com",
+      "snippet": "Lument Finance Trust Raises Hunt Ownership Limit to 15%, Lowers General Limits TradingView",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Lument Finance Trust",
+      "group_key": "lument finance trust",
+      "group_rank": 0,
+      "resolved_url": "https://www.tradingview.com/news/tradingview:f6930ffe9a786:0-lument-finance-trust-raises-hunt-ownership-limit-to-15-lowers-general-limits/",
+      "text": "News\n/ TradingView\n/ Lument Finance Trust Raises Hunt Ownership Limit to 15%, Lowers General Limits\nLument Finance Trust Raises Hunt Ownership Limit to 15%, Lowers General Limits\nLess than 1 min read\nLFT\nLument Finance Trust increased James C. Hunt and Hunt Companies Equity Holdings’ ownership limit to 15% and lowered other ownership limits to 8.5%.\nKey Highlights:\nThe board raised the Excepted Holder Limit for James C. Hunt and Hunt Companies Equity Holdings from 14.0% to 15.0%.\nFor holders other than Excepted Holders, the Aggregate and Common Stock Ownership Limits fell from 8.75% to 8.5%.\nThe Series A Ownership Limit for holders other than Series A Excepted Holders also decreased from 8.75% to 8.5%.\nLument Finance Trust filed a Certificate of Notice in Maryland on December 30, 2026, reflecting the ownership-limit changes.\nOriginal SEC Filing: Lument Finance Trust, Inc. [ LFT ] - 8-K - Dec. 30, 2026\nDisclaimer\nThis is an AI-powered summary. It may contain inaccuracies. Consider verifying important information with the source. Please note this summary is solely based on documents filed with the SEC.\nStrategy, business, and products TradingView US stocks\nLFT chart\nAnalyze on Supercharts\nLatest news\nMore news from TradingView",
+      "text_status": "ok"
+    },
+    {
+      "id": "abd12f7779cb",
+      "title": "WeBrain lands six-figure round from Valrosa for AI management tool",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUUc1VjBRQzVtUU4tOHF6Y0dsbUxBSVhzX3hzWkI5ZG03ZVc3eFA5TjNfV1c2TlRIVkVCNFk3SWY5UHVOTzgxSndMSlZnckw4cGRCUHFnV0V0bjY2Wjh1UXowcTNaTDZnOXNrMF8zamstT0ZTbnNUako5UTdqYjUxamsyOEJQaE54cE1RM2xZOG1rdE1lekVtMVo0LWtUXzltUWc?oc=5",
+      "published_at": "2026-12-30T14:20:13.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "WeBrain lands six-figure round from Valrosa for AI management tool Dealroom",
+      "source_feed": "gnews-3",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "WeBrain",
+      "group_key": "webrain",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/webrain-lands-six-figure-round-from-valrosa-for-ai-management-tool",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "5fb40855829e",
+      "title": "Crypto Startup Funding Fell 40%: Which Companies Raised Billion-Dollar Rounds?",
+      "publisher": "Koin Bülteni",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdGlUaUlOX3FaUm1LTndhZGVKZktVVHc0cW8zRkg4XzdTQVhfWG5SbGVZWWt0WkxtYk1jeUNuM3FydDhPc0dYS1VZOUI3QVpiQmhHSjJGRnZqZEJOS0Vjdy1sNFJwV2UwcjNKWVk2cl9QNVVSTmxGcmxzWEkwZEpqN0NZNVJVZDd2TUlPZ2VOWFRsakp5RGNZNjdEQWllUTJxVDR6SjA0MjIzcG5CYVBoVllGVy0?oc=5",
+      "published_at": "2026-12-31T22:51:05.000Z",
+      "publisher_url": "https://koinbulteni.com",
+      "snippet": "Crypto Startup Funding Fell 40%: Which Companies Raised Billion-Dollar Rounds? Koin Bülteni",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Crypto Startup",
+      "group_key": "crypto startup",
+      "group_rank": 0,
+      "resolved_url": "https://koinbulteni.com/en/crypto-startup-funding-fell-40-which-companies-raised-billion-dollar-rounds-297193.html",
+      "text": "News Add as source on Google Add as source\nCrypto Startup Funding Fell 40%: Which Companies Raised Billion-Dollar Rounds?\nSelim Kuşçu Jan 1, 2027, 01:51\nCrypto startups raised about 40% less funding in 2026 than the previous year, while the size of announced investment rounds increased.\nAccording to data from The Block, crypto companies raised about $20 billion across 1,264 deals in 2025. In 2026, the number of deals fell 62% , with more than $12 billion invested across over 480 deals. The most funding was raised in the first quarter, at $4.42 billion . The total fell to $2.6 billion in the second quarter, rose to $3.22 billion in the third quarter, and then dropped to $1.82 billion in the final quarter.\nWhile smaller startups struggled to secure funding, venture capital investors’ interest also shifted toward artificial intelligence. Spot crypto ETFs and digital asset treasury companies had offered alternatives to startups for those looking to invest in crypto since 2025. Large funds also broadened their investment focus. Paradigm announced in July that it had raised $1.2 billion for crypto, AI, and robotics. a16z Crypto, meanwhile, changed its name to a16z Frontier in October and opened its new fund to investments beyond crypto.\nFewer deals, larger investment rounds\nAccording to data from The Block Pro, the median size of rounds announced through November 30 rose to $8 million , up from $5 million over the same period in 2025. The average round size also increased from $23.8 million to $33.1 million .\nInvestors made fewer deals with early-stage startups, directing more capital to companies with demand for their products and a path to profitability. Richard Galvin of Digital Asset Capital Management said in August that the “token first, product later” approach had largely come to an end. Thomas Klocanas, managing partner at Strobe Ventures, also said he did not expect deal activity to return to 2021 levels, adding that the process would “move more slowly, be less fun to write about, but produce better companies.”\nKalshi and Polymarket accounted for four of the 10 largest rounds\nPrediction markets received 27% of the capital invested in crypto startups through November 30. Kalshi raised $1 billion in May at a $22 billion valuation. After its valuation rose to $40 billion in October, the company raised another $1 billion.\nIn Polymarket’s approximately $1 billion round, completed in April, Intercontinental Exchange (ICE), owner of the New York Stock Exchange, provided $600 million. Other investors contributed about $400 million.\nFinancial services gained ground as infrastructure declined\nCrypto financial services companies raised $3.2 billion as of December 31, about 26.5% of total funding. Payments, digital banking, and real-world assets drew interest, while traditional financial institutions also joined funding rounds. ICE invested in OKX. SBI Holdings was the sole investor in Gauntlet’s $125 million Series C round.\nAs capital shifted from new blockchains to companies building applications on existing networks, infrastructure funding fell from $3 billion to $687 million . Token sales also declined from $1.84 billion to $332 million. According to The Block Pro, among companies that disclosed which network they used, Ethereum led with 63 rounds , while Solana saw 30 rounds.\nNot investment advice.\nCryptocurrency\nAd",
+      "text_status": "ok"
+    }
+  ]
+}
