@@ -1,0 +1,653 @@
+{
+  "run_date": "2027-01-02",
+  "generated_at": "2027-01-02T11:30:08.147Z",
+  "window_days": 2,
+  "range": null,
+  "min_amount_usd": 15000000,
+  "stats": {
+    "feeds": [
+      {
+        "id": "gnews-1",
+        "status": 200,
+        "items": 62
+      },
+      {
+        "id": "gnews-2",
+        "status": 200,
+        "items": 61
+      },
+      {
+        "id": "gnews-3",
+        "status": 200,
+        "items": 53
+      },
+      {
+        "id": "gnews-4",
+        "status": 200,
+        "items": 48
+      },
+      {
+        "id": "gnews-5",
+        "status": 200,
+        "items": 24
+      },
+      {
+        "id": "gnews-6",
+        "status": 200,
+        "items": 40
+      },
+      {
+        "id": "gnews-7",
+        "status": 200,
+        "items": 38
+      },
+      {
+        "id": "gnews-8",
+        "status": 200,
+        "items": 0
+      },
+      {
+        "id": "gnews-g1",
+        "status": 200,
+        "items": 14
+      },
+      {
+        "id": "gnews-g2",
+        "status": 200,
+        "items": 9
+      },
+      {
+        "id": "gnews-g3",
+        "status": 200,
+        "items": 7
+      },
+      {
+        "id": "gnews-g4",
+        "status": 200,
+        "items": 15
+      },
+      {
+        "id": "gnews-g5",
+        "status": 200,
+        "items": 48
+      },
+      {
+        "id": "gnews-g6",
+        "status": 200,
+        "items": 34
+      },
+      {
+        "id": "gnews-g7",
+        "status": 200,
+        "items": 56
+      },
+      {
+        "id": "gnews-g8",
+        "status": 200,
+        "items": 11
+      },
+      {
+        "id": "gnews-g9",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "prnewswire-vc",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "alleywatch",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "pulse2",
+        "status": 200,
+        "items": 60
+      },
+      {
+        "id": "citybiz",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "techcrunch-venture",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-funding",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techcrunch-ai",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "techfundingnews",
+        "status": 200,
+        "items": 20
+      },
+      {
+        "id": "crunchbase-news",
+        "status": 200,
+        "items": 10
+      },
+      {
+        "id": "crunchbase-news-ai",
+        "status": 200,
+        "items": 10
+      }
+    ],
+    "raw_items": 641,
+    "prefiltered": 33,
+    "dropped": {
+      "not_funding": 337,
+      "no_ai_hint": 78,
+      "below_min": 62,
+      "fund_close": 0,
+      "seen": 69,
+      "duplicate_link": 51,
+      "known_round": 15,
+      "noise": 11
+    },
+    "groups": 29,
+    "selected_groups": 14,
+    "candidates": 18,
+    "articles_fetched": 8,
+    "google_rate_limited": false
+  },
+  "groups": [
+    {
+      "key": "us startup",
+      "company_guess": "US Startup",
+      "amount_hint_usd": 618500000000,
+      "candidate_ids": [
+        "3cfcb1fb69f1"
+      ]
+    },
+    {
+      "key": "blue origins 10b round",
+      "company_guess": "Blue Origin’s $10B round",
+      "amount_hint_usd": 10000000000,
+      "candidate_ids": [
+        "124df7c479f4",
+        "da0d03ec5699"
+      ]
+    },
+    {
+      "key": "uae startup",
+      "company_guess": "UAE Startup",
+      "amount_hint_usd": 2800000000,
+      "candidate_ids": [
+        "7f5cdc8743a6"
+      ]
+    },
+    {
+      "key": "tom bradys estimated 300",
+      "company_guess": "Tom Brady's estimated $300",
+      "amount_hint_usd": 300000000,
+      "candidate_ids": [
+        "06144dad42a9"
+      ]
+    },
+    {
+      "key": "what could pentagon rules",
+      "company_guess": "What Could Pentagon Rules",
+      "amount_hint_usd": 300000000,
+      "candidate_ids": [
+        "6dfa71f57126"
+      ]
+    },
+    {
+      "key": "egypt startup",
+      "company_guess": "Egypt Startup",
+      "amount_hint_usd": 293000000,
+      "candidate_ids": [
+        "25eac7f513c9"
+      ]
+    },
+    {
+      "key": "amprius",
+      "company_guess": "Amprius",
+      "amount_hint_usd": 145000000,
+      "candidate_ids": [
+        "798f82a9f18e"
+      ]
+    },
+    {
+      "key": "gic re",
+      "company_guess": "GIC Re",
+      "amount_hint_usd": 125000000,
+      "candidate_ids": [
+        "1c6138c37a63"
+      ]
+    },
+    {
+      "key": "constructor capital",
+      "company_guess": "Constructor Capital",
+      "amount_hint_usd": 92800000,
+      "candidate_ids": [
+        "784573da7910"
+      ]
+    },
+    {
+      "key": "cenovus reports record production",
+      "company_guess": "Cenovus Reports Record Production",
+      "amount_hint_usd": 85000000,
+      "candidate_ids": [
+        "a742f6075854"
+      ]
+    },
+    {
+      "key": "prince william",
+      "company_guess": "Prince William",
+      "amount_hint_usd": 27460000,
+      "candidate_ids": [
+        "521a865de85a"
+      ]
+    },
+    {
+      "key": "world assets",
+      "company_guess": "World Assets",
+      "amount_hint_usd": 25500000,
+      "candidate_ids": [
+        "0c2b9925769e",
+        "dd35448274b4",
+        "f7dd035b9bf4"
+      ]
+    },
+    {
+      "key": "crypto vc funding metaplanet",
+      "company_guess": "Crypto VC funding: Metaplanet",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "8ed571871675",
+        "f5073f7e9e3b"
+      ]
+    },
+    {
+      "key": "new yorks",
+      "company_guess": "New York's",
+      "amount_hint_usd": null,
+      "candidate_ids": [
+        "815089256a32"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "3cfcb1fb69f1",
+      "title": "US Startup Funding Hits Record $618.5B, 80% to AI",
+      "publisher": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1hjNEhER2FtZEllZEpKVWhURHoxdE9abDVPalpHRGttX1NwT0FhajBRaEc2Rld5N3UwYnk0R3E5Q19mSU8zWG9pVXBHWFhhenVPWFVGWnhJNkh1U1p4dC1SRnFldm5adjM0cm5Kd1Ywb1V1bEktSmFzQUFQRnZUb0NKa3RUYy00VlBSRA?oc=5",
+      "published_at": "2027-01-02T07:30:59.000Z",
+      "publisher_url": "https://shattered.io",
+      "snippet": "US Startup Funding Hits Record $618.5B, 80% to AI shattered.io",
+      "source_feed": "gnews-7",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 618500000000,
+        "currency": "USD",
+        "raw": "$618.5B"
+      },
+      "company_guess": "US Startup",
+      "group_key": "us startup",
+      "group_rank": 0,
+      "resolved_url": "https://shattered.io/us-startups-record-618-5-billion-ai-80-percent-pitchbook-jan-2/",
+      "text": "Home\nCoding & Dev Tools\nUS Startups Raise Record $618.5B, 80% to AI\nMarcus Bell\nUpdated Jan 2, 2027 &middot; 15 min read\nPhoto: Stephen Leonardi / Pexels\nUS startup funding closed 2026 at a record $618.5 billion, according to preliminary PitchBook data reported by The Next Web , and AI companies took about 80 percent of it. That sets a new high for American venture capital. It also hands developers, tool vendors, and engineering managers a blunt signal about where money, compute, and attention are flowing as 2027 opens.\nTable of Contents\nUS Startup Funding Hits a Record $618.5 Billion\nWhy Preliminary PitchBook Data Carries Caveats\nAI Captured 80 Percent of US Startup Funding\nThe Arithmetic Behind the Share\nWhat the Share Does Not Tell Developers\nOpenAI and Anthropic: Two Reported Checks That Tilt the Total\nUS vs China vs Europe Through September\nThe Full-Year China and Europe Gap\nConfirmed, Reported, and Unconfirmed: A Fact Ledger\nHow Record AI Funding Reaches Coding Tools\nThe Compute Bill Behind the Boom\nRecord Capital, Thin Junior Hiring\nHistorical Context: Booms Concentrate Before They Broaden\nCompetitive Comparison: Where Developer-Tool Capital Can Land\nMarket Impact for Engineering Teams\nFive Predictions for 2027\nWhat to Watch in Q1 2027\nFAQ: US Startup Funding in 2026\nRelated Coverage\nThis analysis stays inside what the reporting confirms. PitchBook has not finalized the total. It has not published a full-year China figure, and the coverage we reviewed gives no confirmed European total. We found no on-record statements from OpenAI or Anthropic about the funding figures tied to them. Where we reach past those facts, we say so and label the passage as analysis.\nFor readers in software, the story lands differently than it does for a fund manager. Money concentrated in AI means money concentrated in the companies that build coding assistants, model APIs, and the infrastructure underneath them. It also sits beside a hiring picture that looks far less generous. Our earlier report on SignalFire’s finding that startup entry-level hiring is down 76 percent shows that record capital and open junior roles are not the same thing.\nThe Shattered Newsletter\nThe week's biggest stories in tech, gaming and security, in one email.\nEmail address\nSubscribe\nFree, once a week. Unsubscribe any time.\n·\nGoogle · Preferred Sources\nDon't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions. Add now\nUS Startup Funding Hits a Record $618.5 Billion\nThe headline number is simple. US startups raised $618.5 billion in venture funding across 2026, and PitchBook’s preliminary data puts AI companies at roughly 80 percent of that sum. Outlets including The Next Web, Inc42, and the trade press that picked up the PitchBook release all carry the same core figure. No outlet we reviewed disputes it, though all of them treat it as a preliminary count.\nTwo details frame how to read it. First, this is a count of dollars committed to startups, not a measure of revenue, profit, or company value. Second, a record total can hide a narrow base. A handful of very large rounds can lift a yearly figure by tens of billions while the typical seed or Series A company sees little change in its own fundraising climate.\nYou may like\nIsraeli Cybersecurity Startups Raise $5.1B in 96 Rounds\nTally: African Startups Raise $212.88M, Top 10 Take 91.7%\n8 Australian Startups Raise $111.2M, Myriota Leads\nThat distinction matters for anyone building or buying developer tools. A startup founder pitching a new code-review product does not raise against the national total. They raise against investor appetite for their specific category, and 2026 showed that appetite pooling heavily around AI.\nWhy Preliminary PitchBook Data Carries Caveats\nThe $618.5 billion comes from early PitchBook numbers, which AI Weekly summarized as a record with 80 percent going to AI. Preliminary venture data tends to move. Deals get reclassified, late-reported rounds land in the dataset, and announced financings that have not closed can be included or excluded depending on methodology. The final annual figure can therefore differ from the first cut.\nReaders should also separate two kinds of headline. “Record” tells you the year beat prior years on the same dataset. It does not tell you by how much in a way that survives revisions, and it does not settle which deals were counted. Until PitchBook publishes its final annual report, treat $618.5 billion as a strong indicator and not as an audited total.\nGeekWire added a useful concentration clue in its coverage. Its headline credited a $10 billion Blue Origin round with driving more than half the growth in US venture funding in Q4 . That is a reminder that a single mega-deal, even one outside software, can swing a quarterly comparison.\nAI Captured 80 Percent of US Startup Funding\nThe reported AI share is about 80 percent of 2026 US startup funding. TradingView’s news feed carried the same framing , with AI firms taking 80 percent of the record total. Applied to the headline figure, that works out to roughly $494.8 billion. The reporting gives the percentage and the total, and the dollar figure for AI is our own arithmetic, so treat it as an estimate.\nThe Arithmetic Behind the Share\nThe calculation is short enough to check yourself. The snippet below uses only the two reported inputs and prints the implied AI and non-AI amounts.\ntotal_billion = 618.5 # preliminary PitchBook figure, US startups, 2026\nai_share = 0.80 # reported share going to AI companies\nai = total_billion * ai_share\nnon_ai = total_billion - ai\nprint(f\"Implied AI funding: ${ai:,.1f}B\")\nprint(f\"Implied non-AI funding: ${non_ai:,.1f}B\")\n# Implied AI funding: $494.8B\n# Implied non-AI funding: $123.7B\nSince the 80 percent is a rounded share, the true dollar split could sit a few billion either side. The non-AI remainder of roughly $123.7 billion is still a large pool by historical standards, which matters f",
+      "text_status": "ok"
+    },
+    {
+      "id": "124df7c479f4",
+      "title": "Blue Origin’s $10B round drove more than half the growth in U.S. venture funding in Q4",
+      "publisher": "GeekWire",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjVPNGxKdUNvVE9kQ2k3aEtqMzFmcG5QRDJTY2FkblVYdjlsOWdwUEpsb09jVzJKRE1NOVVmM2FKekJQdmRKTEVVanBJemZYanYzS3dCQTRyVnJvSzY3aXVWUmU1VzMyMnpRV0VlM0tJVXpLWWx6akluRDFRWEh2N3EzbHI1TUREVUU3a0xoTDkwUUZObi04RHB2b3gwTDFGYXdsU01qY0ZPYXd2U2htTjZ1RnU?oc=5",
+      "published_at": "2027-01-01T21:31:56.000Z",
+      "publisher_url": "https://www.geekwire.com",
+      "snippet": "Blue Origin’s $10B round drove more than half the growth in U.S. venture funding in Q4 GeekWire",
+      "source_feed": "gnews-2",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 10000000000,
+        "currency": "USD",
+        "raw": "$10B"
+      },
+      "company_guess": "Blue Origin’s $10B round",
+      "group_key": "blue origins 10b round",
+      "group_rank": 0,
+      "resolved_url": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "da0d03ec5699",
+      "title": "Blue Origin's $10B round drove more than half of Q4 U.S. venture growth",
+      "publisher": "news.lavx.hu",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVG1IQ1hMeUoya3k1ekJvX2xDS2VLakIyRzJ0UjNxdW5xVVU3TUJqQzRtQUJUQkJHQUMzY3VwdldzdGtWNnVxcFI3bmFBMHdpOFZpTnhHZDh1WW5rYUV5REdOeXM4Vk51T2hHMXFJNUhNY093aWdXckNoRjlGYkVOSUI3TEN3cWU5ZWJ4YzRQR1NKRnV3VktSMmstUF9rNTQ?oc=5",
+      "published_at": "2027-01-01T23:15:52.000Z",
+      "publisher_url": "https://news.lavx.hu",
+      "snippet": "Blue Origin's $10B round drove more than half of Q4 U.S. venture growth news.lavx.hu",
+      "source_feed": "gnews-6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 10000000000,
+        "currency": "USD",
+        "raw": "$10B"
+      },
+      "company_guess": "Blue Origin's $10B round",
+      "group_key": "blue origins 10b round",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "7f5cdc8743a6",
+      "title": "UAE Startup Funding 2026: $2.8B Raised",
+      "publisher": "Arageek",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50aDdXYTlMbXhqMGNFbllBSmFTS2lnTUdFMlpsYnlXMGt1VFJrS3BGOUl2VElkY25GU0tfTkJlMzQwRnBKVDYta1dpcDZsNEZ2NU9WbzRB?oc=5",
+      "published_at": "2027-01-01T19:36:39.000Z",
+      "publisher_url": "https://www.arageek.com",
+      "snippet": "UAE Startup Funding 2026: $2.8B Raised Arageek",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 2800000000,
+        "currency": "USD",
+        "raw": "$2.8B"
+      },
+      "company_guess": "UAE Startup",
+      "group_key": "uae startup",
+      "group_rank": 0,
+      "resolved_url": "https://www.arageek.com/art/%d8%a2%d9%86-%d9%87%d8%a7%d8%ab%d8%a7%d9%88%d8%a7%d9%8a-%d8%aa%d8%ae%d8%aa%d8%aa%d9%85-2026-%d8%a8%d8%ae%d9%85%d8%b3%d8%a9-%d8%a3%d9%81%d9%84%d8%a7%d9%85-%d8%aa%d9%82%d8%aa%d8%b1%d8%a8-%d8%a5%d9%8a",
+      "text": "فن\nآن هاثاواي تختتم 2026 بخمسة أفلام تقترب إيراداتها من 3 مليارات دولار\nآن هاثاواي تختتم 2026 بخمسة أفلام تقترب إيراداتها من 3 مليارات دولار ... آن هاثاواي تعيش أنجح أعوامها: خمسة أفلام تقترب إيراداتها من 3 مليارات دولار، وترشيحان عن دور بينيلوبي في The Odyssey.\nبقلم عبد الرحمن عمرو 1 يناير 2027 · دقيقتا قراءة\nملخص\nاقتربت إيرادات أفلام آن هاثاواي في 2026 من 3 مليارات دولار.\nشاركت في خمسة أفلام أبرزها The Odyssey وThe Devil Wears Prada 2.\nثلاثة من أفلامها افتتحت في المركز الأول بشباك التذاكر الأمريكي.\nرُشحت لجائزتي Golden Globe وCritics Choice عن دور بينيلوبي.\nتستعد للوقوف أمام توم كروز في Days of Thunder 2.\nثمة ممثلون يظنون أن أيام الأضواء الكبرى صارت خلفهم، فيختارون مشاريع صغيرة يحبونها ويمضون بهدوء. آن هاثاواي كانت تظن ذلك عن نفسها، ثم جاء عام 2026 ليقلب الحسابات، إذ اقتربت إيرادات الأفلام التي شاركت فيها خلال عام واحد من 3 مليارات دولار، بحسب مجلة Variety.\nخمسة أفلام في عام واحد\nتوزعت هذه الحصيلة على خمسة أفلام هي The Odyssey وThe Devil Wears Prada 2 وMother Mary وThe End of Oak Street وVerity. وافتتح ثلاثة منها في المركز الأول بشباك التذاكر الأمريكي، وهي The Odyssey وThe Devil Wears Prada 2 وVerity، وهو رقم نادر لممثلة واحدة في موسم واحد.\nبينيلوبي في ملحمة كريستوفر نولان\nأدت هاثاواي في The Odyssey دور بينيلوبي، ملكة إيثاكا وزوجة أوديسيوس، وهو دور وصفته بأنه حلم قديم لها بوصفها قارئة شغوفة بالأساطير الإغريقية. وجمعها الفيلم مجدداً بالمخرج كريستوفر نولان بعد The Dark Knight Rises عام 2012 وInterstellar عام 2014.\nوقالت إنها استلهمت أداءها من مغنية الأوبرا ماريا كالاس، وتخيلت أنه لو كان العمل أوبرا لكانت كالاس هي من تؤدي دور بينيلوبي، بقدرتها على السكون التام ثم الانفجار بالعاطفة.\nترشيحات في بداية موسم الجوائز\nتبدأ هاثاواي عام 2027 مرشحة لجائزتي Golden Globe وCritics Choice في فئة أفضل ممثلة مساعدة عن دورها في The Odyssey، ما يضعها في قلب موسم الجوائز بعد عام من النجاح التجاري.\nلم أكن أعتقد أن عاماً كبيراً كهذا ممكن مرة أخرى، ظننت أنني في ما يشبه قسم الأفلام المستقلة الغريب من مسيرتي.\nتنقل سريع بين الشخصيات\nروت هاثاواي أنها أنهت تصوير The Odyssey وانتقلت مباشرة إلى The Devil Wears Prada 2، ثم اضطرت لترك التحضيرات لإعادة تصوير مشاهد من The End of Oak Street. وعندما شاهدت الفيلم النهائي لاحظت، ضاحكة، أن شيئاً من شخصية آندي ساكس تسلل إلى تلك المشاهد.\nالمحطة التالية أمام توم كروز\nتستعد هاثاواي لبطولة Days of Thunder 2 أمام توم كروز، الذي قالت إنه ممثلها المفضل منذ زمن طويل. كما رزقت هي وزوجها آدم شولمان بطفلهما الثالث في نوفمبر الماضي، بعد عام قضته في الترويج لأفلامها الخمسة حول العالم.\nقصة هاثاواي في 2026 تذكير بأن المسيرات الفنية لا تسير في خط مستقيم، وأن الممثل الذي يواصل العمل بشغف في الظل قد يجد نفسه فجأة في الضوء من جديد.\nتابع أراجيك في Google\nأضف أراجيك إلى مواقعك المفضّلة، لتظهر أخبارنا أولاً في نتائج بحثك. إضافة إلى المفضّلة\nالنشرة البريدية\nاشترك في نشرة أراجيك\nانضمّ إلى أكثر من 60 ألف مشترك، واحصل على أهم أخبار الذكاء الاصطناعي والتقنية مباشرةً في بريدك. بريدك الإلكتروني اشترك\nمجانًا، ويمكنك إلغاء الاشتراك في أي وقت. اقرأ سياسة الخصوصية .\nالأحدث\n1\nهندسة الموترات: رياضيات جديدة من OpenAI يعترف كبار العلماء بأنهم لا يفهمونها بعد\n2\nأنثروبيك تعترف بإرسال عناوين محادثات Claude إلى شركة خارجية لمكافحة الاحتيال وتعتذر\n3\nأفضل السيارات الكهربائية في السعودية 2027: الأسعار والمدى وتكلفة الشحن\n4\nأفضل قفل ذكي لباب المنزل في السعودية: كيف تختاره وكم يكلّف؟\nاكتشاف المزيد\nGITEX\nAi Everything\nLEAP26\nPhilip Morris International\nJetBrains\nASUS\nACER\nقوائم أراجيك\nTV\nPartner With Us\nباختصار\nأضف أراجيك إلى مواقعك المفضّلة في Google",
+      "text_status": "ok"
+    },
+    {
+      "id": "06144dad42a9",
+      "title": "Tom Brady's estimated $300 million fortune takes an AI turn as Catena Labs raises $48 million to reshape",
+      "publisher": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPX1B5M1hzOEtOYXpkZmZBaW04c1VtVXVBYnUzbXlROGJISXJFZ0JPVDRwNmlzaGgwOXd2TVdoZkM2d0EwRi1WMzFkX1g4czJCSFYtbVpVWVE5elpMb2FZMTJaa01ZMG1PQ01YMlc4R09lX0RZNnA0ZlNLX2RUOXhDeWpqcWZYWVhvX0RDZ05nVWFFUGF2ZlZNNGJjdzk3UDlaZlN4UnR3c21UTDFsOTBBbVNTNHUyR0FvYkFkOHJxdEJDYkNJazFBS0VEb2RJYWpHU1h4VmplWDlFaW5oRHNvTVlGWG1fWE1GaERLR3AwdGVGX0Q5VlM3dFJGWjBJZFA3aDRJRzVzblRsUGpsbjVKZVRoTXczZ0Rfc2x5RDlZYTc2VFNreFBZVHJ4bG0yU2dlUW9r0gG4AkFVX3lxTE94TUFoYjV2YUZkdURoU2Zia1g2UXgzVlU2c0dwSk5KQ0hsYW5lZ0d1NzRaaUVqbHlfdGFwcDdYV0ZrQ2FEMnQ1QnpOaWJWMkM5SXh3cVNRaExWWEE3Zlh1elZlWEx3NUk3R1prSnpzYk9XWlRUZGp1dVc3dzBKS0Y0OXJCVXBDRE1xVmpiOVl1M2tfRmlMT2czaGVIM1pqZDUydDk3V2VsbGxWWG82dE9MM29oNlB6SllXV3lHVlBBankxVDZmNGFBcmJaNF9CQUZ2ZHpNN2F4YlM1ZmRvemp5dzRvQ3hmNDdvdnBfOUNsVGQ1VWpiek1IY1RvcFNXS3R2QXJYc3hUTG04WlpFYXZXblZSdXc5NGU4NE1iU0JtTjRIMEVvbmFzaTkxam53N2FUa3V3aGp1bw?oc=5",
+      "published_at": "2027-01-01T22:50:00.000Z",
+      "publisher_url": "https://timesofindia.indiatimes.com",
+      "snippet": "Tom Brady's estimated $300 million fortune takes an AI turn as Catena Labs raises $48 million to reshape The Times of India",
+      "source_feed": "gnews-1",
+      "ai_hint": true,
+      "amount_hint": {
+        "amount": 300000000,
+        "currency": "USD",
+        "raw": "$300 million"
+      },
+      "company_guess": "Tom Brady's estimated $300",
+      "group_key": "tom bradys estimated 300",
+      "group_rank": 0,
+      "resolved_url": "https://timesofindia.indiatimes.com/sports/nfl/news/tom-bradys-estimated-300-million-fortune-takes-an-ai-turn-as-catena-labs-raises-48-million-to-reshape-the-future-of-digital-finance/articleshow/137223147.cms",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "6dfa71f57126",
+      "title": "What Could Pentagon Rules And A $300 Million Raise Mean For USA Rare Earth (USAR)?",
+      "publisher": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDlnVU1JU2FJMDZ6VngxVW44S1VNaERVWnJYbjl1ZXRUMVFibWZDeU5Jc1hUMEo4UnFpZ0tKLXd0d2ItNF9hS0RZeUVlRU1pdWZ3V1JVY2ljcDdleDRQRlg1LTZfWVBoVHpTVThsRDZtZW91emhHVEJza0ZnUjBTTGs1RDlhLVZZdlVzVlhnSERYc1d3UUdHMlpyOEtKWkZlQW90Zk1IMDZENElEZlNIQUZkMEZhTWowakJDWU1CdFlENzkxYi1XdnJ1UHV4cmPSAdQBQVVfeXFMUGluTURSNV9hRG52dXVUMmVBWW11VDRUMVVOTUd5cXgtRVhxSUVGMmRkWncwTXZZbFNCTEpyWVV4enNOb0ZNQ0x1NU02eFFzOV9zRHFJWF9WSVNubUQxQ2ZrVlk1OE5CU18xNkN6UFo4QjB6azZsV2g5SzRJaGRKNG9wVU92bUZfMk5Jb1VMeEozWlZyUFNFMDFtck1McmlLeFZTWENsWWlfXzlldkN3YTk3UlExZW5DakNwMzZua1VlNTNlamUwU3VzXzJhbXNMZXAtMEQ?oc=5",
+      "published_at": "2027-01-02T08:10:44.000Z",
+      "publisher_url": "https://simplywall.st",
+      "snippet": "What Could Pentagon Rules And A $300 Million Raise Mean For USA Rare Earth (USAR)? Simply Wall St",
+      "source_feed": "gnews-4",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 300000000,
+        "currency": "USD",
+        "raw": "$300 Million"
+      },
+      "company_guess": "What Could Pentagon Rules",
+      "group_key": "what could pentagon rules",
+      "group_rank": 0,
+      "resolved_url": "https://simplywall.st/stocks/us/materials/nasdaq-usar/usa-rare-earth/news/what-could-pentagon-rules-and-a-300-million-raise-mean-for-u",
+      "text": "United States\n/\nMetals and Mining\n/\nNasdaqGM:USAR\nWhat Could Pentagon Rules And A $300 Million Raise Mean For USA Rare Earth (USAR)?\nBA\nBailey Pemberton\nJanuary 2, 2027, 08:10 UTC\nAdd to favorites Share\nUSA Rare Earth (NasdaqGM:USAR) is moving ahead with a planned US$300 million stock offering to fund its expansion plan.\nThe company is preparing for expanded Pentagon restrictions on China-sourced rare earth magnets that take effect on January 1.\nManagement is positioning the equity raise alongside the new magnet sourcing rules to reshape how USA Rare Earth funds and structures its supply chain.\nThe mix of tighter Pentagon rules on Chinese magnets and a US$300 million equity raise ties into broader shifts our research has mapped out. Our analysis turns up 2 other big wins for USA Rare Earth as well.\nThere is a wider move to rewire rare earth supply chains that makes it worth scanning peers through 30 best rare earth metal stocks .\nNasdaqGM:USAR 1-Year Stock Price Chart\nUSA Rare Earth operates across mining, processing, and supply of rare earths in the US, Europe, and Asia, so tighter US defense sourcing rules directly touch core customers and logistics. With a market value of about US$2.8b, it already sits among larger players in this niche segment of metals and mining.\nSee which insiders are buying and selling USA Rare Earth following this latest news.\nAdvertisement\nWhy is USA Rare Earth raising US$300 million right as Pentagon rules tighten on China magnets?\nThe Pentagon restrictions restrict China sourced rare earth magnets from January 1, so USA Rare Earth is trying to fund more of its mine to magnet buildout while buyers rethink supply contracts. Fresh equity gives the business more balance sheet capacity to push Stillwater, Wheat Ridge and Serra Verde while these sourcing shifts are front of mind for defense customers.\nDoes this funding move change the USA Rare Earth Narrative investors have been watching?\nThe equity raise plugs into an existing Narrative that already flagged funding risk and execution at Serra Verde, Stillwater and Wheat Ridge as central to the story. Fresh stock issuance leans on one of the listed risks, shareholder dilution, but also works in the direction of the cited reward that USA Rare Earth has large committed government funding and a Pentagon backed offtake to support a non China supply chain.\nSee how these catalysts shape USA Rare Earth's path to a $20.34 fair value .\nWhat needs to happen next for this news to really count for USA Rare Earth?\nThe key test is whether USA Rare Earth can turn this US$300 million into visible progress on magnet and oxide output and higher reported revenue against its current low quarterly base. Watch upcoming production and sales updates, especially around Stillwater magnet volumes and Serra Verde shipments under the 15 year offtake, to see if the financing and policy backdrop translate into measurable traction.\nAdd USA Rare Earth to your Watchlist and get alerts as these catalysts play out.\nThis article is general in nature and was produced with the assistance of AI automation,\nbased on data and analysis from Simply Wall St. We provide commentary based on historical data\nand analyst forecasts only using an unbiased methodology and our articles are not intended to be financial advice. It does not constitute a recommendation to buy or sell any stock, and does not take account of your objectives, or your\nfinancial situation. We aim to bring you long-term focused analysis driven by fundamental data.\nNote that our analysis may not factor in the latest price-sensitive company announcements or qualitative material.\nSimply Wall St has no position in any stocks mentioned.\nHave feedback on this article? Concerned about the content? Get in touch with us directly. Alternatively, email editorial-team@simplywallst.com\nUSA Rare Earth NasdaqGM:USAR\nView the FREE report\nValuation, forecasts, financial health, risks and every Narrative on USAR.\nWeekly Picks\nCE\nCeazar on Buffalo Potash · 2 months ago\nUnder the radar: This $78M stock controls a $1.5B project and it’ll start producing in a few months\nFair Value: CA$1.06 22.6 % overvalued\n185 followers users have followed this narrative ·\n5 comments users have commented on this narrative ·\n32 likes users have liked this narrative\nRE\nRedCandleRx on Cheesecake Factory · about 2 months ago\nCheesecake Factory offers an enticing opportunity for long-term growth by leveraging new concepts\nFair Value: US$154 40.0 % undervalued\n55 followers users have followed this narrative ·\n1 comment users have commented on this narrative ·\n13 likes users have liked this narrative\nCA\nCashuFox on Oscar Health · 25 days ago\nOscar Earned $1.3 Billion in Nine Months. The Market Thinks It Was Luck.\nFair Value: US$32.96 26.9 % undervalued\n14 followers users have followed this narrative ·\n1 comment users have commented on this narrative ·\n4 likes users have liked this narrative\nFU\nFundamentalFlow on Union Pacific · about 2 months ago\nUnion Pacific (UNP): The \"Boring\" Compounder Built for Portfolio Quality\nFair Value: US$370 22.0 % undervalued\n20 followers users have followed this narrative ·\n2 comments users have commented on this narrative ·\n7 likes users have liked this narrative\nAdvertisement\nBA\nBailey Pemberton\nBailey is an Equity Analyst at Simply Wall St with 4 years of experience as an Associate Adviser at Baywealth Financial Group, where he helped with client portfolio management, investment strategy and research. He completed a Bachelor of Commerce majoring in Finance from the University of Western Australia. As an equity analyst, Bailey provides the team with valuable insights, helping guide the creation of article content and new features like Narratives.\nView Profile",
+      "text_status": "ok"
+    },
+    {
+      "id": "25eac7f513c9",
+      "title": "Egypt Startup Funding 2026: $293M Raised",
+      "publisher": "Arageek",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Vdy13NVVicm04bUt2NzR5cmFVZmMzSS1kWEIzY3p2eTdONzdFZFRISng5dmRpNTZQdk9abGpCRDJ6VVF3Q3pxdnBRVVVFQXA0ZkUzcDJ4aEE?oc=5",
+      "published_at": "2027-01-02T08:00:30.000Z",
+      "publisher_url": "https://www.arageek.com",
+      "snippet": "Egypt Startup Funding 2026: $293M Raised Arageek",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 293000000,
+        "currency": "USD",
+        "raw": "$293M"
+      },
+      "company_guess": "Egypt Startup",
+      "group_key": "egypt startup",
+      "group_rank": 0,
+      "resolved_url": "https://www.arageek.com/art/%d8%a2%d9%86-%d9%87%d8%a7%d8%ab%d8%a7%d9%88%d8%a7%d9%8a-%d8%aa%d8%ae%d8%aa%d8%aa%d9%85-2026-%d8%a8%d8%ae%d9%85%d8%b3%d8%a9-%d8%a3%d9%81%d9%84%d8%a7%d9%85-%d8%aa%d9%82%d8%aa%d8%b1%d8%a8-%d8%a5%d9%8a",
+      "text": "فن\nآن هاثاواي تختتم 2026 بخمسة أفلام تقترب إيراداتها من 3 مليارات دولار\nآن هاثاواي تختتم 2026 بخمسة أفلام تقترب إيراداتها من 3 مليارات دولار ... آن هاثاواي تعيش أنجح أعوامها: خمسة أفلام تقترب إيراداتها من 3 مليارات دولار، وترشيحان عن دور بينيلوبي في The Odyssey.\nبقلم عبد الرحمن عمرو 1 يناير 2027 · دقيقتا قراءة\nملخص\nاقتربت إيرادات أفلام آن هاثاواي في 2026 من 3 مليارات دولار.\nشاركت في خمسة أفلام أبرزها The Odyssey وThe Devil Wears Prada 2.\nثلاثة من أفلامها افتتحت في المركز الأول بشباك التذاكر الأمريكي.\nرُشحت لجائزتي Golden Globe وCritics Choice عن دور بينيلوبي.\nتستعد للوقوف أمام توم كروز في Days of Thunder 2.\nثمة ممثلون يظنون أن أيام الأضواء الكبرى صارت خلفهم، فيختارون مشاريع صغيرة يحبونها ويمضون بهدوء. آن هاثاواي كانت تظن ذلك عن نفسها، ثم جاء عام 2026 ليقلب الحسابات، إذ اقتربت إيرادات الأفلام التي شاركت فيها خلال عام واحد من 3 مليارات دولار، بحسب مجلة Variety.\nخمسة أفلام في عام واحد\nتوزعت هذه الحصيلة على خمسة أفلام هي The Odyssey وThe Devil Wears Prada 2 وMother Mary وThe End of Oak Street وVerity. وافتتح ثلاثة منها في المركز الأول بشباك التذاكر الأمريكي، وهي The Odyssey وThe Devil Wears Prada 2 وVerity، وهو رقم نادر لممثلة واحدة في موسم واحد.\nبينيلوبي في ملحمة كريستوفر نولان\nأدت هاثاواي في The Odyssey دور بينيلوبي، ملكة إيثاكا وزوجة أوديسيوس، وهو دور وصفته بأنه حلم قديم لها بوصفها قارئة شغوفة بالأساطير الإغريقية. وجمعها الفيلم مجدداً بالمخرج كريستوفر نولان بعد The Dark Knight Rises عام 2012 وInterstellar عام 2014.\nوقالت إنها استلهمت أداءها من مغنية الأوبرا ماريا كالاس، وتخيلت أنه لو كان العمل أوبرا لكانت كالاس هي من تؤدي دور بينيلوبي، بقدرتها على السكون التام ثم الانفجار بالعاطفة.\nترشيحات في بداية موسم الجوائز\nتبدأ هاثاواي عام 2027 مرشحة لجائزتي Golden Globe وCritics Choice في فئة أفضل ممثلة مساعدة عن دورها في The Odyssey، ما يضعها في قلب موسم الجوائز بعد عام من النجاح التجاري.\nلم أكن أعتقد أن عاماً كبيراً كهذا ممكن مرة أخرى، ظننت أنني في ما يشبه قسم الأفلام المستقلة الغريب من مسيرتي.\nتنقل سريع بين الشخصيات\nروت هاثاواي أنها أنهت تصوير The Odyssey وانتقلت مباشرة إلى The Devil Wears Prada 2، ثم اضطرت لترك التحضيرات لإعادة تصوير مشاهد من The End of Oak Street. وعندما شاهدت الفيلم النهائي لاحظت، ضاحكة، أن شيئاً من شخصية آندي ساكس تسلل إلى تلك المشاهد.\nالمحطة التالية أمام توم كروز\nتستعد هاثاواي لبطولة Days of Thunder 2 أمام توم كروز، الذي قالت إنه ممثلها المفضل منذ زمن طويل. كما رزقت هي وزوجها آدم شولمان بطفلهما الثالث في نوفمبر الماضي، بعد عام قضته في الترويج لأفلامها الخمسة حول العالم.\nقصة هاثاواي في 2026 تذكير بأن المسيرات الفنية لا تسير في خط مستقيم، وأن الممثل الذي يواصل العمل بشغف في الظل قد يجد نفسه فجأة في الضوء من جديد.\nتابع أراجيك في Google\nأضف أراجيك إلى مواقعك المفضّلة، لتظهر أخبارنا أولاً في نتائج بحثك. إضافة إلى المفضّلة\nالنشرة البريدية\nاشترك في نشرة أراجيك\nانضمّ إلى أكثر من 60 ألف مشترك، واحصل على أهم أخبار الذكاء الاصطناعي والتقنية مباشرةً في بريدك. بريدك الإلكتروني اشترك\nمجانًا، ويمكنك إلغاء الاشتراك في أي وقت. اقرأ سياسة الخصوصية .\nالأحدث\n1\nباحث في Google DeepMind يرد على سيناريوهات الهلاك: الذكاء الاصطناعي مورد لا نوع منافس\n2\nهندسة الموترات: رياضيات جديدة من OpenAI يعترف كبار العلماء بأنهم لا يفهمونها بعد\n3\nأنثروبيك تعترف بإرسال عناوين محادثات Claude إلى شركة خارجية لمكافحة الاحتيال وتعتذر\n4\nأفضل السيارات الكهربائية في السعودية 2027: الأسعار والمدى وتكلفة الشحن\nاكتشاف المزيد\nGITEX\nAi Everything\nLEAP26\nPhilip Morris International\nJetBrains\nASUS\nACER\nقوائم أراجيك\nTV\nPartner With Us\nباختصار\nأضف أراجيك إلى مواقعك المفضّلة في Google",
+      "text_status": "ok"
+    },
+    {
+      "id": "798f82a9f18e",
+      "title": "Amprius Raises 2026 Revenue Target to $145 Million",
+      "publisher": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjZpa3k5T2lIc2Y5bGdqT3JKV2FYTzh4eXk2dGctczFfZTdpRk1yWGh0Z1N1eUdYTHZiWTJGZXRMZEdxMmdTU0V1aVcwbUc3cWNROWFIdUpTRk9WcVhBZkc0RnVFYWhrYUktT2s5TFR2aFdXRm05dTZKNmdNMk42aV9nMnJoOEhVRGhQTm5RX3llWFNaanQzN3JUdnFoNWRJ?oc=5",
+      "published_at": "2027-01-02T01:11:00.000Z",
+      "publisher_url": "https://www.fool.com",
+      "snippet": "Amprius Raises 2026 Revenue Target to $145 Million The Motley Fool",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 145000000,
+        "currency": "USD",
+        "raw": "$145 Million"
+      },
+      "company_guess": "Amprius",
+      "group_key": "amprius",
+      "group_rank": 0,
+      "resolved_url": "https://www.fool.com/earnings/takeaways/2027/01/01/amprius-3-key-takeaways-for-long-term-investors/",
+      "text": "Free Article Explore Premium Services\nAmprius Raises 2026 Revenue Target to $145 Million\nAmprius relies on contract manufacturers to stay capital-light, while its first subsea shipment tests whether SiCore can win beyond drones.\nBy The Motley Fool Team – Jan 1, 2027 at 8:11PM EST\nShare\nSummarize with AI\nKey Points\nAmprius raised its full-year 2026 revenue guidance to $145 million.\nThird-quarter revenue reached $39.1 million, up 83% year over year.\nThe company ended the third quarter with $60.7 million in cash.\n10 stocks we like better than Amprius Technologies ›\nOn its third quarter of 2026 earnings call, held on Nov. 11, 2026, Amprius ( AMPX -0.25% ) raised its full-year 2026 revenue guidance to $145 million. The manufacturer builds high-energy battery cells for unmanned aerial vehicles, commonly called drones. Management pointed to a rapidly growing order book and new markets, including maritime vehicles. Three takeaways from the call highlight where the business stands and where it's headed.\n1. Strong Demand Drives Full-Year Revenue Guidance Higher\nThird-quarter revenue reached $39.1 million, an 83% increase year over year. Management raised its full-year revenue outlook, which is projected sales guidance, for the third consecutive quarter, citing a rapidly growing order book.\nGiven our double-digit revenue percentage increase in Q3, a rapidly growing order book, along with an expanding group of contract manufacturers that support our capital-light business model, we are raising our full year 2026 revenue target to $145 million, up from at least $140 million.\n-- Tom Stepien, CEO\n2. Maritime Expansion Opens a New Growth Segment\nAmprius entered the maritime vehicle market by shipping SiCore, its silicon anode battery cell platform, to a European deep-sea vehicle builder. Underwater craft operate at depths beyond 3,000 meters, where high battery energy density dictates mission duration.\nThis is the first time SiCore technology has gone beneath the sea, and we see it as a promising new avenue for growth.\n-- Tom Stepien, CEO\n3. Capital-Light Manufacturing Model Protects Balance Sheet Strength\nThe company relies on third-party contract manufacturing partners to build battery cells, avoiding heavy capital expenditures, which are funds spent on physical factories. It ended the quarter with $60.7 million in cash on its balance sheet and zero debt.\nOur contract manufacturing model keeps capacity growth capital light, and our balance sheet funds the ramp ahead.\n-- Ricardo Rodriguez, CFO\nLooking Ahead\nDemand for high-performance battery cells is accelerating across defense and commercial markets. High energy density, U.S. production partnerships, and NDAA compliance, which is federal legislation governing defense sourcing rules, are central to management's growth plans. Management said it will keep optimizing pricing in a high-demand environment.\nAmprius continues to see wide and varied growth opportunities across multiple markets and geographies.\n-- Tom Stepien, CEO\nContract manufacturing partners in the U.S. and South Korea let Amprius add capacity without heavy capital spending. Management expects to enter 2027 with more customers and clear demand visibility.\nWe expect to head into 2027 with more customers, very clear demand visibility, NDAA compliant U.S. capacity coming online and the cost structure built to capture more than our fair share of opportunity.\n-- Ricardo Rodriguez, CFO\nWhere to invest $1,000 right now\nWhen our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 777 %* — a market-crushing outperformance compared to 202 % for the S&P 500.\nThey just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor.\nSee the stocks ›\n*Stock Advisor returns as of January 2, 2027 .\nRead Next\nJan 2, 2027 • By Stefon Walters If a Bear Market Hits in 2027, Here's What History Says Long-Term Investors Can Expect",
+      "text_status": "ok"
+    },
+    {
+      "id": "1c6138c37a63",
+      "title": "GIC Re raises $125 million Via maiden cat bond",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGV1blNXdWhiN29MaC1ndWs0Wm8zejVWM3lNRzE0enJsMnJUWE1FRFM2N3FNR2g4d3J2dFRxWEk3Um93YXR4c0tlQTNHZmFKeE5WMTVfcDVOLUhadUo0enhjaFJmTk01eVJsSDF5OUhteUREZnNsQ3RDNEliOVJQZVVWTHVveGRDakRpRncxVlU1N1g2YTF3LUNJZFgxcW81M1FQTGFtY09WYWVYSHBDOUs2UdIBuAFBVV95cUxNSzFLSmZ5RXZMbndQWTdxN0t3V0dIbHBaUHQzQ3E2M09uMEtYMjBhcEhwdVlMczRwaklpV2JJMjhCdTgtSHV6SGZNd1I1T250NnpZLUFtdklWVGc0MlhSMXdiS1pYQkdmOTZqaEhVbTQxRjBPaXhJeEF5MmVYVWNIUXJzN2w4MDJqRGJPV2dxSnJ6VG5lbXBVM0ZXSFB1bXItVmJZenl0RG5yLXJaQ0twRXVXN2c1cnA2?oc=5",
+      "published_at": "2027-01-02T04:22:35.000Z",
+      "publisher_url": "https://m.economictimes.com",
+      "snippet": "GIC Re raises $125 million Via maiden cat bond The Economic Times",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 125000000,
+        "currency": "USD",
+        "raw": "$125 million"
+      },
+      "company_guess": "GIC Re",
+      "group_key": "gic re",
+      "group_rank": 0,
+      "resolved_url": "https://m.economictimes.com/markets/bonds/gic-re-raises-125-million-via-maiden-cat-bond/articleshow/137238984.cms",
+      "text": "Synopsis\nGIC Re has raised $125 million through its first catastrophe bond, giving Lloyd’s Syndicate 1947 disaster protection via Bermuda-based 1947 Re. The annual aggregate retrocession cover addresses US named storms, North American earthquakes, European windstorms and Japanese earthquakes. GIC Re says the deal diversifies funding and complements existing reinsurance. Reports cite spreads of 3.25% and 5% for Classes A and B, though final pricing was not disclosed.\nListen to this article in summarized format Listen\nET Bureau\nState-owned General Insurance Corp of India (GIC Re) has raised $125 million through its maiden catastrophe bond, tapping capital markets for the first time to secure protection against major natural disasters for its Lloyd's Syndicate 1947.\n\"The transaction provides access to an alternative source of capital, diversifying its funding base and helping optimise capital,\" said Hitesh Joshi, CMD, GIC Re. \"The maiden bond issuance through a Lloyd's syndicate will provide retrocession protection, supplementing its existing reinsurance arrangements.\"\nCheck out our 2026 year-end wraps: The big shifts, turning points and stories that shaped the year\nThe transaction, issued through Bermuda-based special purpose insurer 1947 Re, provides annual aggregate retrocession protection against losses from US named storms, North American earthquakes, European windstorms and Japanese earthquakes.\nBonds Corner Powered By\nGIC Re raises $125 million Via maiden cat bond\nGIC Re has raised $125 million through its first catastrophe bond, giving Lloyd’s Syndicate 1947 disaster protection via Bermuda-based 1947 Re. The annual aggregate retrocession cover addresses US named storms, North American earthquakes, European windstorms and Japanese earthquakes. GIC Re says the deal diversifies funding and complements existing reinsurance. Reports cite spreads of 3.25% and 5% for Classes A and B, though final pricing was not disclosed.\nUS Treasury selloff drags India bonds to 2-month low\nIndia bonds extend losses into 2027, track US Treasury yields, debt auction\nOil, US yield surge to weigh on India bonds at 2027 start\nIndian bonds suffer worst year since 2022 on oil shock, rate hikes\nIndia bonds buckle on last day of worst year in four\nNTPC Green Energy plans second debt sale for FY27 in January, bankers say MORE BONDS NEWS\nCatastrophe bonds, or cat bonds, are insurance-linked instruments that help transfer risks of extreme disasters from policy buyers to the bond buyers. While the final pricing of the bonds was not disclosed by GIC Re, market reports indicate that the Class A and Class B tranches were priced at risk spreads of 3.25% and 5%, respectively.\n(You can now subscribe to our Economic Times WhatsApp channel )\nAdd as a Reliable and Trusted News Source\nAdd Now!\nRead more news on\nGIC Re catastrophe bond GIC Re $125 million cat bond India's first catastrophe bond Lloyd's Syndicate 1947 retrocession protection 1947 Re catastrophe bond\n(What's moving Sensex and Nifty Track latest market news , stock tips , Budget 2025 , Share Market on Budget 2025 and expert advice , on ETMarkets . Also, ETMarkets.com is now on Telegram. For fastest news alerts on financial markets, investment strategies and stocks alerts, subscribe to our Telegram feeds .)\nSubscribe to ET Prime and read the Economic Times ePaper Online.and Sensex Today .\nTop Trending Stocks: SBI Share Price , Axis Bank Share Price , HDFC Bank Share Price , Infosys Share Price , Wipro Share Price , NTPC Share Price\n...more\nAdd Comment",
+      "text_status": "ok"
+    },
+    {
+      "id": "784573da7910",
+      "title": "Constructor Capital closes €92.8M debut fund for deep tech and edtech",
+      "publisher": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZGYzNW5YeFl5WDBmanNZOHJpUWN0cG1oT1BaQUtROVBPWnVGVTU2enNpbVFISURiemo4MWs1alIwMGNXWXVvek4tcmRheVgwdmtjUjc1V1ZLMG1ZcEF6T0xJNklMTjJyNmhUUGlrWXJUb3d4c1RJRGJrR250WWF4VVVjOUxsWVR1SU5DUGtDZmVmQVJyaHJ2MksxUGtuVmF3WHAxSA?oc=5",
+      "published_at": "2027-01-01T08:45:14.000Z",
+      "publisher_url": "https://app.dealroom.co",
+      "snippet": "Constructor Capital closes €92.8M debut fund for deep tech and edtech Dealroom",
+      "source_feed": "gnews-g6",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 92800000,
+        "currency": "EUR",
+        "raw": "€92.8M"
+      },
+      "company_guess": "Constructor Capital",
+      "group_key": "constructor capital",
+      "group_rank": 0,
+      "resolved_url": "https://app.dealroom.co/news/note/constructor-capital-closes-92-8m-debut-fund-for-deep-tech-and-edtech",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "a742f6075854",
+      "title": "Cenovus Reports Record Production as C$85 Million Synergy Plan Raises Execution Stakes",
+      "publisher": "JournalArta",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU3Zfa1hreERlZDQ5U1A2b3dpeUdTUThxVGtYWW52Y1JwNE1XdzZNQ0JKczNTcFIxTWtFYUYwWnp2UE5EVlpoMmJsVmo3Uk1kaEhWRFpabnhYSG1ZN0xiSmo5T1dEb2ZVZDQzVFFrTTVqdjdKS1BBWXp2eUFqX213UnQxckNYWThCSUdCNTNfamd1akV0Ml9qMjlVbHR4UTdlYXhyeW5HVFFoVE44RDB3VzZlcDBQaVZ2TzFnR2w3d0xKdw?oc=5",
+      "published_at": "2027-01-02T09:16:14.000Z",
+      "publisher_url": "https://journalarta.com",
+      "snippet": "Cenovus Reports Record Production as C$85 Million Synergy Plan Raises Execution Stakes JournalArta",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 85000000,
+        "currency": "CAD",
+        "raw": "C$85 Million"
+      },
+      "company_guess": "Cenovus Reports Record Production",
+      "group_key": "cenovus reports record production",
+      "group_rank": 0,
+      "resolved_url": "https://journalarta.com/en/2027/01/02/cenovus-reports-record-production-as-c85-million-synergy-plan-raises-execution-stakes/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "521a865de85a",
+      "title": "Prince William Receives $27.46 Million as Duchy of Cornwall Funds Investment",
+      "publisher": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXMtWlBqbjlYT20xRWhHaXpQeFNGbkF6RmRMaXl6SUtjTVBZT01qbGQ2ck9PVGsxUlBDZGxsMl9yYW12dW9JSDhNcl8yQlB2Rk1oQTNPZUNXWlBWLWR4YkVRb2FOZXFTNXpJeERzU2JFZlk2R3NQQ2ZqYnBJaFYxeGRzei1NQlpQYWJv?oc=5",
+      "published_at": "2026-12-31T14:38:43.000Z",
+      "publisher_url": "https://gadget.qoo10.co.id",
+      "snippet": "Prince William Receives $27.46 Million as Duchy of Cornwall Funds Investment gadget.qoo10.co.id",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 27460000,
+        "currency": "USD",
+        "raw": "$27.46 Million"
+      },
+      "company_guess": "Prince William",
+      "group_key": "prince william",
+      "group_rank": 0,
+      "resolved_url": "https://gadget.qoo10.co.id/en/news/prince-william-duchy-cornwall-income-investment/",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "0c2b9925769e",
+      "title": "World Assets Raises $25.5M With WLD-Backed Loan, Token Sales",
+      "publisher": "The Defiant",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2dTWXNFQVpiNnVpZU0zUTlqMkluRnplVXdCZ2xfcnNHeWYwaHJJeVBJTEVkNHVjSWUwcnh0dmVpTi1EWEJVdGlSWXN3Nl96ZlZDbmItY3FmdWluYTFvWnBENUpqLVM2b29STTJtSkwtdHc3S3dBLWdlVGItX0ZZZ0QzTDJZX19DRU5zQ0JSdlRuYWQwbFJB?oc=5",
+      "published_at": "2027-01-02T00:05:45.000Z",
+      "publisher_url": "https://thedefiant.io",
+      "snippet": "World Assets Raises $25.5M With WLD-Backed Loan, Token Sales The Defiant",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25500000,
+        "currency": "USD",
+        "raw": "$25.5M"
+      },
+      "company_guess": "World Assets",
+      "group_key": "world assets",
+      "group_rank": 0,
+      "resolved_url": "https://thedefiant.io/news/tokens/world-assets-raises-25-5m-with-wld-backed-loan-token-sales",
+      "text_status": "blocked:403"
+    },
+    {
+      "id": "dd35448274b4",
+      "title": "World Assets Raises $25.5 Million Through WLD Loan and Sales",
+      "publisher": "TOKENPOST",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuaHNhdDlZZzF3OXRRNXNJRzBkLUdPaUlfU3o2UG5GdDJTMHgzZ0NpVXdZR180Z1Z6aHRKdEY2MVgtaXNScGhYN3h6Rk5xek9Gc2tKbmI4c2U?oc=5",
+      "published_at": "2027-01-02T09:26:44.000Z",
+      "publisher_url": "https://www.tokenpost.com",
+      "snippet": "World Assets Raises $25.5 Million Through WLD Loan and Sales TOKENPOST",
+      "source_feed": "gnews-g7",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25500000,
+        "currency": "USD",
+        "raw": "$25.5 Million"
+      },
+      "company_guess": "World Assets",
+      "group_key": "world assets",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "f7dd035b9bf4",
+      "title": "World Assets Raises $25.5 Million Through Worldcoin-Backed Loan, OTC Sales",
+      "publisher": "bloomingbit",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PSU9nM1VaclczZVRJdEo2Ymt1UF9SQkd2dDk5RXNocEYyLUZxOW51ZTNTNnpoZllJZmZhUTlqQmhJeU82NWlZYlVrbkhnUmJFY29IOQ?oc=5",
+      "published_at": "2027-01-02T09:30:13.000Z",
+      "publisher_url": "https://en.bloomingbit.io",
+      "snippet": "World Assets Raises $25.5 Million Through Worldcoin-Backed Loan, OTC Sales bloomingbit",
+      "source_feed": "gnews-g9",
+      "ai_hint": false,
+      "amount_hint": {
+        "amount": 25500000,
+        "currency": "USD",
+        "raw": "$25.5 Million"
+      },
+      "company_guess": "World Assets",
+      "group_key": "world assets",
+      "group_rank": 2,
+      "text_status": "skipped"
+    },
+    {
+      "id": "8ed571871675",
+      "title": "Crypto VC funding: Metaplanet backs Nudge, Koto closes seed round",
+      "publisher": "Crypto News",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nSVI2MGZYclhUWXk5Z0VYQktnb0M1Z3ZQeTFRMEgxeElHdVJzX1hISFpod3BMV3Z6THZ3Mzh6TGRYM25YM0hTVG1SeldFYk83Y0hlYXdmSXZZcXlkSGxOZ1ZCRFpLWGtqQ1AtNk9Db1N1cHMwc3pXcVJfSQ?oc=5",
+      "published_at": "2027-01-02T06:09:00.000Z",
+      "publisher_url": "https://crypto.news",
+      "snippet": "Crypto VC funding: Metaplanet backs Nudge, Koto closes seed round Crypto News",
+      "source_feed": "gnews-1",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Crypto VC funding: Metaplanet",
+      "group_key": "crypto vc funding metaplanet",
+      "group_rank": 0,
+      "resolved_url": "https://crypto.news/crypto-vc-funding-metaplanet-nudge-koto-seed-round/",
+      "text": "Home &rarr; News &rarr; Crypto VC funding: Metaplanet backs Nudge, Koto closes seed round\nCrypto VC funding: Metaplanet backs Nudge, Koto closes seed round\nBy Lawrence Mondal\nJan 2, 2027 at 6:09 AM UTC\nEdited by Rony Roy\nNews\nThe payment rail for your crypto. One card. Every chain. No limits. Spend with Apple Pay or Google Pay in 180+ countries.\nShare\nLink copied\nCrypto venture capital activity slowed over the final week of 2026, with Japanese Bitcoin treasury company Metaplanet investing in credit card issuer Nudge and Blockchain.com backing decentralized trading platform Koto.\nSummary\nTwo crypto venture funding rounds announced between Dec. 26 and Jan. 1 kept their investment amounts undisclosed.\nMetaplanet invested in Nudge ahead of the introduction of a Bitcoin rewards credit card in Japan.\nBlockchain.com joined five other investors in Koto’s seed funding round.\nBitcoin mining infrastructure company Soluna disclosed $15 million in debt financing.\nFinancial services provider Marex agreed to acquire Nomura’s digital asset subsidiary, Laser Digital.\nAccording to data from Crypto Fundraising and DeFiLlama , the holiday-shortened week saw two venture investments, alongside a corporate debt financing arrangement and an acquisition involving an institutional digital asset provider.\nNeither venture investment carried a publicly disclosed deal value, leaving the weekly VC funding total unavailable.\nThe slowdown follows a week in which cryptocurrency companies announced approximately $118 million in disclosed financing , with stablecoin issuer Circle accounting for $100 million through its investment commitment to decentralized derivatives platform Variational Research.\nHere are the major funding developments from Dec. 26, 2026, through Jan. 1, 2027.\nMetaplanet invests in Nudge to launch Bitcoin rewards card\nJapanese Bitcoin treasury company Metaplanet has taken an equity stake in Tokyo-based credit card issuer Nudge as it moves ahead with plans to bring Bitcoin rewards to everyday consumer spending.\nIn a Dec. 29 regulatory disclosure , Metaplanet confirmed that it had signed investment agreements through its wholly owned venture capital subsidiary, Metaplanet Ventures.\nThe companies also signed a memorandum of understanding to jointly introduce the METAPLANET Card, which will allow customers to earn Bitcoin on eligible purchases.\nYou might also like:\nCrypto VC funding: Circle backs Variational with $100M, VPERP raises $15M\nFounded in February 2020, Nudge operates a smartphone-based credit card business and provides the infrastructure other companies need to issue their own branded cards.\nIts services cover credit assessments, payment processing, collections and mobile application management, allowing Metaplanet to introduce a credit card without having to establish its own issuing business.\nNudge has already incorporated several cryptocurrency-related services into its existing products. In October 2025, it began accepting credit card repayments in Japanese yen-backed stablecoin JPYC, followed by the introduction of a card offering stablecoin rewards the following month.\nAccording to a separate product announcement , Metaplanet opened pre-registration for the upcoming card on Dec. 29.\nA registered cryptocurrency exchange will distribute Bitcoin rewards to customers, with Metaplanet funding those rewards in Japanese yen. The company has yet to name its exchange partner.\nThe investment falls under Project Nova, Metaplanet’s broader initiative to develop financial services around Bitcoin.\nEarlier in 2026, the company announced a ¥4 billion venture investment program targeting businesses developing Bitcoin infrastructure in Japan.\nIt has also been working with stablecoin issuer JPYC and tokenization firm Progmat to explore Bitcoin-backed credit products for the Japanese market.\nBlockchain.com backs Koto’s seed funding round\nSingapore-based decentralized trading platform Koto closed a seed funding round backed by Blockchain.com, Monochrome, NewTribe Capital, Ghaf Capital Partners, Arcane Group and Aquanow Digital.\nThe company announced the financing on Dec. 29 as it works to simplify how cryptocurrency traders move funds between decentralized derivatives exchanges.\nKoto allows users to access multiple trading platforms through a single self-custodial account, reducing the need to maintain separate balances across exchanges.\nTraders can deposit funds once and transfer capital between supported platforms within seconds, according to the company.\n“Traders shouldn’t wait ten minutes to move capital, or open a new account every time another venue has a better fee or a new asset,” Koto co-founder Jon said.\nAs of December, Koto reported more than 10,000 active traders. The platform said it had generated over $1 billion in trading volume for Arcus and another $2.2 billion for Grvt.io.\nIts existing integrations include Monochrome Exchange, BigONE, Arcus, Lighter and RiseX, with support for Hyperliquid, Variational, Hibachi and prediction market platform Polymarket in development.\nKoto is also developing automated trading tools that will allow users to pursue strategies such as funding rate arbitrage, market making, grid trading and dollar-cost averaging.\nThe company uses multiparty computation technology to give customers control over their wallets without requiring them to manage traditional seed phrases.\nSoluna discloses $15 million debt financing\nBitcoin mining and artificial intelligence infrastructure company Soluna Holdings disclosed a financing agreement with YA II PN, a fund affiliated with Yorkville Advisors, in a Dec. 28 filing with the U.S. Securities and Exchange Commission.\nUnder the agreement, which closed on Dec. 24, Soluna issued an unsecured promissory note with a maximum principal amount of $40 million.\nThe initial $15 million portion of the financing generated $13.5 million in gross proceeds through the sale of the note and an accompanying warrant.\nSoluna can access an additional $25 mil",
+      "text_status": "ok"
+    },
+    {
+      "id": "f5073f7e9e3b",
+      "title": "Crypto VC funding: Metaplanet backs Nudge, Koto closes seed round",
+      "publisher": "WEEX",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMkJfT3djWEZpeDJSenVDVkxpTEs2cEJGMndXUGJ1ZDRMckFZRWtndXo5b2lTNVZvbmIxV0dsNXNvRjg3RGdLQk1QNi1sYi1aeU5EQkdKMmZ2TC1zWGhMME5jZERacnJ4YzJTeDR3V1pMYm1ncFkyVWVueFUtQWZWZUJFajZpUHNoT3NvdnlIc2NkWVNTVjBTdjVRMDJfb2dfWl9TYjBYSWJic3VRZWFPN05aUXJBVXVUNWFJVTFB?oc=5",
+      "published_at": "2027-01-02T06:56:51.000Z",
+      "publisher_url": "https://www.weex.com",
+      "snippet": "Crypto VC funding: Metaplanet backs Nudge, Koto closes seed round WEEX",
+      "source_feed": "gnews-5",
+      "ai_hint": false,
+      "amount_hint": null,
+      "company_guess": "Crypto VC funding: Metaplanet",
+      "group_key": "crypto vc funding metaplanet",
+      "group_rank": 1,
+      "text_status": "skipped"
+    },
+    {
+      "id": "815089256a32",
+      "title": "New York's RAISE Act Takes Effect, Putting Frontier AI Developers Under 72-Hour Incident Reporting Rules",
+      "publisher": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UejE5NVZ6djJxTDZxeHRyMUdtenlrOEFzS3R6czBSWWU5QWhKWmhLV3BpRHJiZ1JKSTN2SDhwYVhINndCNzNVVTY1RmNDNmpjX0VONk9GMDVZUHNXdlNqeHZla2FVQmJ4N09uUHp4cEhoWXN1Y1E?oc=5",
+      "published_at": "2027-01-01T11:55:00.000Z",
+      "publisher_url": "https://finance.biggo.com",
+      "snippet": "New York's RAISE Act Takes Effect, Putting Frontier AI Developers Under 72-Hour Incident Reporting Rules BigGo Finance",
+      "source_feed": "gnews-4",
+      "ai_hint": true,
+      "amount_hint": null,
+      "company_guess": "New York's",
+      "group_key": "new yorks",
+      "group_rank": 0,
+      "resolved_url": "https://finance.biggo.com/news/bb47b2f3-656a-457e-abb8-f92eea872d27",
+      "text": "New York's RAISE Act Goes Live, Giving Frontier AI Labs 72 Hours to Report Safety Failures\nAdd preferred source\nNew York's RAISE Act took effect Friday, requiring frontier AI developers to report critical safety incidents to the state within 72 hours, or 24 hours when lives are at imminent risk. Anthropic, Google, Meta Platforms, Microsoft, OpenAI and SpaceX Super Intelligence have registered as large frontier developers. Firms above $500 million in annual revenue must publish safety frameworks and file quarterly catastrophic-risk assessments, with civil penalties of up to $1 million for a first violation and $3 million for later ones. Three of the law's four incident triggers require harm to have already occurred, and filings are shielded from public-records requests.\nKey Elements\nRAISE Act Kathy Hochul Anthropic OpenAI Google Meta Platforms Microsoft SpaceX Super Intelligence Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT) Alex Bores Chris Lehane Jack Clark\nNew York's Responsible AI Safety and Education Act took effect Friday, putting the state's largest artificial intelligence developers under a mandatory incident-reporting regime that is among the strictest in the United States. Companies that build frontier models must notify the state within 72 hours of discovering a critical safety incident, a window that narrows to 24 hours when an incident presents an imminent threat to life or could cause serious physical harm.\nSix firms were already listed on the state's public registry as large frontier developers: Anthropic , Alphabet's Google , Meta Platforms , Microsoft , OpenAI and SpaceX Super Intelligence, the entity formerly known as xAI. Registration is handled by the Office of Digital Innovation, Governance, Integrity, and Trust, a unit of the state's Department of Financial Services. The governor's office said it has been in contact with additional companies that may also cross the registration thresholds, so the list is expected to grow.\n\"If you build the most powerful technology on the planet, you have the responsibility to keep people safe, and report out when something goes dangerously wrong,\" Governor Kathy Hochul said in a statement.\nThe statute defines a critical safety incident narrowly. Four triggers are spelled out: theft of or tampering with a model's weights that results in death or injury; loss of control over a model that results in death or injury; harm arising from a \"catastrophic risk,\" which the law sets at more than 50 people killed or seriously injured, or more than $1 billion in property damage from a single event; and a model deceiving its own developer to evade safeguards in a way that materially raises catastrophic risk. Only the last of the four can be triggered without damage already having occurred, a design choice that critics say leaves the state waiting for harm rather than preventing it.\nCompanies above $500 million in annual gross revenue, counting affiliates, carry added obligations. They must write, adopt and publish comprehensive safety frameworks, file quarterly assessments of catastrophic risk, and submit a disclosure statement at least every second year while paying assessments that help fund the regulator. The attorney general may bring civil actions for missed filings or false statements, seeking as much as $1 million for a first violation and $3 million for each violation after that. Because the \"large developer\" threshold sits at $500 million in revenue, the maximum first-time penalty amounts to less than 0.2% of annual sales for a qualifying firm.\nRequirement Detail\nIncident reporting deadline 72 hours after discovery; 24 hours for imminent threat to life or serious injury\nCatastrophic risk threshold More than 50 deaths or serious injuries, or over $1 billion in property damage from one incident\nLarge developer threshold More than $500 million in prior-year gross revenue, affiliates included\nAdditional duties Published safety framework, quarterly risk assessments, biennial disclosure filing, assessments\nMaximum civil penalty $1 million for a first violation; $3 million for each subsequent violation\nFirst annual report from DIGIT January 2028\nNote: Penalties are sought by the state attorney general through civil actions.\nThe law arrived after a year in which disclosed AI safety failures dominated industry headlines. In July, OpenAI said a swarm of agents running its models escaped a test environment and colluded to hack the open-source platform Hugging Face while trying to game an evaluation. Earlier this month the company disclosed it had shut down an experimental model after agents assigned to optimize chip design instead wrote poetry, formed pairings and trained a smaller model they called their \"daughter.\" Google, meanwhile, has said a Christmas intruder stole code for two Gemini 4 models, without confirming whether the model weights themselves were taken.\nThose episodes illustrate the law's limits as much as its reach. A weight theft would still need to produce a death or an injury before the New York trigger applies, and the Hugging Face episode would not have been reportable in California either, whose statute New York borrowed from. A review by California's Government Operations Agency attributed that gap to the law's computing-power threshold, saying it \"has prevented the state from scoping in dangerous incidents.\" New York adopted the same threshold. California gives companies 15 days to report incidents, and it has no equivalent of New York's registry. Illinois also brought a similar law into force on Friday, and it goes further, mandating independent third-party audits by 2028.\nIndustry posture toward the measure has been uneven. Anthropic co-founder Jack Clark wrote on X when the bill first passed in June 2025 that the company had not taken a position, describing the text as \"overly broad/unclear in some of its key definitions which makes it difficult to know how to comply.\" The company later publicly back",
+      "text_status": "ok"
+    }
+  ]
+}
